@@ -22,13 +22,13 @@
     "/images/page-sections/iec-60601-2-2-testing-services-s16.webp"
   ],
   "category": "medical",
-  "action": "FIX_TITLE",
-  "note": "699 | stray \"%\", repeated text | FIX TITLE – \"IEC 60601-2-2 Testing for HF Surgical Equipment | ITC India\"",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60601-2-2-testing-services",
   "path": "/iec-60601-2-2-testing-services/",
   "source": "https://www.itcindia.org/iec-60601-2-2-testing-services/",
   "ok": true,
-  "title": "% IEC 60601-2-2 Testing Services for HF Surgical Equipment",
+  "title": "IEC 60601-2-2 Testing Services for HF Surgical Equipment",
   "h1": "IEC 60601-2-2 Testing Services for High-Frequency Surgical Equipment Manufacturers",
   "description": "Accredited IEC 60601-2-2 testing services for high frequency surgical equipment. Ensure electrical safety and regulatory compliance with ITC India. Contact us today.",
   "sections": [
@@ -40,7 +40,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-2-2-testing-services/6c1f4b4be7f4.jpg",
+          "alt": "IEC 60601-2-2 Testing Services"
+        }
+      ]
     },
     {
       "heading": "IEC 60601-1 vs IEC 60601-2-2 – Detailed Comparison",
@@ -92,36 +97,18 @@
           ]
         }
       ],
-      "images": []
-    },
-    {
-      "heading": "Call to Action",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 2
-    },
-    {
-      "heading": "Our IEC 60601-2-2 Testing Services",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 2
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-2-2-testing-services/96455de57352.jpg",
+          "alt": "IEC 60601-2-2 Testing Services"
+        }
+      ]
     },
     {
       "heading": "What is IEC 60601-2-2?",
       "paragraphs": [
-        "IEC 60601-2-2 is a particular standard under the IEC 60601-1 series. It specifies additional safety requirements for high-frequency surgical equipment such as electrosurgical generators and RF surgical systems."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "It is used alongside",
-      "paragraphs": [
+        "IEC 60601-2-2 is a particular standard under the IEC 60601-1 series. It specifies additional safety requirements for high-frequency surgical equipment such as electrosurgical generators and RF surgical systems.",
+        "It is used alongside:",
         "Compliance with this standard is essential for devices used in cutting, coagulation, and tissue ablation procedures."
       ],
       "bullets": [
@@ -132,17 +119,18 @@
       "images": []
     },
     {
-      "heading": "Pre-Compliance Design Review",
-      "paragraphs": [
-        "We evaluate your device during development to identify compliance gaps early. This reduces the likelihood of test failures and redesign cycles."
-      ],
+      "heading": "Our IEC 60601-2-2 Testing Services",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
     },
     {
-      "heading": "Our review includes",
-      "paragraphs": [],
+      "heading": "Pre-Compliance Design Review",
+      "paragraphs": [
+        "We evaluate your device during development to identify compliance gaps early. This reduces the likelihood of test failures and redesign cycles.",
+        "Our review includes:"
+      ],
       "bullets": [
         "Output stage architecture",
         "PCB layout assessment",
@@ -151,7 +139,8 @@
         "Return electrode monitoring system evaluation"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Output Power and Waveform Verification",
@@ -166,14 +155,14 @@
         "High-frequency leakage current limits"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "High-Frequency Leakage and Burn Risk Testing",
       "paragraphs": [
         "Electrosurgical devices carry inherent thermal risks. Our testing focuses on:",
-        "Proper validation prevents regulatory objections and market delays.",
-        "https://www.iec.ch"
+        "Proper validation prevents regulatory objections and market delays."
       ],
       "bullets": [
         "Patient leakage current evaluation",
@@ -182,20 +171,14 @@
         "Performance under single fault conditions"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "EMC and RF Emission Support",
       "paragraphs": [
-        "High-frequency surgical equipment generates strong electromagnetic energy. We assist in meeting EMC requirements in accordance with IEC 60601-1-2."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Testing support includes",
-      "paragraphs": [
+        "High-frequency surgical equipment generates strong electromagnetic energy. We assist in meeting EMC requirements in accordance with IEC 60601-1-2.",
+        "Testing support includes:",
         "This ensures compatibility with other critical equipment in operating rooms."
       ],
       "bullets": [
@@ -205,20 +188,14 @@
         "Surge and power disturbance resistance"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Essential Performance Definition and Documentation",
       "paragraphs": [
-        "Regulators require clear identification of essential performance functions."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "We support manufacturers by",
-      "paragraphs": [
+        "Regulators require clear identification of essential performance functions.",
+        "We support manufacturers by:",
         "Strong documentation improves approval success rates."
       ],
       "bullets": [
@@ -233,24 +210,22 @@
     {
       "heading": "Regulatory Support",
       "paragraphs": [
-        "IEC 60601-2-2 testing supports global regulatory pathways including:"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "CE Marking under EU MDR",
-      "paragraphs": [
+        "IEC 60601-2-2 testing supports global regulatory pathways including:",
         "We ensure test documentation aligns with international regulatory expectations."
       ],
       "bullets": [
+        "CE Marking under EU MDR",
         "US FDA 510(k) submission",
         "CB Scheme certification",
         "Health Canada licensing"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-2-2-testing-services/7dff5884b54b.jpg",
+          "alt": "IEC 60601-2-2 Testing Services"
+        }
+      ]
     },
     {
       "heading": "Why Manufacturers Partner With Us",
@@ -283,13 +258,21 @@
       "images": []
     },
     {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "Is IEC 60601-2-2 mandatory for electrosurgical devices?",
       "paragraphs": [
         "Yes. It is required in most global markets for high-frequency surgical equipment."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "How long does IEC 60601-2-2 testing take?",
@@ -298,7 +281,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can compliance be planned during development?",
@@ -307,31 +291,29 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Start Your IEC 60601-2-2 Compliance Process Today",
       "paragraphs": [
         "If you are manufacturing electrosurgical equipment and preparing for international certification, our IEC 60601-2-2 testing services provide the technical expertise and regulatory support you need.",
-        "Contact us today to discuss your project and accelerate your path to approval."
+        "Contact us today to discuss your project and accelerate your path to approval.",
+        "We also support combined compliance with:"
       ],
-      "bullets": [],
+      "bullets": [
+        "IEC 60601-1 Electrical Safety Testing",
+        "Medical Device EMC Testing",
+        "Risk Management as per ISO 14971"
+      ],
       "tables": [],
       "images": []
     },
     {
-      "heading": "We also support combined compliance with",
+      "heading": "Call to Action",
       "paragraphs": [
-        "• IEC 60601-1 Electrical Safety Testing • Medical Device EMC Testing • Risk Management as per ISO 14971"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Need IEC 60601-2-2 testing for your medical device?",
-      "paragraphs": [
-        "Contact ITC India today: 🌐 <a href=\"/\">www.itcindia.org</a> 📧 info@itcindia.org 📞 +91-9316473033"
+        "Need IEC 60601-2-2 testing for your medical device?",
+        "Contact ITC India today:www.itcindia.orginfo@itcindia.org+91-9316473033"
       ],
       "bullets": [],
       "tables": [],
@@ -340,30 +322,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60601-2-2-testing-services/7e5b3a721169.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60601-2-2-testing-services/6c1f4b4be7f4.jpg",
+      "alt": "IEC 60601-2-2 Testing Services"
     },
     {
-      "src": "/images/migrated/iec-60601-2-2-testing-services/c6c34bb113f5.webp",
-      "alt": ""
+      "src": "/images/migrated/iec-60601-2-2-testing-services/96455de57352.jpg",
+      "alt": "IEC 60601-2-2 Testing Services"
     },
     {
-      "src": "/images/migrated/iec-60601-2-2-testing-services/7501183129f7.jpg",
-      "alt": "Engineer connecting test leads to an electrosurgical generator and analyser"
+      "src": "/images/migrated/iec-60601-2-2-testing-services/7dff5884b54b.jpg",
+      "alt": "IEC 60601-2-2 Testing Services"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60601-2-2-testing-services/7e5b3a721169.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60601-2-2-testing-services/6c1f4b4be7f4.jpg",
+      "alt": "IEC 60601-2-2 Testing Services"
     },
     {
-      "src": "/images/migrated/iec-60601-2-2-testing-services/c6c34bb113f5.webp",
-      "alt": ""
+      "src": "/images/migrated/iec-60601-2-2-testing-services/96455de57352.jpg",
+      "alt": "IEC 60601-2-2 Testing Services"
     },
     {
-      "src": "/images/migrated/iec-60601-2-2-testing-services/7501183129f7.jpg",
-      "alt": "Engineer connecting test leads to an electrosurgical generator and analyser"
+      "src": "/images/migrated/iec-60601-2-2-testing-services/7dff5884b54b.jpg",
+      "alt": "IEC 60601-2-2 Testing Services"
     }
   ],
   "relatedLinks": [
@@ -474,5 +456,6 @@
   "datePublished": "2026-02-13T07:07:53+00:00",
   "dateModified": "2026-02-16T06:05:08+00:00",
   "ogImage": "/wp-content/uploads/2025/07/1.jpg",
-  "heroAlt": "Electrosurgical unit output test – IEC 60601-2-2 Testing Services for High-Frequency Surgical Equipment Manufacturers"
+  "heroAlt": "Electrosurgical unit output test – IEC 60601-2-2 Testing Services for High-Frequency Surgical Equipment Manufacturers",
+  "contentHtml": "<h2>Achieve Global Compliance with Confidence</h2>\n<p>Manufacturing high-frequency surgical equipment requires strict compliance with international safety standards. IEC 60601-2-2 defines the particular requirements for the basic safety and essential performance of electrosurgical devices.</p>\n<p>Our IEC 60601-2-2 testing services are designed specifically for manufacturers seeking CE marking, FDA 510(k) clearance, and global certification. We provide structured compliance support to help you reduce risk, avoid costly redesigns, and accelerate time to market.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-2-testing-services/6c1f4b4be7f4.jpg\" alt=\"IEC 60601-2-2 Testing Services\" /><figcaption>IEC 60601-2-2 Testing Services</figcaption></figure>\n<h2>IEC 60601-1 vs IEC 60601-2-2 – Detailed Comparison</h2>\n<div class=\"table-wrap\"><table>\n<thead>\n<tr>\n<th>Parameter</th>\n<th>IEC 60601-1</th>\n<th>IEC 60601-2-2</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><strong>Standard Type</strong></td>\n<td>General safety standard</td>\n<td>Particular product-specific standard</td>\n</tr>\n<tr>\n<td><strong>Scope</strong></td>\n<td>All medical electrical equipment</td>\n<td>High-frequency surgical equipment only</td>\n</tr>\n<tr>\n<td><strong>Primary Focus</strong></td>\n<td>Basic safety &amp; essential performance</td>\n<td>HF output safety, burn prevention, leakage control</td>\n</tr>\n<tr>\n<td><strong>Leakage Current</strong></td>\n<td>General electrical leakage</td>\n<td>High-frequency leakage current testing</td>\n</tr>\n<tr>\n<td><strong>Accessory Testing</strong></td>\n<td>General accessory evaluation</td>\n<td>Accessories tested as complete HF system</td>\n</tr>\n<tr>\n<td><strong>Single Fault Condition</strong></td>\n<td>Required</td>\n<td>Required with HF-specific conditions</td>\n</tr>\n<tr>\n<td><strong>Applicable Devices</strong></td>\n<td>All medical electrical devices</td>\n<td>Electrosurgical generators, RF ablation systems</td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-2-testing-services/96455de57352.jpg\" alt=\"IEC 60601-2-2 Testing Services\" /><figcaption>IEC 60601-2-2 Testing Services</figcaption></figure>\n<h2>What is IEC 60601-2-2?</h2>\n<p>IEC 60601-2-2 is a particular standard under the IEC 60601-1 series. It specifies additional safety requirements for high-frequency surgical equipment such as electrosurgical generators and RF surgical systems.</p>\n<p>It is used alongside:</p>\n<ul><li><strong>IEC 60601-1-2 for electromagnetic compatibility</strong></li><li><strong>ISO 14971 for risk management</strong></li></ul>\n<p>Compliance with this standard is essential for devices used in cutting, coagulation, and tissue ablation procedures.</p>\n<h2>Our IEC 60601-2-2 Testing Services</h2>\n<h3>Pre-Compliance Design Review</h3>\n<p>We evaluate your device during development to identify compliance gaps early. This reduces the likelihood of test failures and redesign cycles.</p>\n<p>Our review includes:</p>\n<ul><li><strong>Output stage architecture</strong></li><li><strong>PCB layout assessment</strong></li><li><strong>Grounding and insulation strategy</strong></li><li><strong>Risk management alignment</strong></li><li><strong>Return electrode monitoring system evaluation</strong></li></ul>\n<h3>Output Power and Waveform Verification</h3>\n<p>Accurate output performance is critical in electrosurgical systems. We verify:</p>\n<ul><li><strong>Declared output power accuracy</strong></li><li><strong>Stability across varying load conditions</strong></li><li><strong>Crest factor and waveform integrity</strong></li><li><strong>High-frequency leakage current limits</strong></li></ul>\n<p>This ensures safe tissue interaction and predictable device behavior.</p>\n<h3>High-Frequency Leakage and Burn Risk Testing</h3>\n<p>Electrosurgical devices carry inherent thermal risks. Our testing focuses on:</p>\n<ul><li><strong>Patient leakage current evaluation</strong></li><li><strong>Alternate site burn risk assessment</strong></li><li><strong>Return electrode monitoring functionality</strong></li><li><strong>Performance under single fault conditions</strong></li></ul>\n<p>Proper validation prevents regulatory objections and market delays.</p>\n<h3>EMC and RF Emission Support</h3>\n<p>High-frequency surgical equipment generates strong electromagnetic energy. We assist in meeting EMC requirements in accordance with IEC 60601-1-2.</p>\n<p>Testing support includes:</p>\n<ul><li><strong>Conducted emissions</strong></li><li><strong>Radiated emissions</strong></li><li><strong>Immunity to electrostatic discharge (ESD)</strong></li><li><strong>Surge and power disturbance resistance</strong></li></ul>\n<p>This ensures compatibility with other critical equipment in operating rooms.</p>\n<h2>Essential Performance Definition and Documentation</h2>\n<p>Regulators require clear identification of essential performance functions.</p>\n<p>We support manufacturers by:</p>\n<ul><li><strong>Defining critical safety functions</strong></li><li><strong>Aligning risk analysis with ISO 14971</strong></li><li><strong>Preparing technical documentation</strong></li><li><strong>Supporting justification for compliance</strong></li></ul>\n<p>Strong documentation improves approval success rates.</p>\n<h2>Regulatory Support</h2>\n<p>IEC 60601-2-2 testing supports global regulatory pathways including:</p>\n<ul><li><strong>CE Marking under EU MDR</strong></li><li><strong>US FDA 510(k) submission</strong></li><li><strong>CB Scheme certification</strong></li><li><strong>Health Canada licensing</strong></li></ul>\n<p>We ensure test documentation aligns with international regulatory expectations.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-2-testing-services/7dff5884b54b.jpg\" alt=\"IEC 60601-2-2 Testing Services\" /><figcaption>IEC 60601-2-2 Testing Services</figcaption></figure>\n<h2>Why Manufacturers Partner With Us</h2>\n<ul><li><strong>Early-stage compliance strategy</strong></li><li><strong>Reduced redesign risk</strong></li><li><strong>Faster certification timelines</strong></li><li><strong>Complete technical documentation support</strong></li><li><strong>Expert guidance during laboratory testing</strong></li></ul>\n<p>We understand the technical and regulatory challenges faced by electrosurgical device manufacturers and provide structured compliance solutions.</p>\n<h2>Our Testing Approach</h2>\n<ol><li><strong>Technical documentation review</strong></li><li><strong>Risk management verification</strong></li><li><strong>Pre-compliance evaluation</strong></li><li><strong>Accredited laboratory coordination</strong></li><li><strong>Final certification support</strong></li></ol>\n<p>Our goal is to streamline your IEC 60601-2-2 compliance journey from prototype to certification.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>Is IEC 60601-2-2 mandatory for electrosurgical devices?</h3>\n<p>Yes. It is required in most global markets for high-frequency surgical equipment.</p>\n<h3>How long does IEC 60601-2-2 testing take?</h3>\n<p>Testing typically requires 4 to 8 weeks depending on device complexity and documentation readiness.</p>\n<h3>Can compliance be planned during development?</h3>\n<p>Yes. Early integration of compliance requirements significantly reduces delays and testing failures.</p>\n<h2>Start Your IEC 60601-2-2 Compliance Process Today</h2>\n<p>If you are manufacturing electrosurgical equipment and preparing for international certification, our IEC 60601-2-2 testing services provide the technical expertise and regulatory support you need.</p>\n<p>Contact us today to discuss your project and accelerate your path to approval.</p>\n<p>We also support combined compliance with:</p>\n<ul><li><strong>IEC 60601-1 Electrical Safety Testing</strong></li><li><strong>Medical Device EMC Testing</strong></li><li><strong>Risk Management as per ISO 14971</strong></li></ul>\n<h2>Call to Action</h2>\n<p>Need IEC 60601-2-2 testing for your medical device?</p>\n<p>Contact ITC India today:<br><a href=\"https://www.itcindia.org\">www.itcindia.org</a><br><a href=\"mailto:info@itcindia.org\">info@itcindia.org</a><br>+91-9316473033</p>"
 }

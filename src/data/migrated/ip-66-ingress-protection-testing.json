@@ -12,8 +12,8 @@
     "/images/page-sections/ip-66-ingress-protection-testing-s6.webp"
   ],
   "category": "ip",
-  "action": "EXPAND",
-  "note": "17 / 19 | 650 | few links | EXPAND – P6 + CTR title (Content tab)",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "ip-66-ingress-protection-testing",
   "path": "/ip-66-ingress-protection-testing/",
   "source": "https://www.itcindia.org/ip-66-ingress-protection-testing/",
@@ -23,7 +23,7 @@
   "description": "IP 66-Ingress protection Testing is one such rating that ensures complete protection of your devices in harsh environmental conditions.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "IP 66-Ingress protection Testing is one such rating that ensures complete protection of your devices in harsh environmental conditions. So, let’s dive in and explore everything about IP 66-Ingress Protection Testing- why it matters, how it works, and what advantages a device with this rating can offer!"
       ],
@@ -35,16 +35,28 @@
       "heading": "What is IP 66-Ingress Protection Testing?",
       "paragraphs": [
         "Ingress Protection (IP) testing is a certification process that determines how well an electrical enclosure protects against the ingress of foreign bodies (e.g., dust, water, etc.).",
-        "An IP rating consists of the letters “IP” followed by two numbers. The first number corresponds to the level of protection against solids, and the second number corresponds to the level of protection against liquids. The most common types of IP ratings are IP65 and IP66. IP65-rated enclosures protect against low pressure jets of water from all directions, while IP66-rated enclosures protect against high pressure jets of water from all directions. To obtain an IP66 rating, an enclosure must pass a series of tests that simulate real-world conditions. These tests include: Dust resistance test: The enclosure is placed in an enclosed chamber and bombarded with dust particles for a set period. The enclosure must prevent any dust from entering it during this test. water resistance test: The enclosure is placed in an enclosed chamber and sprayed with water from all directions for a set period of time. The enclosure must prevent any water from entering it during this test."
+        "An IP rating consists of the letters “IP” followed by two numbers. The first number corresponds to the level of protection against solids, and the second number corresponds to the level of protection against liquids.",
+        "The most common types of IP ratings are IP65 and IP66. IP65-rated enclosures protect against low pressure jets of water from all directions, while IP66-rated enclosures protect against high pressure jets of water from all directions.",
+        "To obtain an IP66 rating, an enclosure must pass a series of tests that simulate real-world conditions. These tests include:",
+        "Dust resistance test: The enclosure is placed in an enclosed chamber and bombarded with dust particles for a set period. The enclosure must prevent any dust from entering it during this test.",
+        "water resistance test: The enclosure is placed in an enclosed chamber and sprayed with water from all directions for a set period of time. The enclosure must prevent any water from entering it during this test."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/ip-66-ingress-protection-testing/4ff549f61994.jpg",
+          "alt": "IP Testing Services at Rs 7000/test | electrical testing work, इलेक्ट्रिकल  टेस्टिंग सर्विस, विद्युत परीक्षण सेवा | electrical testing service -  Eurotech Assessment And Certification Services Private Limited ..."
+        }
+      ]
     },
     {
       "heading": "The Different Types of IP 66-Ingress Protection Testing",
       "paragraphs": [
-        "There are three types of IP66-ingress protection testing: wet, dust, and oil. During wet testing, the tester sprays a stream of water onto the product from all angles for a specified period of time. The product must remain operational during the entire test without leaking any water inside. Dust testing involves enclosing the product in an airtight chamber and then filling the chamber with dust particles. Inspect the chamber after the specified period of time to see if any dust has penetrated the product. Oil testing is similar to dust testing, but instead of using dust particles, oil is used. The product is placed in an airtight chamber and then filled with oil.",
+        "There are three types of IP66-ingress protection testing: wet, dust, and oil.",
+        "During wet testing, the tester sprays a stream of water onto the product from all angles for a specified period of time. The product must remain operational during the entire test without leaking any water inside.",
+        "Dust testing involves enclosing the product in an airtight chamber and then filling the chamber with dust particles. Inspect the chamber after the specified period of time to see if any dust has penetrated the product.",
+        "Oil testing is similar to dust testing, but instead of using dust particles, oil is used. The product is placed in an airtight chamber and then filled with oil.",
         "Inspect the chamber after the specified period of time to see if any oil has penetrated the product."
       ],
       "bullets": [],
@@ -54,23 +66,40 @@
     {
       "heading": "Pros and Cons of IP66-Ingress Protection Testing",
       "paragraphs": [
-        "When it comes to deciding whether or not to have IP66-ingress protection testing done on your products, there are a few things to consider. Here are some of the pros and cons of this type of testing: Pros: -Can ensure that your product is dust-tight and protected against powerful water jets -It give you peace of mind knowing that your product can withstand harsh conditions -Can help you avoid potential problems down the road Cons: -Can be expensive -May not be necessary for all products",
-        "IP 66- Testing"
+        "When it comes to deciding whether or not to have IP66-ingress protection testing done on your products, there are a few things to consider. Here are some of the pros and cons of this type of testing:",
+        "Pros:",
+        "Cons:"
       ],
-      "bullets": [],
+      "bullets": [
+        "Can ensure that your product is dust-tight and protected against powerful water jets",
+        "It give you peace of mind knowing that your product can withstand harsh conditions",
+        "Can help you avoid potential problems down the road",
+        "Can be expensive",
+        "May not be necessary for all products"
+      ],
       "tables": [],
-      "images": [],
-      "keep": [
-        "IP 66- Testing"
+      "images": [
+        {
+          "src": "/images/migrated/ip-66-ingress-protection-testing/8d86cf345834.jpg",
+          "alt": "IP Ingress Protection Testing in Panchkula by Electrical Testing Laboratry  ITC India | ID: 10462457291"
+        }
       ]
     },
     {
       "heading": "What Products to Test with IP66-Ingress Protection?",
       "paragraphs": [
-        "Many products available on the market claim to have an IP66 rating. However, manufacturers do not create all of these products equally. In order to ensure that your product meets the highest standards of ingress protection, it is important to test it with a reputable and reliable IP66 testing laboratory. Manufacturers can test some products for ingress protection, including: -Electrical enclosures -Cables and wiring -HVAC equipment -Data center equipment -Outdoor lighting fixtures -Solar panels In order to find a reputable and reliable IP66 testing laboratory, you can search online or ask for recommendations from other businesses in your industry.",
+        "Many products available on the market claim to have an IP66 rating. However, manufacturers do not create all of these products equally. In order to ensure that your product meets the highest standards of ingress protection, it is important to test it with a reputable and reliable IP66 testing laboratory. Manufacturers can test some products for ingress protection, including:",
+        "In order to find a reputable and reliable IP66 testing laboratory, you can search online or ask for recommendations from other businesses in your industry.",
         "Once you have found a few potential options, you can compare their services and prices to find the best option for your needs."
       ],
-      "bullets": [],
+      "bullets": [
+        "Electrical enclosures",
+        "Cables and wiring",
+        "HVAC equipment",
+        "Data center equipment",
+        "Outdoor lighting fixtures",
+        "Solar panels"
+      ],
       "tables": [],
       "images": []
     },
@@ -85,8 +114,26 @@
       "images": []
     }
   ],
-  "images": [],
-  "scrapedImages": [],
+  "images": [
+    {
+      "src": "/images/migrated/ip-66-ingress-protection-testing/4ff549f61994.jpg",
+      "alt": "IP Testing Services at Rs 7000/test | electrical testing work, इलेक्ट्रिकल  टेस्टिंग सर्विस, विद्युत परीक्षण सेवा | electrical testing service -  Eurotech Assessment And Certification Services Private Limited ..."
+    },
+    {
+      "src": "/images/migrated/ip-66-ingress-protection-testing/8d86cf345834.jpg",
+      "alt": "IP Ingress Protection Testing in Panchkula by Electrical Testing Laboratry  ITC India | ID: 10462457291"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/ip-66-ingress-protection-testing/4ff549f61994.jpg",
+      "alt": "IP Testing Services at Rs 7000/test | electrical testing work, इलेक्ट्रिकल  टेस्टिंग सर्विस, विद्युत परीक्षण सेवा | electrical testing service -  Eurotech Assessment And Certification Services Private Limited ..."
+    },
+    {
+      "src": "/images/migrated/ip-66-ingress-protection-testing/8d86cf345834.jpg",
+      "alt": "IP Ingress Protection Testing in Panchkula by Electrical Testing Laboratry  ITC India | ID: 10462457291"
+    }
+  ],
   "relatedLinks": [
     {
       "href": "/control-panel-training-program/",
@@ -197,5 +244,6 @@
   "heroAlt": "IP66 water jet test on an outdoor luminaire – IP 66 – Ingress Protection Testing",
   "ogImage": "/og/ip-66-ingress-protection-testing.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>IP 66-Ingress protection Testing is one such rating that ensures complete protection of your devices in harsh environmental conditions. So, let’s dive in and explore everything about IP 66-Ingress Protection Testing- why it matters, how it works, and what advantages a device with this rating can offer!</p>\n<h2>What is IP 66-Ingress Protection Testing?</h2>\n<p>Ingress Protection (IP) testing is a certification process that determines how well an electrical enclosure protects against the ingress of foreign bodies (e.g., dust, water, etc.).</p>\n<p>An IP rating consists of the letters “IP” followed by two numbers. The first number corresponds to the level of protection against solids, and the second number corresponds to the level of protection against liquids.</p>\n<p>The most common types of IP ratings are IP65 and IP66. IP65-rated enclosures protect against low pressure jets of water from all directions, while IP66-rated enclosures protect against high pressure jets of water from all directions.</p>\n<p>To obtain an IP66 rating, an enclosure must pass a series of tests that simulate real-world conditions. These tests include:</p>\n<p><strong>Dust resistance test: </strong>The enclosure is placed in an enclosed chamber and bombarded with dust particles for a set period. The enclosure must prevent any dust from entering it during this test.</p>\n<p><strong>water resistance test:</strong> The enclosure is placed in an enclosed chamber and sprayed with water from all directions for a set period of time. The enclosure must prevent any water from entering it during this test.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ip-66-ingress-protection-testing/4ff549f61994.jpg\" alt=\"IP Testing Services at Rs 7000/test | electrical testing work, इलेक्ट्रिकल  टेस्टिंग सर्विस, विद्युत परीक्षण सेवा | electrical testing service -  Eurotech Assessment And Certification Services Private Limited ...\" /><figcaption>IP 66-Ingress protection Testing</figcaption></figure>\n<h2>The Different Types of IP 66-Ingress Protection Testing</h2>\n<p>There are three types of IP66-ingress protection testing: wet, dust, and oil.</p>\n<p><strong>During wet testing</strong>, the tester sprays a stream of water onto the product from all angles for a specified period of time. The product must remain operational during the entire test without leaking any water inside.</p>\n<p><strong>Dust testing </strong>involves enclosing the product in an airtight chamber and then filling the chamber with dust particles. Inspect the chamber after the specified period of time to see if any dust has penetrated the product.</p>\n<p><strong>Oil testing</strong> is similar to dust testing, but instead of using dust particles, oil is used. The product is placed in an airtight chamber and then filled with oil.</p>\n<p>Inspect the chamber after the specified period of time to see if any oil has penetrated the product.</p>\n<h2>Pros and Cons of IP66-Ingress Protection Testing</h2>\n<p>When it comes to deciding whether or not to have IP66-ingress protection testing done on your products, there are a few things to consider. Here are some of the pros and cons of this type of testing:</p>\n<p><strong>Pros:</strong></p>\n<ul><li><strong>Can ensure that your product is dust-tight and protected against powerful water jets</strong></li><li><strong>It give you peace of mind knowing that your product can withstand harsh conditions</strong></li><li><strong>Can help you avoid potential problems down the road</strong></li></ul>\n<p><strong>Cons:</strong></p>\n<ul><li><strong>Can be expensive</strong></li><li><strong>May not be necessary for all products</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ip-66-ingress-protection-testing/8d86cf345834.jpg\" alt=\"IP Ingress Protection Testing in Panchkula by Electrical Testing Laboratry  ITC India | ID: 10462457291\" /><figcaption>IP 66- Testing</figcaption></figure>\n<h2>What Products to Test with IP66-Ingress Protection?</h2>\n<p>Many products available on the market claim to have an IP66 rating. However, manufacturers do not create all of these products equally. In order to ensure that your product meets the highest standards of ingress protection, it is important to test it with a reputable and reliable IP66 testing laboratory. Manufacturers can test some products for ingress protection, including:</p>\n<ul><li><strong>Electrical enclosures</strong></li><li><strong>Cables and wiring</strong></li><li><strong>HVAC equipment</strong></li><li><strong>Data center equipment</strong></li><li><strong>Outdoor lighting fixtures</strong></li><li><strong>Solar panels</strong></li></ul>\n<p>In order to find a reputable and reliable IP66 testing laboratory, you can search online or ask for recommendations from other businesses in your industry.</p>\n<p>Once you have found a few potential options, you can compare their services and prices to find the best option for your needs.</p>\n<h2>Conclusion</h2>\n<p>In summary, IP 66-Ingress protection testing is a vital and important process for manufacturers of electrical products. It not only provides the user with evidence that their product is safe to use, but it also helps them meet regulatory requirements.</p>\n<p>The test results can be used to determine how well the equipment or product is protected.</p>"
 }

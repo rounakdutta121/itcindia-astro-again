@@ -22,8 +22,8 @@
     "/images/page-sections/ip-testing-laboratory-india-s16.webp"
   ],
   "category": "ip",
-  "action": "EXPAND",
-  "note": "0 / 7 | 1536 | no H2, few links | EXPAND – IP hub, P6",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + emphasis matched to live itcindia.org",
   "slug": "ip-testing-laboratory-india",
   "path": "/ip-testing-laboratory-india/",
   "source": "https://www.itcindia.org/ip-testing-laboratory-india/",
@@ -102,17 +102,13 @@
     },
     {
       "heading": "Protection of the tests specified in : the following standard :-",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "BS EN 60529",
       "paragraphs": [
         "The standard we most commonly use at ITC for ingress protection is BS EN 60529 and IEC 60529. Within this standard it outlines an international classification system to test the sealing effectiveness of enclosures of electrical equipment against the the equipment of solid particles and liquid."
       ],
-      "bullets": [],
+      "bullets": [
+        "IEC 60529",
+        "BS EN 60529"
+      ],
       "tables": [],
       "images": []
     },
@@ -145,58 +141,112 @@
       "images": []
     },
     {
-      "heading": "1. IP1X: Protection against solid object greater than 50mm diameter",
+      "heading": "1. IP1X",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protection against solid object greater than 50mm diameter",
       "paragraphs": [
         "Specification: The test for IP1X enclosures involves pressing a 50 mm diameter sphere with a force of 50 N against the opening of the enclosure. The product is approved if the sphere does not fully enter the enclosure and if there is a satisfactory distance from dangerous live parts and moving parts."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "2. IP2X: Protection against solid objects diameter exceeding than 12.5 mm",
+      "heading": "2. IP2X",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protection against solid objects diameter exceeding than 12.5 mm",
       "paragraphs": [
         "Specification: IP 2X testing involves pressing a standardized 12 mm diameter test finger with a force of a 10 N, with a 12,5 mm sphere with a force of 30 N, against all openings of the enclosure. For acceptance, the sphere rod not fully enter the enclosure and there must be a satisfactory distance between the test finger and dangerous live parts and moving parts"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "3. IP3X: Protected against solid objects exceeding than 2.5 mm diameter",
+      "heading": "3. IP3X",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protected against solid objects exceeding than 2.5 mm diameter",
       "paragraphs": [
         "Specification: IP 3X testing involves pressing a standardized test probe, in the form of a 2,5 mm steel wire with a against all openings of the enclosure, with the force of 3 N. For acceptance the probe must not get in the enclosure."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "4. IP4X: Protected against solid objects exceeding than 1.0 mm diameter",
+      "heading": "4. IP4X",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protected against solid objects exceeding than 1.0 mm diameter",
       "paragraphs": [
         "Specification: IP 4X testing involves pressing a standardized test probe in the form of 1 mm steel wire against the all openings of the enclosure with a force of a 1N. For acceptance the probe must not enter in the enclosure"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "5. IP5X: Dust Protected",
+      "heading": "5. IP5X",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Dust Protected",
       "paragraphs": [
         "Specification: Ingress of dust is not Totally prevented, but it must not enter in sufficient quantity to interfere with the satisfactory operation of the equipment; complete protection against contact (dust proof). This test is conducted using circulated dust which may be enter in the product but should not significantly de-grade the operation of the equipment."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "6. IP5X: Dust tight (with a vacuum applied to the product",
+      "heading": "6. IP5X",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Dust tight (with a vacuum applied to the product",
       "paragraphs": [
         "Specification: Items to be tested for IP 6 X enclosures are exposed to fine-grained circulating talcum powder in a dust chamber for 8 hours with the exposure time being determined by the testing conditions for the specific item. This testing is performed with a maximum pressure of 20 mbar inside the item under test, and with a maximum abstraction rate of 60 volumes/hour."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "Protection Index Against Water entry:",
@@ -208,77 +258,149 @@
       "images": []
     },
     {
-      "heading": "1. IPX1: Protected against dripping water",
+      "heading": "1. IPX1",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protected against dripping water",
       "paragraphs": [
         "Specification: The enclosure is exposed to dripping water with a flow rate of 1 mm per min for 10 minutes. Acceptance for Class IP X1 requires no water to have penetrated into the item in such a quantity, or in such a position as to prevent satisfied operation of the item or to present a safety risk"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "2. IPX2: Protection against dripping water at tilted to 15 degrees",
+      "heading": "2. IPX2",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protection against dripping water at tilted to 15 degrees",
       "paragraphs": [
         "Specification: The enclosure is exposed to dripping water during 4 positions for 2.5 minutes, with a flow rate of 3 mm/min. The enclosure is tested in four fixed positions of 15 degree from normal position Acceptance for the Class IP X2 requires no water to have penetrated into the item in such a quantity or in a position as to prevent the satisfactory operation of the item or to present a safety risk"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "3. IPX3: Protected against spraying water",
+      "heading": "3. IPX3",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protected against spraying water",
       "paragraphs": [
         "Specification: The enclosure is exposed to water spray from a oscillated tube with each spray jet give a flow rate of 0.07 l/min, for 10 minutes. Alternative, a standardized spray nozzle, producing a spray of 10 l/min may be used. If this spray nozzle is used, the exposed time is 1 min/m² with a minimum time of of five minutes Regardless to the type of test equipment, water spraying is limited to ± 60° from the Acceptance for Class IP X3 requires no water to have penetrate the item in a quantity, or in such a position as to prevent satisfactory operation of the item or to present a safety risk."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "4. IPX4: Protected against splashing water",
+      "heading": "4. IPX4",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protected against splashing water",
       "paragraphs": [
         "Specification: The enclosures exposed to water spray from an oscillated tube with each spray nozzle give a flow rate of 0.07 l/min, for 10 minutes Alternative, a standardized spray nozzle, producing a spray of 10 l/min may be used for the spray nozzle is used in the exposure time is 1 min/m², with a minimum time of five minute for water is splashed against the enclosure from all the directions. Acceptance for Class IP X4 requires no water to have penetrate into the item in such a quantity, or in such a positions to prevent satisfactory operation of the item or to present a safety risk."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "5. IPX5: Protected against water jets",
+      "heading": "5. IPX5",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protected against water jets",
       "paragraphs": [
         "Specification: The enclosure is subjected to a jet of water from a nozzle 6,3 mm internal diameter at a distance of 2,5 to 3 m from the EUT under testing. The water flow rate 12,5 l/min is applied for time of 1 min/m² with a minimum test duration of 3 minutes. Acceptance for Class IP X5 requires no water to have penetrate into the item in such a quantity or in such a position as to prevent satisfactory operation of the item or to present a safety risk."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "6. IPX6: Protected against powerful water jets",
+      "heading": "6. IPX6",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Protected against powerful water jets",
       "paragraphs": [
         "Specification: The enclosure is subjected to a jet of water from a nozzle of 12,5 mm diameter at a distance of 2,5 to 3 m from the EUT under test. The water flow rate is 100 l/min applied for a time of 1 min/m², with a minimum of 3 minutes. Acceptance for Class IP X6 requires no water to have penetrate into the item in such a quantity or in such a position as to prevent satisfactory operation of the item or to present a safety risk."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "7. IPX7: Temporary immersion in the water",
+      "heading": "7. IPX7",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Temporary immersion in the water",
       "paragraphs": [
         "Specification: The test is made by complete immersion of the EUT in water in its service position.The enclosure is immersed to the depth of 1 meter with the duration time of 30 minutes. Acceptance for Class IP X7 requires no water to have penetrate into the item in such a quantity, or in such position to prevent satisfactory operation of the item or to present a safety risk"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
-      "heading": "8. IPX8: Continuous immersion in water",
+      "heading": "8. IPX8",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Continuous immersion in water",
       "paragraphs": [
         "Specification: The test is made by complete immersing the EUT in water. Test conditions are subject to agreement between the company the and user. Acceptance for the Class IP X8 requires no water to have penetrate into the item in a quantity or in such a position to prevent satisfactory operation of the item or to present a safety risk.",
         "If you have any query regarding IP Testing and Certification. You can drop your testing requirements with the product technical details We are waiting for your earliest reply.You can Call or Mail us for more information."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     }
   ],
   "images": [],
@@ -390,5 +512,6 @@
   "wpType": "page",
   "datePublished": "2015-03-27T04:20:04+00:00",
   "dateModified": "2023-03-15T10:36:36+00:00",
-  "heroAlt": "IP ingress protection test chamber – IP Testing Laboratory (IEC 60529)"
+  "heroAlt": "IP ingress protection test chamber – IP Testing Laboratory (IEC 60529)",
+  "contentHtml": "<h2>IP Testing As Per IEC 60529</h2>\n<p><strong>ITC can do Electrical Safety testing against IP Testing for following types of products/standards:</strong></p>\n<p>We have developed a special testing facility against Solid particle protection &amp; Liquid ingress protection generally called as the IP testing. We have below test facility at present in our;</p>\n<ol><li><strong>IP 1X, IP 2X, IP 3X, IP 4X for protection of machine against Penetration by solid foreign objects.</strong></li><li><strong>IP 5X for Dust Protection.</strong></li><li><strong>IP 6X for Dust Protection.</strong></li><li><strong>IP X3, IP X4, IP X5, IP X6, IP X7 & IP X8 for protection against ingress of water.</strong></li></ol>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"4\"><strong>OVERVIEW OF COMMONLY SOUGHT IP CODES</strong></td>\n</tr>\n<tr>\n<td>1X</td>\n<td>protection against objects &gt;50mm</td>\n<td>X1</td>\n<td>protection against vertically Dripping water</td>\n</tr>\n<tr>\n<td>2X</td>\n<td>protection against objects &gt;12.5mm</td>\n<td>X2</td>\n<td>dripping water at +-15° from vertical</td>\n</tr>\n<tr>\n<td>3X</td>\n<td>protection against objects &gt;2.5mm</td>\n<td>X3</td>\n<td>protection against spraying water</td>\n</tr>\n<tr>\n<td>4X</td>\n<td>protection against objects &gt;1mm</td>\n<td>X4</td>\n<td>protection aginst splashing water</td>\n</tr>\n<tr>\n<td>5X</td>\n<td>Dust Protected ( limited ingress)</td>\n<td>X5</td>\n<td>protection aginst low pressure jetting water</td>\n</tr>\n<tr>\n<td>6X</td>\n<td>Dust tight protection</td>\n<td>X6</td>\n<td>protection against high pressure jetting water</td>\n</tr>\n</tbody>\n</table></div>\n<h2>IP(Ingress Protection) Testing</h2>\n<p>Ingress protection (IP) testing at ITC India NABL accredited Electrical Safety Testing laboratory can determine a products susceptibility to solid particle (including dust) ingress and liquid ingress (water).</p>\n<h2>Protection of the tests specified in : the following standard :-</h2>\n<ol><li><strong>IEC 60529</strong></li><li><strong>BS EN 60529</strong></li></ol>\n<p>The standard we most commonly use at ITC for ingress protection is BS EN 60529 and IEC 60529. Within this standard it outlines an international classification system to test the sealing effectiveness of enclosures of electrical equipment against the the equipment of solid particles and liquid.</p>\n<h2>This classification system utilize the “IP” (“Ingress Protection”) normally followed by two digits:</h2>\n<ol><li><strong>Ingress Protection of (IP) Ratings (Solid ingress)</strong></li><li><strong>Ingress Protection (IP) Ratings (Liquid ingress)</strong></li></ol>\n<h2>Purpose:</h2>\n<p>The testing will access the protection of the equipment against ingress of solid bodies and/or liquids, varying over differing degrees of protection, depending upon the requirements you place on your product.</p>\n<h2>Protection against solid/dust entry:</h2>\n<p>The test specified in the first digit of the Protection Index (IP1X, IP2X, IP3X, IP4X, IP5X, IP6X), meaning protection against solid particles and dust entry into the fixture according to the BS EN 60598-1 IEC 60598 – 1, IEC 60529.</p>\n<h3>1. IP1X</h3>\n<h4>Protection against solid object greater than 50mm diameter</h4>\n<p><strong>Specification: </strong>The test for IP1X enclosures involves pressing a 50 mm diameter sphere with a force of 50 N against the opening of the enclosure. The product is approved if the sphere does not fully enter the enclosure and if there is a satisfactory distance from dangerous live parts and moving parts.</p>\n<h3>2. IP2X</h3>\n<h4>Protection against solid objects diameter exceeding than 12.5 mm</h4>\n<p><strong>Specification: </strong>IP 2X testing involves pressing a standardized 12 mm diameter test finger with a force of a 10 N, with a 12,5 mm sphere with a force of 30 N, against all openings of the enclosure. For acceptance, the sphere rod not fully enter the enclosure and there must be a satisfactory distance between the test finger and dangerous live parts and moving parts</p>\n<h3>3. IP3X</h3>\n<h4>Protected against solid objects exceeding than 2.5 mm diameter</h4>\n<p><strong>Specification: </strong>IP 3X testing involves pressing a standardized test probe, in the form of a 2,5 mm steel wire with a against all openings of the enclosure, with the force of 3 N. For acceptance the probe must not get in the enclosure.</p>\n<h3>4. IP4X</h3>\n<h4>Protected against solid objects exceeding than 1.0 mm diameter</h4>\n<p><strong>Specification: </strong>IP 4X testing involves pressing a standardized test probe in the form of 1 mm steel wire against the all openings of the enclosure with a force of a 1N. For acceptance the probe must not enter in the enclosure</p>\n<h3>5. IP5X</h3>\n<h4>Dust Protected</h4>\n<p><strong>Specification: </strong>Ingress of dust is not Totally prevented, but it must not enter in sufficient quantity to interfere with the satisfactory operation of the equipment; complete protection against contact (dust proof). This test is conducted using circulated dust which may be enter in the product but should not significantly de-grade the operation of the equipment.</p>\n<h3>6. IP5X</h3>\n<h4>Dust tight (with a vacuum applied to the product</h4>\n<p><strong>Specification:</strong> Items to be tested for IP 6 X enclosures are exposed to fine-grained circulating talcum powder in a dust chamber for 8 hours with the exposure time being determined by the testing conditions for the specific item. This testing is performed with a maximum pressure of 20 mbar inside the item under test, and with a maximum abstraction rate of 60 volumes/hour.</p>\n<h2>Protection Index Against Water entry:</h2>\n<p>This test specify the second digit of the Protection Index ( IPXI, IPX2, IPX3, IPX4, IPX5, IPX6, IPX7, IPX8), meaning protection against water entry into the fixture according to the) BS EN 60598-1 IEC 60598 – 1, IEC 60529.</p>\n<h3>1. IPX1</h3>\n<h4>Protected against dripping water</h4>\n<p><strong>Specification: </strong>The enclosure is exposed to dripping water with a flow rate of 1 mm per min for 10 minutes. Acceptance for Class IP X1 requires no water to have penetrated into the item in such a quantity, or in such a position as to prevent satisfied operation of the item or to present a safety risk</p>\n<h3>2. IPX2</h3>\n<h4>Protection against dripping water at tilted to 15 degrees</h4>\n<p><strong>Specification:</strong> The enclosure is exposed to dripping water during 4 positions for 2.5 minutes, with a flow rate of 3 mm/min. The enclosure is tested in four fixed positions of 15 degree from normal position Acceptance for the Class IP X2 requires no water to have penetrated into the item in such a quantity or in a position as to prevent the satisfactory operation of the item or to present a safety risk</p>\n<h3>3. IPX3</h3>\n<h4>Protected against spraying water</h4>\n<p><strong>Specification:</strong> The enclosure is exposed to water spray from a oscillated tube with each spray jet give a flow rate of 0.07 l/min, for 10 minutes. Alternative, a standardized spray nozzle, producing a spray of 10 l/min may be used. If this spray nozzle is used, the exposed time is 1 min/m² with a minimum time of of five minutes Regardless to the type of test equipment, water spraying is limited to ± 60° from the Acceptance for Class IP X3 requires no water to have penetrate the item in a quantity, or in such a position as to prevent satisfactory operation of the item or to present a safety risk.</p>\n<h3>4. IPX4</h3>\n<h4>Protected against splashing water</h4>\n<p><strong>Specification:</strong> The enclosures exposed to water spray from an oscillated tube with each spray nozzle give a flow rate of 0.07 l/min, for 10 minutes Alternative, a standardized spray nozzle, producing a spray of 10 l/min may be used for the spray nozzle is used in the exposure time is 1 min/m², with a minimum time of five minute for water is splashed against the enclosure from all the directions. Acceptance for Class IP X4 requires no water to have penetrate into the item in such a quantity, or in such a positions to prevent satisfactory operation of the item or to present a safety risk.</p>\n<h3>5. IPX5</h3>\n<h4>Protected against water jets</h4>\n<p><strong>Specification:</strong> The enclosure is subjected to a jet of water from a nozzle 6,3 mm internal diameter at a distance of 2,5 to 3 m from the EUT under testing. The water flow rate 12,5 l/min is applied for time of 1 min/m² with a minimum test duration of 3 minutes. Acceptance for Class IP X5 requires no water to have penetrate into the item in such a quantity or in such a position as to prevent satisfactory operation of the item or to present a safety risk.</p>\n<h3>6. IPX6</h3>\n<h4>Protected against powerful water jets</h4>\n<p><strong>Specification:</strong> The enclosure is subjected to a jet of water from a nozzle of 12,5 mm diameter at a distance of 2,5 to 3 m from the EUT under test. The water flow rate is 100 l/min applied for a time of 1 min/m², with a minimum of 3 minutes. Acceptance for Class IP X6 requires no water to have penetrate into the item in such a quantity or in such a position as to prevent satisfactory operation of the item or to present a safety risk.</p>\n<h3>7. IPX7</h3>\n<h4>Temporary immersion in the water</h4>\n<p><strong>Specification:</strong> The test is made by complete immersion of the EUT in water in its service position.The enclosure is immersed to the depth of 1 meter with the duration time of 30 minutes. Acceptance for Class IP X7 requires no water to have penetrate into the item in such a quantity, or in such position to prevent satisfactory operation of the item or to present a safety risk</p>\n<h3>8. IPX8</h3>\n<h4>Continuous immersion in water</h4>\n<p><strong>Specification:</strong> The test is made by complete immersing the EUT in water.<br> Test conditions are subject to agreement between the company the and user. Acceptance for the Class IP X8 requires no water to have penetrate into the item in a quantity or in such a position to prevent satisfactory operation of the item or to present a safety risk.</p>\n<p><strong><span style=\"text-decoration: underline;\">If you have any query regarding <a title=\"IP Testing India\" href=\"https://www.youtube.com/watch?v=UqqBvBSZMnQ\" target=\"_blank\" rel=\"noopener noreferrer\">IP Testing</a> and Certification. You can drop your testing requirements with the product technical details</span></strong><br> <strong><span style=\"text-decoration: underline;\">We are waiting for your earliest reply.You can Call or Mail us for more information.</span></strong></p>"
 }

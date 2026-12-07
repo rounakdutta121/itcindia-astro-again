@@ -15,7 +15,7 @@
   ],
   "category": "chemical",
   "action": "KEEP",
-  "note": "0 / 3 | 898 | – | KEEP",
+  "note": "0 / 3 | 898 | – | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "biodegradable-standard",
   "path": "/biodegradable-standard/",
   "source": "https://www.itcindia.org/biodegradable-standard/",
@@ -25,38 +25,36 @@
   "description": "Biodegradable Testing will explore the benefits of biodegradable products an ensure that your products are truly biodegradable.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "ASTM D 6954",
       "paragraphs": [
         "In this blog post, we will explore the benefits of biodegradable Testing an ensure that your products are truly biodegradable. From compostable packaging to natural fibers, read on to learn more about making the switch to biodegradables.",
         "When it comes to environmental conservation, we often think of what we can do to reduce our reliance on fossil fuels and switch to renewable energy sources.",
-        "However, there’s another area where we can make a big impact: biodegradable products. Not only are biodegradable products better for the environment, but they’re also better for our health."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "ASTM D 6954",
-      "paragraphs": [
+        "However, there’s another area where we can make a big impact: biodegradable products. Not only are biodegradable products better for the environment, but they’re also better for our health.",
         "ASTM D 6954 is the standard test method for determining the aerobic biodegradable Testing of plastic materials in an aqueous medium by measuring the amount of carbon dioxide evolved.",
         "This test method can be used to evaluate the potential for a plastic to degrade under conditions that are similar to those found in a landfill or in an aquatic environment."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/biodegradable-standard/c55ed9fc18ff.jpg",
+          "alt": "Biodegradable Testing"
+        }
+      ]
     },
     {
       "heading": "ASTM D 5338",
       "paragraphs": [
         "ASTM D 5338 is a standard test method for determining the aerobic biodegradation of plastic materials under controlled composting conditions. This test method can be used to assess the relative biodegradability of a plastic material in a specified composting environment.",
-        "The results of this test method can be used to compare the biodegradability of different plastic materials, or to evaluate the effect of various composting conditions on the biodegradation of a specific plastic material.",
-        "Plastic waste"
+        "The results of this test method can be used to compare the biodegradability of different plastic materials, or to evaluate the effect of various composting conditions on the biodegradation of a specific plastic material."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Plastic waste"
+      "images": [
+        {
+          "src": "/images/migrated/biodegradable-standard/28e8b27ff93b.webp",
+          "alt": "Plastic waste"
+        }
       ]
     },
     {
@@ -84,7 +82,7 @@
     {
       "heading": "EN 13432",
       "paragraphs": [
-        "EN 13432 is a European standard that outlines requirements for products that can be labelled as ‘biodegradable and compostable’. The standard requires that products must: – Be composed of materials that are biodegradable (i.e. they will break down into CO2, water and biomass) – Be compostable (i.e. they will degrade into CO2, water and biomass within a specified time frame under controlled composting conditions) – Not cause any negative impacts on the quality of the compost produced In order to be certified to EN 13432, products must undergo rigorous testing to ensure they meet all the requirements. This includes tests for biodegradability, compostability and ecological impact."
+        "EN 13432 is a European standard that outlines requirements for products that can be labelled as ‘biodegradable and compostable’. The standard requires that products must: – Be composed of materials that are biodegradable (i.e. they will break down into CO2, water and biomass) – Be compostable (i.e. they will degrade into CO2, water and biomass within a specified time frame under controlled composting conditions) – Not cause any negative impacts on the quality of the compost produced. In order to be certified to EN 13432, products must undergo rigorous testing to ensure they meet all the requirements. This includes tests for biodegradability, compostability and ecological impact."
       ],
       "bullets": [],
       "tables": [],
@@ -111,141 +109,58 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/biodegradable-standard/9fd4b5820c3e.webp",
+          "alt": "Biodegradable"
+        }
+      ]
     }
   ],
   "images": [
     {
       "src": "/images/migrated/biodegradable-standard/c55ed9fc18ff.jpg",
-      "alt": "Beige bamboo jar with lid next to a twine-tied cotton pad, a product tested against a biodegradable standard"
-    },
-    {
-      "src": "/images/migrated/biodegradable-standard/89ff45722b1c.webp",
-      "alt": "Bamboo jars with lids and cotton pads as examples of biodegradable products"
+      "alt": "Biodegradable Testing"
     },
     {
       "src": "/images/migrated/biodegradable-standard/28e8b27ff93b.webp",
-      "alt": "Discarded plastic bottles and litter showing waste that biodegradable standards aim to reduce"
+      "alt": "Plastic waste"
     },
     {
       "src": "/images/migrated/biodegradable-standard/9fd4b5820c3e.webp",
-      "alt": "Rows of disposable wooden spoons, a biodegradable alternative to plastic cutlery"
+      "alt": "Biodegradable"
     }
   ],
   "scrapedImages": [
     {
       "src": "/images/migrated/biodegradable-standard/c55ed9fc18ff.jpg",
-      "alt": "Beige bamboo jar with lid next to a twine-tied cotton pad, a product tested against a biodegradable standard"
-    },
-    {
-      "src": "/images/migrated/biodegradable-standard/89ff45722b1c.webp",
-      "alt": "Bamboo jars with lids and cotton pads as examples of biodegradable products"
+      "alt": "Biodegradable Testing"
     },
     {
       "src": "/images/migrated/biodegradable-standard/28e8b27ff93b.webp",
-      "alt": "Discarded plastic bottles and litter showing waste that biodegradable standards aim to reduce"
+      "alt": "Plastic waste"
     },
     {
       "src": "/images/migrated/biodegradable-standard/9fd4b5820c3e.webp",
-      "alt": "Rows of disposable wooden spoons, a biodegradable alternative to plastic cutlery"
+      "alt": "Biodegradable"
     }
   ],
   "relatedLinks": [
-    {
-      "href": "/control-panel-training-program/",
-      "label": "“Control Panel Training Program”"
-    },
-    {
-      "href": "/ac-dc-rectifier-testing/",
-      "label": "AC DC Rectifier testing"
-    },
-    {
-      "href": "/antenna-and-convertor-testing/",
-      "label": "Antenna and Convertor Testing"
-    },
-    {
-      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
-      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
-    },
-    {
-      "href": "/anti-static-electrical-resistance-testing/",
-      "label": "Anti-static Electrical Resistance Testing"
-    },
-    {
-      "href": "/vibration-testing/",
-      "label": "ASTM D999 – Vibration testing of shipping containers"
-    },
-    {
-      "href": "/atex-testing-certification/",
-      "label": "Atex Testing & Certification"
-    },
-    {
-      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
-      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
-    },
-    {
-      "href": "/battery-testing/",
-      "label": "Battery Testing"
-    },
     {
       "href": "/biodegradability/",
       "label": "Biodegradability"
     },
     {
-      "href": "/blog/",
-      "label": "Blog"
+      "href": "/iso-17088-testing-plastics-organic-recycling-compostable-plastics/",
+      "label": "ISO 17088 Testing – Compostable Plastics"
     },
     {
-      "href": "/blood-pressure-monitor-testing/",
-      "label": "Blood Pressure Monitor Testing"
+      "href": "/chemical-testing-and-analysis/",
+      "label": "Chemical Testing and Analysis"
     },
     {
-      "href": "/cable-gland-testing/",
-      "label": "Cable Gland Testing"
-    },
-    {
-      "href": "/cable-tray-testing-laboratory/",
-      "label": "Cable Tray Testing"
-    },
-    {
-      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
-      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
-    },
-    {
-      "href": "/calibrating-a-uv-intensity-meter/",
-      "label": "Calibrating a UV intensity Meter"
-    },
-    {
-      "href": "/calibration-for-impulse-measuring-system/",
-      "label": "Calibration for Impulse Measuring System"
-    },
-    {
-      "href": "/calibration-of-electrical-fast-transients/",
-      "label": "Calibration of Electrical Fast Transients"
-    },
-    {
-      "href": "/calibration-of-humidity-chamber/",
-      "label": "calibration of humidity chamber"
-    },
-    {
-      "href": "/calibration-of-humidity-sensor/",
-      "label": "CALIBRATION OF HUMIDITY SENSOR"
-    },
-    {
-      "href": "/calibration-of-micrometer/",
-      "label": "calibration of micrometer"
-    },
-    {
-      "href": "/calibration-of-pressure-gauge/",
-      "label": "CALIBRATION OF PRESSURE GAUGE"
-    },
-    {
-      "href": "/calibration-of-profile-projectors/",
-      "label": "CALIBRATION OF PROFILE PROJECTORS"
-    },
-    {
-      "href": "/calibration-of-surge-generator/",
-      "label": "Calibration of Surge Generators"
+      "href": "/rohs-3-testing-nabl-report/",
+      "label": "ROHS 3 Testing – NABL Report"
     }
   ],
   "seoTitle": "Biodegradable Standards Explained | ITC India",
@@ -253,10 +168,11 @@
   "canonical": "https://www.itcindia.org/biodegradable-standard/",
   "robots": "index, follow",
   "sheetAction": "KEEP",
-  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "contentTask": "Match live headings + image positions from itcindia.org",
   "wpType": "page",
   "datePublished": "2022-12-14T08:46:51+00:00",
   "dateModified": "2024-06-07T09:23:01+00:00",
   "ogImage": "/wp-content/uploads/2022/12/9lpval4mwsg-1024x1024.jpg",
-  "heroAlt": "Biodegradability test reactors – Biodegradable Standard"
+  "heroAlt": "Biodegradability test reactors – Biodegradable Standard",
+  "contentHtml": "<p>In this blog post, we will explore the benefits of biodegradable Testing an ensure that your products are truly biodegradable. From compostable packaging to natural fibers, read on to learn more about making the switch to biodegradables.</p>\n<p>When it comes to environmental conservation, we often think of what we can do to reduce our reliance on fossil fuels and switch to renewable energy sources.</p>\n<p>However, there’s another area where we can make a big impact: biodegradable products. Not only are biodegradable products better for the environment, but they’re also better for our health.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/biodegradable-standard/c55ed9fc18ff.jpg\" alt=\"Biodegradable Testing\" width=\"1024\" height=\"1024\" /><figcaption>Biodegradable Testing</figcaption></figure>\n<h2>ASTM D 6954</h2>\n<p>ASTM D 6954 is the standard test method for determining the aerobic biodegradable Testing of plastic materials in an aqueous medium by measuring the amount of carbon dioxide evolved.</p>\n<p>This test method can be used to evaluate the potential for a plastic to degrade under conditions that are similar to those found in a landfill or in an aquatic environment.</p>\n<h2>ASTM D 5338</h2>\n<p>ASTM D 5338 is a standard test method for determining the aerobic biodegradation of plastic materials under controlled composting conditions. This test method can be used to assess the relative biodegradability of a plastic material in a specified composting environment.</p>\n<p>The results of this test method can be used to compare the biodegradability of different plastic materials, or to evaluate the effect of various composting conditions on the biodegradation of a specific plastic material.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/biodegradable-standard/28e8b27ff93b.webp\" alt=\"Plastic waste\" width=\"1024\" height=\"768\" /><figcaption>Plastic waste</figcaption></figure>\n<h2>ASTM D 6400</h2>\n<p>The American Society for Testing and Materials (ASTM) D6400 standard is the globally recognized specification for testing the biodegradability of plastics in anaerobic environments.</p>\n<p>This test is important because it provides insight into how a material will degrade in conditions that are similar to those found in landfill sites. In order to pass the ASTM D6400 test, a plastic must be shown to achieve at least 70% degradation within 180 days. This means that after 180 days, no more than 30% of the original plastic should remain. There are a number of different ways to test for biodegradability, but the most common method is by measuring the change in mass of a sample over time. This can be done using either laboratory or field-based tests. Laboratory tests are typically carried out under controlled conditions, which allow for more accurate measurements.</p>\n<p>However, they can be expensive and time-consuming. Field tests, on the other hand, are less expensive and take less time to complete, but they may not be as accurate as laboratory tests. ASTM D6400 is just one of many standards that exist for testing biodegradability. Other standards include ISO 14855 and ASTM D7081.</p>\n<h2>ISO 14855</h2>\n<p>There are a variety of methods for Biodegradable Testing of materials. The most common method is the ISO 14855 test, which determines the rate of degradation under controlled composting conditions.</p>\n<p>This test provides information on the overall degradation process, as well as the end products of that process. The first step in this test is to prepare the material for testing. This usually involves shredding or chopping the material into small pieces.</p>\n<p>Once the material is ready, it is placed in a composting chamber with microorganisms and moisture. The chamber is then sealed and monitored over time to track the degrade rate. This test is important because it provides valuable information on how materials will break down under real-world conditions. It can also help manufacturers optimize their products to make them more sustainable in the long run.</p>\n<h2>EN 13432</h2>\n<p>EN 13432 is a European standard that outlines requirements for products that can be labelled as ‘biodegradable and compostable’. The standard requires that products must: – Be composed of materials that are biodegradable (i.e. they will break down into CO2, water and biomass) – Be compostable (i.e. they will degrade into CO2, water and biomass within a specified time frame under controlled composting conditions) – Not cause any negative impacts on the quality of the compost produced. In order to be certified to EN 13432, products must undergo rigorous testing to ensure they meet all the requirements. This includes tests for biodegradability, compostability and ecological impact.</p>\n<h2>ISO 20136</h2>\n<p>The term “biodegradable” is defined in ISO 20136:2013 as meaning “the capability of biological decomposition, i.e. the ability to be broken down by bacteria or other living organisms, so that it becomes part of the natural ecosystem again”. In order to test products for biodegradability, a number of methods can be employed depending on the type of product and what information is required.</p>\n<p>For example, the biochemical oxygen demand (BOD) test measures the amount of oxygen consumed by microorganisms while breaking down a material; the results can help determine how long it will take for the material to completely decompose. Other tests used to assess biodegradability include:-</p>\n<p>-Measuring CO₂ production during respiration by microorganisms.</p>\n<p>-Analysis of changes in physical properties such as weight loss or color change.</p>\n<p>-leachate tests where extracts from the material are placed in water to simulate conditions found in landfill sites. Whichever method is used, it is important that all biodegradable testing is carried out under controlled conditions which accurately reflect real-world scenarios as much as possible.</p>\n<h2>ASTM D 5511</h2>\n<p>ASTM D5511 is a standard test method for determining the ultimate aerobic biodegradability of plastic materials in an aqueous medium by measuring the amount of carbon dioxide evolved.</p>\n<p>This test method covers the determination of the percentage of carbon dioxide evolved under controlled composting conditions.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/biodegradable-standard/9fd4b5820c3e.webp\" alt=\"Biodegradable\" width=\"1024\" height=\"683\" /><figcaption>Biodegradable</figcaption></figure>"
 }

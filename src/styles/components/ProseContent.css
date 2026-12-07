@@ -67,6 +67,17 @@
   margin: 0;
 }
 
+.prose-content figure.aligncenter,
+.prose-content .wp-block-image.aligncenter {
+  margin-inline: auto;
+  text-align: center;
+}
+
+.prose-content figure.aligncenter img,
+.prose-content .wp-block-image.aligncenter img {
+  margin-inline: auto;
+}
+
 .prose-content figcaption {
   margin-top: 0.4rem;
   font-size: 0.9rem;

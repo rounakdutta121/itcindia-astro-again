@@ -13,35 +13,32 @@
   ],
   "category": "chemical",
   "action": "ADD",
-  "note": "0 / 5 | 1070 | few links | KEEP – add link to /rohs-testing/",
+  "note": "0 / 5 | 1070 | few links | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "rohs-3-testing-nabl-report",
   "path": "/rohs-3-testing-nabl-report/",
   "source": "https://www.itcindia.org/rohs-3-testing-nabl-report/",
   "ok": true,
   "title": "ROHS 3 Testing - NABL Report - Electrical Safety Testing Laboratory",
-  "h1": "RoHS 3 Testing – NABL Report",
+  "h1": "ROHS 3 Testing – NABL Report",
   "description": "ROHS 3 Testing - NABL Report is a process that ensures electrical and electronic equipment does not contain substances harmful to the environment or human health.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "What is ROHS 3 Testing?",
       "paragraphs": [
         "If you are in the electronics industry, then you must be familiar with ROHS 3 Testing – NABL Report. ROHS stands for Restriction of Hazardous Substances, and it is a directive that restricts the use of certain hazardous substances in electrical and electronic equipment.",
         "Compliance with this directive is essential for companies operating in the industry to safeguard public health and environmental safety. However, ensuring compliance can be challenging without proper testing procedures.",
-        "That’s where NABL Report comes into play- providing reliable testing methods to ensure your products meet ROHS 3 standards!"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What is ROHS 3 Testing?",
-      "paragraphs": [
+        "That’s where NABL Report comes into play- providing reliable testing methods to ensure your products meet ROHS 3 standards!",
         "ROHS 3 Testing is a process that ensures electrical and electronic equipment does not contain substances harmful to the environment or human health.",
         "The ROHS directive aims to limit the use of hazardous materials in electronics, such as lead, cadmium, mercury, and hexavalent chromium. ROHS 3 stands for Restriction of Hazardous Substances Directive. It is an amendment to the original ROHS directive that came into effect on July 22nd, 2019. ROHS 3 broadens the scope of products covered by previous directives by including all electrical and electronic equipment (EEE) except those explicitly excluded. The goal of ROHS testing is to ensure compliance with these regulations for manufacturers who produce EEE. Compliance with these tests is mandatory for manufacturers before they can sell their products in certain countries like Europe. Undergoing ROHS 3 Testing helps manufacturers maintain compliance with environmental safety standards while ensuring public safety remains a top priority. With this brief overview out there let us take a look at different types of tests involved when conducting RhOS 3 Testing!"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/rohs-3-testing-nabl-report/a1b2c3d4e5f6.jpg",
+          "alt": "ROHS 3 Testing – NABL Report"
+        }
+      ]
     },
     {
       "heading": "The Different Types of ROHS 3 Tests",
@@ -61,7 +58,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/rohs-3-testing-nabl-report/b2c3d4e5f6a7.jpg",
+          "alt": "RoHS certification mark"
+        }
+      ]
     },
     {
       "heading": "How to Get a NABL Report?",
@@ -84,104 +86,42 @@
       "images": []
     }
   ],
-  "images": [],
-  "scrapedImages": [],
+  "images": [
+    {
+      "src": "/images/migrated/rohs-3-testing-nabl-report/a1b2c3d4e5f6.jpg",
+      "alt": "ROHS 3 Testing – NABL Report"
+    },
+    {
+      "src": "/images/migrated/rohs-3-testing-nabl-report/b2c3d4e5f6a7.jpg",
+      "alt": "RoHS certification mark"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/rohs-3-testing-nabl-report/a1b2c3d4e5f6.jpg",
+      "alt": "ROHS 3 Testing – NABL Report"
+    },
+    {
+      "src": "/images/migrated/rohs-3-testing-nabl-report/b2c3d4e5f6a7.jpg",
+      "alt": "RoHS certification mark"
+    }
+  ],
   "relatedLinks": [
     {
-      "href": "/control-panel-training-program/",
-      "label": "“Control Panel Training Program”"
+      "href": "/rohs-testing/",
+      "label": "RoHS Testing"
     },
     {
-      "href": "/ac-dc-rectifier-testing/",
-      "label": "AC DC Rectifier testing"
+      "href": "/rohs-testing-and-certification/",
+      "label": "RoHS Testing and Certification"
     },
     {
-      "href": "/antenna-and-convertor-testing/",
-      "label": "Antenna and Convertor Testing"
+      "href": "/chemical-testing-and-analysis/",
+      "label": "Chemical Testing and Analysis"
     },
     {
-      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
-      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
-    },
-    {
-      "href": "/anti-static-electrical-resistance-testing/",
-      "label": "Anti-static Electrical Resistance Testing"
-    },
-    {
-      "href": "/vibration-testing/",
-      "label": "ASTM D999 – Vibration testing of shipping containers"
-    },
-    {
-      "href": "/atex-testing-certification/",
-      "label": "Atex Testing & Certification"
-    },
-    {
-      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
-      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
-    },
-    {
-      "href": "/battery-testing/",
-      "label": "Battery Testing"
-    },
-    {
-      "href": "/biodegradability/",
-      "label": "Biodegradability"
-    },
-    {
-      "href": "/biodegradable-standard/",
-      "label": "Biodegradable Standard"
-    },
-    {
-      "href": "/blog/",
-      "label": "Blog"
-    },
-    {
-      "href": "/blood-pressure-monitor-testing/",
-      "label": "Blood Pressure Monitor Testing"
-    },
-    {
-      "href": "/cable-gland-testing/",
-      "label": "Cable Gland Testing"
-    },
-    {
-      "href": "/cable-tray-testing-laboratory/",
-      "label": "Cable Tray Testing"
-    },
-    {
-      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
-      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
-    },
-    {
-      "href": "/calibrating-a-uv-intensity-meter/",
-      "label": "Calibrating a UV intensity Meter"
-    },
-    {
-      "href": "/calibration-for-impulse-measuring-system/",
-      "label": "Calibration for Impulse Measuring System"
-    },
-    {
-      "href": "/calibration-of-electrical-fast-transients/",
-      "label": "Calibration of Electrical Fast Transients"
-    },
-    {
-      "href": "/calibration-of-humidity-chamber/",
-      "label": "calibration of humidity chamber"
-    },
-    {
-      "href": "/calibration-of-humidity-sensor/",
-      "label": "CALIBRATION OF HUMIDITY SENSOR"
-    },
-    {
-      "href": "/calibration-of-micrometer/",
-      "label": "calibration of micrometer"
-    },
-    {
-      "href": "/calibration-of-pressure-gauge/",
-      "label": "CALIBRATION OF PRESSURE GAUGE"
-    },
-    {
-      "href": "/calibration-of-profile-projectors/",
-      "label": "CALIBRATION OF PROFILE PROJECTORS"
+      "href": "/reach-certification-services/",
+      "label": "REACH Certification Services"
     }
   ],
   "seoTitle": "RoHS 3 Testing with NABL Report | ITC India",
@@ -189,9 +129,10 @@
   "canonical": "https://www.itcindia.org/rohs-3-testing-nabl-report/",
   "robots": "index, follow",
   "sheetAction": "KEEP",
-  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "contentTask": "Match live headings + RoHS logo image positions from itcindia.org",
   "wpType": "page",
   "datePublished": "2023-04-25T16:58:50+00:00",
   "dateModified": "2023-04-25T16:58:51+00:00",
-  "heroAlt": "RoHS screening with XRF analyser – RoHS 3 Testing – NABL Report"
+  "heroAlt": "RoHS screening with XRF analyser – RoHS 3 Testing – NABL Report",
+  "contentHtml": "<p>If you are in the electronics industry, then you must be familiar with ROHS 3 Testing – NABL Report. ROHS stands for Restriction of Hazardous Substances, and it is a directive that restricts the use of certain hazardous substances in electrical and electronic equipment.</p>\n<p>Compliance with this directive is essential for companies operating in the industry to safeguard public health and environmental safety. However, ensuring compliance can be challenging without proper testing procedures.</p>\n<p>That’s where NABL Report comes into play- providing reliable testing methods to ensure your products meet ROHS 3 standards!</p>\n<h2>What is ROHS 3 Testing?</h2>\n<p>ROHS 3 Testing is a process that ensures electrical and electronic equipment does not contain substances harmful to the environment or human health.</p>\n<p>The ROHS directive aims to limit the use of hazardous materials in electronics, such as lead, cadmium, mercury, and hexavalent chromium. ROHS 3 stands for Restriction of Hazardous Substances Directive. It is an amendment to the original ROHS directive that came into effect on July 22nd, 2019. ROHS 3 broadens the scope of products covered by previous directives by including all electrical and electronic equipment (EEE) except those explicitly excluded. The goal of ROHS testing is to ensure compliance with these regulations for manufacturers who produce EEE. Compliance with these tests is mandatory for manufacturers before they can sell their products in certain countries like Europe. Undergoing ROHS 3 Testing helps manufacturers maintain compliance with environmental safety standards while ensuring public safety remains a top priority. With this brief overview out there let us take a look at different types of tests involved when conducting RhOS 3 Testing!</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/rohs-3-testing-nabl-report/a1b2c3d4e5f6.jpg\" alt=\"ROHS 3 Testing – NABL Report\" width=\"500\" height=\"500\" /><figcaption>ROHS 3 Testing – NABL Report</figcaption></figure>\n<h2>The Different Types of ROHS 3 Tests</h2>\n<p>ROHS 3 testing is a crucial process that ensures the safety of electronic products, by checking if they comply with the ROHS directive.</p>\n<p>There are different types of tests involved in this process to ensure that all aspects of the product are free from hazardous substances. The first type of test is X-ray fluorescence (XRF), which involves analyzing the chemical composition of materials used in electronics, such as lead and cadmium. This test can also detect other restricted substances like hexavalent chromium or mercury. Another type of test is Fourier-transform infrared spectroscopy (FTIR), which analyzes organic components found in plastics, rubbers and other materials used in electronics. This helps determine if these materials contain prohibited phthalates or flame retardants. Furthermore, Inductively Coupled Plasma Mass Spectrometry (ICP-MS) is another method where it detects trace metals via sample’s mass spectral signature. It can assist identify heavy metals such as arsenic and antimony at extremely low levels. There is Differential Scanning Calorimetry (DSC). It’s an analytical technique that measures heat flow changes during heating/cooling cycles for determining thermal properties including melting point &amp; glass transition temperature These tests help ensure that electronic devices do not contain any harmful materials so consumers can use them safely without damaging their health or harming the environment.</p>\n<h2>The Pros and Cons of ROHS 3 Testing</h2>\n<p>ROHS 3 testing is an essential step in ensuring that electronic and electrical equipment comply with the European Union’s (EU) Restriction of Hazardous Substances directive.</p>\n<p>Testing process aims to identify if any restricted hazardous substances such as lead, cadmium or mercury are present within products. One of the major pros of ROHS 3 testing is that it helps manufacturers ensure their products meet regulatory requirements. This not only builds trust with customers but also ensures compliance with EU legislation, which can help avoid costly fines and legal action. Ensuring all electronic and electrical equipment produced within the EU market adheres to strict safety standards through ROHS 3 testing is another advantage that protects consumers from harmful chemicals. However, there are also some cons associated with ROHS 3 testing. One disadvantage is that it can be time-consuming and expensive for manufacturers to undertake product analysis, including sample preparation and chemical analysis. It may also require additional resources such as trained technicians or specialized equipment. While there are drawbacks to ROHS 3 Testing, its advantages include increased consumer protection against hazardous chemicals and compliance assurance for manufacturers on a global scale.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/rohs-3-testing-nabl-report/b2c3d4e5f6a7.jpg\" alt=\"RoHS certification mark\" width=\"500\" height=\"384\" /></figure>\n<h2>How to Get a NABL Report?</h2>\n<p>If you’re looking to get a ROHS 3 test done, then it’s important to also obtain a NABL report. The National Accreditation Board for Testing and Calibration Laboratories (NABL) is an autonomous body that provides accreditation services in India.</p>\n<p>A NABL report signifies that the laboratory conducting your ROHS 3 testing has been evaluated against international standards and found competent to perform specific types of tests. To obtain a NABL report, you’ll first need to find a laboratory that is accredited by NABL for ROHS 3 testing. You can search for such laboratories on the official website of NABL or contact them directly for recommendations. Once you’ve found a suitable laboratory, they will guide you through the process of submitting your samples and other necessary documentation.</p>\n<p>Make sure all details are accurate and complete before submission as any discrepancies may lead to delays or even rejection of your application. After submission, the laboratory will conduct various tests on your samples according to ROHS 3 guidelines. Once the testing procedure is completed, they will prepare a detailed report highlighting their findings along with relevant data points. Accredited laboratories issue NABL reports as official validation that their results are reliable, after reviewing and verifying all aspects of the report, including its accuracy and completeness. Getting a valid NABL Report ensures peace-of-mind while making business decisions related to quality control or product safety measures.</p>\n<h2>Conclusion</h2>\n<p>ROHS 3 testing is essential for companies that manufacture or sell products containing hazardous materials. It ensures that these products are safe for consumers and the environment. By getting a NABL report, businesses can demonstrate their compliance with ROHS regulations and gain trust from customers. The benefits of ROHS 3 testing outweigh the drawbacks, despite challenges associated with it, such as cost and time constraints. By investing in ROHS 3 testing, companies can protect both their reputation and legal standing. It is crucial to stay up-to-date on regulatory changes related to hazardous substances in commercial products. As new regulations come into play, manufacturers must ensure they comply with them by conducting regular tests on their products. In summary, if you’re looking to expand your global reach or gain a competitive edge within your industry sector then obtaining a NABL (National Accreditation Board for Testing &amp; Calibration Laboratories) certified ROHS 3 test report is critical.</p>"
 }

@@ -18,7 +18,7 @@
   ],
   "category": "medical",
   "action": "KEEP",
-  "note": "0 / 1 | 1567 | long title | KEEP",
+  "note": "0 / 3 | – | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments",
   "path": "/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/",
   "source": "https://www.itcindia.org/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/",
@@ -28,32 +28,36 @@
   "description": "ISO 80601-2-61:2017 entails, why it's important, and how you can use this standard to ensure safe practices in manufacturing pulse oximeter equipment.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "Terms and definitions",
       "paragraphs": [
         "The ISO 80601-2-61:2017 standard is a document published by the International Organization for Standardization (ISO). It covers medical electrical equipment used to measure the concentration of oxygen in a patient’s bloodstream, known as pulse oximeters.",
         "Adopted by several countries, this standard establishes the minimum requirements for manufacturers to ensure the safety and performance of devices.",
-        "In this blog post, we will explore what ISO 80601-2-61:2017 entails, why it’s important, and how you can use this standard to ensure safe practices in manufacturing pulse oximeter equipment."
+        "In this blog post, we will explore what ISO 80601-2-61:2017 entails, why it’s important, and how you can use this standard to ensure safe practices in manufacturing pulse oximeter equipment.",
+        "For the purposes of this document, the following terms and definitions apply.",
+        "Medical electrical equipment: Equipment that uses electrical energy as its primary means of function and is intended to be used for medical purposes in order to diagnose, prevent, or treat a patient.",
+        "Pulse oximeter: A medical electrical equipment used to measure the oxygen saturation of a patient’s blood.",
+        "Oxygen saturation: The percentage of hemoglobin molecules in the blood that are carrying oxygen.",
+        "Hemoglobin: A protein found in red blood cells that helps transport oxygen throughout the body."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Terms and definitions",
-      "paragraphs": [
-        "For the purposes of this document, the following terms and definitions apply. Medical electrical equipment: Equipment that uses electrical energy as its primary means of function and is intended to be used for medical purposes in order to diagnose, prevent, or treat a patient. Pulse oximeter: A medical electrical equipment used to measure the oxygen saturation of a patient’s blood. Oxygen saturation: The percentage of hemoglobin molecules in the blood that are carrying oxygen. Hemoglobin: A protein found in red blood cells that helps transport oxygen throughout the body."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/370cccd5beab.jpg",
+          "alt": "pulse oximeter"
+        }
+      ]
     },
     {
       "heading": "ISO 80601-2-61:2017 Electrical safety requirements",
       "paragraphs": [
         "Pulse oximeters are medical devices that measure the oxygen saturation of a patient’s blood and are used in a variety of settings, including hospitals, clinics, and home care settings.",
-        "In order to use <a href=\"/pulse-oximeter-testing/\">pulse oximeters</a> safely there are certain electrical safety requirements that must be met although this devices are generally safe devices. One of the most important electrical safety requirements for pulse oximeters is that they must be designed and constructed so that they will not shock the patient.",
-        "This means that the device must have proper insulation to prevent electricity from flowing through the patient’s body. In addition, the device must have a mechanism to protect the patient from being exposed to dangerous levels of electricity should the device malfunction. Another important electrical safety requirement for pulse oximeters is that they must be designed to operate within specific voltage and current limits.",
-        "This ensures that the device will not produce too much heat or cause other electrical hazards. Additionally, this requirement helps to ensure that the device will work properly with other medical devices and equipment. Finally, all pulse oximeters must be equipped with an emergency shut-off switch. This switch allows the user to quickly and easily turn off the power of device in case of an emergency."
+        "In order to use pulse oximeters safely there are certain electrical safety requirements that must be met although this devices are generally safe devices.",
+        "One of the most important electrical safety requirements for pulse oximeters is that they must be designed and constructed so that they will not shock the patient.",
+        "This means that the device must have proper insulation to prevent electricity from flowing through the patient’s body. In addition, the device must have a mechanism to protect the patient from being exposed to dangerous levels of electricity should the device malfunction.",
+        "Another important electrical safety requirement for pulse oximeters is that they must be designed to operate within specific voltage and current limits.",
+        "This ensures that the device will not produce too much heat or cause other electrical hazards. Additionally, this requirement helps to ensure that the device will work properly with other medical devices and equipment.",
+        "Finally, all pulse oximeters must be equipped with an emergency shut-off switch. This switch allows the user to quickly and easily turn off the power of device in case of an emergency."
       ],
       "bullets": [],
       "tables": [],
@@ -62,9 +66,13 @@
     {
       "heading": "Constructional safety requirements",
       "paragraphs": [
-        "There are a few key constructional safety requirements that must be met in order to be safe use of oximeter. These requirements include: – The device must be designed and constructed so that it does not present any undue mechanical hazard during normal operation. – It must be designed and constructed so that it does not allow electrical shock to the user during normal operation. – Pulse oximeter must be designed and constructed so that it does not present any risk of fire during normal operation."
+        "There are a few key constructional safety requirements that must be met in order to be safe use of oximeter. These requirements include:"
       ],
-      "bullets": [],
+      "bullets": [
+        "The device must be designed and constructed so that it does not present any undue mechanical hazard during normal operation.",
+        "It must be designed and constructed so that it does not allow electrical shock to the user during normal operation.",
+        "Pulse oximeter must be designed and constructed so that it does not present any risk of fire during normal operation."
+      ],
       "tables": [],
       "images": []
     },
@@ -72,23 +80,29 @@
       "heading": "Clinical investigations",
       "paragraphs": [
         "Clinical investigations are a necessary step in the development of any new medical device. They are used to assess the safety and efficacy of a new device or therapy in humans.",
-        "In order to be ethical and responsible, clinical investigations must be designed and conducted in accordance with internationally recognized standards. The ISO (International Organization for Standardization) is an international body that develops and maintains standards for a wide range of industries, including healthcare.",
-        "The ISO 14155 standard provides guidance on the design, conduct, reporting, and ethical review of clinical investigations. This standard is important for ensuring the safety of patients and research participants, as well as the quality of data collected during a clinical investigation. Pulse oximeter equipment must meet certain essential performance requirements in order to be safe and effective. These requirements are detailed in the ISO 80601-2-61:2017 standard.",
-        "This standard covers pulse oximeters used for measuring arterial oxygen saturation (SpO2) and heart rate. The requirements apply to both stand-alone devices and those that are integrated into other medical devices or systems. In order to ensure that pulse oximeter equipment meets these requirements, manufacturers must conduct clinical investigations. These investigations must be designed in accordance with the ISO 14155 standard and approved by an ethics committee before they can begin.",
-        "Once approved, manufacturers must follow strict protocols during the conduct of the investigation, including regular monitoring of patients and data collection. After the investigation is complete, manufacturers must submit a report detailing their findings too.",
-        "pulse oximeter monitor"
+        "In order to be ethical and responsible, clinical investigations must be designed and conducted in accordance with internationally recognized standards.",
+        "The ISO (International Organization for Standardization) is an international body that develops and maintains standards for a wide range of industries, including healthcare.",
+        "The ISO 14155 standard provides guidance on the design, conduct, reporting, and ethical review of clinical investigations. This standard is important for ensuring the safety of patients and research participants, as well as the quality of data collected during a clinical investigation.",
+        "Pulse oximeter equipment must meet certain essential performance requirements in order to be safe and effective. These requirements are detailed in the ISO 80601-2-61:2017 standard.",
+        "This standard covers pulse oximeters used for measuring arterial oxygen saturation (SpO2) and heart rate. The requirements apply to both stand-alone devices and those that are integrated into other medical devices or systems.",
+        "In order to ensure that pulse oximeter equipment meets these requirements, manufacturers must conduct clinical investigations. These investigations must be designed in accordance with the ISO 14155 standard and approved by an ethics committee before they can begin.",
+        "Once approved, manufacturers must follow strict protocols during the conduct of the investigation, including regular monitoring of patients and data collection. After the investigation is complete, manufacturers must submit a report detailing their findings too."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "pulse oximeter monitor"
+      "images": [
+        {
+          "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/cd9e0f8fa139.jpg",
+          "alt": "pulse oximeter monitor"
+        }
       ]
     },
     {
       "heading": "Information for use",
       "paragraphs": [
-        "Pulse oximeter equipment is used to measure the oxygen saturation of a patient’s blood. It is important to follow the instructions for use carefully in order to ensure accurate results. The pulse oximeter should be placed on the patient’s finger, and the sensor should be positioned over the nail bed. The finger should be free of any jewellery or obstructions. The reading will be displayed on the monitor connected to the oximeter. It is important to note that pulse oximetry readings may be affected by factors such as anaemia, low blood pressure, or movement of the finger. If readings are consistently low, it is advisable to seek medical attention."
+        "Pulse oximeter equipment is used to measure the oxygen saturation of a patient’s blood. It is important to follow the instructions for use carefully in order to ensure accurate results.",
+        "The pulse oximeter should be placed on the patient’s finger, and the sensor should be positioned over the nail bed. The finger should be free of any jewellery or obstructions. The reading will be displayed on the monitor connected to the oximeter.",
+        "It is important to note that pulse oximetry readings may be affected by factors such as anaemia, low blood pressure, or movement of the finger. If readings are consistently low, it is advisable to seek medical attention."
       ],
       "bullets": [],
       "tables": [],
@@ -97,8 +111,10 @@
     {
       "heading": "Labelling",
       "paragraphs": [
-        "Pulse oximeter equipment is used to measure the oxygen saturation of a patient’s blood and is considered medical electrical equipment. As such, it is subject to the particular requirements for basic safety and essential performance as set out in ISO 80601-2-61:2017. In order to ensure the safe use of pulse oximeter equipment, manufacturers must label their products in accordance with the requirements set out in ISO 80601-2-61.",
-        "This includes providing information on the intended use of the equipment, any warnings or precautions that should be observed during use, and the approximate operating life of replaceable batteries. In addition to the general labeling requirements, manufacturers of pulse oximeter equipment must also provide specific labeling information required by ISO 80601-2-61. This includes specifying the maximum permissible limits for certain electrical and environmental parameters, such as atmospheric pressure and humidity."
+        "Pulse oximeter equipment is used to measure the oxygen saturation of a patient’s blood and is considered medical electrical equipment. As such, it is subject to the particular requirements for basic safety and essential performance as set out in ISO 80601-2-61:2017.",
+        "In order to ensure the safe use of pulse oximeter equipment, manufacturers must label their products in accordance with the requirements set out in ISO 80601-2-61.",
+        "This includes providing information on the intended use of the equipment, any warnings or precautions that should be observed during use, and the approximate operating life of replaceable batteries.",
+        "In addition to the general labeling requirements, manufacturers of pulse oximeter equipment must also provide specific labeling information required by ISO 80601-2-61. This includes specifying the maximum permissible limits for certain electrical and environmental parameters, such as atmospheric pressure and humidity."
       ],
       "bullets": [],
       "tables": [],
@@ -108,16 +124,35 @@
       "heading": "Transport, storage and packaging",
       "paragraphs": [
         "Medical electrical equipment must be designed and manufactured in such a way that it will not pose an unacceptable risk to the patient, user or other people when used as intended within its specified operational conditions. The risks associated with the use of medical electrical equipment can be divided into two main categories:",
-        "* 1) Those arising from the basic safety and essential performance requirements specified in the relevant product standard; * 2) Those specific to the particular type of equipment, application or environment. In order to address these risks, manufacturers of medical electrical equipment must comply with all applicable product standards. These standards cover a wide range of topics, including design, manufacture, testing, labelling, packaging, storage and transport. The particular requirements for pulse oximeter equipment are specified in ISO 80601-2-61:2017. This standard applies to all types of pulse oximeter equipment used for the non-invasive measurement of arterial oxygen saturation (SpO2) and pulse rate. Pulse oximeters are classified according to their mode of operation: – ear lobe clip; – finger clip; – forehead; – hand-held; – tabletop; – wrist worn. The standard specifies general safety requirements and tests common to all types of pulse oximeter equipment. It also contains specific requirements and tests for each type of equipment."
+        "1) Those arising from the basic safety and essential performance requirements specified in the relevant product standard;",
+        "2) Those specific to the particular type of equipment, application or environment.",
+        "In order to address these risks, manufacturers of medical electrical equipment must comply with all applicable product standards. These standards cover a wide range of topics, including design, manufacture, testing, labelling, packaging, storage and transport.",
+        "The particular requirements for pulse oximeter equipment are specified in ISO 80601-2-61:2017. This standard applies to all types of pulse oximeter equipment used for the non-invasive measurement of arterial oxygen saturation (SpO2) and pulse rate.",
+        "Pulse oximeters are classified according to their mode of operation:",
+        "The standard specifies general safety requirements and tests common to all types of pulse oximeter equipment. It also contains specific requirements and tests for each type of equipment."
       ],
-      "bullets": [],
+      "bullets": [
+        "ear lobe clip;",
+        "finger clip;",
+        "forehead;",
+        "hand-held;",
+        "tabletop;",
+        "wrist worn."
+      ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/9e8245b5b5b3.jpg",
+          "alt": "ISO 80601-2-61:2017"
+        }
+      ]
     },
     {
       "heading": "Servicing",
       "paragraphs": [
-        "Pulse oximetry is a non-invasive method of measuring the oxygen saturation of a patient’s blood. The technology uses sensors that emit red and infrared light, which are then detected by the pulse oximeter probe. The sensors measure the absorbance of light at different wavelengths, which is then used to calculate oxygen saturation in blood. There are two types of pulse oximeters: handheld and table-top. Handheld pulse oximeters are smaller and more portable than table-top models, making them ideal for use in clinics, hospitals, and ambulatory care settings. Table-top pulse oximeters are larger and more expensive, but they offer more features and better accuracy than handheld models. Pulse oximeters require routine servicing to ensure accurate readings. Servicing includes calibration, replacement of batteries or light sources, and cleaning of the probes. Most manufacturers recommend that pulse oximeters be serviced every six months to one year."
+        "Pulse oximetry is a non-invasive method of measuring the oxygen saturation of a patient’s blood. The technology uses sensors that emit red and infrared light, which are then detected by the pulse oximeter probe. The sensors measure the absorbance of light at different wavelengths, which is then used to calculate oxygen saturation in blood.",
+        "There are two types of pulse oximeters: handheld and table-top. Handheld pulse oximeters are smaller and more portable than table-top models, making them ideal for use in clinics, hospitals, and ambulatory care settings. Table-top pulse oximeters are larger and more expensive, but they offer more features and better accuracy than handheld models.",
+        "Pulse oximeters require routine servicing to ensure accurate readings. Servicing includes calibration, replacement of batteries or light sources, and cleaning of the probes. Most manufacturers recommend that pulse oximeters be serviced every six months to one year."
       ],
       "bullets": [],
       "tables": [],
@@ -126,16 +161,22 @@
     {
       "heading": "Recommendations for Pulse Oximeter Equipment",
       "paragraphs": [
-        "When selecting pulse oximeter equipment, it is important to consider the following factors:- – The intended use of the equipment: Make sure that the equipment you select is appropriate for the specific medical procedures you will be using it for. – The accuracy and precision of the equipment: Check that the device meets all relevant international standards for accuracy and precision. – The durability of the equipment: Select a device that is built to last and can withstand repeated use in a busy medical environment."
+        "When selecting pulse oximeter equipment, it is important to consider the following factors:-"
       ],
-      "bullets": [],
+      "bullets": [
+        "The intended use of the equipment: Make sure that the equipment you select is appropriate for the specific medical procedures you will be using it for.",
+        "The accuracy and precision of the equipment: Check that the device meets all relevant international standards for accuracy and precision.",
+        "The durability of the equipment: Select a device that is built to last and can withstand repeated use in a busy medical environment."
+      ],
       "tables": [],
       "images": []
     },
     {
       "heading": "Annex A (informative) – Basic types of pulse oximeters specimens tested in this standard",
       "paragraphs": [
-        "Annex A (informative) of ISO –: medical electrical equipment sets out the basic types of pulse oximeter specimens that may be tested in order to assess the performance of pulse oximeter equipment. There are three basic types of pulse oximeter specimens: – arterial line, – venous line – skin probe. 1) Arterial line: usually inserted into the radial artery at the wrist and is the most accurate method for measuring oxygen saturation levels.",
+        "Annex A (informative) of ISO –: medical electrical equipment sets out the basic types of pulse oximeter specimens that may be tested in order to assess the performance of pulse oximeter equipment.",
+        "There are three basic types of pulse oximeter specimens: – arterial line, – venous line – skin probe.",
+        "1) Arterial line: usually inserted into the radial artery at the wrist and is the most accurate method for measuring oxygen saturation levels.",
         "However, it is also invasive and can cause complications if not inserted properly.",
         "2) Venous line: usually inserted into a vein in the arm and is less accurate than an arterial line but is still considered a reliable method for measuring oxygen saturation levels.",
         "3) Skin probe: non-invasive and commonly used on infants and young children. The probe is placed on the child’s forehead or temple and uses infrared light to measure oxygen saturation levels."
@@ -148,11 +189,11 @@
   "images": [
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/370cccd5beab.jpg",
-      "alt": "Fingertip pulse oximeter on a finger showing SpO2 and pulse rate, equipment covered by ISO 80601-2-61:2017"
+      "alt": "pulse oximeter"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/cd9e0f8fa139.jpg",
-      "alt": "Bedside patient monitor displaying SpO2 98 and pulse waveforms in a hospital, as used in pulse oximetry clinical studies"
+      "alt": "pulse oximeter monitor"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/9e8245b5b5b3.jpg",
@@ -162,11 +203,11 @@
   "scrapedImages": [
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/370cccd5beab.jpg",
-      "alt": "Fingertip pulse oximeter on a finger showing SpO2 and pulse rate, equipment covered by ISO 80601-2-61:2017"
+      "alt": "pulse oximeter"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/cd9e0f8fa139.jpg",
-      "alt": "Bedside patient monitor displaying SpO2 98 and pulse waveforms in a hospital, as used in pulse oximetry clinical studies"
+      "alt": "pulse oximeter monitor"
     },
     {
       "src": "/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/9e8245b5b5b3.jpg",
@@ -276,10 +317,11 @@
   "canonical": "https://www.itcindia.org/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/",
   "robots": "index, follow",
   "sheetAction": "KEEP",
-  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "contentTask": "Match live headings + image positions from itcindia.org",
   "wpType": "page",
   "datePublished": "2022-12-31T10:01:03+00:00",
   "dateModified": "2022-12-31T10:01:04+00:00",
   "ogImage": "/wp-content/uploads/2022/12/mstezgwkjs-1024x576.jpg",
-  "heroAlt": "Pulse oximeter test with SpO2 simulator"
+  "heroAlt": "Pulse oximeter test with SpO2 simulator",
+  "contentHtml": "<p>The ISO 80601-2-61:2017 standard is a document published by the International Organization for Standardization (ISO). It covers medical electrical equipment used to measure the concentration of oxygen in a patient’s bloodstream, known as pulse oximeters.</p>\n<p>Adopted by several countries, this standard establishes the minimum requirements for manufacturers to ensure the safety and performance of devices.</p>\n<p>In this blog post, we will explore what ISO 80601-2-61:2017 entails, why it’s important, and how you can use this standard to ensure safe practices in manufacturing pulse oximeter equipment.</p>\n<h2>Terms and definitions</h2>\n<p>For the purposes of this document, the following terms and definitions apply.</p>\n<p><strong>Medical electrical equipment</strong>: Equipment that uses electrical energy as its primary means of function and is intended to be used for medical purposes in order to diagnose, prevent, or treat a patient.</p>\n<p><strong>Pulse oximeter</strong>: A medical electrical equipment used to measure the oxygen saturation of a patient’s blood.</p>\n<p><strong>Oxygen saturation</strong>: The percentage of hemoglobin molecules in the blood that are carrying oxygen.</p>\n<p><strong>Hemoglobin</strong>: A protein found in red blood cells that helps transport oxygen throughout the body.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/370cccd5beab.jpg\" alt=\"pulse oximeter\" width=\"1024\" height=\"683\" /><figcaption>pulse oximeter</figcaption></figure>\n<h2>ISO 80601-2-61:2017 Electrical safety requirements</h2>\n<p><strong>Pulse oximeter</strong>s are medical devices that measure the oxygen saturation of a patient’s blood and are used in a variety of settings, including hospitals, clinics, and home care settings.</p>\n<p>In order to use <a href=\"/pulse-oximeter-testing/\">pulse oximeters</a> safely there are certain electrical safety requirements that must be met although this devices are generally safe devices.</p>\n<p>One of the most important electrical safety requirements for pulse oximeters is that they must be designed and constructed so that they will not shock the patient.</p>\n<p>This means that the device must have proper insulation to prevent electricity from flowing through the patient’s body. In addition, the device must have a mechanism to protect the patient from being exposed to dangerous levels of electricity should the device malfunction.</p>\n<p>Another important electrical safety requirement for pulse oximeters is that they must be designed to operate within specific voltage and current limits.</p>\n<p>This ensures that the device will not produce too much heat or cause other electrical hazards. Additionally, this requirement helps to ensure that the device will work properly with other medical devices and equipment.</p>\n<p>Finally, all pulse oximeters must be equipped with an emergency shut-off switch. This switch allows the user to quickly and easily turn off the power of device in case of an emergency.</p>\n<h2>Constructional safety requirements</h2>\n<p>There are a few key constructional safety requirements that must be met in order to be safe use of oximeter. These requirements include:</p>\n<ul><li>The device must be designed and constructed so that it does not present any undue mechanical hazard during normal operation.</li><li>It must be designed and constructed so that it does not allow electrical shock to the user during normal operation.</li><li><strong>Pulse oximeter</strong> must be designed and constructed so that it does not present any risk of fire during normal operation.</li></ul>\n<h2>Clinical investigations</h2>\n<p>Clinical investigations are a necessary step in the development of any new medical device. They are used to assess the safety and efficacy of a new device or therapy in humans.</p>\n<p>In order to be ethical and responsible, clinical investigations must be designed and conducted in accordance with internationally recognized standards.</p>\n<p>The ISO (International Organization for Standardization) is an international body that develops and maintains standards for a wide range of industries, including healthcare.</p>\n<p>The ISO 14155 standard provides guidance on the design, conduct, reporting, and ethical review of clinical investigations. This standard is important for ensuring the safety of patients and research participants, as well as the quality of data collected during a clinical investigation.</p>\n<p><strong>Pulse oximeter</strong> equipment must meet certain essential performance requirements in order to be safe and effective. These requirements are detailed in the ISO 80601-2-61:2017 standard.</p>\n<p>This standard covers pulse oximeters used for measuring arterial oxygen saturation (SpO2) and heart rate. The requirements apply to both stand-alone devices and those that are integrated into other medical devices or systems.</p>\n<p>In order to ensure that pulse oximeter equipment meets these requirements, manufacturers must conduct clinical investigations. These investigations must be designed in accordance with the ISO 14155 standard and approved by an ethics committee before they can begin.</p>\n<p>Once approved, manufacturers must follow strict protocols during the conduct of the investigation, including regular monitoring of patients and data collection. After the investigation is complete, manufacturers must submit a report detailing their findings too.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/cd9e0f8fa139.jpg\" alt=\"pulse oximeter monitor\" width=\"1024\" height=\"683\" /><figcaption>pulse oximeter monitor</figcaption></figure>\n<h2>Information for use</h2>\n<p><strong>Pulse oximeter</strong> equipment is used to measure the oxygen saturation of a patient’s blood. It is important to follow the instructions for use carefully in order to ensure accurate results.</p>\n<p>The pulse oximeter should be placed on the patient’s finger, and the sensor should be positioned over the nail bed. The finger should be free of any jewellery or obstructions. The reading will be displayed on the monitor connected to the oximeter.</p>\n<p>It is important to note that pulse oximetry readings may be affected by factors such as anaemia, low blood pressure, or movement of the finger. If readings are consistently low, it is advisable to seek medical attention.</p>\n<h2>Labelling</h2>\n<p><strong>Pulse oximeter</strong> equipment is used to measure the oxygen saturation of a patient’s blood and is considered medical electrical equipment. As such, it is subject to the particular requirements for basic safety and essential performance as set out in ISO 80601-2-61:2017.</p>\n<p>In order to ensure the safe use of pulse oximeter equipment, manufacturers must label their products in accordance with the requirements set out in ISO 80601-2-61.</p>\n<p>This includes providing information on the intended use of the equipment, any warnings or precautions that should be observed during use, and the approximate operating life of replaceable batteries.</p>\n<p>In addition to the general labeling requirements, manufacturers of pulse oximeter equipment must also provide specific labeling information required by ISO 80601-2-61. This includes specifying the maximum permissible limits for certain electrical and environmental parameters, such as atmospheric pressure and humidity.</p>\n<h2>Transport, storage and packaging</h2>\n<p><strong>Medical electrical equipment</strong> must be designed and manufactured in such a way that it will not pose an unacceptable risk to the patient, user or other people when used as intended within its specified operational conditions. The risks associated with the use of medical electrical equipment can be divided into two main categories:</p>\n<p>1) Those arising from the basic safety and essential performance requirements specified in the relevant product standard;</p>\n<p>2) Those specific to the particular type of equipment, application or environment.</p>\n<p>In order to address these risks, manufacturers of medical electrical equipment must comply with all applicable product standards. These standards cover a wide range of topics, including design, manufacture, testing, labelling, packaging, storage and transport.</p>\n<p>The particular requirements for pulse oximeter equipment are specified in ISO 80601-2-61:2017. This standard applies to all types of pulse oximeter equipment used for the non-invasive measurement of arterial oxygen saturation (SpO2) and pulse rate.</p>\n<p><strong>Pulse oximeter</strong>s are classified according to their mode of operation:</p>\n<ul><li><strong>ear lobe clip;</strong></li><li><strong>finger clip;</strong></li><li><strong>forehead;</strong></li><li><strong>hand-held;</strong></li><li><strong>tabletop;</strong></li><li><strong>wrist worn.</strong></li></ul>\n<p>The standard specifies general safety requirements and tests common to all types of pulse oximeter equipment. It also contains specific requirements and tests for each type of equipment.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/9e8245b5b5b3.jpg\" alt=\"ISO 80601-2-61:2017\" width=\"1024\" height=\"683\" /><figcaption>ISO 80601-2-61:2017</figcaption></figure>\n<h2>Servicing</h2>\n<p>Pulse oximetry is a non-invasive method of measuring the oxygen saturation of a patient’s blood. The technology uses sensors that emit red and infrared light, which are then detected by the pulse oximeter probe. The sensors measure the absorbance of light at different wavelengths, which is then used to calculate oxygen saturation in blood.</p>\n<p><strong>There are two types of pulse oximeters:</strong> handheld and table-top. Handheld pulse oximeters are smaller and more portable than table-top models, making them ideal for use in clinics, hospitals, and ambulatory care settings. Table-top pulse oximeters are larger and more expensive, but they offer more features and better accuracy than handheld models.</p>\n<p><strong>Pulse oximeter</strong>s require routine servicing to ensure accurate readings. Servicing includes calibration, replacement of batteries or light sources, and cleaning of the probes. Most manufacturers recommend that pulse oximeters be serviced every six months to one year.</p>\n<h2>Recommendations for Pulse Oximeter Equipment</h2>\n<p>When selecting pulse oximeter equipment, it is important to consider the following factors:-</p>\n<ul><li><strong>The intended use of the equipment:</strong> Make sure that the equipment you select is appropriate for the specific medical procedures you will be using it for.</li><li><strong>The accuracy and precision of the equipment:</strong> Check that the device meets all relevant international standards for accuracy and precision.</li><li><strong>The durability of the equipment:</strong> Select a device that is built to last and can withstand repeated use in a busy medical environment.</li></ul>\n<h2>Annex A (informative) – Basic types of pulse oximeters specimens tested in this standard</h2>\n<p><strong>Annex A (informative) of ISO –:</strong> medical electrical equipment sets out the basic types of pulse oximeter specimens that may be tested in order to assess the performance of pulse oximeter equipment.</p>\n<p><strong>There are three basic types of pulse oximeter specimens:</strong> – arterial line, – venous line – skin probe.</p>\n<p>1) <strong>Arterial line</strong>: usually inserted into the radial artery at the wrist and is the most accurate method for measuring oxygen saturation levels.</p>\n<p>However, it is also invasive and can cause complications if not inserted properly.</p>\n<p>2) <strong>Venous line:</strong> usually inserted into a vein in the arm and is less accurate than an arterial line but is still considered a reliable method for measuring oxygen saturation levels.</p>\n<p>3) <strong>Skin probe:</strong> non-invasive and commonly used on infants and young children. The probe is placed on the child’s forehead or temple and uses infrared light to measure oxygen saturation levels.</p>"
 }
