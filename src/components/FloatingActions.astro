@@ -3,8 +3,8 @@
  * Quick contact actions (UI/UX quick wins, Dec 2026).
  *  - Tablet / desktop: ONE "Contact" button. It opens Call / Email / WhatsApp above it.
  *    The back-to-top button only shows after scrolling (wired up in src/scripts/site.ts).
- *  - Mobile (≤767px): the floating buttons are hidden and a slim bottom bar shows
- *    Call · WhatsApp · Get a quote instead, so nothing floats over the text.
+ *  - Mobile (≤767px): a slim bottom bar shows Call · WhatsApp · Get a quote; the
+ *    Contact FAB is hidden, but back-to-top stays above the chatbot avatar.
  * The call / email / WhatsApp links keep their fab__btn--call / --mail / --wa classes:
  * site.ts uses them for the gclid lead-click event.
  */

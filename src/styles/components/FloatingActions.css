@@ -1,6 +1,7 @@
 /* Quick contact actions (components/FloatingActions.astro) — UI/UX quick wins, Dec 2026.
    Tablet/desktop: one Contact toggle (+ back-to-top after scrolling).
-   Mobile (≤767px): a slim bottom bar instead of floating buttons. */
+   Mobile (≤767px): slim bottom bar for Call / WhatsApp / Quote; back-to-top stays as a
+   floating control above the chatbot avatar. */
 
 body:has(.nav.is-open) .fab,
 body:has(.nav.is-open) .mbar {
@@ -171,8 +172,49 @@ body:has(.nav.is-open) .mbar {
 }
 
 @media (max-width: 767px) {
+  /*
+    Keep only back-to-top from the FAB stack on mobile.
+    Sit it above the chatbot avatar, which itself sits above the bottom contact bar:
+    mbar (~3.5rem + safe area) + bot closed frame (110px) + small gap.
+  */
   .fab {
-    display: none;
+    display: flex;
+    right: 0.85rem;
+    bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px) + 110px + 0.55rem);
+    gap: 0;
+    z-index: 95;
+  }
+
+  .fab__toggle,
+  .fab__menu {
+    display: none !important;
+  }
+
+  .fab__btn--top {
+    width: 2.85rem;
+    height: 2.85rem;
+    color: var(--navy, #0f1f3a);
+    background: #fffcf7;
+    border: 1px solid rgba(20, 33, 61, 0.12);
+    box-shadow:
+      0 10px 24px rgba(13, 21, 40, 0.18),
+      0 0 0 1px rgba(255, 255, 255, 0.65) inset;
+  }
+
+  .fab__btn--top svg {
+    width: 1.15rem;
+    height: 1.15rem;
+  }
+
+  .fab__btn--top.is-on:active {
+    transform: translateY(1px);
+  }
+
+  /* Chat open fullscreen: tuck the control away */
+  body:has(#itc-bot-frame.open) .fab,
+  body:has(#itc-bot-frame.expanded) .fab {
+    visibility: hidden;
+    pointer-events: none;
   }
 
   .mbar {
@@ -277,7 +319,9 @@ body:has(.nav.is-open) .mbar {
   }
 }
 
-/* Lift the Contact button above the bot launcher */
-body:has(#itc-bot-frame) .fab {
-  bottom: calc(110px + 0.6rem);
+/* Lift the Contact / back-to-top stack above the bot launcher (tablet / desktop) */
+@media (min-width: 768px) {
+  body:has(#itc-bot-frame) .fab {
+    bottom: calc(110px + 0.6rem);
+  }
 }
