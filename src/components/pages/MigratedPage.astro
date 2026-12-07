@@ -1,0 +1,211 @@
+---
+/**
+ * Template for every page from the old WordPress site (all URLs except the handcrafted ones).
+ * Shows the imported WordPress text (contentHtml) when it has enough words, otherwise the
+ * scraped sections. Content rules live in lib/migrated.ts. Same markup as the React MigratedPage.
+ */
+import type { PagePack } from '../../lib/pages'
+import { articleModel, galleryOf, ledeFor } from '../../lib/migrated'
+import { PROSE_MIN_WORDS, prepareProse, wordCount } from '../../lib/prose'
+import { idMaker, plainHeading, proseWithHeadingIds, type TocItem } from '../../lib/toc'
+import { company } from '../../data/content'
+import SiteLink from '../SiteLink.astro'
+import Metrics from '../Metrics.astro'
+import ArticleSectionBlock from '../article/ArticleSectionBlock.astro'
+import FigureGroup from '../article/FigureGroup.astro'
+import LinkedText from '../article/LinkedText.astro'
+import ServicesFilter from '../ServicesFilter.astro'
+import { ContactForm } from '../islands/ContactForm'
+
+type Props = { pack: PagePack }
+const { pack } = Astro.props
+
+// Always the H1 from the page data (SEO sheet), never the slug or the old logo text
+const heading = pack.h1
+const model = articleModel(pack)
+const prose = wordCount(pack.contentHtml) >= PROSE_MIN_WORDS ? pack.contentHtml! : null
+const lede = ledeFor(pack)
+
+// Pages without their own hero art fall back to the generic lab banner
+const heroSrc = pack.hero || pack.heroPortrait || '/images/hero-lab.webp'
+const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-portrait.webp'
+const heroAlt = (pack.heroAlt || '').trim()
+// The contact page ends with the quote form (same as the deployed site) instead of the "Book a test" buttons
+const isContact = pack.path === '/contact-us/'
+
+// "On this page" jump list (UI/UX big works, Dec 2026): ids on the existing H2s only, text unchanged.
+// /services/ has its own search and filter instead.
+const makeId = idMaker()
+const blockIds = new Map<object, string>()
+let toc: TocItem[] = []
+let proseHtml = ''
+if (prose) {
+  const withIds = proseWithHeadingIds(prepareProse(prose, heading))
+  proseHtml = withIds.html
+  toc = withIds.items
+} else {
+  for (const block of [...model.story, ...(model.conclusion ? [model.conclusion] : [])]) {
+    const id = makeId(block.sec.heading)
+    blockIds.set(block, id)
+    const level = block.sec.level && block.sec.level >= 2 && block.sec.level <= 6 ? block.sec.level : 2
+    if (level === 2) toc.push({ id, label: plainHeading(block.sec.heading) })
+  }
+  if (model.faqSections.length) toc.push({ id: makeId('faqs'), label: 'FAQs' })
+}
+// Only on longer pages: on a short page the list adds little and pushes the content down
+const showToc = toc.length >= 5 && pack.path !== '/services/'
+---
+
+<div class="migrated-page migrated-page--article migrated-page--media-pilot">
+  <section class="hero migrated-hero" id="top">
+    <div class="hero__media" aria-hidden={heroAlt ? undefined : 'true'}>
+      <div class="hero__slides">
+        <div class="hero__slide is-active">
+          <picture>
+            {heroPortrait ? <source media="(max-width: 767px)" srcset={heroPortrait} width={1080} height={1920} /> : null}
+            <img src={heroSrc} alt={heroAlt} width={1920} height={1080} fetchpriority="high" loading="eager" />
+          </picture>
+        </div>
+      </div>
+      <div class="hero__veil"></div>
+    </div>
+    <div class="wrap hero__content">
+      <p class="eyebrow hero__eyebrow">ITC India · Laboratory</p>
+      <h1 class="display hero__title migrated-hero__title">{heading}</h1>
+      {lede ? <p class="hero__lede">{lede}</p> : null}
+      <div class="hero__actions">
+        {
+          isContact ? (
+            <a class="btn btn-solid" href="#contact-form">Send inquiry</a>
+          ) : (
+            <a class="btn btn-solid" href="#page-content">Read the guide</a>
+          )
+        }
+        <a class="btn btn-line hero__line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+
+  <Metrics />
+
+  <div class="migrated-article-band">
+    <div class="migrated-article" id="page-content">
+      <article class="migrated-article__main">
+        {
+          showToc ? (
+            <details class="migrated-toc" open>
+              <summary class="migrated-toc__head">
+                <span class="migrated-toc__title">On this page</span>
+              </summary>
+              <ol class="migrated-toc__list">
+                {toc.map((item) => (
+                  <li><a href={`#${item.id}`}>{item.label}</a></li>
+                ))}
+              </ol>
+            </details>
+          ) : null
+        }
+        {showToc ? (
+          <script is:inline>
+            (function(){var d=document.currentScript&&document.currentScript.previousElementSibling;if(d&&d.tagName==='DETAILS'&&window.matchMedia('(max-width: 767px)').matches)d.removeAttribute('open')})()
+          </script>
+        ) : null}
+
+        {
+          prose ? (
+            <Fragment>
+              {pack.path === '/services/' ? <ServicesFilter /> : null}
+              <div class="prose-content" set:html={proseHtml} />
+            </Fragment>
+          ) : (
+            <Fragment>
+              {model.story.map((block) => <ArticleSectionBlock block={block} mediaFrame anchorId={blockIds.get(block)} />)}
+              {
+                model.orphanImages.length ? (
+                  // Images with no known spot on the old page: one gallery, each image whole
+                  <section class="migrated-article__block migrated-article__block--tight migrated-article__block--gallery">
+                    <FigureGroup group={galleryOf(model.orphanImages)} />
+                  </section>
+                ) : null
+              }
+              {model.conclusion ? <ArticleSectionBlock block={model.conclusion} mediaFrame anchorId={blockIds.get(model.conclusion)} /> : null}
+              {model.faqSections.length ? (
+                <section class="migrated-article__faq" id={toc.find((t) => t.label === 'FAQs')?.id}>
+                  <header class="migrated-article__block-head">
+                    <span class="migrated-article__index" aria-hidden="true">FAQ</span>
+                    <h2 class="migrated-article__heading">FAQs</h2>
+                  </header>
+                  <div class="migrated-article__faq-list">
+                    {model.faqSections.map((item, fi) => (
+                      <details class="migrated-article__faq-item" open={fi === 0}>
+                        <summary><h3 class="faq-q">{fi + 1}. {item.heading}</h3></summary>
+                        {item.paragraphs.map((p, pi) => (
+                          <p>{pi === 0 ? <strong>Answer: </strong> : null}<LinkedText text={p} /></p>
+                        ))}
+                        {item.bullets.length ? (
+                          <ul class="migrated-article__bullets">{item.bullets.map((b) => <li><LinkedText text={b} /></li>)}</ul>
+                        ) : null}
+                        {(item.afterBullets || []).map((p) => (
+                          <p><LinkedText text={p} /></p>
+                        ))}
+                      </details>
+                    ))}
+                  </div>
+                </section>
+              ) : null}
+            </Fragment>
+          )
+        }
+
+        {
+          isContact ? (
+            <section class="migrated-article__cta migrated-article__cta--form" id="contact-form">
+              <header class="migrated-article__block-head">
+                <span class="migrated-article__index" aria-hidden="true">Form</span>
+                <h2 class="migrated-article__heading">Send your inquiry</h2>
+              </header>
+              <p>Share your specimen details, target standard and timeline — we will confirm scope and turnaround.</p>
+              <ContactForm client:idle />
+            </section>
+          ) : (
+            <section class="migrated-article__cta">
+              <header class="migrated-article__block-head">
+                <span class="migrated-article__index" aria-hidden="true">Quote</span>
+                <h2 class="migrated-article__heading">Book a test</h2>
+              </header>
+              <p>Share the product, the target standard and your timeline. We will confirm the scope and the turnaround.</p>
+              <div class="migrated-article__cta-actions">
+                <button type="button" class="btn btn-solid" data-open-quote>Get a Quote</button>
+                <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+              </div>
+            </section>
+          )
+        }
+      </article>
+
+      <aside class="migrated-article__side" aria-label={model.sidebar.heading}>
+        <div class="migrated-side">
+          <header class="migrated-side__head">
+            <div class="migrated-side__status">
+              <span class="migrated-side__pulse" aria-hidden="true"></span>
+              <span>Live index</span>
+            </div>
+            <p class="migrated-side__title">{model.sidebar.heading}</p>
+            <p>{model.sidebar.note}</p>
+          </header>
+          <nav class="migrated-side__nav" data-lenis-prevent="true">
+            <ul>
+              {
+                model.sidebar.links.map((item, i) => (
+                  <li>
+                    <SiteLink href={item.href}><span class="migrated-side__num">{String(i + 1).padStart(2, '0')}</span><span class="migrated-side__label">{item.label}</span></SiteLink>
+                  </li>
+                ))
+              }
+            </ul>
+          </nav>
+        </div>
+      </aside>
+    </div>
+  </div>
+</div>

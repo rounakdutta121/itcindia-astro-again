@@ -1,0 +1,56 @@
+---
+/**
+ * Served as dist/404.html with HTTP status 404 (Vercel does this for any unmatched URL).
+ * The heading is fixed text, never built from the requested URL.
+ */
+import { company } from '../../data/content'
+import { pageIndex } from '../../lib/site'
+import SiteLink from '../SiteLink.astro'
+
+/** Main hubs offered on the 404 page (only those that exist in the sheet). */
+const HUBS = [
+  '/electrical-testing/',
+  '/emc-emi-testing/',
+  '/ip-testing-laboratory-india/',
+  '/environmental-testing-services/',
+  '/vibration-testing/',
+  '/battery-testing/',
+  '/iec-60601-testing/',
+  '/photometry-testing/',
+  '/household/',
+  '/chemical-testing-and-analysis/',
+  '/packaging/',
+  '/nabl-scope-certificate-india/',
+]
+
+const hubs = HUBS.map((p) => pageIndex.get(p)).filter((p) => p !== undefined)
+---
+
+<section class="placeholder factory-bg factory-bg--grid">
+  <div class="wrap placeholder__inner">
+    <p class="eyebrow">Error 404</p>
+    <h1 class="display">Page not found</h1>
+    <p>The page you asked for does not exist or has moved. Search the site, pick a testing
+      service below, or call the lab.</p>
+    <form
+      class="placeholder__search"
+      action="https://www.google.com/search"
+      method="get"
+      role="search"
+    >
+      <input type="hidden" name="as_sitesearch" value="itcindia.org" />
+      <label class="sr-only" for="nf-search">Search itcindia.org</label>
+      <input id="nf-search" name="q" type="search" placeholder="Search tests or standards" />
+      <button class="btn btn-solid" type="submit">Search</button>
+    </form>
+    <ul class="placeholder__hubs">
+      {hubs.map((p) => (
+        <li><SiteLink href={p.path}>{p.h1}</SiteLink></li>
+      ))}
+    </ul>
+    <div class="placeholder__actions">
+      <SiteLink class="btn btn-solid" href="/">Back home</SiteLink>
+      <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+    </div>
+  </div>
+</section>

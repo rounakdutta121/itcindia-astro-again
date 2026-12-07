@@ -1,0 +1,263 @@
+{
+  "hero": "/images/page-heroes/iec-en-60073.webp",
+  "heroPortrait": "/images/page-heroes/iec-en-60073.webp",
+  "generatedIntro": "/images/page-sections/iec-en-60073-s1.webp",
+  "generatedMid": "/images/page-sections/iec-en-60073-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/iec-en-60073-s1.webp",
+    "/images/page-sections/iec-en-60073-s2.webp",
+    "/images/page-sections/iec-en-60073-s3.webp",
+    "/images/page-sections/iec-en-60073-s4.webp",
+    "/images/page-sections/iec-en-60073-s5.webp",
+    "/images/page-sections/iec-en-60073-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "314 | no H2 | LOW: expand – GSC: \"iec 60073\" 217 impressions at pos 4.4",
+  "slug": "iec-en-60073",
+  "path": "/iec-en-60073/",
+  "source": "https://www.itcindia.org/iec-en-60073/",
+  "ok": true,
+  "title": "IEC/ EN 60073 - Electrical Safety Testing Laboratory",
+  "h1": "IEC/EN 60073 Color Code for Indicator Lights and Push Buttons",
+  "description": "IEC/ EN 60073 lays out general rules for allocating particular meaning to visual acoustic and tactile indications so that safety of person can be enhanced.",
+  "sections": [
+    {
+      "heading": "IEC/EN 60073: What the Standard Covers",
+      "paragraphs": [
+        "IEC 60073 lays out general rules for allocating particular meaning to visual, acoustic and tactile indications so that the safety of persons and property can be enhanced. It also encourages proper monitoring, control and maintenance of equipment. EN 60073 is the European adoption of the same standard, so the colour code is the same in both."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Where IEC 60073 Applies",
+      "paragraphs": [
+        "This standard is applied to:"
+      ],
+      "bullets": [
+        "Single indicator lights",
+        "Push buttons",
+        "Mechanical indicators",
+        "LEDs and video display screens",
+        "Equipment where the safety of persons or property is involved, and where codes are used for proper monitoring and control",
+        "Cases where a technical committee assigns a particular kind of coding for a special function"
+      ],
+      "tables": [],
+      "images": [],
+      "keep": [
+        "This standard is applied to:"
+      ]
+    },
+    {
+      "heading": "IEC 60073 Color Code: Meaning of Colour, Shape and Acoustic Signals",
+      "paragraphs": [
+        "The general principle links each colour to a meaning for the safety of persons or the environment, the condition of the process and the state of the equipment."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Colour",
+            "Acoustic signal",
+            "Safety of persons / environment",
+            "Condition of process",
+            "State of equipment"
+          ],
+          "rows": [
+            [
+              "Red",
+              "Sweeping sound; bursts of sound",
+              "Danger",
+              "Emergency",
+              "Faulty"
+            ],
+            [
+              "Yellow",
+              "Pattern of segments at a constant level",
+              "Warning / caution",
+              "Abnormal",
+              "Abnormal"
+            ],
+            [
+              "Green",
+              "Continuous sound at a constant level",
+              "Safe",
+              "Normal",
+              "Normal"
+            ],
+            [
+              "Blue",
+              "Alternating sound pitch",
+              "Mandatory significance",
+              "Mandatory significance",
+              "Mandatory significance"
+            ],
+            [
+              "White / grey / black",
+              "Other sounds",
+              "No specific meaning assigned",
+              "No specific meaning assigned",
+              "No specific meaning assigned"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "The 3 Indication Modes in IEC 60073",
+      "paragraphs": [
+        "IEC 60073 defines 3 indication modes for indicator lights:"
+      ],
+      "bullets": [
+        "Alerting: draws attention to a condition that needs a response",
+        "Indication: shows the current state or condition",
+        "Confirmation: confirms that a command or change of state has taken place"
+      ],
+      "tables": [],
+      "images": [],
+      "keep": [
+        "IEC 60073 defines 3 indication modes for indicator lights:"
+      ]
+    },
+    {
+      "heading": "Push Button Colour Code (Non-Illuminated Actuators)",
+      "paragraphs": [
+        "IEC 60073 assigns these colours to push buttons that do not light up."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Actuator function",
+            "Colour",
+            "Exceptions"
+          ],
+          "rows": [
+            [
+              "Emergency stop / off",
+              "Red",
+              "Exceptions are allowed when red is not available"
+            ],
+            [
+              "STOP / OFF",
+              "White, grey, black",
+              "Red can be used, but green is not permitted"
+            ],
+            [
+              "START / ON",
+              "White, grey, black",
+              "Green can be used, but red is not permitted"
+            ],
+            [
+              "RESET",
+              "Blue, white, black, grey",
+              "—"
+            ],
+            [
+              "Black and white with a specific meaning",
+              "White, black",
+              "White = start / on; black = stop / off"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Illuminated Push Buttons: Type a, b and c",
+      "paragraphs": [
+        "Illuminated push buttons are grouped by how their colour behaves when lit."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Type",
+            "Colour behaviour",
+            "Used for"
+          ],
+          "rows": [
+            [
+              "Type a",
+              "Same colour whether or not they are lit",
+              "Indication"
+            ],
+            [
+              "Type b",
+              "A single colour when lit that is different from the colour when not lit; both colours have a meaning",
+              "Confirmation"
+            ],
+            [
+              "Type c",
+              "More than one possible colour of lighting",
+              "—"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "IEC 60073 Checks at ITC India",
+      "paragraphs": [
+        "ITC India checks indicator lights, push buttons and displays against the IEC 60073 colour and coding rules as part of electrical safety testing, for example for machinery to <a href=\"/iec-60204-1-testing/\">IEC 60204-1</a> and for household appliances to <a href=\"/household/\">IEC 60335</a>. Share the product, its indicators and controls, and the target market to get a test plan."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the IEC 60073 color code?",
+      "paragraphs": [
+        "Red means danger, emergency or a fault; yellow means warning or an abnormal condition; green means safe or normal; blue means a mandatory action; white, grey and black have no specific meaning assigned."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What does a blue indicator light mean under IEC 60073?",
+      "paragraphs": [
+        "Blue has a mandatory significance: it indicates that an action is required by the operator."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Is IEC 60073 the same as EN 60073?",
+      "paragraphs": [
+        "Yes. EN 60073 is the European adoption of IEC 60073 and uses the same coding principles."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/iec-en-60073/5715417cdb43.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/iec-en-60073/5715417cdb43.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [],
+  "seoTitle": "IEC/EN 60073 Color Code for Indicators & Buttons | ITC India",
+  "metaDescription": "IEC/EN 60073 color code chart for indicator lights and push buttons: what red, yellow, green, blue and white mean, plus the 3 indication modes.",
+  "canonical": "https://www.itcindia.org/iec-en-60073/",
+  "robots": "index, follow",
+  "sheetAction": "UPDATE",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "post",
+  "datePublished": "2017-08-11T11:19:40+00:00",
+  "ogImage": "/wp-content/uploads/2017/08/IEC-EN-60073.webp",
+  "heroAlt": "Switchgear panel temperature-rise test – IEC/ EN 60073"
+}

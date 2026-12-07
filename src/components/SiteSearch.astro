@@ -1,0 +1,297 @@
+---
+/**
+ * Header service search (UI/UX big works #33, Dec 2026). Opened by any [data-open-search]
+ * button (the magnifier in the header). Searches page H1s from /search-index.json, which is
+ * fetched the first time the search opens, so pages that never use it load nothing extra.
+ */
+---
+
+<div class="site-search" id="site-search" role="dialog" aria-modal="true" aria-label="Search services" hidden>
+  <div class="site-search__panel">
+    <div class="site-search__bar">
+      <svg class="site-search__icon" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+        <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+        <path d="M20 20l-4.2-4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+      </svg>
+      <label class="site-search__sr" for="site-search-q">Search services</label>
+      <input
+        id="site-search-q"
+        class="site-search__input"
+        type="search"
+        autocomplete="off"
+        spellcheck="false"
+        placeholder="Product or standard, e.g. IP65"
+      />
+      <button type="button" class="site-search__close" data-close-search aria-label="Close search">
+        <span aria-hidden="true">×</span>
+      </button>
+    </div>
+    <p class="site-search__status" aria-live="polite">Type a product, test or standard.</p>
+    <ul class="site-search__results"></ul>
+    <a class="site-search__all" href="/services/">See all testing services A–Z →</a>
+  </div>
+</div>
+
+<script>
+  type Item = { t: string; u: string; c: string; a: number }
+
+  const dialog = document.getElementById('site-search')
+  if (dialog) {
+    const input = dialog.querySelector<HTMLInputElement>('.site-search__input')!
+    const list = dialog.querySelector<HTMLUListElement>('.site-search__results')!
+    const status = dialog.querySelector<HTMLElement>('.site-search__status')!
+    let items: Item[] | null = null
+    let loading: Promise<void> | null = null
+    let opener: HTMLElement | null = null
+
+    const norm = (s: string) => s.toLowerCase().replace(/[\s\-–_/.:,()&’']+/g, '')
+    const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!)
+
+    const load = () =>
+      (loading ||= fetch('/search-index.json')
+        .then((r) => r.json())
+        .then((data: Item[]) => {
+          items = data.map((i) => ({ ...i, n: norm(i.t) })) as Item[]
+        })
+        .catch(() => {
+          status.textContent = 'Search is not available right now. Please see the full list of services.'
+        }))
+
+    const render = () => {
+      const raw = input.value.trim()
+      list.innerHTML = ''
+      if (!raw) {
+        status.textContent = 'Type a product, test or standard.'
+        return
+      }
+      if (!items) {
+        status.textContent = 'Loading…'
+        return
+      }
+      const tokens = raw.split(/\s+/).map(norm).filter(Boolean)
+      const q = norm(raw)
+      const hits = (items as (Item & { n: string })[])
+        .filter((i) => tokens.every((t) => i.n.includes(t)))
+        .map((i) => ({ i, s: (i.n.startsWith(q) ? 0 : 10) + i.a * 20 + i.t.length / 100 }))
+        .sort((x, y) => x.s - y.s)
+        .slice(0, 12)
+      status.textContent = hits.length
+        ? `${hits.length === 12 ? 'Top 12' : hits.length} result${hits.length === 1 ? '' : 's'}`
+        : 'No match. Try a shorter word, or see all services below.'
+      list.innerHTML = hits
+        .map(
+          ({ i }) =>
+            `<li><a href="${esc(i.u)}"><span class="site-search__t">${esc(i.t)}</span>${
+              i.c ? `<span class="site-search__c">${esc(i.c)}</span>` : i.a ? '<span class="site-search__c">Article</span>' : ''
+            }</a></li>`,
+        )
+        .join('')
+    }
+
+    const open = (from: HTMLElement | null) => {
+      opener = from
+      dialog.hidden = false
+      document.documentElement.classList.add('site-search-open')
+      input.focus()
+      if (!items) void load().then(render)
+      else render()
+    }
+
+    const close = () => {
+      if (dialog.hidden) return
+      dialog.hidden = true
+      document.documentElement.classList.remove('site-search-open')
+      opener?.focus({ preventScroll: true })
+    }
+
+    document.addEventListener('click', (e) => {
+      const t = e.target instanceof Element ? e.target : null
+      const btn = t?.closest<HTMLElement>('[data-open-search]')
+      if (btn) {
+        e.preventDefault()
+        open(btn)
+        return
+      }
+      if (t?.closest('[data-close-search]') || t === dialog) close()
+    })
+
+    input.addEventListener('input', render)
+
+    dialog.addEventListener('keydown', (e) => {
+      const links = Array.from(list.querySelectorAll<HTMLAnchorElement>('a'))
+      const at = links.indexOf(document.activeElement as HTMLAnchorElement)
+      if (e.key === 'Escape') {
+        e.preventDefault()
+        close()
+      } else if (e.key === 'ArrowDown' && links.length) {
+        e.preventDefault()
+        links[Math.min(at + 1, links.length - 1)].focus()
+      } else if (e.key === 'ArrowUp' && links.length) {
+        e.preventDefault()
+        if (at <= 0) input.focus()
+        else links[at - 1].focus()
+      } else if (e.key === 'Enter' && document.activeElement === input && links[0]) {
+        e.preventDefault()
+        window.location.href = links[0].href
+      } else if (e.key === 'Tab') {
+        // keep focus inside the dialog
+        const focusables = Array.from(dialog.querySelectorAll<HTMLElement>('input, button, a[href]'))
+        const first = focusables[0]
+        const last = focusables[focusables.length - 1]
+        if (e.shiftKey && document.activeElement === first) {
+          e.preventDefault()
+          last.focus()
+        } else if (!e.shiftKey && document.activeElement === last) {
+          e.preventDefault()
+          first.focus()
+        }
+      }
+    })
+
+    // "/" opens the search on desktop, like most sites
+    document.addEventListener('keydown', (e) => {
+      const tag = (e.target as HTMLElement | null)?.tagName
+      if (e.key === '/' && dialog.hidden && tag !== 'INPUT' && tag !== 'TEXTAREA' && tag !== 'SELECT') {
+        e.preventDefault()
+        open(null)
+      }
+    })
+  }
+</script>
+
+<style>
+  .site-search {
+    position: fixed;
+    inset: 0;
+    z-index: 1200;
+    display: grid;
+    align-items: start;
+    justify-items: center;
+    padding: clamp(0.5rem, 8vh, 6rem) 0.75rem 0.75rem;
+    background: rgba(10, 15, 28, 0.62);
+  }
+
+  .site-search[hidden] {
+    display: none;
+  }
+
+  :global(html.site-search-open) {
+    overflow: hidden;
+  }
+
+  .site-search__panel {
+    display: grid;
+    grid-template-rows: auto auto minmax(0, 1fr) auto;
+    width: min(100%, 44rem);
+    max-height: min(40rem, calc(100dvh - 1.5rem));
+    background: #fffcf7;
+    border-top: 3px solid var(--blue);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.35);
+  }
+
+  .site-search__bar {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 0.6rem 0.6rem 0.6rem 1rem;
+    border-bottom: 1px solid rgba(20, 33, 61, 0.14);
+  }
+
+  .site-search__icon {
+    color: rgba(20, 33, 61, 0.55);
+  }
+
+  .site-search__sr {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+  }
+
+  .site-search__input {
+    width: 100%;
+    min-height: 2.9rem;
+    padding: 0.4rem 0.25rem;
+    font: inherit;
+    font-size: 1.08rem;
+    color: var(--navy);
+    background: transparent;
+    border: 0;
+    outline: none;
+    appearance: none;
+  }
+
+  /* the browser's own clear (×) next to our close button looked doubled */
+  .site-search__input::-webkit-search-cancel-button {
+    display: none;
+  }
+
+  .site-search__close {
+    display: grid;
+    place-items: center;
+    width: 2.75rem;
+    height: 2.75rem;
+    font-size: 1.6rem;
+    line-height: 1;
+    color: var(--navy);
+    background: #fff;
+    border: 1px solid rgba(20, 33, 61, 0.18);
+    cursor: pointer;
+  }
+
+  .site-search__status {
+    margin: 0;
+    padding: 0.65rem 1rem 0.35rem;
+    font-size: 0.88rem;
+    color: rgba(20, 33, 61, 0.65);
+  }
+
+  .site-search__results {
+    list-style: none;
+    margin: 0;
+    padding: 0 0.5rem 0.5rem;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+  }
+
+  .site-search__results :global(a) {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 0.75rem;
+    padding: 0.7rem 0.6rem;
+    color: var(--navy);
+    text-decoration: none;
+    border-bottom: 1px solid rgba(20, 33, 61, 0.08);
+  }
+
+  .site-search__results :global(a:hover),
+  .site-search__results :global(a:focus-visible) {
+    background: #f1ece3;
+    outline: none;
+    color: var(--blue);
+  }
+
+  .site-search__results :global(.site-search__t) {
+    min-width: 0;
+    font-weight: 600;
+    line-height: 1.35;
+  }
+
+  .site-search__results :global(.site-search__c) {
+    flex: 0 0 auto;
+    font-size: 0.78rem;
+    color: rgba(20, 33, 61, 0.55);
+  }
+
+  .site-search__all {
+    display: block;
+    padding: 0.85rem 1rem;
+    font-weight: 600;
+    color: var(--blue);
+    border-top: 1px solid rgba(20, 33, 61, 0.14);
+  }
+</style>

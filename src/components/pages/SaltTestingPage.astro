@@ -1,0 +1,300 @@
+---
+import type { PagePack } from '../../lib/pages'
+import { company } from '../../data/content'
+import { saltHeroImage, saltLabImages, saltPage as page } from '../../data/salt'
+import SiteLink from '../SiteLink.astro'
+import QuoteStrip from '../QuoteStrip.astro'
+import Metrics from '../Metrics.astro'
+
+type Props = { pack: PagePack }
+const { pack } = Astro.props
+// H1 from the SEO sheet (page JSON)
+const h1 = pack.h1
+---
+
+<div class="vib">
+  <section class="vib-hero" id="top">
+    <div class="vib-hero__media">
+      <div class="vib-hero__frame">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset={saltHeroImage.portrait}
+            width={1080}
+            height={1920}
+          />
+          <img
+            src={saltHeroImage.landscape}
+            alt="Technicians loading metal panels into a fog-filled salt spray chamber for ASTM B117 and ISO 9227 testing"
+            width={1920}
+            height={1080}
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
+      </div>
+      <div class="vib-hero__veil" />
+    </div>
+
+    <div class="vib-hero__content">
+      <p class="eyebrow vib-hero__eyebrow">ITC India · Laboratory</p>
+      <h1 class="display vib-hero__title">{h1}</h1>
+      <div class="vib-hero__actions">
+        <a class="btn btn-solid" href="#get-testing">{page.cta}</a>
+        <a class="btn btn-line vib-hero__line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+
+  <Metrics />
+
+  <section
+    class="salt-intro factory-bg factory-bg--grid is-pattern-on"
+    id="get-testing"
+  >
+    <div class="wrap salt-intro__inner">
+      <header class="salt-intro__head">
+        <p class="eyebrow">Salt fog · Corrosion</p>
+        <h2 class="display">What is Salt Fog Test?</h2>
+      </header>
+
+      <figure class="salt-intro__plate">
+        <img
+          src={saltLabImages[7]}
+          alt="Salt fog chamber at ITC India"
+          width={1200}
+          height={720}
+          loading="lazy"
+        />
+        <figcaption>Salt fog chamber · Mohali laboratory</figcaption>
+      </figure>
+
+      <div class="salt-intro__body">
+        <p class="salt-intro__lead">{page.intro[0]}</p>
+        <div class="salt-intro__rest">
+          {page.intro.slice(1).map((p) => (
+            <p>{p}</p>
+          ))}
+        </div>
+        <div class="salt-intro__cta">
+          <button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need salt spray or corrosion testing? Tell us the standard and exposure duration." />
+
+  <section class="vib-why factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-why__layout">
+      <div class="vib-why__label">
+        <h2 class="display">{page.whyTitle}</h2>
+      </div>
+      <div class="vib-why__body">
+        {page.why.map((p) => (
+          <p>{p}</p>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="vib-types vib-types--split salt-types factory-bg factory-bg--hex is-pattern-on">
+    <div class="wrap">
+      <header class="vib-types__head">
+        <h2 class="display">{page.typesTitle}</h2>
+        <p>{page.typesIntro}</p>
+      </header>
+
+      <div class="vib-types__pair vib-types__pair--four">
+        {page.typesList.map((item, i) => (
+          <article class="vib-type">
+            <span class="vib-type__index">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{item.startsWith('pH ') ? (
+                <>
+                  <span class="salt-types__ph">pH</span>{item.slice(2)}
+                </>
+              ) : (
+                item
+              )}</h3>
+          </article>
+        ))}
+      </div>
+
+      <p class="vib-types__note">{page.afterTypes}</p>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need NSS, AASS, or CASS exposure? Share the coating and acceptance criteria." />
+
+  <!-- Restored from the live page (Pre-Launch SEO Content Pack, Dec 2026): same table design as "Distinctions" -->
+  <section class="vib-distinctions factory-bg factory-bg--grid is-pattern-on" id="iso-9227">
+    <div class="wrap">
+      <header class="vib-distinctions__head">
+        <h2 class="display">{page.iso9227Title}</h2>
+        <p>{page.iso9227Intro}</p>
+      </header>
+      <div class="vib-distinctions__table-wrap" role="region" aria-label="ISO 9227 salt spray test variants">
+        <table class="vib-distinctions__table">
+          <thead>
+            <tr>
+              <th scope="col">Variant</th>
+              <th scope="col">Solution</th>
+              <th scope="col">Temperature</th>
+              <th scope="col">Typically used for</th>
+            </tr>
+          </thead>
+          <tbody>
+            {page.iso9227Rows.map(([variant, solution, temp, use]) => (
+              <tr>
+                <th scope="row">{variant}</th>
+                <td>{solution}</td>
+                <td>{temp}</td>
+                <td>{use}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p class="vib-types__note salt-iso-note">{page.iso9227Note} See our <SiteLink href="/metal-iso-9227-salt-spray-test/">ISO 9227 salt spray test</SiteLink> page for details.</p>
+    </div>
+  </section>
+
+  <section
+    class="vib-standards salt-standards factory-bg factory-bg--grid factory-bg--on-dark is-pattern-on"
+    id="standards"
+  >
+    <div class="wrap">
+      <div class="salt-standards__panel">
+        <header class="salt-standards__head">
+          <p class="eyebrow">Scope</p>
+          <h2 class="display">{page.standardsTitle}</h2>
+        </header>
+
+        <div class="salt-standards__intro">
+          {page.standardsIntro.map((p) => (
+            <p>{p}</p>
+          ))}
+        </div>
+
+        <ol class="salt-standards__list">
+          {page.popularStandards.map((item, i) => (
+            <li>{'href' in item && item.href ? (<SiteLink href={item.href}><span class="salt-standards__num">{String(i + 1).padStart(2, '0')}</span>
+                  <span class="salt-standards__name">{item.label}</span>
+                  <span class="salt-standards__arrow" aria-hidden="true">→</span></SiteLink>) : (<span class="salt-standards__plain"><span class="salt-standards__num">{String(i + 1).padStart(2, '0')}</span>
+                  <span class="salt-standards__name">{item.label}</span></span>)}</li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section
+    class="vib-distinctions factory-bg factory-bg--cross is-pattern-on"
+    id="distinctions"
+  >
+    <div class="wrap">
+      <header class="vib-distinctions__head">
+        <h2 class="display">{page.distinctionsTitle}</h2>
+        <p>{page.distinctionsIntro}</p>
+      </header>
+      <div
+        class="vib-distinctions__table-wrap"
+        role="region"
+        aria-label="Salt fog testing standards distinctions"
+      >
+        <table class="vib-distinctions__table">
+          <thead>
+            <tr>
+              <th scope="col">Standard</th>
+              <th scope="col">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            {page.distinctions.map((item) => (
+              <tr>
+                <th scope="row">{'href' in item && item.href ? (<SiteLink href={item.href}>{item.title}</SiteLink>) : (
+                    item.title
+                  )}</th>
+                <td>{item.text}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Restored from the live page (Pre-Launch SEO Content Pack, Dec 2026) -->
+      <div class="vib-distinctions__more">
+        <h3>{page.moreStandardsTitle}</h3>
+        <div class="vib-distinctions__table-wrap" role="region" aria-label="More corrosion and weathering standards">
+          <table class="vib-distinctions__table">
+            <tbody>
+              {page.moreStandards.map(([group, list]) => (
+                <tr>
+                  <th scope="row">{group}</th>
+                  <td>{list}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need a salt fog standard matched to your product? Tell us the method and market." />
+
+  <section class="vib-process factory-bg factory-bg--grid factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-process__layout">
+      <aside class="vib-process__aside">
+        <header class="vib-process__head">
+          <h2 class="display">{page.howTitle}</h2>
+          <p>{page.howIntro}</p>
+          <p class="vib-process__note">{page.howNote}</p>
+        </header>
+      </aside>
+      <div>
+        <ol class="vib-timeline">
+          {page.howSteps.map((step, i) => (
+            <li><span class="vib-timeline__node" aria-hidden="true" /><div>
+                <span class="vib-timeline__step">Step {String(i + 1).padStart(2, '0')}</span>
+                <p>{step}</p>
+              </div></li>
+          ))}
+        </ol>
+        <p class="vib-process__close">{page.howClose}</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="vib-faq factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-faq__layout">
+      <header class="vib-faq__head">
+        <h2 class="display">{page.faqTitle}</h2>
+        <p>Still unsure about scope? Call{' '}<a href={`tel:${company.phone}`}>{company.phoneDisplay}</a> or reach
+          us on{' '}<a href={page.whatsappHref} target="_blank" rel="noreferrer">{company.whatsappLabel}</a>.</p>
+      </header>
+      <div class="vib-faq__list">
+        {page.faqs.map((item, i) => (
+          <details class="vib-faq__item">
+            <summary><h3 class="faq-q">{i + 1}. {item.q}</h3></summary>
+            <p><strong>Answer:</strong> {item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Ready to book salt fog testing? Share your specimen details and timeline." />
+
+  <section class="vib-cta factory-bg factory-bg--grid is-pattern-on">
+    <div class="wrap vib-cta__inner">
+      <h2 class="display">{page.cta}</h2>
+      <p>In case of any other doubt or query feel free to reach us on{' '}<a href={page.whatsappHref} target="_blank" rel="noreferrer">{company.whatsappLabel}</a>.</p>
+      <div class="vib-cta__actions">
+        <button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
+        <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+</div>

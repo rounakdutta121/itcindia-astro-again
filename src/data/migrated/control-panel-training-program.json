@@ -1,0 +1,169 @@
+{
+  "hero": "/images/page-heroes/control-panel-training-program.webp",
+  "heroPortrait": "/images/page-heroes/control-panel-training-program.webp",
+  "generatedIntro": "/images/page-sections/control-panel-training-program-s1.webp",
+  "generatedMid": "/images/page-sections/control-panel-training-program-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/control-panel-training-program-s1.webp",
+    "/images/page-sections/control-panel-training-program-s2.webp",
+    "/images/page-sections/control-panel-training-program-s3.webp",
+    "/images/page-sections/control-panel-training-program-s4.webp",
+    "/images/page-sections/control-panel-training-program-s5.webp",
+    "/images/page-sections/control-panel-training-program-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "ADD",
+  "note": "10 | images only | ADD – text version of the course",
+  "slug": "control-panel-training-program",
+  "path": "/control-panel-training-program/",
+  "source": "https://www.itcindia.org/control-panel-training-program/",
+  "ok": true,
+  "title": "\"Control Panel Training Program\" - Electrical Safety Testing Laboratory",
+  "h1": "Control Panel Training Program",
+  "description": "Hands-on training on the design, wiring, safety and testing of electrical control panels.",
+  "sections": [
+    {
+      "heading": "Who the programme is for",
+      "paragraphs": [
+        "This is a hands-on programme from ITC India engineers for panel builders, maintenance teams and quality engineers who design, wire or test electrical control panels."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What the sessions cover",
+      "paragraphs": [
+        "The sessions follow the work a panel actually goes through: reading the layout, wiring the panel, and the safety checks used for electrical equipment of machines. IEC 60204-1 is the standard most panels are discussed against."
+      ],
+      "bullets": [
+        "<a href=\"/iec-60204-1-testing/\">IEC 60204-1 testing for machinery electrical equipment</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How to book a batch",
+      "paragraphs": [
+        "Tell us how many people will attend and whether you want the session at the Mohali laboratory. We reply with the next date and what to bring."
+      ],
+      "bullets": [
+        "<a href=\"/contact-us/\">Contact the laboratory</a>",
+        "<a href=\"/training/\">All training programmes</a>"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    },
+    {
+      "href": "/calibration-of-surge-generator/",
+      "label": "Calibration of Surge Generators"
+    }
+  ],
+  "seoTitle": "Control Panel Training Program | ITC India",
+  "metaDescription": "Hands-on control panel training from ITC India's engineers: design, wiring, safety and testing of electrical control panels. Serving clients across India.",
+  "canonical": "https://www.itcindia.org/control-panel-training-program/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2023-03-09T10:32:41+00:00",
+  "dateModified": "2023-06-05T05:22:58+00:00",
+  "ogImage": "/wp-content/uploads/2023/03/WhatsApp-Image-2023-03-06-at-12.27.43-PM-1.jpeg",
+  "heroAlt": "Engineers in a technical training session at ITC India – Control Panel Training Program"
+}

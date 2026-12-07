@@ -1,0 +1,17 @@
+---
+import { industries } from '../data/content'
+---
+
+<section class="industries factory-bg factory-bg--hex" id="industries">
+  <div class="wrap">
+    <header class="industries__head">
+      <p class="eyebrow">Markets</p>
+      <h2 class="display">Industries We Serve</h2>
+    </header>
+    <ul class="industries__grid">
+      {industries.map((name) => (
+        <li><span class="industries__mark" aria-hidden="true" /><span>{name}</span></li>
+      ))}
+    </ul>
+  </div>
+</section>

@@ -1,0 +1,234 @@
+{
+  "hero": "/images/page-heroes/electronic-push-button-telephone-testing.webp",
+  "heroPortrait": "/images/page-heroes/electronic-push-button-telephone-testing.webp",
+  "generatedIntro": "/images/page-sections/electronic-push-button-telephone-testing-s1.webp",
+  "generatedMid": "/images/page-sections/electronic-push-button-telephone-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/electronic-push-button-telephone-testing-s1.webp",
+    "/images/page-sections/electronic-push-button-telephone-testing-s2.webp",
+    "/images/page-sections/electronic-push-button-telephone-testing-s3.webp",
+    "/images/page-sections/electronic-push-button-telephone-testing-s4.webp",
+    "/images/page-sections/electronic-push-button-telephone-testing-s5.webp",
+    "/images/page-sections/electronic-push-button-telephone-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "KEEP",
+  "note": "467 | 2 H1s | KEEP – one H1",
+  "slug": "electronic-push-button-telephone-testing",
+  "path": "/electronic-push-button-telephone-testing/",
+  "source": "https://www.itcindia.org/electronic-push-button-telephone-testing/",
+  "ok": true,
+  "title": "Electronic Push Button Telephone Testing - Electrical Safety Testing Laboratory",
+  "h1": "Electronic Push Button Telephone Testing",
+  "description": "IEC 60950-1:2013 is applicable for telephone testing or push button telephone testing. Major tests under this standard are:",
+  "sections": [
+    {
+      "heading": "Electronic Push Button Telephone Electrical Safety Testing as Per IEC 60950-1:2013",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Major Tests as per Standard IEC 60950-1:2013",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Scope of Standard",
+      "paragraphs": [
+        "This standard is applicable to mains-powered or battery-powered information technology Equipment, including electrical business equipment and associated equipment, with a rated Voltage not exceeding 600 V."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Exclusions of This Standard",
+      "paragraphs": [],
+      "bullets": [
+        "Power supply systems which are not integral parts such as motor-generator sets, battery backup systems and distribution transform.",
+        "Building installation wiring.",
+        "Devices requiring no electric power."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Equipment under Test (EUT):",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Earth Provision",
+      "paragraphs": [],
+      "bullets": [
+        "Stability."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Protection Against Hazards",
+      "paragraphs": [
+        "Power Interface: AC power distribution systems are classified as TN-C, TN-C-S, TN-S, TT or lT and in input Current Test the input current of the equipment shall not exceed the RATED CURRENT by more than 10% under normal load.",
+        "Protection From Electric:- This test is used to reduce Electric hazards to operator (User) and Service Person (Technical Person).",
+        "Shock And Energy Hazards:- This test is used to reduce Electric Shock and Energy hazards to operator (User) and Service Person (Technical Person).",
+        "Earth Provision:- Accessible conductive parts that might assume a hazardous voltage in the event of a single fault this test performed to check proper Earthing of the equipment.",
+        "Stability:- A unit having a mass of 7 kg or more shall not fall over when tilted to an angle of 10″ from its normal upright position. Doors, drawers, etc., are closed during this test.",
+        "Mechanical Strength:- Mechanical Strength test performed to find out the Mechanical Strength of EUT Some Tests are performed for Mechanical Strength of The EUT Like drop test, steady state force test etc.",
+        "Protection Against Hazards:- This test performs for reduce hazards for OPERATOR, OPERATOR ACCESS AREAS, SERVICE PERSON.",
+        "Resistance to Fire:- Some tests are performed in order of Resistance to Fire i.e. Glow wire, Needle flame test, CTIT (Comparative tracking index).",
+        "Touch Current and Protective Conductor Current:- Measurements of current through networks simulating the impedance of the human body are referred to as measurements of touch current. Equipment shall be so designed and constructed that neither touch current nor protective conductor current is likely to create an electric shock hazard.",
+        "Electric Strength:- Electric strength is a measure of the electrical strength . Dielectric strength is defined as the maximum voltage required to produce a dielectric breakdown/flashover through the material.",
+        "Protection of Overheating:- This test performs on following:",
+        "All above under Normal Load, temperatures do not exceed safe values"
+      ],
+      "bullets": [
+        "Resistance to Fire.",
+        "Touch Current and Protective Conductor Current.",
+        "Electric Strength.",
+        "Protection of Overheating.",
+        "components, parts, insulation and plastic materials from exceeding temperatures that may degrade electrical, mechanical, or other properties during normal use over the expected life of the equipment.",
+        "touchable parts from exceeding certain temperatures"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/electronic-push-button-telephone-testing/ed7d60840053.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/electronic-push-button-telephone-testing/275417a8e084.webp",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/electronic-push-button-telephone-testing/ed7d60840053.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/electronic-push-button-telephone-testing/275417a8e084.webp",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Push Button Telephone Safety Testing | ITC India",
+  "metaDescription": "Electrical safety testing of push-button telephones to IEC 62368-1 (replaces IEC 60950-1): power interface, insulation and heating tests. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/electronic-push-button-telephone-testing/",
+  "robots": "index, follow",
+  "sheetAction": "UPDATE",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2021-12-06T04:52:08+00:00",
+  "dateModified": "2021-12-06T04:52:09+00:00",
+  "ogImage": "/og/electronic-push-button-telephone-testing.jpg",
+  "heroAlt": "Push-button telephone with test leads on an electronics bench",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

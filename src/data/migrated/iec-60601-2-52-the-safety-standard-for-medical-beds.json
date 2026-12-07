@@ -1,0 +1,142 @@
+{
+  "hero": "/images/page-heroes/iec-60601-2-52-the-safety-standard-for-medical-beds.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-2-52-the-safety-standard-for-medical-beds.webp",
+  "generatedIntro": "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s1.webp",
+  "generatedMid": "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s1.webp",
+    "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s2.webp",
+    "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s3.webp",
+    "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s4.webp",
+    "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s5.webp",
+    "/images/page-sections/iec-60601-2-52-the-safety-standard-for-medical-beds-s6.webp"
+  ],
+  "category": "medical",
+  "action": "ADD",
+  "note": "400 | no meta, no H2 | LOW: add meta, H2s; receives /medical-bed-testing/",
+  "slug": "iec-60601-2-52-the-safety-standard-for-medical-beds",
+  "path": "/iec-60601-2-52-the-safety-standard-for-medical-beds/",
+  "source": "https://www.itcindia.org/iec-60601-2-52-the-safety-standard-for-medical-beds/",
+  "ok": true,
+  "title": "IEC 60601-2-52: The Safety Standard for Medical Beds - Electrical Safety Testing Laboratory",
+  "h1": "IEC 60601-2-52: The Safety Standard for Medical Beds",
+  "description": "When we think of patient safety, we often focus on medical procedures or medications. But what about the hospital bed itself? In critical care settings, the bed is more than furniture—it’s a medical device. That’s why the IEC 60601-2-52 standard plays such a vital role. IEC Official Website – IEC 60601-2-52Thank you for reading this…Read More+",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "When we think of patient safety, we often focus on medical procedures or medications. But what about the hospital bed itself? In critical care settings, the bed is more than furniture—it’s a medical device. That’s why the IEC 60601-2-52 standard plays such a vital role. IEC Official Website – IEC 60601-2-52",
+        "This globally recognized standard ensures that medical beds are safe, reliable, and patient-friendly, especially for vulnerable populations like the elderly or critically ill."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "🔍 What is IEC 60601-2-52?",
+      "paragraphs": [
+        "IEC 60601-2-52 is a collateral standard under the broader IEC 60601 series, which governs the safety and performance of medical electrical equipment. Specifically, this part deals with basic safety and essential performance of medical beds, including:",
+        "It applies to electrically powered and manually operated beds and focuses on minimizing risks associated with mechanical parts, electrical systems, and user interactions."
+      ],
+      "bullets": [
+        "Adult beds in hospitals",
+        "Homecare beds",
+        "Nursing care beds"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Tilting Stability Test",
+      "paragraphs": [],
+      "bullets": [
+        "Side Rail TestingGap Measurement (to prevent entrapment)"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Strength Test of Rails",
+      "paragraphs": [],
+      "bullets": [
+        "Durability after Repeated Use"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "✅ For Manufacturers",
+      "paragraphs": [],
+      "bullets": [
+        "Compliance opens doors to global markets.",
+        "Reduces liability and supports regulatory approvals like CE Marking or FDA clearance."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "✅ For Healthcare Facilities",
+      "paragraphs": [],
+      "bullets": [
+        "Ensures the equipment they buy meets international patient safety benchmarks.",
+        "Reduces risk of injury, legal claims, or operational issues."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "✅ For Patients",
+      "paragraphs": [],
+      "bullets": [
+        "Enhances comfort, accessibility, and safety, especially during long-term stays."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "🌐 Conclusion",
+      "paragraphs": [
+        "IEC 60601-2-52 isn’t just a checkbox for compliance—it’s a lifeline for patient safety. In a hospital, nursing home, or homecare setting, adhering to this standard ensures beds aren’t just functional, but truly safe and suited for modern care.",
+        "If you’re a manufacturer or procurement manager, aligning your products with IEC 60601-2-52 isn’t just good practice—it’s a standard worth lying down for."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/iec-60601-2-52-the-safety-standard-for-medical-beds/d81ae96049ff.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/iec-60601-2-52-the-safety-standard-for-medical-beds/adad8a788f21.webp",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/iec-60601-2-52-the-safety-standard-for-medical-beds/d81ae96049ff.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/iec-60601-2-52-the-safety-standard-for-medical-beds/adad8a788f21.webp",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [],
+  "seoTitle": "IEC 60601-2-52 Medical Bed Testing | ITC India",
+  "metaDescription": "IEC 60601-2-52 safety testing for medical beds: entrapment, safe working load, stability and electrical safety tests at ITC India. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/iec-60601-2-52-the-safety-standard-for-medical-beds/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
+  "contentHtml": "<p class=\"wp-block-paragraph\">When we think of patient safety, we often focus on medical procedures or medications. But what about the <strong>hospital bed</strong> itself? In critical care settings, the bed is more than furniture—it’s a medical device. That’s why the <strong>IEC 60601-2-52</strong> standard plays such a vital role. <a>IEC Official Website – IEC 60601-2-52</a></p>\n\n<p class=\"wp-block-paragraph\">This globally recognized standard ensures that <strong>medical beds are safe, reliable, and patient-friendly</strong>, especially for vulnerable populations like the elderly or critically ill.</p>\n\n<hr class=\"wp-block-separator\">\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-11_49_16-AM-1.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-11_49_16-AM-1-1024x1024.webp\" alt=\"ICU hospital bed with side rails and castors, a medical bed tested to IEC 60601-2-52\" class=\"wp-image-6477\" width=\"287\" height=\"287\" srcset=\"/wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-11_49_16-AM-1.webp 1024w, /wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-11_49_16-AM-1-300x300.webp 300w, /wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-11_49_16-AM-1-150x150.webp 150w, /wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-11_49_16-AM-1-768x768.webp 768w\" sizes=\"(max-width: 287px) 100vw, 287px\"></a><figcaption>ICU Medical beds IEC 60601-2-52</figcaption></figure></div>\n\n<p class=\"wp-block-paragraph\"><strong>🔍</strong><strong> What is IEC 60601-2-52?</strong></p>\n\n<p class=\"wp-block-paragraph\">IEC 60601-2-52 is a <strong>collateral standard</strong> under the broader <strong>IEC 60601 series</strong>, which governs the safety and performance of medical electrical equipment. Specifically, this part deals with <strong>basic safety and essential performance of medical beds</strong>, including: </p>\n\n<ul class=\"wp-block-list\"><li><strong>Adult beds in hospitals</strong></li><li><strong>Homecare beds</strong></li><li><strong>Nursing care beds</strong></li></ul>\n\n<p class=\"wp-block-paragraph\">It applies to <strong>electrically powered and manually operated beds</strong> and focuses on minimizing risks associated with mechanical parts, electrical systems, and user interactions.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-12_21_49-PM.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-12_21_49-PM-683x1024.webp\" alt=\"\" class=\"wp-image-6480\" width=\"250\" height=\"374\" srcset=\"/wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-12_21_49-PM-683x1024.webp 683w, /wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-12_21_49-PM-200x300.webp 200w, /wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-12_21_49-PM-768x1152.webp 768w, /wp-content/uploads/2025/04/ChatGPT-Image-Apr-28-2025-12_21_49-PM.webp 1024w\" sizes=\"(max-width: 250px) 100vw, 250px\"></a></figure></div>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-flow-structure-iec-60601-2-52\">📋 <strong>Flow Structure (IEC 60601-2-52)</strong></h3>\n\n<ol class=\"wp-block-list\"><li class=\"\"><strong>Electrical Safety Testing</strong><ul><li class=\"\">Leakage Current Test</li><li class=\"\">Ground Continuity Test</li><li class=\"\">Dielectric Strength Test</li><li class=\"\">Insulation Resistance Test</li></ul></li><li class=\"\"><strong>Mechanical Safety Testing</strong><ul><li class=\"\">Sharp Edge Inspection</li><li class=\"\">Crush and Shear Hazard Evaluation</li><li class=\"\">Moving Parts Check</li></ul></li><li class=\"\"><strong>Stability Testing</strong><ul><li class=\"\">Static Load Test</li><li class=\"\">Dynamic Stability Test</li><li class=\"\">Tilting Stability Test</li></ul></li><li class=\"\"><strong>Side Rail Testing</strong><ul><li class=\"\">Gap Measurement (to prevent entrapment)</li><li class=\"\">Strength Test of Rails</li><li class=\"\">Durability after Repeated Use</li></ul></li><li class=\"\"><strong>Load and Durability Testing</strong><ul><li class=\"\">Maximum Load Test (Safe Working Load)</li><li class=\"\">Cyclic Fatigue Test (Repeated Loading)</li></ul></li><li class=\"\"><strong>Labeling and Marking Check</strong><ul><li class=\"\">Correct Labels and Safety Warnings</li><li class=\"\">Durability of Markings</li><li class=\"\">Instructions for Use Review</li></ul></li><li class=\"\"><strong>Documentation Review</strong><ul><li class=\"\">Review of Risk Management File (ISO 14971)</li><li class=\"\">Clinical Evaluation Documentation</li><li class=\"\">Test Reports and Certifications</li></ul></li><li class=\"\"><strong>Final Compliance Audit</strong><ul><li class=\"\">Ensure Conformance to IEC 60601-2-52</li><li class=\"\">Prepare Final Testing Report</li></ul></li></ol>\n\n<p class=\"wp-block-paragraph\"><strong>🧠</strong><strong> Why It Matters</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>✅</strong><strong> For Manufacturers:</strong></p>\n\n<ul class=\"wp-block-list\"><li><strong>Compliance opens doors</strong> to global markets.</li><li>Reduces liability and supports <strong>regulatory approvals</strong> like CE Marking or FDA clearance.</li></ul>\n\n<p class=\"wp-block-paragraph\"><strong>✅</strong><strong> For Healthcare Facilities:</strong></p>\n\n<ul class=\"wp-block-list\"><li>Ensures the equipment they buy meets international <strong>patient safety benchmarks</strong>.</li><li>Reduces risk of injury, legal claims, or operational issues.</li></ul>\n\n<p class=\"wp-block-paragraph\"><strong>✅</strong><strong> For Patients:</strong></p>\n\n<ul class=\"wp-block-list\"><li>Enhances <strong>comfort, accessibility, and safety</strong>, especially during long-term stays.</li></ul>\n\n<p class=\"wp-block-paragraph\"><strong>🌐 Conclusion</strong></p>\n\n<p class=\"wp-block-paragraph\">IEC 60601-2-52 isn’t just a checkbox for compliance—it’s a <strong>lifeline for patient safety</strong>. In a hospital, nursing home, or homecare setting, adhering to this standard ensures beds aren’t just functional, but truly safe and suited for modern care.</p>\n\n<p class=\"wp-block-paragraph\">If you’re a manufacturer or procurement manager, aligning your products with <strong>IEC 60601-2-52</strong> isn’t just good practice—it’s a standard worth lying down for.</p>\n\n<p class=\"wp-block-paragraph\"><strong>📚 Good External Links for IEC 60601-2-52</strong></p>\n\n<p class=\"wp-block-paragraph\"><a>IEC Official Website – IEC 60601-2-52</a></p>\n\n<p class=\"wp-block-paragraph\"><a>BSI Group – IEC 60601-2-52 Standard</a></p>\n\n<p class=\"wp-block-paragraph\"><a>FDA Guidance – Hospital Beds</a></p>\n\n<p class=\"wp-block-paragraph\"></p>",
+  "contentSource": "https://www.itcindia.org/iec-60601-2-52-the-safety-standard-for-medical-beds/",
+  "contentImportedAt": "2026-11-29T05:47:07.458Z",
+  "wpType": "post",
+  "datePublished": "2025-04-28T06:52:46+00:00",
+  "dateModified": "2025-04-28T06:52:47+00:00",
+  "ogImage": "/wp-content/uploads/2025/04/iec-60601-2-52-the-safety-standard-for-medical-beds-share-image.webp",
+  "heroAlt": "Safe working load test on a hospital bed – IEC 60601-2-52: The Safety Standard for Medical Beds"
+}

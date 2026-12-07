@@ -1,0 +1,448 @@
+{
+  "hero": "/images/page-heroes/calibration-of-surge-generator.webp",
+  "heroPortrait": "/images/page-heroes/calibration-of-surge-generator.webp",
+  "generatedIntro": "/images/page-sections/calibration-of-surge-generator-s1.webp",
+  "generatedMid": "/images/page-sections/calibration-of-surge-generator-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/calibration-of-surge-generator-s1.webp",
+    "/images/page-sections/calibration-of-surge-generator-s2.webp",
+    "/images/page-sections/calibration-of-surge-generator-s3.webp",
+    "/images/page-sections/calibration-of-surge-generator-s4.webp",
+    "/images/page-sections/calibration-of-surge-generator-s5.webp",
+    "/images/page-sections/calibration-of-surge-generator-s6.webp"
+  ],
+  "category": "calibration",
+  "action": "ADD",
+  "note": "713 | 18 img no alt | KEEP – add alt text",
+  "slug": "calibration-of-surge-generator",
+  "path": "/calibration-of-surge-generator/",
+  "source": "https://www.itcindia.org/calibration-of-surge-generator/",
+  "ok": true,
+  "title": "Calibration of Surge Generators - Electrical Safety Testing Laboratory",
+  "h1": "Calibration of Surge Generators",
+  "description": "Surge Generator Calibration provides short & open circuit waveform data that is then compared with the requirements listed in IEC 61000-4-5.",
+  "sections": [
+    {
+      "heading": "Surge",
+      "paragraphs": [
+        "All electronic and electrical equipment are exposed to EMI such as ‘surge’. Surges are transient wave of current, voltage or power which rise rapidly followed by slower decline afterwards.",
+        "They are created by switching events and insulation faults in AC power distribution network, lighting and others. Surges are high voltages that contain significant amount of energy that can cause damages to the electrical and electronic devices."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Combination Wave Generators",
+      "paragraphs": [
+        "Combination Wave Generators are used to simulate and generate the switching and lighting transients so as to evaluate the performance of the equipment when subject to high energy disturbances on the power and interconnect lines."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "There are 2 specific types of CWG",
+      "paragraphs": [
+        "Surge Generator Calibration provides short circuit and open circuit waveform data that is then compared with the requirements listed in IEC 61000-4-5 i.e. the basic standard."
+      ],
+      "bullets": [
+        "10/700 ms (voltage surge) 5/320 ms (current surge): This is for testing of ports connected to symmetrical communication lines.",
+        "1.2/50 ms (voltage surge) 8/20 ms (current surge): This is for testing of all other cases, such as short distance signal connections and power lines."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IEC 61000-4-5",
+      "paragraphs": [
+        "IEC 61000-4-5 is the standard for surge immunity testing for electronic and electrical equipment. It relates to the immunity requirements, range of test levels and test methods for equipment with regard to unidirectional surges caused due to over voltages from switching & lighting transients.",
+        "There are several test levels defined relating to different environments and installation conditions. These requirements are developed for and are applicable to electronic and electrical equipment.",
+        "The object of IEC 61000-4-5 is to establish a common reference for the purpose of evaluating the immunity of electronic and electrical equipment when subjected to surges."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "This standard defines a range of",
+      "paragraphs": [
+        "The purpose of the mentioned lab tests is to find the reaction of the EUT under specified operational conditions to surge voltages caused due to lighting effects and switching.",
+        "It does not intend to test the capability of the EUT’s insulation to withstand high-voltage stress."
+      ],
+      "bullets": [
+        "Test levels,",
+        "Test setup,",
+        "Test equipment and",
+        "Test procedures."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Features of 1.2/50 µs CWG",
+      "paragraphs": [
+        "Peak Open Circuit Voltage and Timing of 1.2/50 µs CWG",
+        "Peak Short Circuit Current and Timing of 1.2/50 µs CWG",
+        "Verification of 1.2/50 µs CWG (6.1.2 of 61000-4-5)"
+      ],
+      "bullets": [
+        "Short circuit output current: 0.25 kA to at least 2 kA; +/- 10%; surge current waveform (8/20 µs).",
+        "Open circuit output voltage: 0.5 kV to at least 4 kV; +/- 10%; surge voltage waveform (1.2/50 µs).",
+        "Floating output.",
+        "Phase shifting: 0° to 360°.",
+        "Effective output impedance of 2 ohm.",
+        "Repetition rate: At least 1/minute.",
+        "Polarity: Positive/negative.",
+        "A measuring system with sufficient voltage and bandwidth capability",
+        "Short circuit condition: Load ≤ 0.1 ohm.",
+        "Open circuit condition: Load ≥ 10 kohm."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Test Voltage Setting kV",
+            "Voltage Surge Peak (±10% kV)",
+            "Front Time of Voltage Surge Peak (±30% µs)",
+            "Time to Half Value (±20% µs)"
+          ],
+          "rows": [
+            [
+              "0.5",
+              "0.5",
+              "1.2",
+              "50"
+            ],
+            [
+              "1.0",
+              "1.0",
+              "1.2",
+              "50"
+            ],
+            [
+              "2.0",
+              "2.0",
+              "1.2",
+              "50"
+            ],
+            [
+              "4.0",
+              "4.0",
+              "1.2",
+              "50"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Test Voltage Setting kV",
+            "Current Surge Peak (±10% kA)",
+            "Front Time of Current Surge Peak (±20% µs)",
+            "Time to Half Value (±20% µs)"
+          ],
+          "rows": [
+            [
+              "0.5",
+              "0.25",
+              "8",
+              "20"
+            ],
+            [
+              "1.0",
+              "0.5",
+              "8",
+              "20"
+            ],
+            [
+              "2.0",
+              "1.0",
+              "8",
+              "20"
+            ],
+            [
+              "4.0",
+              "2.0",
+              "8",
+              "20"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Features of 10/700 µs CWG",
+      "paragraphs": [
+        "Peak Open Circuit Voltage and Timing of 10/700 µs CWG",
+        "Peak Short Circuit Current and Timing of 10/700 µs CWG"
+      ],
+      "bullets": [
+        "Short circuit output current: 12.5 A to at least 100 A; +/- 10.",
+        "Open circuit output voltage: 0.5 kV to at least 4 kV; +/- 10%; voltage surge waveform (10/700 µs).",
+        "Repetition rate: At least 1/minute.",
+        "Effective output impedance: 40 Ω +/- 10%.",
+        "Polarity: Positive/negative.",
+        "Floating output."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Test Voltage Setting kV",
+            "Voltage Surge Peak (±10% kV)",
+            "Front Time of Voltage Surge Peak (±30% µs)",
+            "Time to Half Value (±20% µs)"
+          ],
+          "rows": [
+            [
+              "0.5",
+              "0.5",
+              "10",
+              "700"
+            ],
+            [
+              "1.0",
+              "1.0",
+              "10",
+              "700"
+            ],
+            [
+              "2.0",
+              "2.0",
+              "10",
+              "700"
+            ],
+            [
+              "4.0",
+              "4.0",
+              "10",
+              "700"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Test Voltage Setting kV",
+            "Current Surge Peak (±10%) A",
+            "Front Time of Current Surge Peak (±20%) µs",
+            "Time to Half Value (±20%) µs"
+          ],
+          "rows": [
+            [
+              "0.5",
+              "12.5",
+              "5",
+              "320"
+            ],
+            [
+              "1.0",
+              "25",
+              "5",
+              "320"
+            ],
+            [
+              "2.0",
+              "50",
+              "5",
+              "320"
+            ],
+            [
+              "4.0",
+              "100",
+              "5",
+              "320"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/2a93c6933711.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/36367fe14b9b.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/250a13d84cbe.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/993d5aaf3ec6.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/8dc31f25d6f0.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/3638f3d340a0.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/6e9c36dbbe85.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/6a90df00c77c.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/0c0957c4d47d.webp",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/2a93c6933711.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/36367fe14b9b.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/250a13d84cbe.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/993d5aaf3ec6.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/8dc31f25d6f0.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/3638f3d340a0.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/6e9c36dbbe85.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/6a90df00c77c.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/calibration-of-surge-generator/0c0957c4d47d.webp",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Surge Generator Calibration | IEC 61000-4-5 | ITC India",
+  "metaDescription": "Surge Generator Calibration provides short & open circuit waveform data that is then compared with the requirements listed in IEC 61000-4-5.",
+  "canonical": "https://www.itcindia.org/calibration-of-surge-generator/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 50%).",
+  "contentHtml": "<h2 class=\"wp-block-heading\" id=\"h-surge\">Surge</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">All electronic and electrical equipment are exposed to EMI such as ‘surge’. Surges are transient wave of current, voltage or power which rise rapidly followed by slower decline afterwards.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">They are created by switching events and insulation faults in AC power distribution network, lighting and others. Surges are high voltages that contain significant amount of energy that can cause damages to the electrical and electronic devices.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-combination-wave-generators\">Combination Wave Generators</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Combination Wave Generators are used to simulate and generate the switching and lighting transients so as to evaluate the performance of the equipment when subject to high energy disturbances on the power and interconnect lines.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/05/test-level.webp\"><img decoding=\"async\" width=\"532\" height=\"302\" src=\"/wp-content/uploads/2021/05/test-level.webp\" alt=\"\" class=\"wp-image-1994\" srcset=\"/wp-content/uploads/2021/05/test-level.webp 532w, /wp-content/uploads/2021/05/test-level-300x170.webp 300w\" sizes=\"(max-width: 532px) 100vw, 532px\"></a><figcaption>Test Levels</figcaption></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">There are 2 specific types of CWG:</p>\n\n<ul class=\"wp-block-list\"><li>10/700 ms (voltage surge) 5/320 ms (current surge): This is for testing of ports connected to symmetrical communication lines.</li><li>1.2/50 ms (voltage surge) 8/20 ms (current surge): This is for testing of all other cases, such as short distance signal connections and power lines.</li></ul>\n\n<p class=\"wp-block-paragraph\">Surge Generator Calibration provides short circuit and open circuit waveform data that is then compared with the requirements listed in IEC 61000-4-5 i.e. the basic standard.</p>\n\n<div class=\"wp-block-group\"><div class=\"wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow\">\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large is-resized\"><a href=\"/wp-content/uploads/2021/05/calibration-of-current-surge.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2021/05/calibration-of-current-surge.webp\" alt=\"\" class=\"wp-image-1995\" width=\"295\" height=\"187\" srcset=\"/wp-content/uploads/2021/05/calibration-of-current-surge.webp 476w, /wp-content/uploads/2021/05/calibration-of-current-surge-300x191.webp 300w\" sizes=\"(max-width: 295px) 100vw, 295px\"></a><figcaption>Calibration of Current Surge</figcaption></figure>\n</div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large is-resized\"><a href=\"/wp-content/uploads/2021/05/calibration-of-voltage-surge.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2021/05/calibration-of-voltage-surge.webp\" alt=\"\" class=\"wp-image-1996\" width=\"331\" height=\"197\" srcset=\"/wp-content/uploads/2021/05/calibration-of-voltage-surge.webp 460w, /wp-content/uploads/2021/05/calibration-of-voltage-surge-300x179.webp 300w\" sizes=\"(max-width: 331px) 100vw, 331px\"></a><figcaption>Calibration of Voltage Surge</figcaption></figure>\n</div>\n</div>\n</div></div>\n\n<h2 class=\"wp-block-heading\" id=\"h-iec-61000-4-5\">IEC 61000-4-5</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">IEC 61000-4-5 is the standard for surge immunity testing for electronic and electrical equipment. It relates to the immunity requirements, range of test levels and test methods for equipment with regard to unidirectional surges caused due to over voltages from switching &amp; lighting transients.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">There are several test levels defined relating to different environments and installation conditions. These requirements are developed for and are applicable to electronic and electrical equipment.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The object of IEC 61000-4-5 is to establish a common reference for the purpose of evaluating the immunity of electronic and electrical equipment when subjected to surges.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">This standard defines a range of:</p>\n\n<ul class=\"wp-block-list\"><li>Test levels,</li><li>Test setup,</li><li>Test equipment and</li><li>Test procedures.</li></ul>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The purpose of the mentioned lab tests is to find the reaction of the EUT under specified operational conditions to surge voltages caused due to lighting effects and switching.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">It does not intend to test the capability of the EUT’s insulation to withstand high-voltage stress.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-features-of-1-2-50-s-cwg\">Features of 1.2/50 µs CWG</h2>\n\n<ul class=\"wp-block-list\"><li>Short circuit output current: 0.25 kA to at least 2 kA; +/- 10%; surge current waveform (8/20 µs).</li><li>Open circuit output voltage: 0.5 kV to at least 4 kV; +/- 10%; surge voltage waveform (1.2/50 µs).</li><li>Floating output.</li><li>Phase shifting: 0° to 360°.</li><li>Effective output impedance of 2 ohm.</li><li>Repetition rate: At least 1/minute.</li><li>Polarity: Positive/negative.</li></ul>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2021/05/1.2-50-CWG.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2021/05/1.2-50-CWG.webp\" alt=\"\" class=\"wp-image-2003\" width=\"609\" height=\"277\" srcset=\"/wp-content/uploads/2021/05/1.2-50-CWG.webp 742w, /wp-content/uploads/2021/05/1.2-50-CWG-300x137.webp 300w\" sizes=\"(max-width: 609px) 100vw, 609px\"></a><figcaption>1.2/50 µs Combination Wave Generator</figcaption></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Peak Open Circuit Voltage and Timing of 1.2/50</strong> <strong>µs CWG</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>Test Voltage Setting kV</td><td>Voltage Surge Peak (±10% kV)</td><td>Front Time of Voltage Surge Peak (±30% µs)</td><td>Time to Half Value (±20% µs)</td></tr><tr><td>0.5</td><td>0.5</td><td>1.2</td><td>50</td></tr><tr><td>1.0</td><td>1.0</td><td>1.2</td><td>50</td></tr><tr><td>2.0</td><td>2.0</td><td>1.2</td><td>50</td></tr><tr><td>4.0</td><td>4.0</td><td>1.2</td><td>50</td></tr></tbody></table><figcaption>(in accordance with IEC 60060-1)</figcaption></figure>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Peak Short Circuit Current and Timing of</strong> <strong>1.2/50</strong> <strong>µs CWG</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>Test Voltage Setting kV</td><td>Current Surge Peak (±10% kA)</td><td>Front Time of Current Surge Peak (±20% µs)</td><td>Time to Half Value (±20% µs)</td></tr><tr><td>0.5</td><td>0.25</td><td>8</td><td>20</td></tr><tr><td>1.0</td><td>0.5</td><td>8</td><td>20</td></tr><tr><td>2.0</td><td>1.0</td><td>8</td><td>20</td></tr><tr><td>4.0</td><td>2.0</td><td>8</td><td>20</td></tr></tbody></table><figcaption>(in accordance with IEC 60060-1)</figcaption></figure>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Verification of</strong> <strong>1.2/50</strong> <strong>µs CWG (6.1.2 of 61000-4-5)</strong></p>\n\n<ul class=\"wp-block-list\"><li>A measuring system with sufficient voltage and bandwidth capability</li><li>Short circuit condition: Load ≤ 0.1 ohm.</li><li>Open circuit condition: Load ≥ 10 kohm.</li></ul>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/05/voltage-waveform-of-1.2-50-CWG-1.webp\"><img decoding=\"async\" width=\"713\" height=\"390\" src=\"/wp-content/uploads/2021/05/voltage-waveform-of-1.2-50-CWG-1.webp\" alt=\"\" class=\"wp-image-2010\" srcset=\"/wp-content/uploads/2021/05/voltage-waveform-of-1.2-50-CWG-1.webp 713w, /wp-content/uploads/2021/05/voltage-waveform-of-1.2-50-CWG-1-300x164.webp 300w\" sizes=\"(max-width: 713px) 100vw, 713px\"></a><figcaption>Front time: T<sub>1</sub> = 1.67 x T = 1.2 µs ± 30%<code>;</code> Time to half value: T<sub>2</sub> = 50 µs ± 20%</figcaption></figure>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/05/current-waveform-of-1.2-50-CWG.webp\"><img decoding=\"async\" width=\"704\" height=\"354\" src=\"/wp-content/uploads/2021/05/current-waveform-of-1.2-50-CWG.webp\" alt=\"\" class=\"wp-image-2011\" srcset=\"/wp-content/uploads/2021/05/current-waveform-of-1.2-50-CWG.webp 704w, /wp-content/uploads/2021/05/current-waveform-of-1.2-50-CWG-300x151.webp 300w\" sizes=\"(max-width: 704px) 100vw, 704px\"></a><figcaption>Front time: T<sub>1</sub> = 1.27 x T = 8 µs ± 20%; Time to half value: T<sub>2</sub> = 20 µs ± 20%</figcaption></figure>\n\n<h2 class=\"wp-block-heading\" id=\"h-features-of-10-700-s-cwg\">Features of 10/700 µs CWG</h2>\n\n<ul class=\"wp-block-list\"><li>Short circuit output current: 12.5 A to at least 100 A; +/- 10.</li><li>Open circuit output voltage: 0.5 kV to at least 4 kV; +/- 10%; voltage surge waveform (10/700 µs).</li><li>Repetition rate: At least 1/minute.</li><li>Effective output impedance: 40 Ω +/- 10%.</li><li>Polarity: Positive/negative.</li><li>Floating output.</li></ul>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2021/05/10-700-CWG.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2021/05/10-700-CWG.webp\" alt=\"\" class=\"wp-image-2004\" width=\"610\" height=\"319\" srcset=\"/wp-content/uploads/2021/05/10-700-CWG.webp 736w, /wp-content/uploads/2021/05/10-700-CWG-300x157.webp 300w\" sizes=\"(max-width: 610px) 100vw, 610px\"></a><figcaption>10/700 µs Combination Wave Generator</figcaption></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Peak Open Circuit Voltage and Timing of 10/700</strong> µ<strong>s CWG</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>Test Voltage Setting kV</td><td>Voltage Surge Peak (±10% kV)</td><td>Front Time of Voltage Surge Peak (±30% µs)</td><td>Time to Half Value (±20% µs)</td></tr><tr><td>0.5</td><td>0.5</td><td>10</td><td>700</td></tr><tr><td>1.0</td><td>1.0</td><td>10</td><td>700</td></tr><tr><td>2.0</td><td>2.0</td><td>10</td><td>700</td></tr><tr><td>4.0</td><td>4.0</td><td>10</td><td>700</td></tr></tbody></table></figure>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Peak Short Circuit Current and Timing of 10/700</strong> µ<strong>s CWG</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>Test Voltage Setting kV</td><td>Current Surge Peak (±10%) A</td><td>Front Time of Current Surge Peak (±20%) µs</td><td>Time to Half Value (±20%) µs</td></tr><tr><td>0.5</td><td>12.5</td><td>5</td><td>320</td></tr><tr><td>1.0</td><td>25</td><td>5</td><td>320</td></tr><tr><td>2.0</td><td>50</td><td>5</td><td>320</td></tr><tr><td>4.0</td><td>100</td><td>5</td><td>320</td></tr></tbody></table></figure>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/05/voltage-waveform-of-10-700-CWG.webp\"><img decoding=\"async\" width=\"704\" height=\"371\" src=\"/wp-content/uploads/2021/05/voltage-waveform-of-10-700-CWG.webp\" alt=\"\" class=\"wp-image-2012\" srcset=\"/wp-content/uploads/2021/05/voltage-waveform-of-10-700-CWG.webp 704w, /wp-content/uploads/2021/05/voltage-waveform-of-10-700-CWG-300x158.webp 300w\" sizes=\"(max-width: 704px) 100vw, 704px\"></a><figcaption>Front time: T<sub>1</sub> = 1.67 x T = 10 µs ± 30%; Time to half value: T<sub>2</sub> = 700 µs ± 20%</figcaption></figure>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/05/current-waveform-of-10-700-CWG.webp\"><img decoding=\"async\" width=\"602\" height=\"392\" src=\"/wp-content/uploads/2021/05/current-waveform-of-10-700-CWG.webp\" alt=\"\" class=\"wp-image-2013\" srcset=\"/wp-content/uploads/2021/05/current-waveform-of-10-700-CWG.webp 602w, /wp-content/uploads/2021/05/current-waveform-of-10-700-CWG-300x195.webp 300w\" sizes=\"(max-width: 602px) 100vw, 602px\"></a><figcaption>Front time: T<sub>1</sub> = 1.25 x T = 5 µs ± 20%; Time to half value: T<sub>2</sub> = 320 µs ± 20%</figcaption></figure>",
+  "contentSource": "https://www.itcindia.org/calibration-of-surge-generator/",
+  "contentImportedAt": "2026-11-29T05:47:03.957Z",
+  "wpType": "page",
+  "datePublished": "2021-05-26T11:18:59+00:00",
+  "dateModified": "2021-10-18T11:32:50+00:00",
+  "ogImage": "/wp-content/uploads/2021/05/test-level.webp",
+  "heroAlt": "Calibration of an EMC test generator – Calibration of Surge Generators"
+}

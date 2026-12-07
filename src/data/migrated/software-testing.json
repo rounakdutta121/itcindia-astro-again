@@ -1,0 +1,196 @@
+{
+  "path": "/software-testing/",
+  "slug": "software-testing",
+  "action": "REWRITE",
+  "ok": true,
+  "title": "Software Testing | ITC India",
+  "h1": "Software Testing Services",
+  "description": "IEC 62304 medical device software, Bluetooth testing, and a separate path for IEC 62366 usability.",
+  "sections": [
+    {
+      "heading": "Software testing for regulated products",
+      "paragraphs": [
+        "ITC India's software testing services are for software that is part of a regulated product: medical device software under IEC 62304, the user interface of medical devices under IEC 62366-1, and the firmware and wireless links of IoT, embedded and drone products.",
+        "The work supports product certification and the technical file. We do not test general business software, websites or mobile apps."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Medical device software, IEC 62304",
+      "paragraphs": [
+        "IEC 62304 is the life-cycle standard for software that is part of a medical device. The work looks at the software system, its safety class and the records that sit with the device file.",
+        "Usability of the device, with a user and the user interface, is IEC 62366. That is a different test, on its own page."
+      ],
+      "bullets": [
+        "<a href=\"/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software system testing</a>",
+        "<a href=\"/en-62304-2006-a1-2015/\">EN 62304:2006+A1:2015</a>",
+        "<a href=\"/usability-testing-of-medical-devices-iec-62366/\">IEC 62366 usability testing</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IEC 62304 software safety classes",
+      "paragraphs": [
+        "IEC 62304 sorts medical device software into three safety classes. The class decides how much documentation and testing is needed."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Class",
+            "What can happen if the software fails",
+            "Testing and documentation"
+          ],
+          "rows": [
+            [
+              "Class A",
+              "No injury or damage to health is possible",
+              "Basic: planning, requirements, release"
+            ],
+            [
+              "Class B",
+              "Non-serious injury is possible",
+              "Adds architecture and integration / system testing"
+            ],
+            [
+              "Class C",
+              "Death or serious injury is possible",
+              "Full: detailed design and unit verification as well"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Usability engineering to IEC 62366-1",
+      "paragraphs": [
+        "IEC 62366-1 asks manufacturers to show that a medical device can be used safely by its intended users. That means defining the users and use environment, analysing use errors and running a summative usability evaluation, all recorded in the <a href=\"/usability-file/\">usability file</a>. See <a href=\"/usability-testing-of-medical-devices-iec-62366/\">medical device usability testing as per IEC 62366</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Bluetooth and connected products",
+      "paragraphs": [
+        "Bluetooth testing covers the radio link a product uses. Connected products that also need a security review are handled with the information-security team."
+      ],
+      "bullets": [
+        "<a href=\"/about-us/bluetooth-testing/\">Bluetooth testing</a>",
+        "<a href=\"/drone-information-security-testing/\">Drone and IoT information security</a>",
+        "<a href=\"/iot-embedded-system-testing-services/\">IoT and embedded system testing</a>",
+        "<a href=\"/drone-testing-services-by-itc-india/\">Drone testing services</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related medical device testing",
+      "paragraphs": [
+        "Medical device software is usually tested together with the device itself:"
+      ],
+      "bullets": [
+        "<a href=\"/iec-60601-testing/\">IEC 60601 medical device testing</a>",
+        "<a href=\"/iec-60601-1-2-emc-testing/\">IEC 60601-1-2 EMC testing</a>",
+        "<a href=\"/en-62304-2006-a1-2015/\">EN 62304:2006+A1:2015</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Software testing services",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/usability-testing-of-medical-devices-iec-62366/\">Medical Device Usability Testing as per IEC 62366</a>"
+      ],
+      "bulletsAs": "h3",
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What to send with the enquiry",
+      "paragraphs": [
+        "Send the product name, whether the software is part of a medical device, the software safety class if you know it, and the market you are selling into. We reply with the scope and a quotation."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is IEC 62304?",
+      "paragraphs": [
+        "IEC 62304 is the international standard for the life cycle of medical device software. It covers planning, requirements, architecture, verification, risk management, problem resolution and configuration management, and is used for CE marking and other approvals."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the difference between IEC 62304 and IEC 62366?",
+      "paragraphs": [
+        "IEC 62304 covers how medical device software is developed and verified. IEC 62366-1 covers usability: whether users can operate the device safely. Many devices need both."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Do you test mobile apps or websites?",
+      "paragraphs": [
+        "No. Our software testing is for software inside regulated products, such as medical devices and embedded or IoT products. We do not offer general app or website testing."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "hero": "/images/page-heroes/software-testing.webp",
+  "source": "https://www.itcindia.org/software-testing/",
+  "note": "8 | thin | REWRITE – Software hub",
+  "category": "electrical",
+  "heroPortrait": "/images/page-heroes/software-testing.webp",
+  "scrapedImages": [],
+  "generatedIntro": "/images/page-sections/software-testing-s1.webp",
+  "generatedMid": "/images/page-sections/software-testing-s2.webp",
+  "relatedLinks": [
+    {
+      "href": "/iec-62304-medical-device-software-system-testing/",
+      "label": "IEC 62304 software testing"
+    },
+    {
+      "href": "/about-us/bluetooth-testing/",
+      "label": "Bluetooth testing"
+    },
+    {
+      "href": "/usability-testing-of-medical-devices-iec-62366/",
+      "label": "IEC 62366 usability testing"
+    }
+  ],
+  "generatedSections": [
+    "/images/page-sections/software-testing-s1.webp",
+    "/images/page-sections/software-testing-s2.webp",
+    "/images/page-sections/software-testing-s3.webp",
+    "/images/page-sections/software-testing-s4.webp",
+    "/images/page-sections/software-testing-s5.webp",
+    "/images/page-sections/software-testing-s6.webp"
+  ],
+  "seoTitle": "Medical Device Software Testing | IEC 62304 | ITC India",
+  "metaDescription": "Software testing for regulated products: IEC 62304 medical device software, IoT and embedded systems, and cybersecurity testing. Get a quote.",
+  "canonical": "https://www.itcindia.org/software-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – handover doc → \"Software hub\"",
+  "wpType": "page",
+  "datePublished": "2020-06-22T05:10:02+00:00",
+  "dateModified": "2020-11-24T07:10:18+00:00",
+  "heroAlt": "Electronics board wired to a programmer and a closed laptop for software testing",
+  "ogImage": "/og/software-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+}

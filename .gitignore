@@ -1,0 +1,13 @@
+node_modules
+dist
+.astro
+.vercel
+.tools
+import-output/
+legacy-react/
+_pdf_check/
+*.log
+.env
+.env.local
+.DS_Store
+Thumbs.db

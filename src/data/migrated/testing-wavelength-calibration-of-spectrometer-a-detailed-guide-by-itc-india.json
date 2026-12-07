@@ -1,0 +1,201 @@
+{
+  "hero": "/images/page-heroes/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india.webp",
+  "heroPortrait": "/images/page-heroes/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india.webp",
+  "generatedIntro": "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s1.webp",
+  "generatedMid": "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s1.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s2.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s3.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s4.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s5.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s6.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s7.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s8.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s9.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s10.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s11.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s12.webp",
+    "/images/page-sections/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india-s13.webp"
+  ],
+  "category": "photometry",
+  "action": "ADD",
+  "note": "0 / 3 | 461 | no meta, long title, 2 img no alt | KEEP – add meta",
+  "slug": "testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india",
+  "path": "/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/",
+  "source": "https://www.itcindia.org/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/",
+  "ok": true,
+  "title": "Testing Wavelength Calibration of Spectrometer – A Detailed Guide by ITC India - Electrical Safety Testing Laboratory",
+  "h1": "Testing Wavelength Calibration of Spectrometer – A Detailed Guide by ITC India",
+  "description": "📞 Contact: info@itcindia.org | 📱 Call Us: +91 9316473033🌐 Website: www.itcindia.orgThank you for reading this post, don't forget to subscribe! Introduction: Why Wavelength Calibration Matters Wavelength calibration is a critical step in maintaining the accuracy, precision, and reliability of a UV-Vis or NIR spectrometer. Without periodic calibration, even top-grade instruments can drift, causing errors in…Read More+",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "📞 Contact: info@itcindia.org | 📱 Call Us: +91 9316473033 🌐 Website: <a href=\"/\">www.itcindia.org</a>"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Introduction: Why Wavelength Calibration Matters",
+      "paragraphs": [
+        "Wavelength calibration is a critical step in maintaining the accuracy, precision, and reliability of a UV-Vis or NIR spectrometer. Without periodic calibration, even top-grade instruments can drift, causing errors in spectral measurements. At ITC India, we use traceable standards and rigorous ISO/IEC 17025 compliant procedures to ensure your instruments perform as intended."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "1. Spectrometer",
+      "paragraphs": [],
+      "bullets": [
+        "UV-Vis double beam spectrophotometer",
+        "NIR spectrometer (for broader range calibration)"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "2. Calibration Standards & Tools",
+      "paragraphs": [
+        "📸 Visual Note: Calibration setup includes a stable optical bench, cuvette holder, computer interface, and temperature-controlled sample environment."
+      ],
+      "bullets": [
+        "Mercury-Argon Lamp: For accurate line emission (Ocean Insight)",
+        "Holmium Oxide Filters: Used to verify peak positions (NIST Reference Material)",
+        "Potassium Dichromate Solution: For absorbance validation",
+        "Toluene in Hexane: For assessing instrument resolution",
+        "Spectral Calibration Software: Polynomial fitting and peak matching"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "➤ Step 1: Lamp-Based Calibration (Emission Line Matching)",
+      "paragraphs": [],
+      "bullets": [
+        "The mercury-argon lamp is activated and aligned with the sample port.",
+        "Sharp emission peaks at known wavelengths (e.g., 253.65 nm, 365.02 nm) are recorded.",
+        "A third-order polynomial is used to map pixel data to wavelength."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Formula Used:",
+      "paragraphs": [
+        "λ(p) = I + C₁p + C₂p² + C₃p³ Where λ(p) is the calibrated wavelength at pixel p."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "➤ Step 2: Absorbance Calibration",
+      "paragraphs": [
+        "🔗 Read more about UV-Vis absorbance standards"
+      ],
+      "bullets": [
+        "Prepare a 60 mg potassium dichromate solution in 0.005M sulfuric acid.",
+        "Measure absorbance at 235 nm, 257 nm, 313 nm, and 350 nm.",
+        "Compare results with the European Pharmacopeia accepted ranges:235 nm: 122.9 – 126.2",
+        "257 nm: 142.8 – 145.7",
+        "313 nm: 47.0 – 50.3",
+        "350 nm: 105.3 – 108.2"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "➤ Step 3: Resolution Check",
+      "paragraphs": [],
+      "bullets": [
+        "Use toluene in hexane.",
+        "Scan from 260 nm to 270 nm.",
+        "Verify peak-to-valley ratio (A269/A266) is ≥ 1.5."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "📊 Case Study: Calibration of a Dual-Beam UV-Vis Spectrometer",
+      "paragraphs": [
+        "Client: Pharmaceutical Testing Laboratory Instrument: Shimadzu UV-1800 Problem: Wavelength drift over time causing ±2 nm deviation"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Calibration Action Taken:",
+      "paragraphs": [],
+      "bullets": [
+        "Pre-calibration error: Emission peak at 365 nm was recorded at 367.1 nm",
+        "After recalibration using Hg-Ar lamp and holmium oxide filter, error reduced to ±0.02 nm",
+        "Resolution confirmed using toluene standard"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Outcome:",
+      "paragraphs": [],
+      "bullets": [
+        "Instrument passed all required tolerances for GLP compliance",
+        "Issued ISO 17025-compliant calibration certificate",
+        "Client’s FDA inspection cleared without remarks"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "📷 Image Suggestion",
+      "paragraphs": [],
+      "bullets": [
+        "Spectrometer with calibration lamp",
+        "Screenshot of emission line fit curve",
+        "Table showing pre- and post-calibration wavelengths"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "📞 Ready for a Calibration Audit?",
+      "paragraphs": [
+        "Ensure your spectrometer calibration is up to industry standards with ITC India. 📧 info@itcindia.org | 📞 +91 9316473033 🌐 Visit: <a href=\"/\">www.itcindia.org</a>"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/b986fd5c7a02.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/b986fd5c7a02.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [],
+  "seoTitle": "Spectrometer Wavelength Calibration Guide | ITC India",
+  "metaDescription": "Step-by-step wavelength calibration of spectrometers: equipment, reference standards and procedure, from the calibration lab at ITC India. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 50%).",
+  "contentHtml": "<p class=\"wp-block-paragraph\">📞 <strong>Contact</strong>: <a>info@itcindia.org</a> | 📱 <strong>Call Us</strong>: +91 9316473033<br>🌐 <strong>Website</strong>: <a class=\"\" href=\"/\">www.itcindia.org</a></p>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-introduction-why-wavelength-calibration-matters\"> Introduction: Why Wavelength Calibration Matters</h2>\n\n<p class=\"wp-block-paragraph\"><strong>Wavelength calibration</strong> is a critical step in maintaining the <strong>accuracy, precision, and reliability</strong> of a <strong>UV-Vis or NIR spectrometer</strong>. Without periodic calibration, even top-grade instruments can drift, causing errors in <strong>spectral measurements</strong>. At <strong>ITC India</strong>, we use <strong>traceable standards</strong> and rigorous <strong>ISO/IEC 17025</strong> compliant procedures to ensure your instruments perform as intended.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2025/05/May-26-2025-09_44_04-AM.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2025/05/May-26-2025-09_44_04-AM-1024x1024.webp\" alt=\"Benchtop spectrometer cabled to a calibration light source for wavelength calibration testing\" class=\"wp-image-6581\" width=\"318\" height=\"318\" srcset=\"/wp-content/uploads/2025/05/May-26-2025-09_44_04-AM.webp 1024w, /wp-content/uploads/2025/05/May-26-2025-09_44_04-AM-300x300.webp 300w, /wp-content/uploads/2025/05/May-26-2025-09_44_04-AM-150x150.webp 150w, /wp-content/uploads/2025/05/May-26-2025-09_44_04-AM-768x768.webp 768w\" sizes=\"(max-width: 318px) 100vw, 318px\"></a></figure></div>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-equipment-used-in-wavelength-calibration\">Equipment Used in Wavelength Calibration</h2>\n\n<h3 class=\"wp-block-heading\" id=\"h-1-spectrometer\">1. <strong>Spectrometer</strong></h3>\n\n<ul class=\"wp-block-list\"><li>UV-Vis double beam spectrophotometer</li><li>NIR spectrometer (for broader range calibration)</li></ul>\n\n<h3 class=\"wp-block-heading\" id=\"h-2-calibration-standards-tools\">2. <strong>Calibration Standards &amp; Tools</strong></h3>\n\n<ul class=\"wp-block-list\"><li><strong>Mercury-Argon Lamp</strong>: For accurate line emission (<a>Ocean Insight</a>)</li><li><strong>Holmium Oxide Filters</strong>: Used to verify peak positions (<a class=\"\" href=\"https://www.nist.gov/srm/srm-2034-holmium-oxide-solution-spectral-calibration\">NIST Reference Material</a>)</li><li><strong>Potassium Dichromate Solution</strong>: For absorbance validation</li><li><strong>Toluene in Hexane</strong>: For assessing instrument resolution</li><li><strong>Spectral Calibration Software</strong>: Polynomial fitting and peak matching</li></ul>\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>📸 <em>Visual Note</em>: Calibration setup includes a stable optical bench, cuvette holder, computer interface, and temperature-controlled sample environment.</p></blockquote>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-step-by-step-wavelength-calibration-procedure\">Step-by-Step Wavelength Calibration Procedure</h2>\n\n<h3 class=\"wp-block-heading\" id=\"h-step-1-lamp-based-calibration-emission-line-matching\">➤ <strong>Step 1: Lamp-Based Calibration (Emission Line Matching)</strong></h3>\n\n<ul class=\"wp-block-list\"><li>The <strong>mercury-argon lamp</strong> is activated and aligned with the sample port.</li><li>Sharp <strong>emission peaks at known wavelengths</strong> (e.g., 253.65 nm, 365.02 nm) are recorded.</li><li>A <strong>third-order polynomial</strong> is used to map pixel data to wavelength.</li></ul>\n\n<h4 class=\"wp-block-heading\" id=\"h-formula-used\">Formula Used:</h4>\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>λ(p) = I + C₁p + C₂p² + C₃p³<br>Where <strong>λ(p)</strong> is the calibrated wavelength at pixel <strong>p</strong>.</p></blockquote>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-step-2-absorbance-calibration\">➤ <strong>Step 2: Absorbance Calibration</strong></h3>\n\n<ul class=\"wp-block-list\"><li>Prepare a 60 mg potassium dichromate solution in 0.005M sulfuric acid.</li><li>Measure absorbance at 235 nm, 257 nm, 313 nm, and 350 nm.</li><li>Compare results with the <strong>European Pharmacopeia</strong> accepted ranges:<ul><li>235 nm: 122.9 – 126.2</li><li>257 nm: 142.8 – 145.7</li><li>313 nm: 47.0 – 50.3</li><li>350 nm: 105.3 – 108.2</li></ul></li></ul>\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>🔗 <a>Read more about UV-Vis absorbance standards</a></p></blockquote>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-step-3-resolution-check\">➤ <strong>Step 3: Resolution Check</strong></h3>\n\n<ul class=\"wp-block-list\"><li>Use <strong>toluene in hexane</strong>.</li><li>Scan from 260 nm to 270 nm.</li><li>Verify peak-to-valley ratio (A269/A266) is <strong>≥ 1.5</strong>.</li></ul>\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>🔗 <a>FDA Guidelines on UV-Vis Instrument Validation</a></p></blockquote>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-case-study-calibration-of-a-dual-beam-uv-vis-spectrometer\">📊 Case Study: Calibration of a Dual-Beam UV-Vis Spectrometer</h2>\n\n<p class=\"wp-block-paragraph\"><strong>Client</strong>: Pharmaceutical Testing Laboratory<br><strong>Instrument</strong>: Shimadzu UV-1800<br><strong>Problem</strong>: Wavelength drift over time causing ±2 nm deviation</p>\n\n<h3 class=\"wp-block-heading\" id=\"h-calibration-action-taken\">Calibration Action Taken:</h3>\n\n<ul class=\"wp-block-list\"><li>Pre-calibration error: Emission peak at 365 nm was recorded at 367.1 nm</li><li>After recalibration using <strong>Hg-Ar lamp</strong> and <strong>holmium oxide filter</strong>, error reduced to ±0.02 nm</li><li>Resolution confirmed using toluene standard</li></ul>\n\n<h3 class=\"wp-block-heading\" id=\"h-outcome\"> Outcome:</h3>\n\n<ul class=\"wp-block-list\"><li>Instrument passed all required tolerances for <strong>GLP compliance</strong></li><li>Issued <strong>ISO 17025-compliant calibration certificate</strong></li><li>Client’s FDA inspection cleared without remarks</li></ul>\n\n<blockquote class=\"wp-block-quote is-layout-flow wp-block-quote-is-layout-flow\"><p>📷 <em>Image Suggestion</em>:</p></blockquote>\n\n<ol class=\"wp-block-list\"><li>Spectrometer with calibration lamp</li><li>Screenshot of emission line fit curve</li><li>Table showing pre- and post-calibration wavelengths</li></ol>\n\n<hr class=\"wp-block-separator\">\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-outbound-links-for-technical-depth\">🔗 Outbound Links for Technical Depth</h2>\n\n<ul class=\"wp-block-list\"><li><a class=\"\" href=\"https://www.nist.gov/srm/spectrophotometry-standards\">NIST Spectrophotometric Calibration Standards</a></li><li><a class=\"\" href=\"https://www.oceaninsight.com/\">Ocean Insight on Calibration Tools</a></li><li><a>FDA UV-Vis Calibration Guidance</a></li><li><a>USP &lt;857&gt; UV-Vis Spectroscopy Standards</a></li><li><a>Pharma Guideline: UV-Vis Calibration SOP</a></li></ul>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-internal-links-for-www-itcindia-org\">🔗 Internal Links (for <a class=\"\" href=\"/\">www.itcindia.org</a>)</h2>\n\n<ul class=\"wp-block-list\"><li><a>Instrument Calibration Services</a></li><li><a>ISO 17025 Calibration Lab</a></li><li><a>Contact Us</a></li><li><a>Industries We Serve</a></li></ul>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-ready-for-a-calibration-audit\">📞 Ready for a Calibration Audit?</h2>\n\n<p class=\"wp-block-paragraph\">Ensure your <strong>spectrometer calibration</strong> is up to industry standards with <strong>ITC India</strong>.<br>📧 <a>info@itcindia.org</a> | 📞 +91 9316473033<br>🌐 Visit: <a class=\"\" href=\"/\">www.itcindia.org</a></p>",
+  "contentSource": "https://www.itcindia.org/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/",
+  "contentImportedAt": "2026-11-29T05:47:02.398Z",
+  "wpType": "post",
+  "datePublished": "2025-05-26T04:42:36+00:00",
+  "dateModified": "2025-05-26T04:45:30+00:00",
+  "ogImage": "/wp-content/uploads/2025/05/May-26-2025-09_44_04-AM-1024x1024.webp",
+  "heroAlt": "Spectroradiometer wavelength calibration – Testing Wavelength Calibration of Spectrometer – A Detailed Guide by ITC India"
+}

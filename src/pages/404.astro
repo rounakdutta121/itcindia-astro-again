@@ -1,0 +1,9 @@
+---
+/** dist/404.html – Vercel serves it with HTTP 404 for every URL that is not built. */
+import BaseLayout from '../layouts/BaseLayout.astro'
+import NotFoundPage from '../components/pages/NotFoundPage.astro'
+---
+
+<BaseLayout page={null}>
+  <NotFoundPage />
+</BaseLayout>

@@ -1,0 +1,197 @@
+{
+  "hero": "/images/page-heroes/power-inverter-testing.webp",
+  "heroPortrait": "/images/page-heroes/power-inverter-testing.webp",
+  "generatedIntro": "/images/page-sections/power-inverter-testing-s1.webp",
+  "generatedMid": "/images/page-sections/power-inverter-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/power-inverter-testing-s1.webp",
+    "/images/page-sections/power-inverter-testing-s2.webp",
+    "/images/page-sections/power-inverter-testing-s3.webp",
+    "/images/page-sections/power-inverter-testing-s4.webp",
+    "/images/page-sections/power-inverter-testing-s5.webp",
+    "/images/page-sections/power-inverter-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "219 | thin | LOW: expand to 600+ words",
+  "slug": "power-inverter-testing",
+  "path": "/power-inverter-testing/",
+  "source": "https://www.itcindia.org/power-inverter-testing/",
+  "ok": true,
+  "title": "Power Inverter Testing - Electrical Safety Testing Laboratory",
+  "h1": "Power Inverter Testing",
+  "description": "A power inverter can be entirely electronic or may be a combination of mechanical effects and electronic circuitry.",
+  "sections": [
+    {
+      "heading": "Inverter Testing",
+      "paragraphs": [
+        "A power inverter, or inverter, is a power electronic device or circuitry that changes direct current (DC) to alternating current (AC). The resulting AC frequency obtained depends on the particular device employed. Inverters do the opposite of “converters” which were originally large electromechanical devices converting AC to DC. The input voltage, output voltage and frequency, and overall power handling depend on the design of the specific device or circuitry. The inverter does not produce any power; the power is provided by the DC source. A power inverter can be entirely electronic or may be a combination of mechanical effects (such as a rotary apparatus) and electronic circuitry. Static inverters do not use moving parts in the conversion process. Power inverters are primarily used in electrical power applications where high currents and voltages are present; circuits that perform the same function for electronic signals, which usually have very low currents and voltages, are called oscillators. Circuits that perform the opposite function, converting AC to DC, are called rectifiers.",
+        "Safety Standards for Laptops and Monitors (IEC 62040-1 and IS 16242 part 1)"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Main Tests",
+      "paragraphs": [
+        "Power Interface,"
+      ],
+      "bullets": [
+        "Protection from electric shock and energy Hazards,"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Provision for Earthing and Bonding,",
+      "paragraphs": [],
+      "bullets": [
+        "Over Current and earth fault Protection in the primary circuit,",
+        "Stability"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Mechanical Strength",
+      "paragraphs": [],
+      "bullets": [
+        "Protection against hazardous moving parts."
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/power-inverter-testing/fd15b7bab3f2.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/power-inverter-testing/99d1ac36a689.jpg",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/power-inverter-testing/fd15b7bab3f2.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/power-inverter-testing/99d1ac36a689.jpg",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Power Inverter Testing Lab | ITC India",
+  "metaDescription": "Power inverter testing for safety, efficiency and EMC to IEC 62109 and IS 16221: output, protection and abnormal condition tests. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/power-inverter-testing/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2021-12-04T08:14:34+00:00",
+  "dateModified": "2021-12-04T08:14:35+00:00",
+  "ogImage": "/og/power-inverter-testing.jpg",
+  "heroAlt": "Power inverter with DC and AC leads on a test bench",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

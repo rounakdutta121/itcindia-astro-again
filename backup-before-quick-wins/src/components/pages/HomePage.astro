@@ -1,0 +1,37 @@
+---
+import type { PagePack } from '../../lib/pages'
+import { heroContent } from '../../data/content'
+import { hrefFor } from '../../lib/site'
+import { Hero } from '../islands/Hero'
+import Metrics from '../Metrics.astro'
+import Services from '../Services.astro'
+import Facility from '../Facility.astro'
+import Capabilities from '../Capabilities.astro'
+import Process from '../Process.astro'
+import PopularTests from '../PopularTests.astro'
+import Products from '../Products.astro'
+import Industries from '../Industries.astro'
+import HomeFaq from '../HomeFaq.astro'
+import Contact from '../Contact.astro'
+import QuoteStrip from '../QuoteStrip.astro'
+
+type Props = { pack: PagePack }
+const { pack } = Astro.props
+---
+
+<Hero client:load h1={pack.h1} primaryHref={hrefFor(heroContent.primaryHref)} />
+<Metrics />
+<Services />
+<QuoteStrip />
+<Facility />
+<Capabilities />
+
+<QuoteStrip text="Need lab capacity for environmental or safety tests? Share your standard and timeline." />
+<Process />
+<PopularTests />
+<QuoteStrip text="Ready to book testing? Tell us the product family and compliance target." />
+<Products />
+<Industries />
+<QuoteStrip text="Looking for a specific product test scope? Share the category and market." />
+<HomeFaq />
+<Contact />

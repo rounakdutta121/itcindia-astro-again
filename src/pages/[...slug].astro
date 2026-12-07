@@ -1,0 +1,40 @@
+---
+/**
+ * One route for every URL in src/data/pages.json (from the SEO sheet). Handcrafted URLs have their
+ * own design; all others use the MigratedPage template. Old URLs are 301s in vercel.json and
+ * anything else is the real 404 page (src/pages/404.astro).
+ */
+import BaseLayout from '../layouts/BaseLayout.astro'
+import { builtPages, getBuiltPage } from '../lib/pages'
+import HomePage from '../components/pages/HomePage.astro'
+import AboutPage from '../components/pages/AboutPage.astro'
+import VibrationTestingPage from '../components/pages/VibrationTestingPage.astro'
+import SaltTestingPage from '../components/pages/SaltTestingPage.astro'
+import Jss55555Page from '../components/pages/Jss55555Page.astro'
+import AtexTestingPage from '../components/pages/AtexTestingPage.astro'
+import MigratedPage from '../components/pages/MigratedPage.astro'
+
+export function getStaticPaths() {
+  return builtPages.map(({ entry }) => ({
+    // Decoded, so "/iec%e2%80%82…" is written to a folder the server finds for the encoded URL
+    params: { slug: decodeURIComponent(entry.path).replace(/^\/+|\/+$/g, '') || undefined },
+    props: { path: entry.path },
+  }))
+}
+
+const { entry, page } = getBuiltPage(Astro.props.path)
+
+const HANDCRAFTED = {
+  '/': HomePage,
+  '/about-us/': AboutPage,
+  '/vibration-testing/': VibrationTestingPage,
+  '/salt-spray-testing/': SaltTestingPage,
+  '/jss-55555-testing/': Jss55555Page,
+  '/atex-testing-certification/': AtexTestingPage,
+} as const
+const Template = HANDCRAFTED[entry.path as keyof typeof HANDCRAFTED] ?? MigratedPage
+---
+
+<BaseLayout page={page} article={entry.kind === 'article'}>
+  <Template pack={page} />
+</BaseLayout>

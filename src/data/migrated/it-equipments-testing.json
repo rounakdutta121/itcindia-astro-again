@@ -1,0 +1,176 @@
+{
+  "hero": "/images/page-heroes/it-equipments-testing.webp",
+  "heroPortrait": "/images/page-heroes/it-equipments-testing.webp",
+  "generatedIntro": "/images/page-sections/it-equipments-testing-s1.webp",
+  "generatedMid": "/images/page-sections/it-equipments-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/it-equipments-testing-s1.webp",
+    "/images/page-sections/it-equipments-testing-s2.webp",
+    "/images/page-sections/it-equipments-testing-s3.webp",
+    "/images/page-sections/it-equipments-testing-s4.webp",
+    "/images/page-sections/it-equipments-testing-s5.webp",
+    "/images/page-sections/it-equipments-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "99 | thin | EXPAND – or merge into /electronic-testing/",
+  "slug": "it-equipments-testing",
+  "path": "/it-equipments-testing/",
+  "source": "https://www.itcindia.org/it-equipments-testing/",
+  "ok": true,
+  "title": "IT Equipments Testing laboratory",
+  "h1": "Information Technology Testing",
+  "description": "ITC can do Electrical Safety test on IT equipments, Instruments, Monitor , SMPS, Network card ,UPS, Computer, Modem ,Cable tester , Balance, Refrigerated enclosure as per IEC 60950 standard.",
+  "sections": [
+    {
+      "heading": "Information Technology Testing",
+      "paragraphs": [
+        "ITC can do Electrical Safety testing against Information Technology Instruments equipments for following types of products/standards:",
+        "Popular standards for Information Technology Product testing are IEC 60950.",
+        "(Monitor , SMPS, Network card ,UPS, Computer, Modem ,Cable tester , Balance, Refrigerated enclosure)",
+        "Popular standards for Information Technology Product testing are IEC 60950"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "General Safety Testing for IT Equipment",
+      "paragraphs": [],
+      "bullets": [
+        "List of critical components",
+        "Electrical data",
+        "Durability",
+        "Access to energized parts",
+        "Limited power source measurement",
+        "Protection against hazardous moving parts",
+        "Stability"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Drop Test",
+      "paragraphs": [],
+      "bullets": [
+        "Touch current and protective conductor current",
+        "Impulse test"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "IT Equipment Safety Testing Lab | IEC 62368-1 | ITC India",
+  "metaDescription": "IT equipment safety testing to IEC 62368-1 and IS 13252 for monitors, SMPS, UPS, modems and computers. BIS CRS test reports from ITC India. Get a quote today.",
+  "canonical": "https://www.itcindia.org/it-equipments-testing/",
+  "robots": "index, follow",
+  "sheetAction": "UPDATE",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2015-03-27T04:18:08+00:00",
+  "dateModified": "2020-11-23T07:02:22+00:00",
+  "heroAlt": "Open computer chassis with test leads during an IT equipment safety test",
+  "ogImage": "/og/it-equipments-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

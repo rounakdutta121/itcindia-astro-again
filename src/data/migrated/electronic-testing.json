@@ -1,0 +1,258 @@
+{
+  "hero": "/images/page-heroes/electronic-testing.webp",
+  "heroPortrait": "/images/page-heroes/electronic-testing.webp",
+  "generatedIntro": "/images/page-sections/electronic-testing-s1.webp",
+  "generatedMid": "/images/page-sections/electronic-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/electronic-testing-s1.webp",
+    "/images/page-sections/electronic-testing-s2.webp",
+    "/images/page-sections/electronic-testing-s3.webp",
+    "/images/page-sections/electronic-testing-s4.webp",
+    "/images/page-sections/electronic-testing-s5.webp",
+    "/images/page-sections/electronic-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "REWRITE",
+  "note": "0 / 3 | 86 | no meta, thin | REWRITE – Electronic hub",
+  "slug": "electronic-testing",
+  "path": "/electronic-testing/",
+  "source": "https://www.itcindia.org/electronic-testing/",
+  "ok": true,
+  "title": "Electronic Testing - Electrical Safety Testing Laboratory",
+  "h1": "Electronic Testing Services",
+  "description": "Electronic product testing for IT and audio-video equipment to IEC 62368-1, plus power supplies, UPS systems, inverters and telecom products.",
+  "sections": [
+    {
+      "heading": "Electronics testing lab in Mohali, Punjab",
+      "paragraphs": [
+        "ITC India is an NABL-accredited electronics testing lab in Mohali, Punjab, near Chandigarh. We test IT, audio-video, power and telecom equipment for safety and electromagnetic compatibility (EMC), so manufacturers and importers can certify their products for India and export markets.",
+        "Safety testing for current IT and audio-video products follows IEC 62368-1, which replaced IEC 60950-1 and IEC 60065. Older designs may still be assessed to IS 13252 (Part 1). EMC emission and immunity tests are done in our EMC laboratory."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Electronic products we test",
+      "paragraphs": [
+        "Typical electronic products we test include:"
+      ],
+      "bullets": [
+        "Laptops, monitors and other <a href=\"/it-equipments-testing/\">IT equipment</a>",
+        "Power adapters, chargers and <a href=\"/power-supply-equipment-testing/\">power supplies</a>",
+        "<a href=\"/ups-testing/\">UPS systems</a> and <a href=\"/power-inverter-testing/\">inverters</a>",
+        "<a href=\"/led-driver-and-lamp-control-gear-testing/\">LED drivers</a> and lamp control gear",
+        "Telephones, antennas and <a href=\"/iot-embedded-system-testing-services/\">IoT and embedded devices</a>",
+        "<a href=\"/batteries-for-portable-products-testing-lab-is-16046-iec-62133/\">Batteries for portable products testing lab (IS 16046 / IEC 62133)</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IT, audio-video and power",
+      "paragraphs": [
+        "IEC 62368-1 is the usual safety standard for current IT and audio-video equipment. Older IT equipment may still be assessed to IS 13252 (Part 1)."
+      ],
+      "bullets": [
+        "<a href=\"/iec-62368-1-2023-testing/\">IEC 62368-1:2023 testing</a>",
+        "<a href=\"/it-equipments-testing/\">IT equipment testing</a>",
+        "<a href=\"/laptop-and-monitor-testing/\">Laptops and monitors</a>",
+        "<a href=\"/ups-testing/\">UPS testing</a>",
+        "<a href=\"/power-supply-equipment-testing/\">Power supply equipment</a>",
+        "<a href=\"/power-inverter-testing/\">Power inverter testing</a>",
+        "<a href=\"/batteries-for-portable-products-testing-lab-is-16046-iec-62133/\">Batteries for portable products testing lab (IS 16046 / IEC 62133)</a>",
+        "<a href=\"/testing-of-micro-wave-ovens/\">Testing of microwave ovens as per IEC 60335-2-25 and IS 302 Part 2 Sec 25</a>",
+        "<a href=\"/testing-of-sensors-as-per-standard-iec-60751/\">Testing of sensors as per IEC 60751</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Telecom and EMC",
+      "paragraphs": [
+        "Telephone sets, antennas and EMC are booked as their own jobs. Send the product datasheet if you are not sure which standard applies."
+      ],
+      "bullets": [
+        "<a href=\"/electronic-push-button-telephone-testing/\">Push-button telephone testing</a>",
+        "<a href=\"/antenna-and-convertor-testing/\">Antenna and convertor testing</a>",
+        "<a href=\"/emc-emi-testing/\">EMC and EMI testing</a>",
+        "<a href=\"/cispr-32-en-55032/\">Emission testing, CISPR 32 / EN 55032</a>",
+        "<a href=\"/iec-61000-6-1-emc-testing/\">Immunity testing, IEC 61000-6-1</a>",
+        "<a href=\"/iec-61000-6-3-emc-testing/\">Emission testing, IEC 61000-6-3</a>",
+        "<a href=\"/en-301-489-1-testing/\">EMC for radio equipment, EN 301 489-1</a>",
+        "<a href=\"/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/\">Mobile phone Indian language support, IS 16333 (Part 3)</a>",
+        "<a href=\"/about-us/bluetooth-testing/\">Bluetooth testing</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Medical electronic equipment",
+      "paragraphs": [
+        "Electronic medical devices are tested to the IEC 60601 series and the particular standards for each device type:"
+      ],
+      "bullets": [
+        "<a href=\"/electro-medical-equipments-testing/\">Electromedical equipment testing</a>",
+        "<a href=\"/electrical-safety-testing-for-medical-device/\">Testing for medical devices</a>",
+        "<a href=\"/iec-80601-2-49-testing/\">Patient monitor testing IS 13450 Part 2 Sec 49 / IEC 80601-2-49 / ISO 80601-2-49</a>",
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">Ventilator testing lab as per ISO 80601-2-12</a>",
+        "<a href=\"/iec-60601-2-10/\">Nerve and muscle stimulator testing as per IEC 60601-2-10</a>",
+        "<a href=\"/iec-60601-testing/\">IEC 60601 medical device testing</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Safety and EMC tests for electronic products",
+      "paragraphs": [
+        "Depending on the product and standard, testing usually covers:"
+      ],
+      "bullets": [
+        "Energy source classification and safeguards (IEC 62368-1)",
+        "Dielectric strength, touch current and earth continuity",
+        "Temperature rise and abnormal or fault conditions",
+        "Battery safety for portable products",
+        "Conducted and radiated emissions (CISPR 32)",
+        "Immunity to ESD, fast transients, surges and radiated fields (IEC 61000-4 series)"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Environmental and reliability testing for electronics",
+      "paragraphs": [
+        "Electronics often need proof that they work after heat, humidity, vibration or water exposure. These tests are done in the same laboratory:"
+      ],
+      "bullets": [
+        "<a href=\"/environmental-testing-services/\">Environmental testing</a>",
+        "<a href=\"/iec-60068-environmental-conditioning/\">IEC 60068 environmental conditioning</a>",
+        "<a href=\"/vibration-testing/\">Vibration testing</a>",
+        "<a href=\"/ip-testing-laboratory-india/\">IP (ingress protection) testing</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How electronics testing works at ITC India",
+      "paragraphs": [
+        "Most electronics testing projects follow these four steps:"
+      ],
+      "bullets": [
+        "Send the product datasheet, ratings and target market.",
+        "We confirm the safety and EMC standards, the samples needed, the cost and the timeline.",
+        "Testing is done in our Mohali laboratory.",
+        "You receive the test report; if a test fails, we explain the result so you can fix it and retest."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Electronic testing services",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/emc-emi-testing/\">EMC/EMI Testing</a>",
+        "<a href=\"/household/\">Household Equipment Testing</a>",
+        "<a href=\"/it-equipments-testing/\">Information Technology Testing</a>",
+        "<a href=\"/electro-medical-equipments-testing/\">Electromedical Equipment Testing</a>",
+        "<a href=\"/electrical-safety-testing-for-medical-device/\">Testing For Medical Devices</a>",
+        "<a href=\"/iec-80601-2-49-testing/\">Patient Monitor testing IS 13450 PART 2 SEC 49/ IEC 80601-2-49/ISO 80601-2-49</a>",
+        "<a href=\"/batteries-for-portable-products-testing-lab-is-16046-iec-62133/\">Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133)</a>",
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">Ventilator testing Lab as per ISO 80601-2-12</a>",
+        "<a href=\"/iec-60601-2-10/\">Nerve and Muscle Stimulator Testing as per IEC 60601-2-10</a>",
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">FREE testing for ventilators as per ISO 80601-2-12 /IEC 60601-1</a>",
+        "<a href=\"/testing-of-micro-wave-ovens/\">Testing of Micro- Wave Ovens as per IEC 60335-2-25 and IS 302 part 2 sec 25</a>",
+        "<a href=\"/testing-of-sensors-as-per-standard-iec-60751/\">Testing of sensors as per IEC 60751</a>"
+      ],
+      "bulletsAs": "h3",
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related testing services",
+      "paragraphs": [
+        "Other services for electronic product makers:"
+      ],
+      "bullets": [
+        "<a href=\"/electrical-testing/\">Electrical testing services</a>",
+        "<a href=\"/emc-emi-testing/\">EMC / EMI testing laboratory</a>",
+        "<a href=\"/software-testing/\">Software testing for medical and embedded products</a>",
+        "<a href=\"/photometry-testing/\">Photometry testing for LED products</a>",
+        "<a href=\"/nabl-scope-certificate-india/\">NABL scope and certificates</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is electronics testing?",
+      "paragraphs": [
+        "Electronics testing checks that an electronic product is safe to use and does not cause or suffer from electromagnetic interference. For most products it means safety testing to a standard such as IEC 62368-1 and EMC testing to standards such as CISPR 32 and IEC 61000-4."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Which standard applies to IT and audio-video equipment?",
+      "paragraphs": [
+        "IEC 62368-1 is the current safety standard for IT, audio-video and communication equipment. It replaced IEC 60950-1 and IEC 60065. In India, IS 13252 (Part 1) is still referred to for some IT equipment."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Do you also do EMC testing for electronic products?",
+      "paragraphs": [
+        "Yes. Emission and immunity testing is done in our <a href=\"/emc-emi-testing/\">EMC laboratory</a>, so safety and EMC can be booked together."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Is your electronics testing lab NABL accredited?",
+      "paragraphs": [
+        "Yes. ITC India's electronics testing is accredited by NABL. The accredited tests are listed in our <a href=\"/nabl-scope-certificate-india/\">NABL scope</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How many samples are needed for electronics testing?",
+      "paragraphs": [
+        "It depends on the standard and the tests. Safety and EMC testing often need separate samples. We confirm the number in the quotation."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/iec-62368-1-2023-testing/",
+      "label": "IEC 62368-1:2023 testing"
+    },
+    {
+      "href": "/ups-testing/",
+      "label": "UPS testing"
+    },
+    {
+      "href": "/emc-emi-testing/",
+      "label": "EMC and EMI testing"
+    }
+  ],
+  "seoTitle": "Electronics Testing Lab | Product Safety & EMC | ITC India",
+  "metaDescription": "Electronic product testing in India: IT and AV safety to IEC 62368-1, EMC, power supplies, UPS, inverters and telecom equipment. Get a quote.",
+  "canonical": "https://www.itcindia.org/electronic-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – handover doc → \"Electronic hub\"",
+  "wpType": "page",
+  "datePublished": "2018-07-20T04:42:39+00:00",
+  "dateModified": "2020-09-06T14:50:16+00:00",
+  "heroAlt": "Electronic product testing – Electronic Testing Services",
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+}

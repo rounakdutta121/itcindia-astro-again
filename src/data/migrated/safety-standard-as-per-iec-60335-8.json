@@ -1,0 +1,192 @@
+{
+  "hero": "/images/page-heroes/safety-standard-as-per-iec-60335-8.webp",
+  "heroPortrait": "/images/page-heroes/safety-standard-as-per-iec-60335-8.webp",
+  "generatedIntro": "/images/page-sections/safety-standard-as-per-iec-60335-8-s1.webp",
+  "generatedMid": "/images/page-sections/safety-standard-as-per-iec-60335-8-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/safety-standard-as-per-iec-60335-8-s1.webp",
+    "/images/page-sections/safety-standard-as-per-iec-60335-8-s2.webp",
+    "/images/page-sections/safety-standard-as-per-iec-60335-8-s3.webp",
+    "/images/page-sections/safety-standard-as-per-iec-60335-8-s4.webp",
+    "/images/page-sections/safety-standard-as-per-iec-60335-8-s5.webp",
+    "/images/page-sections/safety-standard-as-per-iec-60335-8-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "FIX_TITLE",
+  "note": "733 | ALL-CAPS title | KEEP – fix title case",
+  "slug": "safety-standard-as-per-iec-60335-8",
+  "path": "/safety-standard-as-per-iec-60335-8/",
+  "source": "https://www.itcindia.org/safety-standard-as-per-iec-60335-8/",
+  "ok": true,
+  "title": "SAFETY STANDARD AS PER IEC 60335-8 - Electrical Safety Testing Laboratory",
+  "h1": "Safety Standard as per IEC 60335-8",
+  "description": "SAFETY STANDARD AS PER IEC 60335-8 is an international safety standard that applies to household and similar electrical appliances.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Are you concerned about the safety of your electrical appliances? Do you want to ensure that they meet the highest standards of quality and performance? Look no further! we will explore the world of IEC 60335-8, a safety standard that is revolutionizing the way we think about household appliances.",
+        "Whether you’re a manufacturer or a consumer, understanding and implementing this standard can have significant benefits for everyone involved. So, let’s dive in and discover how IEC 60335-8 is shaping the future of appliance safety!"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What Is IEC 60335-8?",
+      "paragraphs": [
+        "SAFETY STANDARD AS PER IEC 60335-8 is an international safety standard that applies to household and similar electrical appliances. It sets out the requirements for ensuring the safety of these appliances, protecting both consumers and users from potential hazards. This standard covers a wide range of products, including kitchen appliances, cleaning equipment, heating devices, and more. Its primary focus is on preventing electric shock, fire hazards, and other risks associated with using electrical appliances in our daily lives. The IEC (International Electrotechnical Commission) developed this standard to establish a consistent set of safety guidelines that manufacturers must adhere to when designing and producing their products. By complying with IEC 60335-8, manufacturers can demonstrate their commitment to providing safe and reliable appliances for consumers worldwide. One key aspect of this standard is the requirement for thorough testing and evaluation of each appliance’s construction materials, design features, insulation systems, protective measures against moisture ingress or overheating. This ensures that any potential risks are identified early on in the development process. Moreover, IEC 60335-8 also addresses product labeling requirements to ensure clear information about proper usage instructions and any specific precautions that users need to be aware of while operating household electrical appliances safely. IEC 60335-8 plays a crucial role in safeguarding consumers’ well-being by setting stringent safety standards for household electrical appliances. By adhering to these guidelines during manufacturing processes and conducting rigorous testing procedures before releasing products into the marketplaces globally ensures consumer confidence in their purchases knowing they have been built with safety as a top priority"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "The Benefits of IEC 60335-8",
+      "paragraphs": [
+        "IEC 60335-8 is not just another safety standard. It brings numerous benefits to manufacturers, consumers, and regulators alike. For manufacturers, compliance with IEC 60335-8 ensures that their products meet the highest safety standards. This helps build trust with customers and protects brand reputation. By implementing the requirements outlined in this standard, manufacturers can reduce the risk of accidents or hazards associated with their products. Consumers also reap the rewards of IEC 60335-8. They can have peace of mind knowing that electrical appliances they purchase are safe to use. This standard sets strict guidelines for product design, construction materials, and performance testing to prevent potential harm to users. Regulators benefit from IEC 60335-8 as well. It provides a clear framework for evaluating and certifying electrical appliances for market entry. With standardized safety requirements in place, regulators can ensure consistent levels of consumer protection across different jurisdictions. IEC 60335-8 plays a crucial role in enhancing product safety and minimizing risks associated with electrical appliances. Its implementation promotes industry-wide best practices while safeguarding consumers’ well-being."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Implementing safety standards is crucial in ensuring the well-being and protection of consumers. IEC 60335-8 plays a significant role in establishing safety requirements for household appliances that use fluids for cooling or heating purposes. By adhering to these standards, manufacturers can ensure that their products are safe, reliable, and durable. The implementation of IEC 60335-8 not only benefits manufacturers but also provides peace of mind to consumers. This standard ensures that household appliances meet specific safety criteria, reducing the risk of accidents and injury caused by faulty or substandard products. To implement IEC 60335-8 effectively, manufacturers should carefully study the requirements outlined in the standard and make necessary adjustments to their design and manufacturing processes. Regular testing and inspections should be conducted to maintain compliance with the set guidelines. By prioritizing safety standards like IEC 60335-8, manufacturers can build trust with their customers while ensuring product quality. Consumers can feel confident knowing that they are using appliances that have undergone rigorous testing for safety hazards. IEC 60335-8 serves as an essential benchmark for maintaining high safety standards in household appliances. Its implementation brings numerous benefits both for manufacturers and consumers alike. By complying with this standard, companies demonstrate their commitment to producing safe and reliable products while enhancing consumer confidence in their brand."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/safety-standard-as-per-iec-60335-8/3defa5718b5b.webp",
+      "alt": "Group of household appliances including refrigerators, washing machine and oven"
+    },
+    {
+      "src": "/images/migrated/safety-standard-as-per-iec-60335-8/001be1300b5c.webp",
+      "alt": "Espresso machine, toaster, blender, kettle and microwave, household appliances covered by IEC 60335 safety testing"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/safety-standard-as-per-iec-60335-8/3defa5718b5b.webp",
+      "alt": "Group of household appliances including refrigerators, washing machine and oven"
+    },
+    {
+      "src": "/images/migrated/safety-standard-as-per-iec-60335-8/001be1300b5c.webp",
+      "alt": "Espresso machine, toaster, blender, kettle and microwave, household appliances covered by IEC 60335 safety testing"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "IEC 60335-2-8 Shaver & Hair Clipper Safety | ITC India",
+  "metaDescription": "Safety testing of shavers, hair clippers and similar appliances as per IEC 60335-2-8 at ITC India's NABL lab. Serving clients across India. Get a quote today.",
+  "canonical": "https://www.itcindia.org/safety-standard-as-per-iec-60335-8/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2023-08-18T06:55:54+00:00",
+  "dateModified": "2023-08-18T06:56:00+00:00",
+  "ogImage": "/wp-content/uploads/2023/08/Capture-2.webp",
+  "heroAlt": "Household appliance safety testing – Safety Standard as per IEC 60335-8"
+}

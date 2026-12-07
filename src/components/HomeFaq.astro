@@ -1,0 +1,21 @@
+---
+import { company, homeFaqs } from '../data/content'
+---
+
+<section class="home-faq factory-bg factory-bg--dots factory-bg--on-dark" id="faq">
+  <div class="wrap home-faq__layout">
+    <header class="home-faq__head">
+      <p class="eyebrow">FAQ</p>
+      <h2 class="display">Frequently Asked Questions</h2>
+      <p>Still unsure about scope? Call{' '}<a href={`tel:${company.phone}`}>{company.phoneDisplay}</a> or reach us on{' '}<a href={company.whatsappHref} target="_blank" rel="noreferrer">{company.whatsappLabel}</a>.</p>
+    </header>
+    <div class="home-faq__list">
+      {homeFaqs.map((item, i) => (
+        <details class="home-faq__item">
+          <summary><h3 class="faq-q">{i + 1}. {item.q}</h3></summary>
+          <p>{item.a}</p>
+        </details>
+      ))}
+    </div>
+  </div>
+</section>

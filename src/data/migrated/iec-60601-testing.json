@@ -1,0 +1,388 @@
+{
+  "hero": "/images/page-heroes/iec-60601-testing.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-testing.webp",
+  "generatedIntro": "/images/page-sections/iec-60601-testing-s1.webp",
+  "generatedMid": "/images/page-sections/iec-60601-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/iec-60601-testing-s1.webp",
+    "/images/page-sections/iec-60601-testing-s2.webp",
+    "/images/page-sections/iec-60601-testing-s3.webp",
+    "/images/page-sections/iec-60601-testing-s4.webp",
+    "/images/page-sections/iec-60601-testing-s5.webp",
+    "/images/page-sections/iec-60601-testing-s6.webp"
+  ],
+  "category": "medical",
+  "action": "REWRITE",
+  "note": "0 / 13 | 462 | no meta, no H2 | REWRITE – Electro-Medical hub, P13 (full text in Content tab); 2,106 backlinks, keep URL",
+  "slug": "iec-60601-testing",
+  "path": "/iec-60601-testing/",
+  "source": "https://www.itcindia.org/iec-60601-testing/",
+  "ok": true,
+  "title": "IEC 60601 Testing - Electrical Safety Testing Laboratory",
+  "h1": "IEC 60601 Medical Device Testing Lab",
+  "description": "Manufacturers of Electrical Medical Equipment who wish to introduce their product in the European Market, must ensure that their products are CE marked, indicating that their products comply with the applicable European Medical Directive. For this, understanding and meeting the requirements of EN 60601 for all such manufacturers is essential.Thank you for reading this post,…Read More+",
+  "sections": [
+    {
+      "heading": "IEC 60601 testing lab for medical electrical equipment",
+      "paragraphs": [
+        "ITC India is an NABL-accredited laboratory in Mohali, Punjab for IEC 60601 testing of medical electrical equipment. We test to IEC 60601-1 (basic safety and essential performance), IEC 60601-1-2 (EMC) and the particular IEC 60601-2-x and ISO 80601-2-x standards for specific devices. Our test reports support CE marking, CDSCO licensing and export approvals."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Manufacturers of Electrical Medical Equipment who wish to introduce their product in the European Market, must ensure that their products are CE marked, indicating that their products comply with the applicable European Medical Directive. For this, understanding and meeting the requirements of EN 60601 for all such manufacturers is essential.",
+        "IEC 60601-1 defines electromedical products as, ‘equipment provided with no more than one connection to a particular supply mains and intended to diagnose, treat or monitor the patient under medical supervision, and which makes physical or electrical contact with the patient and/or detects such energy transfer to or from the patient.’",
+        "IEC 60601-1 has become a global benchmark for electrical medical equipment and many companies view compliance with it as de-facto requirement for most markets."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Some of the medical equipments covered are:",
+      "paragraphs": [],
+      "bullets": [
+        "Patient ventilators",
+        "Medical lasers",
+        "Patient monitors",
+        "High frequency surgical equipment",
+        "Cardiac Defibrillators etc."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Some of the risks related to medical equipment are:",
+      "paragraphs": [],
+      "bullets": [
+        "Excessive current may lead to an electric shock to the patient or user.",
+        "Probability of burns, caused by high frequency surgical equipment.",
+        "Increase respiration by pressure caused by abnormal working of ventilators",
+        "Ventricular fibrillation (VF), caused by leak currents of devices etc."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Some of the requirements of the standard are:",
+      "paragraphs": [],
+      "bullets": [
+        "Mechanical requirements: The enclosure of the device should be sufficiently strong to stand the wear and tear of normal use.",
+        "Markings: IEC has defined a list of details that must be specified on the product’s name tag. It should include the information of the manufacturer, its electrical requirements, model number etc.",
+        "Earthing: It refers to how the device is connected to the earth or safety ground connection of an electrical power supply to ensure safety is provided in the event of an electrical fault.",
+        "Electrical: The standard requires that the medical device operate safely both in normal conditions as well as in the event of ‘single fault’."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Why choose ITC India?",
+      "paragraphs": [],
+      "bullets": [
+        "ITC India Pvt Ltd is an NABL accredited laboratory to test Medical equipments as per IEC 60601-1.",
+        "All the testing is done with the highly accurate and calibrated machines.",
+        "Qualified engineers are appointed to do the testing of medical products.",
+        "We are customer driven and responsive and always update the client of failed tests with photographs and videos for support.",
+        "We continuously improve our quality of testing without any compromise on integrity."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related articles",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/what-is-infant-incubator/\">What is Infant Incubator?</a>",
+        "<a href=\"/iec-60601-1/\">What is IEC 60601-1?</a>",
+        "<a href=\"/medical-electrical-equipment/\">What is Medical Electrical Equipment?</a>",
+        "<a href=\"/iec-60601-1-defibrillation-proof-applied-parts/\">IEC 60601-1 Defibrillation Proof Applied Parts</a>",
+        "<a href=\"/protection-against-patient-entrapment-in-non-moving-parts/\">Protection Against Patient Entrapment in Non Moving Parts</a>",
+        "<a href=\"/safe-working-load-test-on-medical-beds/\">Safe Working Load Test on Medical Beds</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "The IEC 60601 family of standards",
+      "paragraphs": [
+        "IEC 60601-1 is the general standard. Collateral standards add requirements on one topic, and particular standards set the rules for one type of device."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Standard",
+            "What it covers"
+          ],
+          "rows": [
+            [
+              "IEC 60601-1",
+              "General requirements for basic safety and essential performance"
+            ],
+            [
+              "IEC 60601-1-2",
+              "Electromagnetic compatibility (EMC)"
+            ],
+            [
+              "IEC 60601-1-6",
+              "Usability (with IEC 62366-1)"
+            ],
+            [
+              "IEC 60601-1-8",
+              "Alarm systems"
+            ],
+            [
+              "IEC 60601-1-11",
+              "Home healthcare environment"
+            ],
+            [
+              "IEC 60601-2-x / ISO 80601-2-x",
+              "Particular requirements for a specific device type"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "IEC 60601-1 electrical safety tests",
+      "paragraphs": [
+        "Typical tests in an IEC 60601-1 programme:"
+      ],
+      "bullets": [
+        "Earth leakage current test",
+        "Touch current, patient leakage current and patient auxiliary current",
+        "Dielectric strength and insulation, creepage and clearance distances",
+        "Protective earth resistance",
+        "Temperature rise and single-fault conditions",
+        "Mechanical strength, stability and <a href=\"/iec-60601-1-defibrillation-proof-applied-parts/\">defibrillation-proof applied parts</a>",
+        "Markings, labels and accompanying documents"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Particular standards we test to",
+      "paragraphs": [
+        "Examples of device-specific standards in our scope:"
+      ],
+      "bullets": [
+        "<a href=\"/iec-60601-2-2-testing-services/\">IEC 60601-2-2 high-frequency surgical equipment</a>",
+        "<a href=\"/iec-60601-2-10/\">IEC 60601-2-10 nerve and muscle stimulators</a>",
+        "<a href=\"/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/\">IEC 60601-2-19 infant incubators</a>",
+        "<a href=\"/iec-60601-2-20-testing/\">IEC 60601-2-20 infant transport incubators</a>",
+        "<a href=\"/iec-60601-2-27-testing/\">IEC 60601-2-27 ECG monitoring equipment</a>",
+        "<a href=\"/iec-60601-2-52-the-safety-standard-for-medical-beds/\">IEC 60601-2-52 medical beds</a>",
+        "<a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">ISO 80601-2-12 critical care ventilators</a>",
+        "<a href=\"/iec-80601-2-49-testing/\">IEC 80601-2-49 patient monitors</a>",
+        "<a href=\"/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/\">ISO 80601-2-61 pulse oximeters</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IEC 60601-1-2 EMC testing",
+      "paragraphs": [
+        "Medical devices must also pass EMC testing to IEC 60601-1-2: emissions, and immunity to ESD, radiated fields, fast transients, surges and voltage dips. See <a href=\"/iec-60601-1-2-emc-testing/\">IEC 60601-1-2 EMC testing</a> and <a href=\"/emi-emc-for-medical-devices/\">EMI/EMC for medical devices</a>. Know more on <a href=\"/electrical-safety-testing-for-medical-device/\">medical device testing</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How to prepare your device for IEC 60601 testing",
+      "paragraphs": [
+        "Having these documents ready makes the test faster:"
+      ],
+      "bullets": [
+        "Device classification: Class I or II, and type B, BF or CF applied parts",
+        "Risk management file (ISO 14971) and the definition of essential performance",
+        "User manual, labels and technical description",
+        "Samples with all accessories, cables and test software",
+        "Software documentation where the device has software (<a href=\"/software-testing/\">IEC 62304</a>)"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Do you wish to get your medical device tested?",
+      "paragraphs": [
+        "Send the device type and the IEC 60601 part that applies. We reply with the scope and a quotation.",
+        "Mail us at info@itcindia.org to get your quote today."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is IEC 60601?",
+      "paragraphs": [
+        "IEC 60601 is the series of international standards for the safety and essential performance of medical electrical equipment. IEC 60601-1 is the general standard; collateral and particular standards add requirements for topics such as EMC and for specific device types."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the difference between IEC 60601-1 and IEC 60601-1-2?",
+      "paragraphs": [
+        "IEC 60601-1 covers electrical, mechanical and thermal safety and essential performance. IEC 60601-1-2 covers electromagnetic compatibility: the emissions from the device and its immunity to interference. Most devices need both."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Which edition of IEC 60601-1 is current?",
+      "paragraphs": [
+        "The current version is IEC 60601-1:2005 with Amendment 1 (2012) and Amendment 2 (2020), often called edition 3.2. Check which edition your target market and notified body accept."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the difference between IEC 61010 and IEC 60601?",
+      "paragraphs": [
+        "IEC 60601 is for medical electrical equipment used on or near patients. IEC 61010 is for laboratory and measuring equipment; in vitro diagnostic equipment is covered by <a href=\"/iec-61010-2-101-testing-services/\">IEC 61010-2-101</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/iec-60601-testing/078ddcef8fe9.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/iec-60601-testing/21ccfaa8436e.webp",
+      "alt": "IEC 60601 testing"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/iec-60601-testing/078ddcef8fe9.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/iec-60601-testing/21ccfaa8436e.webp",
+      "alt": "IEC 60601 testing"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "IEC 60601 Testing Lab for Medical Devices | ITC India",
+  "metaDescription": "IEC 60601-1 safety and essential performance testing for medical devices, plus IEC 60601-1-2 EMC and 2-x particular standards. NABL lab, Mohali.",
+  "canonical": "https://www.itcindia.org/iec-60601-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – audit doc, tab \"Ready-to-Use Content\" → IEC 60601 hub",
+  "wpType": "page",
+  "datePublished": "2019-01-11T07:05:01+00:00",
+  "dateModified": "2020-12-05T07:41:06+00:00",
+  "ogImage": "/wp-content/uploads/2019/01/IEC-60601-testing.jpg",
+  "heroAlt": "Medical device electrical safety test – IEC 60601 Medical Device Testing Lab",
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+}

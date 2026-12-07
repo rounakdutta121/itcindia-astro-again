@@ -1,0 +1,67 @@
+---
+import type { ContentTable } from '../../lib/pages'
+import type { CellFigure } from '../../lib/migrated'
+import { realTables } from '../../lib/migrated'
+import LinkedText from './LinkedText.astro'
+
+type Props = { tables?: ContentTable[]; cells?: CellFigure[] }
+const list = realTables(Astro.props.tables)
+const cells = Astro.props.cells || []
+/** Image that sat in this cell on the old page (image layout fix, Dec 2026). */
+const figAt = (table: ContentTable, row: number, col: number) =>
+  cells.find((c) => c.table === table && c.row === row && c.col === col)?.fig
+---
+
+{
+  list.map((table) => (
+    <div class="vib-distinctions__table-wrap migrated-article__table" role="region" aria-label="Reference table">
+      <table class="vib-distinctions__table">
+        {table.headers?.length ? (
+          <thead>
+            <tr>
+              {table.headers.map((h) => (
+                <th scope="col">{h}</th>
+              ))}
+            </tr>
+          </thead>
+        ) : null}
+        <tbody>
+          {table.rows.map((row, ri) => {
+            const width = Math.max(row.length, table.headers?.length || 0)
+            return (
+              <tr>
+                {Array.from({ length: width }, (_, ci) => {
+                  const cell = row[ci]
+                  const fig = figAt(table, ri, ci)
+                  if (cell === undefined && !fig) return null
+                  const img = fig ? (
+                    <img
+                      class="mig-cell-img"
+                      src={fig.src}
+                      alt={fig.alt || ''}
+                      width={fig.w || 150}
+                      height={fig.h || 150}
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  ) : null
+                  return ci === 0 ? (
+                    <th scope="row">
+                      <LinkedText text={cell || ''} />
+                      {img}
+                    </th>
+                  ) : (
+                    <td>
+                      <LinkedText text={cell || ''} />
+                      {img}
+                    </td>
+                  )
+                })}
+              </tr>
+            )
+          })}
+        </tbody>
+      </table>
+    </div>
+  ))
+}

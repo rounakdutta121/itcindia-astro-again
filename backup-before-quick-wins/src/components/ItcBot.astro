@@ -1,0 +1,28 @@
+---
+/**
+ * ITC Bot chat widget (same embed as the deployed itc-wine.vercel.app build).
+ * The bot app runs at BOT_ORIGIN inside a fixed iframe; it posts { type: 'itc-bot-state', open, expanded }
+ * and this script resizes the frame. Styles: styles/components/FloatingActions.css (#itc-bot-frame).
+ */
+const BOT_ORIGIN = 'https://itc-frontend-five.vercel.app'
+---
+
+<iframe
+  id="itc-bot-frame"
+  src={`${BOT_ORIGIN}/`}
+  title="ITC Bot Frontend"
+  allowtransparency="true"
+  allow="microphone"
+  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<script is:inline define:vars={{ BOT_ORIGIN }}>
+  const frame = document.getElementById('itc-bot-frame')
+  if (frame) {
+    window.addEventListener('message', (event) => {
+      if (event.origin !== BOT_ORIGIN) return
+      if (!event.data || event.data.type !== 'itc-bot-state') return
+      const { open, expanded } = event.data
+      frame.classList.toggle('open', !!open)
+      frame.classList.toggle('expanded', !!open && !!expanded)
+    })
+  }
+</script>

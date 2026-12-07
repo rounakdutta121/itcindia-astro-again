@@ -1,0 +1,451 @@
+{
+  "hero": "/images/page-heroes/en-301-489-19-testing.webp",
+  "heroPortrait": "/images/page-heroes/en-301-489-19-testing.webp",
+  "generatedIntro": "/images/page-sections/en-301-489-19-testing-s1.webp",
+  "generatedMid": "/images/page-sections/en-301-489-19-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/en-301-489-19-testing-s1.webp",
+    "/images/page-sections/en-301-489-19-testing-s2.webp",
+    "/images/page-sections/en-301-489-19-testing-s3.webp",
+    "/images/page-sections/en-301-489-19-testing-s4.webp",
+    "/images/page-sections/en-301-489-19-testing-s5.webp",
+    "/images/page-sections/en-301-489-19-testing-s6.webp",
+    "/images/page-sections/en-301-489-19-testing-s7.webp",
+    "/images/page-sections/en-301-489-19-testing-s8.webp",
+    "/images/page-sections/en-301-489-19-testing-s9.webp",
+    "/images/page-sections/en-301-489-19-testing-s10.webp",
+    "/images/page-sections/en-301-489-19-testing-s11.webp",
+    "/images/page-sections/en-301-489-19-testing-s12.webp",
+    "/images/page-sections/en-301-489-19-testing-s13.webp",
+    "/images/page-sections/en-301-489-19-testing-s14.webp",
+    "/images/page-sections/en-301-489-19-testing-s15.webp",
+    "/images/page-sections/en-301-489-19-testing-s16.webp"
+  ],
+  "category": "electrical",
+  "action": "ADD",
+  "note": "601 | 2 img no alt | KEEP – add FAQ schema",
+  "slug": "en-301-489-19-testing",
+  "path": "/en-301-489-19-testing/",
+  "source": "https://www.itcindia.org/en-301-489-19-testing/",
+  "ok": true,
+  "title": "EN 301 489-19 Testing for GNSS Devices",
+  "h1": "EN 301 489-19 V2.2.1 Testing – EMC for GNSS Receivers",
+  "description": "EN 301 489-19 V2.2.1 EMC testing services for GNSS receivers. Complete compliance support for CE marking under the Radio Equipment Directive.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "EN 301 489-19 V2.2.1 testing applies to Global Navigation Satellite System (GNSS) receivers operating under the Radio Equipment Directive (RED). This standard defines electromagnetic compatibility (EMC) requirements specifically for equipment such as GPS, Galileo, GLONASS, and BeiDou receivers.",
+        "At ITC India, we conduct EN 301 489-19 V2.2.1 testing to ensure your GNSS-enabled devices meet European compliance requirements before CE marking.",
+        "For general EMC framework requirements, this standard must be read together with 👉 EN 301 489-1 (EMC common requirements for radio equipment)."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is EN 301 489-19?",
+      "paragraphs": [
+        "EN 301 489-19 is a product-specific EMC standard developed by 👉 European Telecommunications Standards Institute (ETSI)."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "It applies to",
+      "paragraphs": [],
+      "bullets": [
+        "Standalone GNSS receivers",
+        "Integrated GNSS modules",
+        "Navigation systems",
+        "Automotive GPS units",
+        "Tracking and telematics devices",
+        "Marine navigation equipment"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "The standard ensures that GNSS equipment",
+      "paragraphs": [],
+      "bullets": [
+        "Does not generate excessive electromagnetic disturbances",
+        "Remains immune to external electromagnetic interference"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Why EN 301 489-19 Testing is Important",
+      "paragraphs": [
+        "GNSS receivers operate with very weak satellite signals. Even small electromagnetic disturbances can affect positioning accuracy."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Therefore, compliance ensures",
+      "paragraphs": [],
+      "bullets": [
+        "Stable signal reception",
+        "Reliable navigation performance",
+        "Protection against interference",
+        "Market access in the European Union",
+        "Smooth CE certification under the Radio Equipment Directive"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Key Test Requirements Under EN 301 489-19 V2.2.1",
+      "paragraphs": [
+        "Testing is performed along with EN 301 489-1 requirements."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Emission Tests",
+      "paragraphs": [],
+      "bullets": [
+        "Radiated emissions",
+        "Conducted emissions",
+        "Harmonic current emissions",
+        "Voltage fluctuations and flicker"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Immunity Tests",
+      "paragraphs": [
+        "For related residential immunity testing, you may also refer to: 👉 <a href=\"/iec-61000-6-1-emc-testing\">https://www.itcindia.org/iec-61000-6-1-emc-testing/</a>",
+        "For emission testing in residential environments: 👉 https://www.itcindia.org/iec-61000-6-3-emc-testing/",
+        "IEC 60601-1-2 (if medical GNSS device) <a href=\"/iec-60601-1-2-emc-testing\">https://www.itcindia.org/iec-60601-1-2-emc-testing/</a>"
+      ],
+      "bullets": [
+        "Electrostatic discharge (ESD)",
+        "Radiated RF immunity",
+        "Conducted RF immunity",
+        "Electrical fast transients (EFT)",
+        "Surge immunity",
+        "Voltage dips and interruptions"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "EN 301 489-19 vs EN 301 489-1 – Comparison Table",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Parameter",
+            "EN 301 489-1",
+            "EN 301 489-19"
+          ],
+          "rows": [
+            [
+              "Type",
+              "Generic EMC Standard",
+              "Product-Specific EMC Standard"
+            ],
+            [
+              "Applies To",
+              "All radio equipment",
+              "GNSS receivers only"
+            ],
+            [
+              "Scope",
+              "Common EMC requirements",
+              "GNSS-specific performance criteria"
+            ],
+            [
+              "Used Alone?",
+              "No",
+              "Must be read with EN 301 489-1"
+            ],
+            [
+              "Under RED?",
+              "Yes",
+              "Yes"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "EN 301 489-19 vs IEC 61000-6-1 – Quick Difference",
+      "paragraphs": [
+        "This comparison helps manufacturers understand which pathway applies to their product."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Feature",
+            "EN 301 489-19",
+            "IEC 61000-6-1"
+          ],
+          "rows": [
+            [
+              "Region",
+              "Europe",
+              "International"
+            ],
+            [
+              "Directive",
+              "Radio Equipment Directive",
+              "EMC Directive"
+            ],
+            [
+              "Device Type",
+              "GNSS radio receivers",
+              "Residential/Commercial equipment"
+            ],
+            [
+              "Radio Testing Included",
+              "Yes",
+              "No"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Our EN 301 489-19 Testing Process",
+      "paragraphs": [
+        "At ITC India, we follow a structured and transparent process:",
+        "We ensure minimal test delays and clear communication throughout the project."
+      ],
+      "bullets": [
+        "Product evaluation and document review",
+        "Test plan preparation",
+        "Pre-compliance assessment (optional but recommended)",
+        "Full EMC testing",
+        "Technical file documentation support",
+        "Final test report for CE marking"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What Makes ITC India Different?",
+      "paragraphs": [
+        "Most labs only perform testing. We go beyond testing."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Unique Support We Provide:",
+      "paragraphs": [
+        "✔ Pre-compliance design guidance ✔ Risk assessment for GNSS sensitivity ✔ Performance monitoring during immunity testing ✔ RED documentation guidance ✔ Faster turnaround time ✔ Clear fail-analysis support",
+        "Many laboratories do not evaluate GNSS positioning performance during EMC immunity stress. We monitor performance degradation and help identify root causes.",
+        "This reduces retesting time and certification delays."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Applications of EN 301 489-19 Testing",
+      "paragraphs": [],
+      "bullets": [
+        "Automotive navigation systems",
+        "Fleet tracking devices",
+        "Drone navigation modules",
+        "Marine GPS equipment",
+        "Industrial positioning systems",
+        "Telecom synchronization equipment"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "External Reference",
+      "paragraphs": [
+        "For official standard details, refer to: European Telecommunications Standards Institute (ETSI) https://www.etsi.org"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "1. Is EN 301 489-19 mandatory for CE marking?",
+      "paragraphs": [
+        "Yes. GNSS radio receivers placed in the EU market must comply with this standard under the Radio Equipment Directive."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "2. Is EN 301 489-1 also required?",
+      "paragraphs": [
+        "Yes. EN 301 489-19 must be read together with EN 301 489-1."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "3. Does this testing include radio performance testing?",
+      "paragraphs": [
+        "No. EMC testing evaluates electromagnetic compatibility. Separate radio performance standards may apply."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "4. How long does testing take?",
+      "paragraphs": [
+        "Typically 5–7 working days depending on product complexity."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "5. Can integrated GNSS modules be tested?",
+      "paragraphs": [
+        "Yes. Both standalone and integrated modules can be tested."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/en-301-489-19-testing/cc93528b3d02.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/en-301-489-19-testing/cc93528b3d02.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "EN 301 489-19 Testing for GNSS Devices | ITC India",
+  "metaDescription": "EN 301 489-19 V2.2.1 EMC testing services for GNSS receivers. Complete compliance support for CE marking under the Radio Equipment Directive.",
+  "canonical": "https://www.itcindia.org/en-301-489-19-testing/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
+  "contentHtml": "<p class=\"wp-block-paragraph\"><strong>EN 301 489-19 V2.2.1 testing</strong> applies to <strong>Global Navigation Satellite System (GNSS) receivers</strong> operating under the Radio Equipment Directive (RED). This standard defines electromagnetic compatibility (EMC) requirements specifically for equipment such as GPS, Galileo, GLONASS, and BeiDou receivers.</p>\n\n<p class=\"wp-block-paragraph\">At ITC India, we conduct EN 301 489-19 V2.2.1 testing to ensure your GNSS-enabled devices meet European compliance requirements before CE marking.</p>\n\n<p class=\"wp-block-paragraph\">For general EMC framework requirements, this standard must be read together with<br>👉 EN 301 489-1 (EMC common requirements for radio equipment).</p>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM.webp\"><img decoding=\"async\" width=\"1024\" height=\"683\" src=\"/wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM-1024x683.webp\" alt=\"GNSS receiver antenna on a tripod in an anechoic chamber with a laptop, for EN 301 489-19 EMC testing\" class=\"wp-image-6898\" srcset=\"/wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM-1024x683.webp 1024w, /wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM-300x200.webp 300w, /wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM-768x512.webp 768w, /wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM-380x254.webp 380w, /wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM-272x182.webp 272w, /wp-content/uploads/2026/02/ChatGPT-Image-Feb-19-2026-12_38_54-PM.webp 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></a></figure>\n\n<h2 class=\"wp-block-heading\"><strong>What is EN 301 489-19?</strong></h2>\n\n<p class=\"wp-block-paragraph\">EN 301 489-19 is a <strong>product-specific EMC standard</strong> developed by<br>👉 European Telecommunications Standards Institute (ETSI).</p>\n\n<p class=\"wp-block-paragraph\">It applies to:</p>\n\n<ul class=\"wp-block-list\">\n<li>Standalone GNSS receivers</li>\n\n<li>Integrated GNSS modules</li>\n\n<li>Navigation systems</li>\n\n<li>Automotive GPS units</li>\n\n<li>Tracking and telematics devices</li>\n\n<li>Marine navigation equipment</li>\n</ul>\n\n<p class=\"wp-block-paragraph\">The standard ensures that GNSS equipment:</p>\n\n<ul class=\"wp-block-list\">\n<li>Does not generate excessive electromagnetic disturbances</li>\n\n<li>Remains immune to external electromagnetic interference</li>\n</ul>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>Why EN 301 489-19 Testing is Important</strong></h2>\n\n<p class=\"wp-block-paragraph\">GNSS receivers operate with very weak satellite signals. Even small electromagnetic disturbances can affect positioning accuracy.</p>\n\n<p class=\"wp-block-paragraph\">Therefore, compliance ensures:</p>\n\n<ul class=\"wp-block-list\">\n<li>Stable signal reception</li>\n\n<li>Reliable navigation performance</li>\n\n<li>Protection against interference</li>\n\n<li>Market access in the European Union</li>\n\n<li>Smooth CE certification under the Radio Equipment Directive</li>\n</ul>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>Key Test Requirements Under EN 301 489-19 V2.2.1</strong></h2>\n\n<p class=\"wp-block-paragraph\">Testing is performed along with EN 301 489-1 requirements.</p>\n\n<h3 class=\"wp-block-heading\"><strong>Emission Tests</strong></h3>\n\n<ul class=\"wp-block-list\">\n<li>Radiated emissions</li>\n\n<li>Conducted emissions</li>\n\n<li>Harmonic current emissions</li>\n\n<li>Voltage fluctuations and flicker</li>\n</ul>\n\n<h3 class=\"wp-block-heading\"><strong>Immunity Tests</strong></h3>\n\n<ul class=\"wp-block-list\">\n<li>Electrostatic discharge (ESD)</li>\n\n<li>Radiated RF immunity</li>\n\n<li>Conducted RF immunity</li>\n\n<li>Electrical fast transients (EFT)</li>\n\n<li>Surge immunity</li>\n\n<li>Voltage dips and interruptions</li>\n</ul>\n\n<p class=\"wp-block-paragraph\">For related residential immunity testing, you may also refer to:<br>👉 <a href=\"/iec-61000-6-1-emc-testing/\">https://www.itcindia.org/iec-61000-6-1-emc-testing/</a></p>\n\n<p class=\"wp-block-paragraph\">For emission testing in residential environments:<br>👉 <a href=\"http://For emission testing in residential environments: 👉 https://www.itcindia.org/iec-61000-6-3-emc-testing/\">https://www.itcindia.org/iec-61000-6-3-emc-testing/</a></p>\n\n<p class=\"wp-block-paragraph\">IEC 60601-1-2 (if medical GNSS device)<br><a href=\"/iec-60601-1-2-emc-testing/\">https://www.itcindia.org/iec-60601-1-2-emc-testing/</a></p>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>EN 301 489-19 vs EN 301 489-1 – Comparison Table</strong></h2>\n\n<figure class=\"wp-block-table\"><table class=\"has-fixed-layout\"><thead><tr><th>Parameter</th><th>EN 301 489-1</th><th>EN 301 489-19</th></tr></thead><tbody><tr><td>Type</td><td>Generic EMC Standard</td><td>Product-Specific EMC Standard</td></tr><tr><td>Applies To</td><td>All radio equipment</td><td>GNSS receivers only</td></tr><tr><td>Scope</td><td>Common EMC requirements</td><td>GNSS-specific performance criteria</td></tr><tr><td>Used Alone?</td><td>No</td><td>Must be read with EN 301 489-1</td></tr><tr><td>Under RED?</td><td>Yes</td><td>Yes</td></tr></tbody></table></figure>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>EN 301 489-19 vs IEC 61000-6-1 – Quick Difference</strong></h2>\n\n<figure class=\"wp-block-table\"><table class=\"has-fixed-layout\"><thead><tr><th>Feature</th><th>EN 301 489-19</th><th>IEC 61000-6-1</th></tr></thead><tbody><tr><td>Region</td><td>Europe</td><td>International</td></tr><tr><td>Directive</td><td>Radio Equipment Directive</td><td>EMC Directive</td></tr><tr><td>Device Type</td><td>GNSS radio receivers</td><td>Residential/Commercial equipment</td></tr><tr><td>Radio Testing Included</td><td>Yes</td><td>No</td></tr></tbody></table></figure>\n\n<p class=\"wp-block-paragraph\">This comparison helps manufacturers understand which pathway applies to their product.</p>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>Our EN 301 489-19 Testing Process</strong></h2>\n\n<p class=\"wp-block-paragraph\">At ITC India, we follow a structured and transparent process:</p>\n\n<ol class=\"wp-block-list\">\n<li>Product evaluation and document review</li>\n\n<li>Test plan preparation</li>\n\n<li>Pre-compliance assessment (optional but recommended)</li>\n\n<li>Full EMC testing</li>\n\n<li>Technical file documentation support</li>\n\n<li>Final test report for CE marking</li>\n</ol>\n\n<p class=\"wp-block-paragraph\">We ensure minimal test delays and clear communication throughout the project.</p>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>What Makes ITC India Different?</strong></h2>\n\n<p class=\"wp-block-paragraph\">Most labs only perform testing. We go beyond testing.</p>\n\n<h3 class=\"wp-block-heading\">Unique Support We Provide:</h3>\n\n<p class=\"wp-block-paragraph\">✔ Pre-compliance design guidance<br>✔ Risk assessment for GNSS sensitivity<br>✔ Performance monitoring during immunity testing<br>✔ RED documentation guidance<br>✔ Faster turnaround time<br>✔ Clear fail-analysis support</p>\n\n<p class=\"wp-block-paragraph\">Many laboratories do not evaluate GNSS positioning performance during EMC immunity stress. We monitor performance degradation and help identify root causes.</p>\n\n<p class=\"wp-block-paragraph\">This reduces retesting time and certification delays.</p>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>Applications of EN 301 489-19 Testing</strong></h2>\n\n<ul class=\"wp-block-list\">\n<li>Automotive navigation systems</li>\n\n<li>Fleet tracking devices</li>\n\n<li>Drone navigation modules</li>\n\n<li>Marine GPS equipment</li>\n\n<li>Industrial positioning systems</li>\n\n<li>Telecom synchronization equipment</li>\n</ul>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\"><strong>External Reference</strong></h2>\n\n<p class=\"wp-block-paragraph\">For official standard details, refer to:<br>European Telecommunications Standards Institute (ETSI)<br><a href=\"https://www.etsi.org\">https://www.etsi.org</a></p>\n\n<hr class=\"wp-block-separator has-alpha-channel-opacity\">\n\n<h2 class=\"wp-block-heading\">Frequently Asked Questions (FAQ)</h2>\n\n<h3 class=\"wp-block-heading\"><strong>1. Is EN 301 489-19 mandatory for CE marking?</strong></h3>\n\n<p class=\"wp-block-paragraph\">Yes. GNSS radio receivers placed in the EU market must comply with this standard under the Radio Equipment Directive.</p>\n\n<h3 class=\"wp-block-heading\"><strong>2. Is EN 301 489-1 also required?</strong></h3>\n\n<p class=\"wp-block-paragraph\">Yes. EN 301 489-19 must be read together with EN 301 489-1.</p>\n\n<h3 class=\"wp-block-heading\"><strong>3. Does this testing include radio performance testing?</strong></h3>\n\n<p class=\"wp-block-paragraph\">No. EMC testing evaluates electromagnetic compatibility. Separate radio performance standards may apply.</p>\n\n<h3 class=\"wp-block-heading\"><strong>4. How long does testing take?</strong></h3>\n\n<p class=\"wp-block-paragraph\">Typically 5–7 working days depending on product complexity.</p>\n\n<h3 class=\"wp-block-heading\"><strong>5. Can integrated GNSS modules be tested?</strong></h3>\n\n<p class=\"wp-block-paragraph\">Yes. Both standalone and integrated modules can be tested.</p>\n\n<p class=\"wp-block-paragraph\"></p>",
+  "contentSource": "https://www.itcindia.org/en-301-489-19-testing/",
+  "contentImportedAt": "2026-11-29T05:47:05.047Z",
+  "wpType": "page",
+  "datePublished": "2026-02-19T07:08:12+00:00",
+  "dateModified": "2026-02-19T07:11:50+00:00",
+  "ogImage": "/wp-content/uploads/2026/02/en-301-489-19-testing-share-image.webp",
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – EN 301 489-19 V2.2.1 Testing – EMC for GNSS Receivers"
+}

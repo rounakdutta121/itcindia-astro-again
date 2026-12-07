@@ -1,0 +1,235 @@
+{
+  "hero": "/images/page-heroes/recyclability-test.webp",
+  "heroPortrait": "/images/page-heroes/recyclability-test.webp",
+  "generatedIntro": "/images/page-sections/recyclability-test-s1.webp",
+  "generatedMid": "/images/page-sections/recyclability-test-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/recyclability-test-s1.webp",
+    "/images/page-sections/recyclability-test-s2.webp",
+    "/images/page-sections/recyclability-test-s3.webp",
+    "/images/page-sections/recyclability-test-s4.webp",
+    "/images/page-sections/recyclability-test-s5.webp",
+    "/images/page-sections/recyclability-test-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "ADD",
+  "note": "574 | no meta, no H2 | LOW: add meta, H2s; receives /recycling-testing/",
+  "slug": "recyclability-test",
+  "path": "/recyclability-test/",
+  "source": "https://www.itcindia.org/recyclability-test/",
+  "ok": true,
+  "title": "Recyclability Test - Electrical Safety Testing Laboratory",
+  "h1": "Recyclability Test",
+  "description": "With increasing awareness and growing environmental concern about sustainability among consumers and manufacturers, the need to switch towards recyclable packaging and products is escalating at a faster pace.Thank you for reading this post, don't forget to subscribe! What is the CEPI Recyclability Test? The CEPI (Confederation of European Paper Industries) Recyclability Test is a comprehensive…Read More+",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "With increasing awareness and growing environmental concern about sustainability among consumers and manufacturers, the need to switch towards recyclable packaging and products is escalating at a faster pace."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the CEPI Recyclability Test?",
+      "paragraphs": [
+        "The CEPI (Confederation of European Paper Industries) Recyclability Test is a comprehensive assessment that evaluates the recyclability of fiber-based packaging materials. This test is crucial for manufacturers seeking to ensure their products meet the stringent requirements for sustainable and environment- friendly packaging.",
+        "At ITC India Pvt. Ltd., we are dedicated to supporting your sustainability goals by providing accurate and reliable CEPI Recyclability Testing services. Our expertise, state-of-the-art facilities, and unwavering commitment to excellence make us the ideal partner for businesses seeking to navigate the complexities of sustainable packaging solutions."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "ABOUT RECYCLABILITY METHOD",
+      "paragraphs": [
+        "CEPI recyclability test includes a laboratory method with specified test protocol containing essential processes namely pulping, screening and sheet formation to analyse and evaluate the recyclability of common grades of paper and board (paper and board-based materials and other cellulose fibre-based products, e.g. moulded fibre products) without the use of deinking technology."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "This test method provides an analysis of",
+      "paragraphs": [
+        "The recyclability test process and evaluation protocol developed by CEPI and 4evergreen can act as a pass-through criterion and a great source to boost recyclability validation across European countries in a harmonized way."
+      ],
+      "bullets": [
+        "The extent to which the fibers can be separated",
+        "Visual impurities",
+        "Visual appearance when formed into sheets",
+        "Level of rejects from screening (coarse, fine)",
+        "Level of disrupting materials (i.e., adhesives, metals, plastic film)",
+        "Level of dissolved or colloidal solids resulting from non-paper components"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "DURATION OF TEST",
+      "paragraphs": [
+        "The CEPI Recyclability Test typically takes 4-6 weeks to complete, depending on the complexity of the packaging material and the specific requirements of your project. Our meticulous attention to detail guarantees that every aspect of the testing process is thoroughly evaluated."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "OTHER STANDARDS FOR RECYCLABILITY INCLUDE",
+      "paragraphs": [],
+      "bullets": [
+        "EN13430: Packaging – Requirements for packaging recoverable by material recycling (EN 13427: Packaging – Requirements for the use of European Standards in the field of packaging and packaging waste)",
+        "EN 13437: Packaging and material recycling – Criteria for recycling methods – Description of recycling processes and flow chart",
+        "ISO 15270:2008 Plastics -Guidelines for the recovery and recycling of plastics waste",
+        "EN 643: Paper and board – European list of standard grades of paper and board for recycling",
+        "CR 13688:2000 Packaging – Material recycling – Report on requirements for substances and materials to prevent a sustained impediment to recycling",
+        "ISO 17088 Plastics — Organic recycling — Specifications for compostable plastics"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "COMPREHENSIVE REPORT AND CERTIFICATION",
+      "paragraphs": [
+        "Upon completion of the CEPI Recyclability Test, you will receive a detailed report outlining the results and our expert recommendations. If your packaging material meets the stringent criteria, you will be awarded the CEPI Recyclability Certification, a globally recognized symbol of your commitment to sustainable practices."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "RECYCLABILITY TRAINING PROGRAM",
+      "paragraphs": [
+        "We also offer comprehensive training programs on recyclability testing to ensure that the products meet the highest standards. Our experts guide you through the intricate processes of pulping, filtration, screening, sheet formation and then equipping you with the knowledge to conduct thorough evaluations and preparation of the test report.",
+        "CONCLUSION",
+        "With a deep understanding of the CEPI Recyclability Test protocol, we follow a rigorous process that adheres to the latest industry standards, ensuring accurate and reliable results.",
+        "Contact us today to learn more about our CEPI Recyclability Testing services and how we can help you achieve your sustainability objectives."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/recyclability-test/5e2263b6fd71.webp",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/recyclability-test/5e2263b6fd71.webp",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Recyclability Testing for Packaging & Plastics | ITC India",
+  "metaDescription": "Recyclability testing for packaging and plastic products: material identification, design for recycling and test reports from ITC India. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/recyclability-test/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2024-03-28T11:00:37+00:00",
+  "dateModified": "2024-04-02T07:27:43+00:00",
+  "ogImage": "/wp-content/uploads/2024/03/image.webp",
+  "heroAlt": "Biodegradability test reactors – Recyclability Test"
+}

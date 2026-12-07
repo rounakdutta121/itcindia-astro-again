@@ -1,0 +1,30 @@
+---
+/**
+ * The live WordPress text of a custom-designed page (page JSON "contentHtml"). The custom design
+ * above it is new; this block keeps the text the old URL ranks with, so nothing is lost at launch.
+ */
+import type { PagePack } from '../lib/pages'
+import { PROSE_MIN_WORDS, prepareLiveGuide, wordCount } from '../lib/prose'
+
+type Props = { page: PagePack }
+const { page } = Astro.props
+const show = Boolean(page.contentHtml) && wordCount(page.contentHtml) >= PROSE_MIN_WORDS
+const html = show ? prepareLiveGuide(page.contentHtml!, page.h1) : ''
+---
+
+{
+  show && (
+    <section class="live-text factory-bg factory-bg--cross is-pattern-on" aria-label="Testing guide">
+      <div class="wrap live-text__shell">
+        <header class="live-text__head">
+          <p class="eyebrow">Testing guide</p>
+          <p class="live-text__title display">Standards, methods and capabilities</p>
+          <p class="live-text__lede">
+            Detailed methods and IEC clauses for this service, written the way manufacturers search for them.
+          </p>
+        </header>
+        <div class="live-text__stack prose-content prose-content--live" set:html={html} />
+      </div>
+    </section>
+  )
+}

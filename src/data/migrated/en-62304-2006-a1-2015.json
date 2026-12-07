@@ -1,0 +1,170 @@
+{
+  "hero": "/images/page-heroes/en-62304-2006-a1-2015.webp",
+  "heroPortrait": "/images/page-heroes/en-62304-2006-a1-2015.webp",
+  "generatedIntro": "/images/page-sections/en-62304-2006-a1-2015-s1.webp",
+  "generatedMid": "/images/page-sections/en-62304-2006-a1-2015-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/en-62304-2006-a1-2015-s1.webp",
+    "/images/page-sections/en-62304-2006-a1-2015-s2.webp",
+    "/images/page-sections/en-62304-2006-a1-2015-s3.webp",
+    "/images/page-sections/en-62304-2006-a1-2015-s4.webp",
+    "/images/page-sections/en-62304-2006-a1-2015-s5.webp",
+    "/images/page-sections/en-62304-2006-a1-2015-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "ADD",
+  "note": "0 / 2 | 441 | no meta, no H2, few links | KEEP – add meta",
+  "slug": "en-62304-2006-a1-2015",
+  "path": "/en-62304-2006-a1-2015/",
+  "source": "https://www.itcindia.org/en-62304-2006-a1-2015/",
+  "ok": true,
+  "title": "EN 62304:2006+A1/2015 - Electrical Safety Testing Laboratory",
+  "h1": "EN 62304:2006+A1:2015",
+  "description": "MEDICAL DEVICE SOFTWARE- SOFTWARE LIFE CYCLE PROCESSES Software is regularly an indispensable piece of medical devices innovation. Building up the security and viability of a medical devices containing software requires information on what the product is expected to do and exhibit that the utilisation of software satisfies those aims without containing any inadmissible risk. This…Read More+",
+  "sections": [
+    {
+      "heading": "MEDICAL DEVICE SOFTWARE- SOFTWARE LIFE CYCLE PROCESSES",
+      "paragraphs": [
+        "Software is regularly an indispensable piece of medical devices innovation. Building up the security and viability of a medical devices containing software requires information on what the product is expected to do and exhibit that the utilisation of software satisfies those aims without containing any inadmissible risk. This standard furnishes a system of lifecycle processes with exercises and undertakings essential for the protected plan and upkeep of medical devices software.",
+        "This standard gives prerequisites to every life cycle process. every lifecycle process comprises of set of exercises , with most exercises comprising of a bunch of errands .",
+        "As a fundamental establishment it is accepted that medical devices software is created and kept up with inside a quality management system and risk management process. The risk management process is very well addressed by the international standard ISO 14971 . Along these lines IEC 62304 utilises this benefit essentially by a regulating reference to ISO 14971. So minor extra risks the board prerequisites are required for software ,particularly in the space of ID of contributing software factors identified with risks. these necessities are summed up and caught in clause 7 as the software risk management process . Whether software is a contributing factor to a hazardous situation, it is determined during the hazard identification activity of the risk management process.",
+        "Hazardous situations that could be indirectly caused by software need to be considered when determining whether software is a contributing factor . The decision to utilise software to control risk is implemented during the risk control activity of the risk management/assessment process. The software risk assessment process required in this standard has to be embedded in the device risk assessment/ management process as per ISO 14971. The product improvement process comprises of various exercises.",
+        "Since numerous episodes in the field are identified with administration or upkeep of medical devices frameworks including unseemly software updates and overhauls, the product support process is viewed as significant as the product advancement process. The software upkeep process is basically the same as the product improvement process."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "SOFTWARE DEVELOPMENT PROCESSES AND ACTIVITIES",
+      "paragraphs": [
+        "1 – Software development planning 2 – Software requirements analysis 3 – Software architectural design 4 – Software detailed design 5 – Software unit implementation and verification 6 – Software integration and integration testing 7 – Software user acceptance testing 8 – Releasing of software"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "SOFTWARE MAINTENANCE PROCESSES AND ACTIVITIES",
+      "paragraphs": [
+        "1 – Establishment software maintenance 2 – Problem and modification analysis 3 – Software architectural design 4 – Software detailed design 5 – Software unit implementation testing 6 – Software integration and integration testing 7 – Software system design 8 – Software release"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "EN 62304:2006+A1:2015 Medical Software | ITC India",
+  "metaDescription": "EN 62304:2006+A1:2015 software life-cycle requirements for medical device software: safety classes, documentation and testing support. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/en-62304-2006-a1-2015/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
+  "contentHtml": "<h3 class=\"wp-block-heading\" id=\"h-medical-device-software-software-life-cycle-processes\">MEDICAL DEVICE SOFTWARE- SOFTWARE LIFE CYCLE PROCESSES</h3>\n\n<p class=\"wp-block-paragraph\">Software is regularly an indispensable piece of medical devices innovation. Building up the security and viability of a medical devices containing software requires information on what the product is expected to do and exhibit that the utilisation of software satisfies those aims without containing any inadmissible risk. This standard furnishes a system of lifecycle processes with exercises and undertakings essential for the protected plan and upkeep of medical devices software.</p>\n\n<p class=\"wp-block-paragraph\"><br>This standard gives prerequisites to every life cycle process. every lifecycle process comprises of set of exercises , with most exercises comprising of a bunch of errands .</p>\n\n<p class=\"wp-block-paragraph\"><br>As a fundamental establishment it is accepted that medical devices software is created and kept up with inside a quality management system and risk management process. The risk management process is very well addressed by the international standard ISO 14971 . Along these lines IEC 62304 utilises this benefit essentially by a regulating reference to ISO 14971. So minor extra risks the board prerequisites are required for software ,particularly in the space of ID of contributing software factors identified with risks. these necessities are summed up and caught in clause 7 as the software risk management process .&nbsp; Whether software is a contributing factor to a hazardous situation, it is determined during the hazard identification activity of the risk management process.</p>\n\n<p class=\"wp-block-paragraph\"><br>Hazardous situations that could be indirectly caused by software need to be considered when determining whether software is a contributing factor . The decision to utilise software to control risk is implemented during the risk control activity of the risk management/assessment process. The software risk assessment process required in this standard has to be embedded in&nbsp;the device risk assessment/ management process as per ISO 14971.&nbsp; The product improvement process comprises of various exercises. </p>\n\n<p class=\"wp-block-paragraph\">Since numerous episodes in the field are identified with administration or upkeep of medical devices frameworks including unseemly software updates and overhauls, the product support process is viewed as significant as the product advancement process. The software upkeep process is basically the same as the product improvement process.</p>\n\n<h3 class=\"wp-block-heading\" id=\"h-software-development-processes-and-activities\">SOFTWARE DEVELOPMENT PROCESSES AND ACTIVITIES</h3>\n\n<p class=\"wp-block-paragraph\">1 – Software development planning<br>2 – Software requirements analysis<br>3 – Software architectural design<br>4 – Software detailed design<br>5 – Software unit implementation and verification<br>6 – Software integration and integration testing<br>7 – Software user acceptance testing<br>8 – Releasing of software</p>\n\n<h3 class=\"wp-block-heading\" id=\"h-software-maintenance-processes-and-activities\">SOFTWARE MAINTENANCE PROCESSES AND ACTIVITIES</h3>\n\n<p class=\"wp-block-paragraph\">1 – Establishment software maintenance<br>2 – Problem and modification analysis<br>3 – Software architectural design<br>4 – Software detailed design<br>5 – Software unit implementation testing<br>6 – Software integration and integration testing<br>7 – Software system design<br>8 – Software release</p>",
+  "contentSource": "https://www.itcindia.org/en-62304-2006-a1-2015/",
+  "contentImportedAt": "2026-11-29T05:46:56.808Z",
+  "wpType": "page",
+  "datePublished": "2021-11-30T11:58:05+00:00",
+  "dateModified": "2021-11-30T12:13:02+00:00",
+  "heroAlt": "Medical device software and usability testing – EN 62304:2006+A1:2015"
+}

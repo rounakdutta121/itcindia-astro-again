@@ -1,0 +1,42 @@
+---
+/**
+ * ITC Bot chat widget (same embed as the deployed itc-wine.vercel.app build).
+ * The bot app runs at BOT_ORIGIN inside a fixed iframe; it posts { type: 'itc-bot-state', open, expanded }
+ * and this script resizes the frame. Styles: styles/components/FloatingActions.css (#itc-bot-frame).
+ *
+ * UI/UX quick wins (Dec 2026): the frame no longer loads with the page. Its src is set on the
+ * visitor's first interaction (scroll, tap, click, key) or after 6 s, whichever comes first,
+ * so the external bot app does not compete with the page's own first paint.
+ */
+const BOT_ORIGIN = 'https://itc-frontend-five.vercel.app'
+---
+
+<iframe
+  id="itc-bot-frame"
+  data-src={`${BOT_ORIGIN}/`}
+  title="ITC Bot Frontend"
+  allowtransparency="true"
+  allow="microphone"
+  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+<script is:inline define:vars={{ BOT_ORIGIN }}>
+  const frame = document.getElementById('itc-bot-frame')
+  if (frame) {
+    window.addEventListener('message', (event) => {
+      if (event.origin !== BOT_ORIGIN) return
+      if (!event.data || event.data.type !== 'itc-bot-state') return
+      const { open, expanded } = event.data
+      frame.classList.toggle('open', !!open)
+      frame.classList.toggle('expanded', !!open && !!expanded)
+    })
+
+    const events = ['pointerdown', 'keydown', 'scroll', 'touchstart']
+    let timer = 0
+    const load = () => {
+      events.forEach((type) => window.removeEventListener(type, load))
+      window.clearTimeout(timer)
+      if (!frame.getAttribute('src')) frame.setAttribute('src', frame.dataset.src)
+    }
+    events.forEach((type) => window.addEventListener(type, load, { once: true, passive: true }))
+    timer = window.setTimeout(load, 6000)
+  }
+</script>

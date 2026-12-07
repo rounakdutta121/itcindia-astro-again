@@ -1,0 +1,74 @@
+{
+  "path": "/calibration-services/",
+  "slug": "calibration-services",
+  "h1": "NABL Calibration Lab & Calibration Services",
+  "seoTitle": "NABL Calibration Lab & Calibration Services | ITC India",
+  "metaDescription": "NABL-accredited calibration lab in India: energy meters, temperature, pressure, humidity, dimensional, pyranometer, photometric and EMC generator calibration.",
+  "canonical": "https://www.itcindia.org/calibration-services/",
+  "robots": "index, follow",
+  "wpType": "page",
+  "hero": "/images/page-heroes/calibration-services.webp",
+  "heroPortrait": "/images/page-heroes/calibration-services.webp",
+  "sections": [
+    {
+      "heading": "Calibration at ITC India",
+      "paragraphs": [
+        "ITC India calibrates measuring instruments under its NABL accreditation. Typical work covers energy meters, temperature, humidity, pressure, dimensional tools, glassware, pyranometers and the generators used for EMC tests.",
+        "Send the instrument type, the range and where you use it. We confirm whether that range is in scope and the turnaround before you ship the instrument."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Electrical and EMC instruments",
+      "paragraphs": [
+        "Energy meters are calibrated against a reference standard. EMC generators, surge generators and impulse systems are calibrated so the immunity tests that use them stay traceable."
+      ],
+      "bullets": [
+        "<a href=\"/energy-meter-calibration-testing-nabl/\">Energy meter calibration</a>",
+        "<a href=\"/calibration-of-surge-generator/\">Surge generator calibration</a>",
+        "<a href=\"/calibration-of-electrical-fast-transients/\">Electrical fast transient calibration</a>",
+        "<a href=\"/calibration-of-voltage-dips-and-short-interruption/\">Voltage dip and short interruption calibration</a>",
+        "<a href=\"/calibration-for-impulse-measuring-system/\">Impulse measuring system calibration</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Temperature, humidity, pressure and light",
+      "paragraphs": [
+        "Sensors and chambers are calibrated on their own pages. Photometric work, including pyranometers and standard lamps, is listed with the light calibrations."
+      ],
+      "bullets": [
+        "<a href=\"/calibration-of-temperature-sensor/\">Temperature sensor calibration</a>",
+        "<a href=\"/calibration-of-humidity-sensor/\">Humidity sensor calibration</a>",
+        "<a href=\"/calibration-of-humidity-chamber/\">Humidity chamber calibration</a>",
+        "<a href=\"/calibration-of-pressure-gauge/\">Pressure gauge calibration</a>",
+        "<a href=\"/calibration-of-pyranometer/\">Pyranometer calibration</a>",
+        "<a href=\"/calibration-of-volumetric-glassware/\">Volumetric glassware calibration</a>"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "relatedLinks": [
+    {
+      "href": "/energy-meter-calibration-testing-nabl/",
+      "label": "Energy meter calibration"
+    },
+    {
+      "href": "/calibration-of-temperature-sensor/",
+      "label": "Temperature sensor calibration"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "Pressure gauge calibration"
+    }
+  ],
+  "heroAlt": "Reference instruments and a temperature probe on a calibration bench",
+  "ogImage": "/og/calibration-services.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

@@ -1,0 +1,1939 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "cleanUrls": false,
+  "redirects": [
+    {
+      "source": "/welcome-to-itc-india(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/all-about-masks(/?)",
+      "destination": "/face-mask-testing-lab/",
+      "statusCode": 301
+    },
+    {
+      "source": "/major-tests-facility-2(/?)",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/understanding-quality-of-masks(/?)",
+      "destination": "/face-mask-testing-lab/",
+      "statusCode": 301
+    },
+    {
+      "source": "/g-mark-and-ce-mark-certification(/?)",
+      "destination": "/g-mark-certification/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lm-79-testing-laboratory-in-india(/?)",
+      "destination": "/lm-79-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lm-79-testing-laboratory(/?)",
+      "destination": "/lm-79-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/nerve-and-muscle-stimulator-testing-as-per-iec-60601-2-10(/?)",
+      "destination": "/iec-60601-2-10/",
+      "statusCode": 301
+    },
+    {
+      "source": "/consumer-household-and-commercial-appliance-equipment-testing(/?)",
+      "destination": "/household/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60335-2-7-domestic-washing-machine-testing(/?)",
+      "destination": "/washing-machine-safety-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/6420-2(/?)",
+      "destination": "/biodegradability/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ce-marking-of-face-mask(/?)",
+      "destination": "/face-mask-testing-lab/",
+      "statusCode": 301
+    },
+    {
+      "source": "/free-testing-for-ventilators-as-per-iso-80601-2-12-iec-60601-1(/?)",
+      "destination": "/iec-80601-2-12-certification-for-critical-care-ventilators/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60335-12-electric-warming-plates-testing(/?)",
+      "destination": "/iec-60335-2-12-warming-plate-testing-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/jss-5855-11-testing-2(/?)",
+      "destination": "/jss-5855-11-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/testing-services-core-areas-2(/?)",
+      "destination": "/services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/variable-message-signs-vms(/?)",
+      "destination": "/en-12966-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vertical-road-signs-and-variable-message-signs-testing(/?)",
+      "destination": "/en-12966-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/what-is-iec-60601-1(/?)",
+      "destination": "/iec-60601-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/biodegradability-testing(/?)",
+      "destination": "/biodegradability/",
+      "statusCode": 301
+    },
+    {
+      "source": "/calibration-of-eletrical-fast-transients(/?)",
+      "destination": "/calibration-of-electrical-fast-transients/",
+      "statusCode": 301
+    },
+    {
+      "source": "/calibration-of-pyranometer-in-nabl-scope(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/chemical-testing-services(/?)",
+      "destination": "/chemical-testing-and-analysis/",
+      "statusCode": 301
+    },
+    {
+      "source": "/drone-information-security-testing-complete-client-guide-itc(/?)",
+      "destination": "/drone-information-security-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/emc-testing(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/en-60204-1-safety-of-machinery(/?)",
+      "destination": "/iec-60204-1-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/home-solutions-for-product-development-service-enhancement-under-iec-60335-standards(/?)",
+      "destination": "/household/",
+      "statusCode": 301
+    },
+    {
+      "source": "/household-equipment-testing(/?)",
+      "destination": "/household/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60204-1-safety-of-machinery-electrical-equipment-of-machines-lab(/?)",
+      "destination": "/iec-60204-1-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60335-2-24(/?)",
+      "destination": "/iec-60335-2-24-safety-testing-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60335-2-3-is-302-2-3-electric-iron-testing(/?)",
+      "destination": "/iec-60335-2-3-safety-testing-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ingress-protection-ip-testing(/?)",
+      "destination": "/ip-testing-laboratory-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/medical-bed-testing(/?)",
+      "destination": "/iec-60601-2-52-the-safety-standard-for-medical-beds/",
+      "statusCode": 301
+    },
+    {
+      "source": "/mixer-grinder-testing(/?)",
+      "destination": "/electrical-kitchen-machine-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/mixing-and-stirring-laboratory-equipment-testing-as-per-standard-iec-61010-2-051(/?)",
+      "destination": "/iec-61010-2-051-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/patient-monitor-testing-is-13450-part-2-sec-49-iec-80601-2-49-iso-80601-2-49(/?)",
+      "destination": "/iec-80601-2-49-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/photobiological-safety-of-lamps-and-lamp-systems(/?)",
+      "destination": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+      "statusCode": 301
+    },
+    {
+      "source": "/recalibrate-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/recycling-testing(/?)",
+      "destination": "/recyclability-test/",
+      "statusCode": 301
+    },
+    {
+      "source": "/safety-of-laser-products-bs-en-60825-1iec-60825-42022rlv(/?)",
+      "destination": "/laser-testing-iec-60825-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/testing-of-commercial-refrigerators-freezers-60035-2-24(/?)",
+      "destination": "/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/testing-of-electric-food-mixers-grinders-is-4250(/?)",
+      "destination": "/electrical-kitchen-machine-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/thermopile-pyranometer-calibration(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/uv-light-bulbs-testing(/?)",
+      "destination": "/testing-of-uv-light-bulbs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ventilators-testing-lab-iso-80601-2-12(/?)",
+      "destination": "/iec-80601-2-12-certification-for-critical-care-ventilators/",
+      "statusCode": 301
+    },
+    {
+      "source": "/welcome-to-itc-india-2(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/welcome-to-itc-india-3(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/why-iec-60601(/?)",
+      "destination": "/iec-60601-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/accreditations-approval/nabl-scope-full(/?)",
+      "destination": "/nabl-scope-certificate-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60335-1-safety-standards-for-household-appliances(/?)",
+      "destination": "/iec-60335-1-safety-testing-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60335-2-9-particular-requirements-for-toasters(/?)",
+      "destination": "/iec-60335-2-9-electrical-cooking-appliances-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/solar-radiation-test(/?)",
+      "destination": "/solar-radiation-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60601-2-27-particular-requirements-for-the-basic-safety-and-essential-performance-of-electro-cardiographic-monitoring(/?)",
+      "destination": "/iec-60601-2-27-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60068-environmental-conditioning/iec-60068-walkin-chamber(/?)",
+      "destination": "/iec-60068-environmental-conditioning/",
+      "statusCode": 301
+    },
+    {
+      "source": "/presenting-power-safety-of-mccb-panel-board/what-is-function-of-mccb-in-electrical-circuit(/?)",
+      "destination": "/presenting-power-safety-of-mccb-panel-board/",
+      "statusCode": 301
+    },
+    {
+      "source": "/g-mark-and-ce-mark-certification/ce(/?)",
+      "destination": "/g-mark-certification/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-61439-1(/?)",
+      "destination": "/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/accreditations(/?)",
+      "destination": "/nabl-scope-certificate-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about-us/terms-conditions(/?)",
+      "destination": "/terms-conditions/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us/customer-support(/?)",
+      "destination": "/customer-support/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact-us/inquiry(/?)",
+      "destination": "/inquiry/",
+      "statusCode": 301
+    },
+    {
+      "source": "/careers(/?)",
+      "destination": "/jobs/",
+      "statusCode": 301
+    },
+    {
+      "source": "/salt-testing(/?)",
+      "destination": "/salt-spray-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/jss-55555(/?)",
+      "destination": "/jss-55555-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/jss-5855-11(/?)",
+      "destination": "/jss-5855-11-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/jss-50101(/?)",
+      "destination": "/jss-50101-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/rdso-tl-0091(/?)",
+      "destination": "/rdso-tl-0091-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/mil-std-810h(/?)",
+      "destination": "/mil-std-810h-vibration-shock-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/iec-61373(/?)",
+      "destination": "/iec-61373-vibration-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/iec-60068-2-6(/?)",
+      "destination": "/iec-60068-2-6-vibration-testing-2-2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/ista-1a(/?)",
+      "destination": "/ista-1a-1b-1c-1d-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/vibration-testing/ista-2a(/?)",
+      "destination": "/ista-2a-2b-2c/",
+      "statusCode": 301
+    },
+    {
+      "source": "/laboratory-measuring-instruments-testing(/?)",
+      "destination": "/iec-61010-testing-lab/",
+      "statusCode": 301
+    },
+    {
+      "source": "/about(/?)",
+      "destination": "/about-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/contact(/?)",
+      "destination": "/contact-us/",
+      "statusCode": 301
+    },
+    {
+      "source": "/electrical-safety-testing(/?)",
+      "destination": "/electrical-safety-testing-for-lighting-products/",
+      "statusCode": 301
+    },
+    {
+      "source": "/services/electrical-safety-testing(/?)",
+      "destination": "/electrical-safety-testing-for-lighting-products/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60068-2-6-vibration-testing(/?)",
+      "destination": "/iec-60068-2-6-vibration-testing-2-2/",
+      "statusCode": 301
+    },
+    {
+      "source": "/your-product-our-expertise-iec-60601-1-testing-for-success(/?)",
+      "destination": "/iec-60601-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/vms(/?)",
+      "destination": "/en-12966-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/battery-testing-2(/?)",
+      "destination": "/battery-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/ip-testing-2(/?)",
+      "destination": "/ip-testing-laboratory-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/lm-79-testing-laboratory-2(/?)",
+      "destination": "/lm-79-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/feed(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/comments/feed(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/accreditations-approval(/?)",
+      "destination": "/nabl-scope-certificate-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/accreditations-approval(/?)",
+      "destination": "/nabl-scope-certificate-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/battery-testing(/?)",
+      "destination": "/battery-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/bs-en-iec-60947-1(/?)",
+      "destination": "/bs-en-iec-60947-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/bs-en-18382013(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/bs-en-iec-60335-2-16(/?)",
+      "destination": "/bs-en-iec-60335-2-16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/bs-en-iec-60335-2-7(/?)",
+      "destination": "/bs-en-iec-60335-2-7/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/cable-tray-testing(/?)",
+      "destination": "/cable-tray-testing-laboratory/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/calibration-of-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/calibration-services(/?)",
+      "destination": "/calibration-services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/cispr(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/emc-emi-testing(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/en-60204-1(/?)",
+      "destination": "/iec-60204-1-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/en-iec-62262-testing(/?)",
+      "destination": "/en-iec-62262-impact-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/enviromental-testing(/?)",
+      "destination": "/environmental-testing-services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/flicker-testing(/?)",
+      "destination": "/flicker-test-on-led-luminaries/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-60034-2-1-testing(/?)",
+      "destination": "/efficiency-test-method-iec-60034-2-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-60269(/?)",
+      "destination": "/iec-60269-2-low-voltage-fuses/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-60601-testing(/?)",
+      "destination": "/iec-60601-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-60947-4-1(/?)",
+      "destination": "/iec-60947-4-1-low-voltage-switchgear-and-controlgear/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-en-60073(/?)",
+      "destination": "/iec-en-60073/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-en-60445-1(/?)",
+      "destination": "/iec-en-60445-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iec-en-62471-2009(/?)",
+      "destination": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/impact-testing(/?)",
+      "destination": "/drop-ball-impact-test/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/information-security-testing(/?)",
+      "destination": "/drone-information-security-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/ip-testing(/?)",
+      "destination": "/ip-testing-laboratory-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/is-15999-testing(/?)",
+      "destination": "/efficiency-test-method-iec-60034-2-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/is-9537-testing(/?)",
+      "destination": "/is-9537-conduits-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/is-iec-60529-1(/?)",
+      "destination": "/is-iec-60529-1-degrees-of-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/iso-7175-testing(/?)",
+      "destination": "/iso-7175-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/lm-79-testing(/?)",
+      "destination": "/lm-79-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/luminaries-testing(/?)",
+      "destination": "/luminaries-led-product-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/lux-meter(/?)",
+      "destination": "/calibration-of-lux-meter/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/medical-devices-testing(/?)",
+      "destination": "/medical-electrical-equipment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/uncategorized(/?)",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/useful-lumens(/?)",
+      "destination": "/useful-lumens/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/battery(/?)",
+      "destination": "/battery-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/battery-testing(/?)",
+      "destination": "/battery-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/battery-testing-and-maintenance(/?)",
+      "destination": "/battery-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-5266-1-emergency-lighting(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-iec-60947-1(/?)",
+      "destination": "/bs-en-iec-60947-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-1838-free-download(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-1838-pdf(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-18382013-lighting-applications(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-50172(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-61439-1(/?)",
+      "destination": "/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-iec-60335-2-16(/?)",
+      "destination": "/bs-en-iec-60335-2-16/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/bs-en-iec-60335-2-7(/?)",
+      "destination": "/bs-en-iec-60335-2-7/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cable-tray-load-testing(/?)",
+      "destination": "/cable-tray-safe-working-load-test-swl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cable-tray-testing-laboratory(/?)",
+      "destination": "/cable-tray-testing-laboratory/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cables-emc-testing(/?)",
+      "destination": "/cables-electromagnetic-compatible/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/calibration-and-installation-of-a-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/calibration-of-lux-meter(/?)",
+      "destination": "/calibration-of-lux-meter/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/calibration-of-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/calibration-standards(/?)",
+      "destination": "/calibration-services/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cautery-pad-during-surgery(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cct-calibration-of-standard-lamp(/?)",
+      "destination": "/cct-calibration-procedure-for-a-standard-lamp/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cispr-11(/?)",
+      "destination": "/cispr-11-en-55011/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cispr-11-testing(/?)",
+      "destination": "/cispr-11-en-55011/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cispr-15-test-report(/?)",
+      "destination": "/cispr-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cispr-32-testing(/?)",
+      "destination": "/cispr-32-en-55032/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cm-21-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/cut-vs-coagulation-cautery(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/electrocautery(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/electrosurgery(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/electrosurgical-patient-plate(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/electrosurgical-unit-pdf(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/electrosurgical-unit-principle(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting-design(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting-design-guide(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting-guide(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting-regulations-2016(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting-requirements(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting-spacing-table(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emergency-lighting-to-bs-en-1838-or-bs-5266-1(/?)",
+      "destination": "/bs-en-1838-2013-emergency-lighting/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/emi-test-system-cispr-15(/?)",
+      "destination": "/cispr-15/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/en-55022-cispr-22(/?)",
+      "destination": "/cispr-22/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/en-55022-emc-standard(/?)",
+      "destination": "/cispr-22/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/en-55032-testing(/?)",
+      "destination": "/cispr-32-en-55032/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/en-60204-1-safety-of-machinery(/?)",
+      "destination": "/iec-60204-1-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/en-iec-62262-testing(/?)",
+      "destination": "/en-iec-62262-impact-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/energy-efficiency(/?)",
+      "destination": "/efficiency-test-method-iec-60034-2-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/general-rules-low-voltage-switchgear-and-control-gear(/?)",
+      "destination": "/bs-en-iec-60947-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/halogen-lamp(/?)",
+      "destination": "/precision-lumen-calibration-for-halogen-lamps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/how-to-calibrate-the-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-60034-2-1-testing(/?)",
+      "destination": "/efficiency-test-method-iec-60034-2-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-60269-general-rules(/?)",
+      "destination": "/iec-60269-general-rules-low-voltage-power-fuses/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-60269-2-low-voltage-fuses(/?)",
+      "destination": "/iec-60269-2-low-voltage-fuses/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-60896-222004(/?)",
+      "destination": "/iec-60896-22-stationary-lead-acid-batteries-part-22/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-60947-4-1(/?)",
+      "destination": "/iec-60947-4-1-low-voltage-switchgear-and-controlgear/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-60947-4-1-low-voltage-switchgear-and-controlgear-part-4-1(/?)",
+      "destination": "/iec-60947-4-1-low-voltage-switchgear-and-controlgear/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-3-2(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-3-3(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-11(/?)",
+      "destination": "/calibration-of-voltage-dips-and-short-interruption/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-2(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-3(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-4(/?)",
+      "destination": "/calibration-of-electrical-fast-transients/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-5(/?)",
+      "destination": "/calibration-of-surge-generator/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-6(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-8(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61000-4-9(/?)",
+      "destination": "/emc-emi-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-61439-1(/?)",
+      "destination": "/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iec-en-60445-1(/?)",
+      "destination": "/iec-en-60445-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/impact-testing(/?)",
+      "destination": "/drop-ball-impact-test/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/ip-testing-blog(/?)",
+      "destination": "/ip-testing-procedure/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/is-15999-testing(/?)",
+      "destination": "/efficiency-test-method-iec-60034-2-1/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/is-8623-1(/?)",
+      "destination": "/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/is-bovie-monopolar-or-bipolar(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/is-iec-60529-1(/?)",
+      "destination": "/is-iec-60529-1-degrees-of-protection/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iso-7175-test(/?)",
+      "destination": "/iso-7175-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iso-7175-testing(/?)",
+      "destination": "/iso-7175-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/iso-7175-22019(/?)",
+      "destination": "/iso-7175-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/itc(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/lead-acid-battery-testing-standards(/?)",
+      "destination": "/stationary-lead-acid-battery/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/lm-80-and-lm-79(/?)",
+      "destination": "/lm-80-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/lm-80-for-calculation(/?)",
+      "destination": "/lm-80-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/loading-test-cable(/?)",
+      "destination": "/cable-tray-safe-working-load-test-swl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/lumen-maintenance(/?)",
+      "destination": "/lm-80-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/lux-meter(/?)",
+      "destination": "/calibration-of-lux-meter/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/medical-device-testing(/?)",
+      "destination": "/medical-electrical-equipment/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/monopolar-and-bipolar-cautery-difference(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/part-of-pyranometer-maintenance-is-regular-re-calibration(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/photobiological-safety-of-lamp-systems(/?)",
+      "destination": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/photobiological-safety-of-luminaires(/?)",
+      "destination": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/photobiological-safety-testing(/?)",
+      "destination": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/photobiological-testing(/?)",
+      "destination": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/photobiological-testing-of-led-products(/?)",
+      "destination": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/pyranometer-calibration(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/pyranometer-series-calibration(/?)",
+      "destination": "/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/re-calibrate-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/standard-lamp(/?)",
+      "destination": "/precision-calibration-of-standard-lamps/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/stationary-battery-capacity-testing(/?)",
+      "destination": "/stationary-lead-acid-battery/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/stationary-lead-acid-battery-testing(/?)",
+      "destination": "/stationary-lead-acid-battery/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/swaat-testing(/?)",
+      "destination": "/swaat-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/tray-load-testing(/?)",
+      "destination": "/cable-tray-safe-working-load-test-swl/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/useful-lumens(/?)",
+      "destination": "/useful-lumens/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/variable-message-signs-vms(/?)",
+      "destination": "/en-12966-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/what-does-a-pyranometer-do(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/what-is-a-grounding-pad-used-for-in-surgery(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/what-is-angstrom-pyrheliometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/what-is-the-difference-between-monopolar-and-bipolar-cautery(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/what-is-tm-21(/?)",
+      "destination": "/what-is-tm-21/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/what-type-of-frequency-does-electrosurgery-use(/?)",
+      "destination": "/electrical-surgical-unit-esu/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/who-invented-pyranometer(/?)",
+      "destination": "/calibration-of-pyranometer/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60529-testing(/?)",
+      "destination": "/ip-testing-laboratory-india/",
+      "statusCode": 301
+    },
+    {
+      "source": "/iec-60601-1-2-testing(/?)",
+      "destination": "/iec-60601-1-2-emc-testing/",
+      "statusCode": 301
+    },
+    {
+      "source": "/testing-of-micro-wave-ovens-as-per-iec-60335-2-25-and-is-302-part-2-sec-25(/?)",
+      "destination": "/testing-of-micro-wave-ovens/",
+      "statusCode": 301
+    },
+    {
+      "source": "/index.php",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/sitemap_index.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/page-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/post-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/category-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/post_tag-sitemap.xml",
+      "destination": "/sitemap.xml",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/2280571-1024x684.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/2280571-1024x684.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/2280571-300x200.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/2280571-300x200.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/2280571-768x513.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/2280571-768x513.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/2280571-1536x1025.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/2280571-1536x1025.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/2280571-380x254.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/2280571-380x254.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/2280571-272x182.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/2280571-272x182.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/2280571.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/2280571.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IEC-62133.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IEC-62133.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IS-16046.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IS-16046.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/metallic-cable-ladder-300x225.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/metallic-cable-ladder-300x225.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/metallic-cable-ladder-1024x768.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/metallic-cable-ladder-1024x768.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/metallic-cable-ladder-768x576.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/metallic-cable-ladder-768x576.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/metallic-cable-ladder.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/metallic-cable-ladder.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/non-metallic-cable-ladder-1.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/non-metallic-cable-ladder-1.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/non-metallic-cable-ladder-1-300x139.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/non-metallic-cable-ladder-1-300x139.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/04/types-of-cable-trays.jpg.webp",
+      "destination": "/wp-content/uploads/2021/04/types-of-cable-trays.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/04/types-of-cable-trays-300x225.jpg.webp",
+      "destination": "/wp-content/uploads/2021/04/types-of-cable-trays-300x225.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-Type-3-1.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-Type-3-1.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-Type-3-1-300x225.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-Type-3-1-300x225.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-Type-3-1-768x576.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-Type-3-1-768x576.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/Safety-Work-Load-Test.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/Safety-Work-Load-Test.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-300x169.jpg.webp",
+      "destination": "/wp-content/uploads/2021/03/Safety-Work-Load-Test-300x169.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/rnue9vxx2sc-1024x683.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/rnue9vxx2sc-1024x683.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/rnue9vxx2sc-300x200.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/rnue9vxx2sc-300x200.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/rnue9vxx2sc-768x512.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/rnue9vxx2sc-768x512.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/rnue9vxx2sc-1536x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/rnue9vxx2sc-1536x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/rnue9vxx2sc-380x254.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/rnue9vxx2sc-380x254.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/rnue9vxx2sc-272x182.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/rnue9vxx2sc-272x182.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/rnue9vxx2sc.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/rnue9vxx2sc.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/bmzkw_nn0pq-1024x768.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/bmzkw_nn0pq-1024x768.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/bmzkw_nn0pq-300x225.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/bmzkw_nn0pq-300x225.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/bmzkw_nn0pq-768x576.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/bmzkw_nn0pq-768x576.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/bmzkw_nn0pq-1536x1152.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/bmzkw_nn0pq-1536x1152.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/bmzkw_nn0pq.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/bmzkw_nn0pq.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Electrcal-Motor-testing-IEC-60034-1-2.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Electrcal-Motor-testing-IEC-60034-1-2.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Electrcal-Motor-testing-IEC-60034-1-2-300x172.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Electrcal-Motor-testing-IEC-60034-1-2-300x172.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/43lwvc-eqpm-1024x768.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/43lwvc-eqpm-1024x768.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/43lwvc-eqpm-300x225.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/43lwvc-eqpm-300x225.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/43lwvc-eqpm-768x576.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/43lwvc-eqpm-768x576.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/43lwvc-eqpm-1536x1152.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/43lwvc-eqpm-1536x1152.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/43lwvc-eqpm.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/43lwvc-eqpm.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/automobile-parts-photograph.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/automobile-parts-photograph.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/car-parts.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/car-parts.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/car-parts-300x155.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/car-parts-300x155.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/electronic-push-button-telephone.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/electronic-push-button-telephone.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/electronic-push-button-telephone-300x225.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/electronic-push-button-telephone-300x225.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/fire-resis.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/fire-resis.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/fire-resis-300x270.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/fire-resis-300x270.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/fire-resis-768x691.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/fire-resis-768x691.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/fire-res.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/fire-res.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/fire-res-281x300.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/fire-res-281x300.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/03/kk7upfb2ywu-683x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2023/03/kk7upfb2ywu-683x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/03/kk7upfb2ywu-200x300.jpg.webp",
+      "destination": "/wp-content/uploads/2023/03/kk7upfb2ywu-200x300.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/03/kk7upfb2ywu-768x1152.jpg.webp",
+      "destination": "/wp-content/uploads/2023/03/kk7upfb2ywu-768x1152.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/03/kk7upfb2ywu.jpg.webp",
+      "destination": "/wp-content/uploads/2023/03/kk7upfb2ywu.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/06/pvs1hfzrxwa-683x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2023/06/pvs1hfzrxwa-683x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/06/pvs1hfzrxwa-200x300.jpg.webp",
+      "destination": "/wp-content/uploads/2023/06/pvs1hfzrxwa-200x300.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/06/pvs1hfzrxwa-768x1152.jpg.webp",
+      "destination": "/wp-content/uploads/2023/06/pvs1hfzrxwa-768x1152.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/06/pvs1hfzrxwa.jpg.webp",
+      "destination": "/wp-content/uploads/2023/06/pvs1hfzrxwa.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-1024x683.jpg.webp",
+      "destination": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-1024x683.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-300x200.jpg.webp",
+      "destination": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-300x200.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-768x512.jpg.webp",
+      "destination": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-768x512.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-1536x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-1536x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-2048x1365.jpg.webp",
+      "destination": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-2048x1365.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-380x254.jpg.webp",
+      "destination": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-380x254.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-272x182.jpg.webp",
+      "destination": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-272x182.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2019/01/IEC-60601-testing.jpg.webp",
+      "destination": "/wp-content/uploads/2019/01/IEC-60601-testing.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2019/01/IEC-60601-testing-300x180.jpg.webp",
+      "destination": "/wp-content/uploads/2019/01/IEC-60601-testing-300x180.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-1024x683.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-1024x683.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-300x200.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-300x200.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-768x512.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-768x512.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-1536x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-1536x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-2048x1365.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-2048x1365.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-380x254.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-380x254.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-272x182.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/service-maintenance-worker-repairing-272x182.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-1024x683.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-1024x683.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-300x200.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-300x200.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-768x513.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-768x513.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-1536x1025.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-1536x1025.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-2048x1367.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-2048x1367.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-380x254.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-380x254.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-272x182.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/close-up-technician-hand-examining-computer-circuit-board-with-digital-multimeter-272x182.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-1024x683.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-1024x683.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-300x200.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-300x200.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-768x512.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-768x512.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-1536x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-1536x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-2048x1365.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-2048x1365.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-380x254.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-380x254.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-272x182.jpg.webp",
+      "destination": "/wp-content/uploads/2023/04/switchboard-with-many-switches-fiber-optic-cables-272x182.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/tznl8vbnuu-683x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/tznl8vbnuu-683x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/tznl8vbnuu-200x300.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/tznl8vbnuu-200x300.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/tznl8vbnuu-768x1152.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/tznl8vbnuu-768x1152.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/tznl8vbnuu.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/tznl8vbnuu.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/0vsk2_9dkqo-576x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/0vsk2_9dkqo-576x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/0vsk2_9dkqo-169x300.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/0vsk2_9dkqo-169x300.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/0vsk2_9dkqo.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/0vsk2_9dkqo.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/4btkgxwsgja-683x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/4btkgxwsgja-683x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/4btkgxwsgja-200x300.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/4btkgxwsgja-200x300.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/4btkgxwsgja-768x1152.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/4btkgxwsgja-768x1152.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2022/12/4btkgxwsgja.jpg.webp",
+      "destination": "/wp-content/uploads/2022/12/4btkgxwsgja.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/laptop-testing-1024x576.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/laptop-testing-1024x576.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/laptop-testing-300x169.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/laptop-testing-300x169.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/laptop-testing-768x432.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/laptop-testing-768x432.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/laptop-testing-1536x864.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/laptop-testing-1536x864.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/laptop-testing.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/laptop-testing.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/notebook-testing-1024x1024.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/notebook-testing-1024x1024.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/notebook-testing-300x300.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/notebook-testing-300x300.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/notebook-testing-150x150.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/notebook-testing-150x150.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/notebook-testing-768x768.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/notebook-testing-768x768.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/notebook-testing-1536x1536.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/notebook-testing-1536x1536.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2021/12/notebook-testing.jpg.webp",
+      "destination": "/wp-content/uploads/2021/12/notebook-testing.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Mixing-and-Stirring-laboratory-Equipment-IEC-61010-2-051.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Mixing-and-Stirring-laboratory-Equipment-IEC-61010-2-051.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Mixing-and-Stirring-laboratory-Equipment-IEC-61010-2-051-300x133.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Mixing-and-Stirring-laboratory-Equipment-IEC-61010-2-051-300x133.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Testing-of-Microwave-oven-per-IEC-60335-2-25-and-IS-302-part-2-sec-25.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Testing-of-Microwave-oven-per-IEC-60335-2-25-and-IS-302-part-2-sec-25.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Testing-of-Microwave-oven-per-IEC-60335-2-25-and-IS-302-part-2-sec-25-300x211.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Testing-of-Microwave-oven-per-IEC-60335-2-25-and-IS-302-part-2-sec-25-300x211.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Ventilators-1.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Ventilators-1.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Ventilators-1-300x287.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Ventilators-1-300x287.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Ventilator-Testing-Lab.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Ventilator-Testing-Lab.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2020/04/Ventilator-Testing-Lab-300x170.jpg.webp",
+      "destination": "/wp-content/uploads/2020/04/Ventilator-Testing-Lab-300x170.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM.jpeg.webp",
+      "destination": "/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM.jpeg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM-300x192.jpeg.webp",
+      "destination": "/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM-300x192.jpeg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM-768x493.jpeg.webp",
+      "destination": "/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM-768x493.jpeg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/emc-lab-3-380x254.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/emc-lab-3-380x254.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/emc-lab-3-272x182.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/emc-lab-3-272x182.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/Roadmap-1-1024x537.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/Roadmap-1-1024x537.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/Roadmap-1-300x157.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/Roadmap-1-300x157.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/Roadmap-1-768x402.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/Roadmap-1-768x402.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2023/05/Roadmap-1.jpg.webp",
+      "destination": "/wp-content/uploads/2023/05/Roadmap-1.jpg",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2015/03/cable-gland-testing-2.png",
+      "destination": "/wp-content/uploads/2015/03/cable-gland-testing-2.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2018/01/Cable-tray-Safe-Working-Load-Test-SWL.png",
+      "destination": "/wp-content/uploads/2018/01/Cable-tray-Safe-Working-Load-Test-SWL.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2019/01/EMC.png",
+      "destination": "/wp-content/uploads/2019/01/EMC.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2019/01/VRLA.png",
+      "destination": "/wp-content/uploads/2019/01/VRLA.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2019/01/emc-testing.png",
+      "destination": "/wp-content/uploads/2019/01/emc-testing.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2015/03/site_logo_03-1.png",
+      "destination": "/logo.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2015/03/site_logo_03-1.png.webp",
+      "destination": "/logo.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/wp-content/uploads/2015/03/favi.png",
+      "destination": "/logo.webp",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.+)/feed(/?)",
+      "destination": "/",
+      "statusCode": 301
+    },
+    {
+      "source": "/tag/(.*)",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/category/(.*)",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/blog/page/(\\d+)(/?)",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/page/(\\d+)(/?)",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/author/([^/]+)(/?)",
+      "destination": "/blog/",
+      "statusCode": 301
+    },
+    {
+      "source": "/((?!.*\\.).*[^/])",
+      "destination": "/$1/",
+      "statusCode": 301
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
+}

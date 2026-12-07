@@ -1,0 +1,182 @@
+{
+  "hero": "/images/page-heroes/photometry-testing.webp",
+  "heroPortrait": "/images/page-heroes/photometry-testing.webp",
+  "generatedIntro": "/images/page-sections/photometry-testing-s1.webp",
+  "generatedMid": "/images/page-sections/photometry-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/photometry-testing-s1.webp",
+    "/images/page-sections/photometry-testing-s2.webp",
+    "/images/page-sections/photometry-testing-s3.webp",
+    "/images/page-sections/photometry-testing-s4.webp",
+    "/images/page-sections/photometry-testing-s5.webp",
+    "/images/page-sections/photometry-testing-s6.webp"
+  ],
+  "category": "photometry",
+  "action": "REWRITE",
+  "note": "hub page – exact 7 content links from live itcindia.org/photometry-testing",
+  "slug": "photometry-testing",
+  "path": "/photometry-testing/",
+  "source": "https://www.itcindia.org/photometry-testing/",
+  "ok": true,
+  "title": "Photometry Testing Laboratory in India | ITC India",
+  "h1": "Photometry Testing Lab",
+  "description": "Luminaries/LED Product Testing, LM-79 Testing, LM-80 Testing, Testing and Calibration of UV Lamp, Calibrating a UV intensity Meter, Measuring UV intensity.",
+  "sections": [
+    {
+      "heading": "Photometry testing lab in Mohali, Punjab",
+      "paragraphs": [
+        "ITC India's NABL-accredited photometry testing lab in Mohali, Punjab measures the light output and quality of LED lamps, luminaires and other light sources. Lighting manufacturers and importers use our reports for product datasheets, tenders and buyer approvals in India and abroad.",
+        "A photometry test answers the questions buyers ask about a lighting product: how many lumens it gives, how efficient it is (lumens per watt), its colour temperature (CCT) and colour rendering (CRI), and how the light is spread. Light distribution is measured on a goniophotometer and delivered as IES / LDT files for lighting design software."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Photometric tests we perform",
+      "paragraphs": [
+        "Depending on the product and standard, a photometry test can include:"
+      ],
+      "bullets": [
+        "Total luminous flux (lumens) in an integrating sphere",
+        "Luminous efficacy (lm/W) and electrical values: power, power factor, current",
+        "Correlated colour temperature (CCT), colour rendering index (CRI) and chromaticity",
+        "Luminous intensity distribution and IES / LDT files (goniophotometer)",
+        "Lumen maintenance of LED packages (LM-80) and life projection (TM-21)",
+        "Flicker and photobiological safety (IEC 62471)"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Photometry Testing Services",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/luminaries-led-product-testing/\">Luminaries/LED Product Testing</a>",
+        "<a href=\"/lm-79-testing/\">LM-79 Testing</a>",
+        "<a href=\"/lm-80-testing/\">LM-80 Testing</a>",
+        "<a href=\"/testing-of-uv-light-bulbs/\">Testing and Calibration of UV Lamp</a>",
+        "<a href=\"/testing-of-uv-light-bulbs/\">Testing and Calibration of UV Lamp</a>",
+        "<a href=\"/calibrating-a-uv-intensity-meter/\">Calibrating a UV intensity Meter</a>",
+        "<a href=\"/measuring-uv-intensity/\">Measuring UV intensity</a>"
+      ],
+      "bulletsAs": "h3",
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "LM-79, LM-80 and TM-21 explained",
+      "paragraphs": [
+        "<a href=\"/lm-79-testing/\">LM-79</a> measures the photometric and electrical performance of a complete LED lamp or luminaire. <a href=\"/lm-80-testing/\">LM-80</a> measures how the light output of LED packages falls over thousands of hours at set temperatures, and <a href=\"/what-is-tm-21/\">TM-21</a> uses the LM-80 data to project the lumen maintenance life (for example L70)."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Calibration of light and radiation meters",
+      "paragraphs": [
+        "We also calibrate the instruments used to measure light and UV:"
+      ],
+      "bullets": [
+        "<a href=\"/calibration-of-lux-meter/\">Lux meter calibration</a>",
+        "<a href=\"/calibrating-a-uv-intensity-meter/\">UV intensity meter calibration</a>",
+        "<a href=\"/precision-calibration-of-standard-lamps/\">Standard lamp calibration</a>",
+        "<a href=\"/spectroradiometer-wavelength-calibration-services/\">Spectroradiometer wavelength calibration</a>",
+        "<a href=\"/calibration-of-pyranometer/\">Pyranometer calibration</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related testing services",
+      "paragraphs": [
+        "Lighting products usually also need electrical safety, EMC and IP testing:"
+      ],
+      "bullets": [
+        "<a href=\"/electrical-safety-testing-for-lighting-products/\">Electrical safety testing for lighting products</a>",
+        "<a href=\"/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/\">EMC for lighting, CISPR 15 / IEC 61547</a>",
+        "<a href=\"/luminaire-ip-testing-ensuring-quality-and-safety/\">Luminaire IP testing</a>",
+        "<a href=\"/testing-of-uv-light-bulbs/\">UV testing of lamps and bulbs</a>",
+        "<a href=\"/what-is-photometry-testing/\">What is photometry testing?</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is a photometry test?",
+      "paragraphs": [
+        "A photometry test measures the light a lamp or luminaire gives: total lumens, efficacy, colour temperature, colour rendering and light distribution. The results show whether the product meets its datasheet and tender values."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the difference between LM-79 and LM-80?",
+      "paragraphs": [
+        "LM-79 tests a finished LED lamp or luminaire at one point in time. LM-80 tests LED packages over at least 6,000 hours to measure how their light output falls, and TM-21 uses that data to estimate the lumen maintenance life."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is an IES file?",
+      "paragraphs": [
+        "An IES file is a standard data file that describes how a luminaire spreads its light in every direction. Lighting designers load it into software such as DIALux to plan lighting layouts. It is produced from goniophotometer measurements."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Is your photometry lab NABL accredited?",
+      "paragraphs": [
+        "Yes. ITC India's photometry testing is accredited by NABL. The accredited tests are listed in our <a href=\"/nabl-scope-certificate-india/\">NABL scope</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/luminaries-led-product-testing/",
+      "label": "Luminaries/LED Product Testing"
+    },
+    {
+      "href": "/lm-79-testing/",
+      "label": "LM-79 Testing"
+    },
+    {
+      "href": "/lm-80-testing/",
+      "label": "LM-80 Testing"
+    },
+    {
+      "href": "/testing-of-uv-light-bulbs/",
+      "label": "Testing and Calibration of UV Lamp"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/measuring-uv-intensity/",
+      "label": "Measuring UV intensity"
+    }
+  ],
+  "seoTitle": "Photometry Testing Lab | LM-79, IES & Lux | ITC India",
+  "metaDescription": "NABL photometry testing for LED lamps and luminaires: LM-79, luminous flux, efficacy, CCT, CRI, light distribution and IES files. Get a quote.",
+  "canonical": "https://www.itcindia.org/photometry-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – handover doc → \"Photometry hub\"",
+  "wpType": "page",
+  "datePublished": "2018-07-20T05:27:48+00:00",
+  "dateModified": "2020-11-24T05:50:33+00:00",
+  "heroAlt": "Photometric test of an LED luminaire – Photometry Testing Lab",
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+}

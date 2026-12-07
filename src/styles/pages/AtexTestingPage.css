@@ -1,0 +1,534 @@
+/* ATEX handcrafted page — zone ladder, protection marks, cert routes, test table */
+
+.atex .vib-hero__lede {
+  max-width: 36rem;
+}
+
+.atex .vib-intro__copy .eyebrow {
+  margin: 0 0 0.65rem;
+}
+
+.atex-zones {
+  padding: 4.5rem 0 5rem;
+  background: var(--navy-deep, #0f1728);
+  color: #fff;
+}
+
+.atex-zones__head {
+  max-width: 40rem;
+  display: grid;
+  gap: 0.75rem;
+  margin-bottom: 2.5rem;
+}
+
+.atex-zones__head h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.atex-zones__head > p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.65;
+  max-width: 36rem;
+}
+
+.atex-zones .eyebrow {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.atex-zones .eyebrow::before {
+  background: var(--blue, #7a1f2b);
+}
+
+.atex-zones__ladder {
+  display: grid;
+  gap: 0;
+  max-width: 52rem;
+}
+
+.atex-zone {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0 1.25rem;
+  padding: 0 0 1.75rem;
+}
+
+.atex-zone:last-child {
+  padding-bottom: 0;
+}
+
+.atex-zone__rail {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-top: 0.35rem;
+}
+
+.atex-zone__dot {
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 50%;
+  background: var(--blue, #7a1f2b);
+  box-shadow: 0 0 0 4px rgba(122, 31, 43, 0.28);
+  flex-shrink: 0;
+}
+
+.atex-zone--1 .atex-zone__dot {
+  background: #c45c26;
+  box-shadow: 0 0 0 4px rgba(196, 92, 38, 0.28);
+}
+
+.atex-zone--2 .atex-zone__dot {
+  background: #d4a017;
+  box-shadow: 0 0 0 4px rgba(212, 160, 23, 0.28);
+}
+
+.atex-zone__line {
+  flex: 1;
+  width: 2px;
+  margin-top: 0.45rem;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.35), rgba(255, 255, 255, 0.08));
+  min-height: 2.5rem;
+}
+
+.atex-zone__body {
+  display: grid;
+  gap: 0.35rem;
+  padding: 0.85rem 1.1rem 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-left: 3px solid var(--blue, #7a1f2b);
+}
+
+.atex-zone--1 .atex-zone__body {
+  border-left-color: #c45c26;
+}
+
+.atex-zone--2 .atex-zone__body {
+  border-left-color: #d4a017;
+}
+
+.atex-zone__top {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+}
+
+.atex-zone__code {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.15rem, 2.2vw, 1.45rem);
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+.atex-zone__hours {
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.atex-zone__label {
+  margin: 0;
+  font-size: 0.92rem;
+  font-weight: 650;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.atex-zone__text {
+  margin: 0.15rem 0 0;
+  color: rgba(255, 255, 255, 0.62);
+  line-height: 1.6;
+  font-size: 0.98rem;
+}
+
+.atex-protection__mark {
+  margin: 0;
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--blue, #7a1f2b);
+}
+
+.atex-protection__std {
+  margin: -0.25rem 0 0;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--mute);
+}
+
+.atex-protection__meta {
+  margin: 0;
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+
+.atex-protection__note {
+  margin: 0;
+  font-size: 0.88rem;
+  color: var(--mute);
+  font-style: italic;
+}
+
+.atex-facility__media {
+  margin: 1.25rem 0 0;
+  padding: 0;
+  overflow: hidden;
+  background: #0f1728;
+  border: 1px solid var(--line);
+}
+
+.atex-facility__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+
+.atex-facility__media figcaption {
+  margin: 0;
+  padding: 0.55rem 0.85rem;
+  font-family: var(--display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+  background: #0f1728;
+}
+
+.atex-scope {
+  padding: 4.5rem 0;
+}
+
+.atex-scope__head {
+  display: grid;
+  gap: 0.65rem;
+  max-width: 42rem;
+  margin-bottom: 1.75rem;
+}
+
+.atex-scope__head h2 {
+  margin: 0;
+}
+
+.atex-scope__head > p {
+  margin: 0;
+  color: var(--mute);
+  line-height: 1.65;
+}
+
+.atex-scope__table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  background: #fff;
+  box-shadow: 0 12px 32px rgba(20, 33, 61, 0.06);
+}
+
+.atex-scope__table {
+  width: 100%;
+  min-width: 36rem;
+  border-collapse: collapse;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+
+.atex-scope__table th,
+.atex-scope__table td {
+  padding: 0.7rem 0.9rem;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
+}
+
+.atex-scope__table th {
+  background: var(--stone);
+  font-family: var(--display);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+
+.atex-scope__table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.atex-scope__table tbody tr:hover td {
+  background: rgba(122, 31, 43, 0.03);
+}
+
+.atex-scope__num {
+  font-family: var(--display);
+  font-weight: 700;
+  color: var(--blue, #7a1f2b);
+  white-space: nowrap;
+  width: 3.5rem;
+}
+
+.atex-certs {
+  padding: 4.5rem 0 5rem;
+  background: var(--navy-deep, #0f1728);
+  color: #fff;
+}
+
+.atex-certs__head {
+  display: grid;
+  gap: 0.75rem;
+  max-width: 40rem;
+  margin-bottom: 2.25rem;
+}
+
+.atex-certs__head h2 {
+  margin: 0;
+  color: #fff;
+}
+
+.atex-certs__head > p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.72);
+  line-height: 1.65;
+}
+
+.atex-certs .eyebrow {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.atex-certs .eyebrow::before {
+  background: var(--blue, #7a1f2b);
+}
+
+.atex-certs__grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.atex-cert {
+  display: grid;
+  gap: 0.55rem;
+  padding: 1.25rem 1.35rem 1.35rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-top: 3px solid var(--blue, #7a1f2b);
+}
+
+.atex-cert__index {
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: var(--blue, #7a1f2b);
+}
+
+.atex-cert__market {
+  margin: 0;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.atex-cert h3 {
+  margin: 0;
+  font-size: clamp(1.15rem, 2vw, 1.4rem);
+  color: #fff;
+}
+
+.atex-cert > p {
+  margin: 0;
+  color: rgba(255, 255, 255, 0.7);
+  line-height: 1.65;
+}
+
+.atex-cert__link {
+  margin-top: 0.35rem;
+  color: #fff;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.atex-cert__link:hover {
+  color: #f0c9a0;
+}
+
+.atex-products {
+  padding: 4.5rem 0;
+}
+
+.atex-products__head {
+  display: grid;
+  gap: 0.65rem;
+  max-width: 40rem;
+  margin-bottom: 1.75rem;
+}
+
+.atex-products__head h2 {
+  margin: 0;
+}
+
+.atex-products__head > p {
+  margin: 0;
+  color: var(--mute);
+  line-height: 1.65;
+}
+
+.atex-products__list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+}
+
+.atex-products__list li {
+  margin: 0;
+  padding: 0.55rem 0.85rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--blue, #7a1f2b);
+  font-size: 0.95rem;
+  font-weight: 650;
+  color: var(--ink);
+  line-height: 1.35;
+}
+
+@media (min-width: 880px) {
+  .atex-certs__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1.15rem;
+  }
+
+  .atex-zone__body {
+    padding: 1rem 1.35rem 1.15rem;
+  }
+}
+
+@media (max-width: 700px) {
+  .atex-zone {
+    grid-template-columns: 1.25rem minmax(0, 1fr);
+    gap: 0 0.85rem;
+  }
+
+  .atex-zone__top {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
+
+/* ------------------------------------------------------------------------------------------
+   Pre-Launch SEO Content Pack (Dec 2026): diagrams and the zone/EPL tables restored from the
+   live page. Images are shown whole (object-fit: contain), never larger than their real size.
+   ------------------------------------------------------------------------------------------ */
+.atex-epl {
+  max-width: 52rem;
+  margin-top: 2.5rem;
+}
+
+.atex-epl__title {
+  margin: 0 0 1rem;
+  font-family: var(--display);
+  font-size: clamp(1.2rem, 2.2vw, 1.5rem);
+  font-weight: 800;
+  color: #fff;
+}
+
+.atex-epl__grid {
+  display: grid;
+  gap: 1rem;
+  align-items: start;
+}
+
+@media (min-width: 760px) {
+  .atex-epl__grid {
+    grid-template-columns: 1.3fr 1fr;
+  }
+}
+
+.atex-figs {
+  display: grid;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+@media (min-width: 640px) {
+  .atex-figs--three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1000px) {
+  .atex-figs--three {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 900px) {
+  .atex-figs--two {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.atex-fig {
+  margin: 0;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  gap: 0.6rem;
+  padding: 0.85rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  box-shadow: 0 10px 26px rgba(20, 33, 61, 0.08);
+}
+
+.atex-fig img {
+  display: block;
+  width: auto;
+  max-width: min(100%, var(--w, 100%));
+  height: auto;
+  max-height: 22rem;
+  margin: auto;
+  object-fit: contain;
+}
+
+.atex-figs--two .atex-fig img {
+  max-height: 34rem;
+}
+
+.atex-fig figcaption {
+  font-size: 0.85rem;
+  line-height: 1.45;
+  color: var(--mute);
+  text-align: center;
+}
+
+.atex-fig--solo {
+  max-width: 16rem;
+  margin: 0 0 1.75rem;
+}
+
+/* The two zone/EPL tables are narrow (2 short columns): no 40rem minimum, tighter cells */
+.atex-epl .vib-distinctions__table {
+  min-width: 0;
+}
+
+.atex-epl .vib-distinctions__table th,
+.atex-epl .vib-distinctions__table td {
+  padding: 0.7rem 1rem;
+}

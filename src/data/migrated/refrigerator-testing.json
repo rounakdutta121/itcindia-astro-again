@@ -1,0 +1,360 @@
+{
+  "hero": "/images/page-heroes/refrigerator-testing.webp",
+  "heroPortrait": "/images/page-heroes/refrigerator-testing.webp",
+  "generatedIntro": "/images/page-sections/refrigerator-testing-s1.webp",
+  "generatedMid": "/images/page-sections/refrigerator-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/refrigerator-testing-s1.webp",
+    "/images/page-sections/refrigerator-testing-s2.webp",
+    "/images/page-sections/refrigerator-testing-s3.webp",
+    "/images/page-sections/refrigerator-testing-s4.webp",
+    "/images/page-sections/refrigerator-testing-s5.webp",
+    "/images/page-sections/refrigerator-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "KEEP",
+  "note": "2 / 8 | 502 | long title, few links | KEEP – link to IEC 60335-2-24 page",
+  "slug": "refrigerator-testing",
+  "path": "/refrigerator-testing/",
+  "source": "https://www.itcindia.org/refrigerator-testing/",
+  "ok": true,
+  "title": "Refrigerator Testing: Safety Testing of Refrigerators",
+  "h1": "Refrigerator Testing",
+  "description": "ITC INDIA is doing refrigerator testing for all types of refrigerators on urgent basis to give our best services (for vaccine storage)",
+  "sections": [
+    {
+      "heading": "Types of Refrigerator:",
+      "paragraphs": [
+        "Refrigerator (fridge) is a home/Commercial appliance consisting of a thermally insulating compartment/Area and a heating Zone (mechanical, electronic) shift or transfer heat from inside to its outside environment so that its inside is cooling to a temperature below the room temperature or set temperature.",
+        "Ice-Lined refrigerators are designed for storage of vaccines, pharmaceutical products, blood bag and samples etc. at a temperature range of 2°C to 8°C. They have a lining of Ice packs hence the name. For long hold-over times should there be a power failure, a PUF insulating material is provided.",
+        "Combined refrigerators consist of two more or less equally-sized compartments: a fridge compartment up above and a freezer compartment down below.",
+        "Refrigerator/ Ice-lined refrigerator/ combined refrigerator-icepack freezer for safety testing following standard are applicable:"
+      ],
+      "bullets": [
+        "IEC 60335-1: Household and similar electrical appliances – Safety – Part 1: (General requirements)",
+        "IEC60335-2-24: Household and similar electrical appliances – Safety – Part 2-24: Particular requirements for refrigerating appliances, ice-cream appliances and ice-makers.",
+        "WHO/PQS/E03/RF03.1: Performance Specification: Ice-lined refrigerator or combined refrigerator-icepack freezer: compression cycle."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Why Require IEC/EN/WHO Tested Refrigerators?",
+      "paragraphs": [],
+      "bullets": [
+        "Refrigerator are responsible for 50% of global electricity use in the survey.",
+        "IEC/EN/WHO standards have contributed to the development of energy efficient Refrigerators systems through the internationally relevant test Standard like IEC/EN 60335-1, IEC/EN 60335-2-24 and WHO/PQS/EO3/RF03.1 etc.",
+        "It’s helps to find the faults in Refrigerators in the normal and abnormal conditions.",
+        "Performance related standard improve the working performance to get better output."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What are Benefits of Testing?",
+      "paragraphs": [],
+      "bullets": [
+        "Increase use-age life of the refrigerators.",
+        "Save money & save energy as well with using star rating product or CE certified components",
+        "Provide faith in product",
+        "Improve safety of the product",
+        "Improve performance as well",
+        "Provide safety to user"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "List of major Tests under IEC/EN 60335-1 & IEC/EN 60335-2-24",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Sr. No",
+            "Title of test"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Marking and instructions"
+            ],
+            [
+              "2.",
+              "Protection against access to live parts"
+            ],
+            [
+              "3.",
+              "Power input and current"
+            ],
+            [
+              "4.",
+              "Heating"
+            ],
+            [
+              "5.",
+              "Leakage current and electric strength at operating temperature"
+            ],
+            [
+              "6.",
+              "Transient over voltages"
+            ],
+            [
+              "7.",
+              "Moisture resistance"
+            ],
+            [
+              "8.",
+              "Leakage current and electric strength"
+            ],
+            [
+              "9.",
+              "Endurance"
+            ],
+            [
+              "10.",
+              "Abnormal operation"
+            ],
+            [
+              "11",
+              "Mechanical strength"
+            ],
+            [
+              "12.",
+              "Mechanical strength"
+            ],
+            [
+              "13.",
+              "Construction"
+            ],
+            [
+              "14.",
+              "Internal wiring"
+            ],
+            [
+              "15.",
+              "Components"
+            ],
+            [
+              "16.",
+              "Supply connection test & external flexible cords test"
+            ],
+            [
+              "17.",
+              "Terminals for external conductors"
+            ],
+            [
+              "18.",
+              "Provision for earthing"
+            ],
+            [
+              "19.",
+              "Screws and connections"
+            ],
+            [
+              "20.",
+              "Clearances, creepage distances and solid insulation"
+            ],
+            [
+              "21.",
+              "Resistance to heat and fire"
+            ],
+            [
+              "22.",
+              "Resistance to rusting"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "List of major Tests under WHO/PQS/EO3/RF03.1 etc.",
+      "paragraphs": [
+        "ITC INDIA: Is Capable of Testing all Refrigerators for the safety as per IEC/EN 60335-1, IEC 60335-2-24, and WHO/PQS/EO3/RF03.1 Including all Electrical safety standard.",
+        "Our Goal: Electrical /Electronic device testing, certification, and evaluation for compliance to Product Safety requirements for demonstrating basic safety and essential performance as per IEC/EN 60335-1, IEC 60335-2-24, and WHO/PQS/EO3/RF03.1 all related standard",
+        "“To Evaluate the Best & Reduce the waste”",
+        "ITC INDIA is a NABL/BIS/TEC Approved Testing laboratory as 17025.",
+        "ITC INDIA is doing the Safety Testing for all Type of Refrigerators on urgent basis to give our best services (for vaccine storage Refrigerators)."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Sr. No",
+            "Title of test"
+          ],
+          "rows": [
+            [
+              "1.",
+              "Type examination"
+            ],
+            [
+              "2.",
+              "Test temperatures"
+            ],
+            [
+              "3.",
+              "Cool-down Test"
+            ],
+            [
+              "4.",
+              "Stable running and power consumption test"
+            ],
+            [
+              "5.",
+              "Stable running and power consumption test"
+            ],
+            [
+              "6.",
+              "Icepack freezing capacity Test"
+            ],
+            [
+              "7.",
+              "Holdover time Test"
+            ],
+            [
+              "8.",
+              "Day/night test"
+            ],
+            [
+              "9.",
+              "Compressor starting test"
+            ],
+            [
+              "10.",
+              "Minimum rated ambient temperature test"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/refrigerator-testing/3562feb271eb.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/refrigerator-testing/3562feb271eb.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Refrigerator Safety Testing | IEC 60335-2-24 | ITC India",
+  "metaDescription": "Safety testing of household and vaccine refrigerators to IEC 60335-2-24 and IS 302-2-24: temperature, leakage and electrical safety. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/refrigerator-testing/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 50%).",
+  "contentHtml": "<h2 class=\"wp-block-heading\" id=\"h-refrigerator-testing\"><strong>Refrigerator Testing</strong></h2>\n\n<h2 class=\"wp-block-heading\" id=\"h-types-of-refrigerator\">Types of Refrigerator:</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Refrigerator</strong> (fridge) is a home/Commercial appliance consisting of a thermally insulating compartment/Area and a heating Zone (mechanical, electronic) shift or transfer heat from inside to its outside environment so that its inside is cooling to a temperature below the room temperature or set temperature.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Ice-Lined refrigerators</strong> are designed for storage of vaccines, pharmaceutical products, blood bag and samples etc. at a temperature range of 2°C to 8°C. They have a lining of Ice packs hence the name. For long hold-over times should there be a power failure, a PUF insulating material is provided.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Combined refrigerators</strong> consist of two more or less equally-sized compartments: a fridge compartment up above and a freezer compartment down below.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2021/01/refrigerator-testing.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2021/01/refrigerator-testing.webp\" alt=\"Chest freezer, upright refrigerated cabinet and compact cooling unit of the types covered by refrigerator testing\" class=\"wp-image-1944\" width=\"518\" height=\"209\" srcset=\"/wp-content/uploads/2021/01/refrigerator-testing.webp 831w, /wp-content/uploads/2021/01/refrigerator-testing-300x121.webp 300w, /wp-content/uploads/2021/01/refrigerator-testing-768x311.webp 768w\" sizes=\"(max-width: 518px) 100vw, 518px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Refrigerator/ Ice-lined refrigerator/ combined refrigerator-icepack freezer for safety testing following standard are applicable:</strong></p>\n\n<ul class=\"wp-block-list\"><li><strong>IEC 60335-1:</strong>&nbsp; Household and similar electrical appliances – Safety – Part 1: (General requirements)</li><li><strong>IEC60335-2-24</strong>: Household and similar electrical appliances – Safety – Part 2-24: Particular requirements for refrigerating appliances, ice-cream appliances and ice-makers.</li><li><strong>WHO/PQS/E03/RF03.1:</strong> Performance Specification: Ice-lined refrigerator or combined refrigerator-icepack freezer: compression cycle.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-why-require-iec-en-who-tested-refrigerators\">Why Require IEC/EN/WHO Tested Refrigerators?</h2>\n\n<ul class=\"wp-block-list\"><li>Refrigerator are responsible for 50% of global electricity use in the survey.</li><li>IEC/EN/WHO standards have contributed to the development of energy efficient Refrigerators systems through the internationally relevant test Standard like IEC/EN 60335-1, IEC/EN 60335-2-24 and <a>WHO/PQS/EO3/RF03.1 </a>etc.</li><li>It’s helps to find the faults in Refrigerators in the normal and abnormal conditions.</li><li>Performance related standard improve the working performance to get better output.</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-what-are-benefits-of-testing\">What are Benefits of Testing?</h2>\n\n<ul class=\"wp-block-list\"><li>Increase use-age life of the refrigerators.</li><li>Save money &amp; save energy as well with using star rating product or CE certified components</li><li>Provide faith in product</li><li>Improve safety of the product</li><li>Improve performance as well</li><li>Provide safety to user</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-list-of-major-tests-under-iec-en-60335-1-iec-en-60335-2-24\">List of major Tests under IEC/EN 60335-1 &amp; IEC/EN 60335-2-24</h2>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>Sr. No</strong></td><td><strong>Title of test</strong></td></tr><tr><td>1.</td><td>Marking and instructions</td></tr><tr><td>2.</td><td>Protection against access to live parts</td></tr><tr><td>3.</td><td>Power input and current</td></tr><tr><td>4.&nbsp;</td><td>Heating</td></tr><tr><td>5.&nbsp;</td><td>Leakage current and electric strength at operating temperature</td></tr><tr><td>6.&nbsp;</td><td>Transient over voltages</td></tr><tr><td>7.&nbsp;</td><td>Moisture resistance</td></tr><tr><td>8.</td><td>Leakage current and electric strength</td></tr><tr><td>9.&nbsp;</td><td>Endurance</td></tr><tr><td>10.</td><td>Abnormal operation</td></tr><tr><td>11</td><td>Mechanical strength</td></tr><tr><td>12.&nbsp;</td><td>Mechanical strength</td></tr><tr><td>13.&nbsp;</td><td>Construction</td></tr><tr><td>14.</td><td>Internal wiring</td></tr><tr><td>15.</td><td>Components</td></tr><tr><td>16.</td><td>Supply connection test&nbsp; &amp; external flexible cords test</td></tr><tr><td>17.</td><td>Terminals for external conductors</td></tr><tr><td>18.</td><td>Provision for earthing</td></tr><tr><td>19.</td><td>Screws and connections</td></tr><tr><td>20.</td><td>Clearances, creepage distances and solid insulation</td></tr><tr><td>21.</td><td>Resistance to heat and fire</td></tr><tr><td>22.</td><td>Resistance to rusting</td></tr></tbody></table></figure>\n\n<h2 class=\"wp-block-heading\" id=\"h-list-of-major-tests-under-who-pqs-eo3-rf03-1-etc\">List of major Tests under WHO/PQS/EO3/RF03.1 etc.</h2>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>Sr. No</td><td>Title of test</td></tr><tr><td>1.</td><td>Type examination</td></tr><tr><td>2.</td><td>Test temperatures</td></tr><tr><td>3.</td><td>Cool-down Test</td></tr><tr><td>4.&nbsp;</td><td>Stable running and power consumption test</td></tr><tr><td>5.&nbsp;</td><td>Stable running and power consumption test</td></tr><tr><td>6.&nbsp;</td><td>Icepack freezing capacity Test</td></tr><tr><td>7.&nbsp;</td><td>Holdover time Test</td></tr><tr><td>8.</td><td>Day/night test</td></tr><tr><td>9.&nbsp;</td><td>Compressor starting test</td></tr><tr><td>10.</td><td>Minimum rated ambient temperature test</td></tr></tbody></table></figure>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong><u>ITC INDIA:</u></strong> Is Capable of Testing all Refrigerators for the safety as per IEC/EN 60335-1, IEC 60335-2-24, and WHO/PQS/EO3/RF03.1 Including all Electrical safety standard.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong><u>Our Goal:</u></strong> Electrical /Electronic device testing, certification, and evaluation for compliance to Product Safety requirements for demonstrating basic safety and essential performance as per IEC/EN 60335-1, IEC 60335-2-24, and WHO/PQS/EO3/RF03.1 all related standard</p>\n\n<p class=\"has-text-align-center has-normal-font-size wp-block-paragraph\"><strong><u>“To Evaluate the Best &amp; Reduce the waste”</u></strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>ITC INDIA is a NABL/BIS/TEC Approved Testing laboratory as 17025.</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>ITC INDIA</strong> is doing the <strong>Safety Testing for all Type of Refrigerators </strong>on urgent basis to give our best services (for vaccine storage Refrigerators).</p>",
+  "contentSource": "https://www.itcindia.org/refrigerator-testing/",
+  "contentImportedAt": "2026-11-29T05:47:00.691Z",
+  "wpType": "page",
+  "datePublished": "2021-01-19T07:18:47+00:00",
+  "dateModified": "2021-01-19T07:18:48+00:00",
+  "ogImage": "/og/refrigerator-testing.jpg",
+  "heroAlt": "Open refrigerator with thermocouple wires during a safety test",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

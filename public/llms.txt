@@ -1,0 +1,26 @@
+# ITC India Pvt Ltd
+
+> NABL-accredited (ISO/IEC 17025) testing and calibration laboratory in Mohali, Punjab, India. Product safety, EMC, IP, environmental, vibration, battery, medical device, photometry, chemical and calibration services for manufacturers and exporters.
+
+Address: Plot No. 146, JLPL Industrial Area, Sector 82, Mohali, Punjab 160062, India
+Phone: +91 93164 73033 · Email: info@itcindia.org
+
+## Main services
+
+- [Electrical testing](https://www.itcindia.org/electrical-testing/)
+- [EMC / EMI testing](https://www.itcindia.org/emc-emi-testing/)
+- [IP testing (IEC 60529)](https://www.itcindia.org/ip-testing-laboratory-india/)
+- [Environmental testing](https://www.itcindia.org/environmental-testing-services/)
+- [Vibration testing](https://www.itcindia.org/vibration-testing/)
+- [Battery testing](https://www.itcindia.org/battery-testing/)
+- [IEC 60601 medical device testing](https://www.itcindia.org/iec-60601-testing/)
+- [Photometry and LM-79 testing](https://www.itcindia.org/photometry-testing/)
+- [Household appliance testing (IEC 60335)](https://www.itcindia.org/household/)
+- [Chemical testing and RoHS](https://www.itcindia.org/chemical-testing-and-analysis/)
+- [Packaging testing](https://www.itcindia.org/packaging/)
+- [NABL accreditation and scope](https://www.itcindia.org/nabl-scope-certificate-india/)
+
+## Contact
+
+- [Send a testing inquiry](https://www.itcindia.org/inquiry/)
+- [Contact us](https://www.itcindia.org/contact-us/)

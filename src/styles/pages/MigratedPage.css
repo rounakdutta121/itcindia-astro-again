@@ -1,0 +1,963 @@
+.migrated-loading {
+  padding: 6rem 0;
+  background: var(--stone);
+  color: var(--ink);
+}
+
+.migrated-page--article {
+  --mig-ink: #14213d;
+  --mig-panel: rgba(255, 252, 247, 0.78);
+  --mig-line: rgba(20, 33, 61, 0.14);
+  --mig-side-w: 17.25rem;
+  --mig-fab-clear: 4.5rem;
+  --mig-side-gap: 1.35rem;
+  --mig-heading: var(--display-article);
+  width: 100%;
+  max-width: 100%;
+  overflow-x: clip;
+}
+
+.migrated-inline-link {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+.migrated-article__bullets > li .migrated-inline-link {
+  font-family: var(--mig-heading, var(--display));
+  font-weight: 600;
+  font-size: 1.06em;
+  letter-spacing: -0.01em;
+  color: var(--mig-ink, #14213d);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(122, 31, 43, 0.35);
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.migrated-article__bullets > li .migrated-inline-link:hover {
+  color: var(--blue, #7a1f2b);
+  border-bottom-color: var(--blue, #7a1f2b);
+}
+
+/*
+  Migrated hero = same centering + colors as home Hero.
+  Full viewport height; long titles wrap instead of nowrap single-line.
+*/
+/* UI/UX quick wins (Dec 2026): the inner-page hero was a full screen (100vh) on all 314
+   migrated pages, so no content showed on the first screen. Now about 420px on desktop and
+   about 320px+ on mobile (the text sets the height there). Navy behind the photo, so the first
+   moment before the photo paints is the brand colour, not grey. */
+.migrated-page .migrated-hero.hero {
+  min-height: clamp(22rem, 46vh, 26.25rem);
+  color: #fff;
+  background: var(--navy-deep, #0d1528);
+}
+
+.migrated-page .migrated-hero .hero__content {
+  padding: 2.75rem 0 2.5rem;
+}
+
+@media (max-width: 767px) {
+  .migrated-page .migrated-hero.hero {
+    min-height: 20rem;
+  }
+
+  .migrated-page .migrated-hero .hero__content {
+    padding: 2rem 0 1.75rem;
+  }
+
+  .migrated-page .migrated-hero .hero__lede {
+    margin-top: 0.85rem;
+  }
+
+  /* The two hero buttons side by side instead of two full-width rows */
+  .migrated-page .migrated-hero .hero__actions {
+    margin-top: 1.25rem;
+    flex-direction: row;
+    flex-wrap: nowrap;
+    gap: 0.5rem;
+  }
+
+  .migrated-page .migrated-hero .hero__actions .btn {
+    width: auto;
+    flex: 1 1 0;
+    min-width: 0;
+    min-height: 2.9rem;
+    padding-inline: 0.5rem;
+    white-space: nowrap;
+  }
+}
+
+.migrated-page .migrated-hero .hero__slide {
+  opacity: 1;
+  z-index: 1;
+  pointer-events: none;
+}
+
+.migrated-page .migrated-hero .hero__title,
+.migrated-page .migrated-hero .migrated-hero__title {
+  width: 100%;
+  max-width: 18ch;
+  margin-inline: auto;
+  white-space: normal;
+  overflow: visible;
+  color: #ffffff !important;
+  text-shadow: 0 1px 12px rgba(0, 0, 0, 0.35);
+  font-size: clamp(1.55rem, 0.4rem + 5.2vw, 3.85rem);
+}
+
+.migrated-page .migrated-hero .hero__lede {
+  color: rgba(255, 255, 255, 0.95);
+}
+
+.migrated-page .migrated-hero .hero__eyebrow {
+  color: #ffffff;
+}
+
+@media (max-width: 767px) {
+  .migrated-page .migrated-hero .hero__title,
+  .migrated-page .migrated-hero .migrated-hero__title {
+    max-width: min(14ch, 94vw);
+    font-size: clamp(2.15rem, 1.15rem + 6.8vw, 2.85rem);
+    line-height: 1.05;
+    letter-spacing: 0.01em;
+  }
+}
+
+@media (min-width: 768px) {
+  .migrated-page .migrated-hero .hero__title,
+  .migrated-page .migrated-hero .migrated-hero__title {
+    width: 100%;
+    max-width: min(18ch, 92vw);
+  }
+}
+
+/* Dashboard workspace — keep paint cheap while scrolling */
+.migrated-article-band {
+  padding-block: clamp(2.25rem, 5vw, 3.75rem);
+  padding-inline: 0;
+  background: var(--stone, #f3eee6);
+}
+
+.migrated-article {
+  position: relative;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding-inline: clamp(1rem, 2.5vw, 1.75rem);
+  box-sizing: border-box;
+}
+
+/* Left dossier — scrolls with page */
+.migrated-article__main {
+  position: relative;
+  display: grid;
+  gap: 1.15rem;
+  min-width: 0;
+  padding: clamp(1.15rem, 2.5vw, 1.85rem);
+  background: #fffcf7;
+  border: 1px solid var(--mig-line);
+  box-shadow: 0 18px 40px rgba(20, 33, 61, 0.06);
+  contain: layout paint style;
+}
+
+.migrated-dash-bar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem 0.85rem;
+  padding: 0.55rem 0.75rem;
+  margin-bottom: 0.35rem;
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgba(20, 33, 61, 0.62);
+  background: rgba(20, 33, 61, 0.04);
+  border: 1px solid var(--mig-line);
+}
+
+.migrated-dash-bar__live {
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 50%;
+  background: var(--blue);
+  box-shadow: 0 0 0 3px rgba(20, 33, 61, 0.08);
+}
+
+.migrated-dash-bar__sep {
+  width: 1px;
+  height: 0.85rem;
+  background: rgba(20, 33, 61, 0.2);
+}
+
+.migrated-article__block,
+.migrated-article__faq,
+.migrated-article__cta {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 0.95rem;
+  min-width: 0;
+  padding: 1.15rem 1.1rem 1.25rem;
+  background: #fff;
+  border: 1px solid var(--mig-line);
+  border-left: 3px solid var(--blue);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 320px;
+}
+
+.migrated-article__block-head {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  gap: 0.75rem 0.9rem;
+  width: 100%;
+  min-width: 0;
+}
+
+.migrated-article__index {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  min-width: 2.35rem;
+  height: 2.35rem;
+  padding: 0 0.35rem;
+  font-family: var(--display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #fff;
+  background: var(--mig-ink);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.migrated-article__heading {
+  margin: 0;
+  flex: 1 1 auto;
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  font-family: var(--mig-heading);
+  font-size: clamp(1.55rem, 2.8vw, 2.05rem);
+  font-weight: 600;
+  font-style: normal;
+  line-height: 1.22;
+  letter-spacing: -0.015em;
+  color: var(--mig-ink);
+  overflow-wrap: break-word;
+}
+
+.migrated-article__block-body {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.migrated-article__copy {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.migrated-article__copy > p {
+  margin: 0;
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+  line-height: 1.7;
+  color: rgba(20, 33, 61, 0.88);
+}
+
+/* —— Migrated media frames: 16:9 image + copy zigzag (image sections only) —— */
+.migrated-page--media-pilot .migrated-article {
+  padding-inline: clamp(0.65rem, 1.8vw, 1.1rem);
+}
+
+.migrated-page--media-pilot .migrated-article__main {
+  gap: 0.85rem;
+  padding: 0;
+  overflow: hidden;
+}
+
+.migrated-page--media-pilot .migrated-dash-bar {
+  margin: clamp(0.85rem, 2vw, 1.2rem);
+  margin-bottom: 0;
+}
+
+.migrated-page--media-pilot .migrated-article__block--tight,
+.migrated-page--media-pilot .migrated-article__faq,
+.migrated-page--media-pilot .migrated-article__cta {
+  margin-inline: clamp(0.85rem, 2vw, 1.2rem);
+  padding: 1rem 1rem 1.05rem 0.95rem;
+  gap: 0.75rem;
+}
+
+.migrated-page--media-pilot .migrated-article__faq,
+.migrated-page--media-pilot .migrated-article__cta {
+  margin-bottom: clamp(0.85rem, 2vw, 1.2rem);
+}
+
+.migrated-article__block--frame {
+  padding: 0;
+  gap: 0;
+  margin: 0;
+  overflow: hidden;
+  border: 0;
+  border-top: 1px solid var(--mig-line);
+  border-bottom: 1px solid var(--mig-line);
+  box-shadow: none;
+}
+
+.migrated-article__frame {
+  display: grid;
+  min-width: 0;
+  align-items: start;
+}
+
+.migrated-article__frame-media {
+  display: grid;
+  min-width: 0;
+  width: 100%;
+  /* Same frame as Overview (16:9) on every media section */
+  aspect-ratio: 16 / 9;
+  background: #0f1728;
+  overflow: hidden;
+}
+
+.migrated-article__frame-media .migrated-article__figure {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  aspect-ratio: auto;
+  overflow: hidden;
+}
+
+.migrated-article__frame-media .migrated-article__figure img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-height: none;
+  object-fit: cover;
+  object-position: center;
+}
+
+.migrated-article__frame-media .migrated-article__figure figcaption {
+  display: none;
+}
+
+.migrated-article__frame-copy {
+  display: grid;
+  gap: 0.75rem;
+  align-content: start;
+  padding: 1.1rem 1.2rem 1.2rem;
+  border-left: 3px solid var(--blue, #7a1f2b);
+  background: #fff;
+  min-height: 100%;
+}
+
+.migrated-article__block--frame-flip .migrated-article__frame-copy {
+  border-left: 0;
+  border-right: 3px solid var(--blue, #7a1f2b);
+}
+
+.migrated-page--media-pilot .migrated-article__block--frame .migrated-article__heading {
+  font-size: clamp(1.35rem, 2.3vw, 1.75rem);
+}
+
+@media (min-width: 880px) {
+  .migrated-article__frame {
+    grid-template-columns: minmax(17rem, 0.9fr) minmax(0, 1.1fr);
+    align-items: stretch;
+  }
+
+  .migrated-article__block--frame-flip .migrated-article__frame {
+    grid-template-columns: minmax(0, 1.1fr) minmax(17rem, 0.9fr);
+  }
+
+  .migrated-article__block--frame-flip .migrated-article__frame-media {
+    order: 2;
+  }
+
+  .migrated-article__block--frame-flip .migrated-article__frame-copy {
+    order: 1;
+  }
+
+  .migrated-article__frame-media {
+    /* Keep Overview’s 16:9 box; don’t grow with tall portrait sources */
+    aspect-ratio: 16 / 9;
+    height: auto;
+    max-height: none;
+    align-self: center;
+  }
+
+  .migrated-article__frame-copy {
+    padding: 1.35rem 1.45rem 1.4rem 1.25rem;
+    align-content: center;
+  }
+
+  .migrated-article__block--frame-flip .migrated-article__frame-copy {
+    padding: 1.35rem 1.25rem 1.4rem 1.45rem;
+  }
+}
+
+/* Orphan images: one horizontal row of 16:9 frames. */
+.migrated-article__block--frame-orphans {
+  padding: 0;
+  gap: 0;
+}
+
+.migrated-article__orphan-stack {
+  display: grid;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
+  gap: 0;
+  width: 100%;
+}
+
+.migrated-article__block--frame-orphans .migrated-article__frame-media {
+  width: 100%;
+  min-width: 0;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--blue, #7a1f2b);
+  box-sizing: border-box;
+}
+
+.migrated-article__block--frame-orphans .migrated-article__frame-media + .migrated-article__frame-media {
+  border-left-width: 0;
+}
+
+@media (max-width: 700px) {
+  .migrated-article__orphan-stack {
+    grid-auto-flow: row;
+    grid-auto-columns: unset;
+  }
+
+  .migrated-article__block--frame-orphans .migrated-article__frame-media + .migrated-article__frame-media {
+    border-left-width: 1px;
+    border-top-width: 0;
+  }
+}
+
+.migrated-article__block-body > p,
+.migrated-article__faq p,
+.migrated-article__cta > p {
+  margin: 0;
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+  line-height: 1.75;
+  color: rgba(20, 33, 61, 0.88);
+}
+
+.migrated-article__bullets {
+  list-style: none;
+  margin: 0.15rem 0 0;
+  padding: 0.35rem 0;
+  display: grid;
+  gap: 0.45rem;
+  color: rgba(20, 33, 61, 0.9);
+  font-size: clamp(1.02rem, 1.3vw, 1.1rem);
+  line-height: 1.55;
+  counter-reset: mig-bullet;
+}
+
+.migrated-article__bullets > li {
+  position: relative;
+  counter-increment: mig-bullet;
+  margin: 0;
+  padding: 0.72rem 0.95rem 0.72rem 3.15rem;
+  background:
+    linear-gradient(90deg, rgba(20, 33, 61, 0.045), transparent 48%),
+    #f7f4ee;
+  border: 1px solid rgba(20, 33, 61, 0.1);
+  border-left: 3px solid var(--blue, #7a1f2b);
+}
+
+.migrated-article__bullets > li::before {
+  content: counter(mig-bullet, decimal-leading-zero);
+  position: absolute;
+  top: 0.72rem;
+  left: 0.7rem;
+  display: inline-grid;
+  place-items: center;
+  width: 1.85rem;
+  height: 1.7rem;
+  font-family: var(--display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  color: #fff;
+  background: var(--mig-ink, #14213d);
+  line-height: 1;
+}
+
+.migrated-article__figure {
+  margin: 0.15rem 0 0;
+  padding: 0.45rem;
+  background: #0f1728;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  content-visibility: auto;
+  contain-intrinsic-size: auto 240px;
+}
+
+.migrated-article__figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-height: min(28rem, 70vh);
+  object-fit: contain;
+  background: #1a2438;
+}
+
+.migrated-article__figure figcaption {
+  margin-top: 0.4rem;
+  padding: 0 0.25rem 0.15rem;
+  font-family: var(--display);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.migrated-article__table {
+  margin-top: 0.2rem;
+}
+
+.migrated-article__faq-list {
+  display: grid;
+  gap: 0.55rem;
+}
+
+.migrated-article__faq-item {
+  border: 1px solid var(--mig-line);
+  background: rgba(255, 252, 247, 0.9);
+  padding: 0.8rem 0.95rem;
+}
+
+.migrated-article__faq-item summary {
+  cursor: pointer;
+  font-weight: 650;
+  color: var(--mig-ink);
+}
+
+.faq-q {
+  display: inline;
+  font: inherit;
+  margin: 0;
+  color: inherit;
+}
+
+.migrated-article__faq-item p {
+  margin-top: 0.6rem;
+}
+
+.migrated-article__faq-item .migrated-article__bullets {
+  margin-top: 0.6rem;
+}
+
+.migrated-article__cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/*
+  Suggestions rail — reserved column on desktop so it never overlays
+  the dossier. Sticky within that column; FAB clear via page padding.
+*/
+.migrated-article__side {
+  min-width: 0;
+}
+
+.migrated-side {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
+  height: 100%;
+  min-height: 0;
+  overflow: hidden;
+  background: #14213d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 18px 36px rgba(13, 21, 40, 0.28);
+  contain: layout paint style;
+}
+
+.migrated-side__head {
+  padding: 1rem 1.05rem 0.9rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(0, 0, 0, 0.18);
+}
+
+.migrated-side__status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.55rem;
+  font-family: var(--display);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.migrated-side__pulse {
+  width: 0.45rem;
+  height: 0.45rem;
+  border-radius: 50%;
+  background: #5eead4;
+  box-shadow: 0 0 0 3px rgba(94, 234, 212, 0.18);
+}
+
+.migrated-side__title {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.05rem, 1.8vw, 1.2rem);
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #fff;
+  line-height: 1.15;
+}
+
+.migrated-side__head > p:not(.migrated-side__title) {
+  margin: 0.4rem 0 0;
+  font-size: 0.82rem;
+  color: rgba(255, 255, 255, 0.55);
+  line-height: 1.4;
+}
+
+.migrated-article__h3-links {
+  display: grid;
+  gap: 0.45rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.migrated-article__h3-links h3 {
+  margin: 0;
+  font: inherit;
+  font-weight: 650;
+  font-size: 1rem;
+  line-height: 1.45;
+  color: var(--mig-ink);
+}
+
+.migrated-article__h3-links a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.12em;
+}
+
+.migrated-article__subhead {
+  margin: 0.85rem 0 0.35rem;
+  font: inherit;
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.35;
+  color: var(--mig-ink);
+}
+
+.migrated-side__nav {
+  overflow: auto;
+  min-height: 0;
+  padding: 0.2rem 0;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(255, 255, 255, 0.35) transparent;
+}
+
+.migrated-side__nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.migrated-side__nav li {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.migrated-side__nav a {
+  display: grid;
+  grid-template-columns: 2rem minmax(0, 1fr);
+  gap: 0.55rem;
+  align-items: start;
+  padding: 0.72rem 0.95rem;
+  color: rgba(255, 255, 255, 0.88);
+  text-decoration: none;
+  font-size: 0.88rem;
+  line-height: 1.35;
+  transition:
+    background 0.15s ease,
+    color 0.15s ease;
+}
+
+.migrated-side__num {
+  font-family: var(--display);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: rgba(255, 255, 255, 0.4);
+  padding-top: 0.12rem;
+}
+
+.migrated-side__label {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.migrated-side__nav a:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: #fff;
+}
+
+.migrated-side__nav a:hover .migrated-side__num {
+  color: #5eead4;
+}
+
+@media (min-width: 1100px) {
+  .migrated-article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) var(--mig-side-w);
+    column-gap: var(--mig-side-gap);
+    align-items: start;
+    padding-left: clamp(1rem, 2.5vw, 1.75rem);
+    /* Keep clear of the FAB stack on the far right */
+    padding-right: calc(var(--mig-fab-clear) + 0.85rem);
+  }
+
+  .migrated-article__main {
+    grid-column: 1;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .migrated-article__side {
+    grid-column: 2;
+    position: sticky;
+    top: 6.25rem;
+    width: 100%;
+    height: min(70vh, 36rem);
+    z-index: 4;
+  }
+
+  .migrated-side {
+    height: 100%;
+  }
+}
+
+@media (max-width: 1099px) {
+  .migrated-article__side {
+    position: static;
+    width: 100%;
+    height: auto;
+    margin-top: 1.25rem;
+  }
+
+  .migrated-side {
+    max-height: 22rem;
+  }
+}
+
+/* Contact page: the end-of-article box holds the quote form instead of the two buttons */
+.migrated-article__cta--form {
+  gap: 1rem;
+}
+
+.migrated-article__cta--form .contact__form {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+}
+
+.migrated-article__cta--form .contact__fields {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 640px) {
+  .migrated-article__cta--form .contact__fields {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   Article images (image layout fix, Dec 2026)
+   Images sit in the section where they were on the old page. Each is shown whole
+   (no crop) and never larger than its own pixel size (--w, set per figure).
+   ========================================================================== */
+
+/* Readable width: the article no longer stretches across very wide screens */
+.migrated-page--media-pilot .migrated-article {
+  max-width: 1220px;
+  margin-inline: auto;
+}
+
+/* Sections with images: normal text flow so text can wrap beside an image */
+.migrated-article__block-body--flow {
+  display: flow-root;
+  /* Let a wide table scroll inside its wrapper instead of stretching the block past the screen on mobile */
+  min-width: 0;
+}
+
+.migrated-article__block-body--flow > * {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.migrated-article__block-body--flow > * + * {
+  margin-top: 0.9rem;
+}
+
+.migrated-article__block-body--flow > .migrated-article__table {
+  clear: both;
+}
+
+/* One image */
+.mig-fig {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0.4rem;
+  background: #fff;
+  border: 1px solid var(--mig-line, rgba(20, 33, 61, 0.14));
+  box-shadow: 0 10px 24px rgba(20, 33, 61, 0.07);
+}
+
+.mig-fig img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  background: #f7f4ee;
+}
+
+.mig-fig__caption {
+  display: none;
+}
+
+/* centred on its own line, at most its own width */
+.mig-fig--block {
+  clear: both;
+  width: fit-content;
+  max-width: min(100%, calc(var(--w, 760px) + 0.8rem), 47.5rem);
+  margin-inline: auto;
+}
+
+/* charts, tables, wide diagrams: full text width so they stay readable */
+.mig-fig--wide {
+  width: fit-content;
+  max-width: min(100%, calc(var(--w, 1200px) + 0.8rem));
+  margin-inline: auto;
+  clear: both;
+}
+
+/* beside the text */
+.mig-fig--float,
+.mig-fig--float-portrait {
+  float: right;
+  clear: right;
+  margin: 0.2rem 0 0.9rem 1.5rem !important;
+}
+
+.mig-fig--float {
+  width: min(42%, 25rem, calc(var(--w, 400px) + 0.8rem));
+}
+
+.mig-fig--float-portrait {
+  width: min(32%, 17.5rem, calc(var(--w, 280px) + 0.8rem));
+}
+
+/* the text after a floated image starts beside it, not below */
+.migrated-article__block-body--flow > .mig-fig--float + p,
+.migrated-article__block-body--flow > .mig-fig--float-portrait + p {
+  margin-top: 0;
+}
+
+/* Two or more images at one spot: a gallery of whole images on equal tiles */
+.mig-gallery {
+  display: grid;
+  gap: 0.75rem;
+  /* 2 or 3 columns; tiles never wider than the largest image in the group (--tile) */
+  grid-template-columns: repeat(var(--cols, 3), minmax(0, 1fr));
+  max-width: calc(var(--cols, 3) * var(--tile, 16rem) + (var(--cols, 3) - 1) * 0.75rem);
+  margin-inline: auto;
+  clear: both;
+}
+
+.mig-gallery__item {
+  margin: 0;
+  min-width: 0;
+}
+
+.mig-gallery__frame {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  aspect-ratio: 4 / 3;
+  padding: 0.5rem;
+  background: #f7f4ee;
+  border: 1px solid var(--mig-line, rgba(20, 33, 61, 0.14));
+  box-shadow: 0 10px 24px rgba(20, 33, 61, 0.06);
+  overflow: hidden;
+}
+
+.mig-gallery__frame img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.mig-gallery__item .mig-fig__caption {
+  display: none;
+}
+
+/* leftover images at the end of the article */
+.migrated-article__block--gallery {
+  border-left-width: 1px;
+}
+
+@media (max-width: 720px) {
+  .mig-fig--float,
+  .mig-fig--float-portrait {
+    float: none;
+    width: fit-content;
+    max-width: min(100%, calc(var(--w, 760px) + 0.8rem));
+    margin: 0 auto !important;
+  }
+
+  .migrated-article__block-body--flow > .mig-fig--float + p,
+  .migrated-article__block-body--flow > .mig-fig--float-portrait + p {
+    margin-top: 0.9rem;
+  }
+
+  .mig-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: calc(2 * var(--tile, 16rem) + 0.5rem);
+    gap: 0.5rem;
+  }
+}
+
+/* tall or square images on their own line: limit the height, keep the shape */
+.mig-fig--block img {
+  width: auto;
+  max-width: 100%;
+  max-height: 32rem;
+  margin-inline: auto;
+}
+
+/* image that sat inside a table cell on the old page */
+.mig-cell-img {
+  display: block;
+  width: auto;
+  max-width: min(100%, 7.5rem);
+  height: auto;
+  max-height: 7.5rem;
+  margin: 0.15rem auto 0;
+  object-fit: contain;
+}

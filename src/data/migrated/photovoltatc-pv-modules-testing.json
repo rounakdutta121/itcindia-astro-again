@@ -1,0 +1,189 @@
+{
+  "hero": "/images/page-heroes/photovoltatc-pv-modules-testing.webp",
+  "heroPortrait": "/images/page-heroes/photovoltatc-pv-modules-testing.webp",
+  "generatedIntro": "/images/page-sections/photovoltatc-pv-modules-testing-s1.webp",
+  "generatedMid": "/images/page-sections/photovoltatc-pv-modules-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/photovoltatc-pv-modules-testing-s1.webp",
+    "/images/page-sections/photovoltatc-pv-modules-testing-s2.webp",
+    "/images/page-sections/photovoltatc-pv-modules-testing-s3.webp",
+    "/images/page-sections/photovoltatc-pv-modules-testing-s4.webp",
+    "/images/page-sections/photovoltatc-pv-modules-testing-s5.webp",
+    "/images/page-sections/photovoltatc-pv-modules-testing-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "expanded body content – fix label Photovoltaic, keep URL",
+  "slug": "photovoltatc-pv-modules-testing",
+  "path": "/photovoltatc-pv-modules-testing/",
+  "source": "https://www.itcindia.org/photovoltatc-pv-modules-testing/",
+  "ok": true,
+  "title": "Photovoltaic (PV) Modules Testing Laboratory",
+  "h1": "Photovoltaic (PV) Modules Testing",
+  "description": "ITC can do Photovoltaic (PV) Modules Product testing as per IEC 61215 & IEC 62108. General Safety Testing includes Visual Inspection, Insulation Test, Thermal Cycling, Humidity Freeze, Damp Heat, Wet Leakage Current Test and more.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "ITC can do Electrical Safety testing against Photovoltaic (PV) Modules equipment for following types of products/standards:",
+        "(Photovoltaic modules, Sun cubes, etc.)",
+        "Popular standards for Photovoltaic (PV) Modules Product testing are IEC 61215 & IEC 62108."
+      ],
+      "bullets": [
+        "Photovoltaic modules",
+        "Sun cubes",
+        "Related PV module equipment"
+      ],
+      "tables": [],
+      "images": [],
+      "keep": [
+        "(Photovoltaic modules, Sun cubes, etc.)"
+      ]
+    },
+    {
+      "heading": "General Safety Testing for PV Modules",
+      "paragraphs": [
+        "General Safety Testing for PV Modules covers the following evaluations:"
+      ],
+      "bullets": [
+        "Visual Inspection",
+        "Insulation Test",
+        "Thermal Cycling",
+        "Humidity Freeze",
+        "Damp Heat",
+        "Wet Leakage Current Test"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/photovoltatc-pv-modules-testing/c1dec114b27c.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/photovoltatc-pv-modules-testing/cfc0951f9a3f.webp",
+      "alt": "PV Modules Testing"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/photovoltatc-pv-modules-testing/c1dec114b27c.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/photovoltatc-pv-modules-testing/cfc0951f9a3f.webp",
+      "alt": "PV Modules Testing"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Photovoltaic (PV) Module Testing Lab | IEC 61215 | ITC India",
+  "metaDescription": "PV module testing to IEC 61215, IEC 61730 and IEC 62108: visual inspection, insulation, wet leakage and safety tests at ITC India's NABL lab.",
+  "canonical": "https://www.itcindia.org/photovoltatc-pv-modules-testing/",
+  "robots": "index, follow",
+  "sheetAction": "UPDATE",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2015-03-27T04:19:21+00:00",
+  "dateModified": "2020-11-24T05:53:30+00:00",
+  "ogImage": "/wp-content/uploads/2015/03/photovoltaic-module-testing.jpg",
+  "heroAlt": "Solar PV module test with solar simulator – Photovoltaic (PV) Modules Testing"
+}

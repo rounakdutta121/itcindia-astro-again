@@ -1,0 +1,332 @@
+{
+  "hero": "/images/page-heroes/iec-60601-1-testing.webp",
+  "heroPortrait": "/images/page-heroes/iec-60601-1-testing.webp",
+  "generatedIntro": "/images/page-sections/iec-60601-1-testing-s1.webp",
+  "generatedMid": "/images/page-sections/iec-60601-1-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/iec-60601-1-testing-s1.webp",
+    "/images/page-sections/iec-60601-1-testing-s2.webp",
+    "/images/page-sections/iec-60601-1-testing-s3.webp",
+    "/images/page-sections/iec-60601-1-testing-s4.webp",
+    "/images/page-sections/iec-60601-1-testing-s5.webp",
+    "/images/page-sections/iec-60601-1-testing-s6.webp",
+    "/images/page-sections/iec-60601-1-testing-s7.webp",
+    "/images/page-sections/iec-60601-1-testing-s8.webp",
+    "/images/page-sections/iec-60601-1-testing-s9.webp",
+    "/images/page-sections/iec-60601-1-testing-s10.webp",
+    "/images/page-sections/iec-60601-1-testing-s11.webp",
+    "/images/page-sections/iec-60601-1-testing-s12.webp",
+    "/images/page-sections/iec-60601-1-testing-s13.webp",
+    "/images/page-sections/iec-60601-1-testing-s14.webp"
+  ],
+  "category": "medical",
+  "action": "FIX_TITLE",
+  "note": "911 | wrong title | FIX TITLE – \"IEC 60601-1 Testing for Medical Equipment | ITC India\"",
+  "slug": "iec-60601-1-testing",
+  "path": "/iec-60601-1-testing/",
+  "source": "https://www.itcindia.org/iec-60601-1-testing/",
+  "ok": true,
+  "title": "IEC 60601-1-2 EMC Testing for Medical Electrical Equipment",
+  "h1": "IEC 60601-1 Testing for Medical Electrical Equipment",
+  "description": "IEC 60601-1-2 EMC testing in India for medical devices and electrical equipment. Test emissions, ESD, RF immunity, surge, EFT and essential performance.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Medical electrical equipment used for diagnosis, monitoring or treatment must provide appropriate protection for patients, operators and other users. IEC 60601-1 is the internationally recognized general standard covering the basic safety and essential performance of medical electrical equipment.",
+        "ITC India provides IEC 60601-1 testing in India for manufacturers, product developers and medical-device companies preparing equipment for safety evaluation and regulatory compliance. Testing helps identify electrical, mechanical, thermal and other safety-related non-conformities before certification or market submission.",
+        "For manufacturers working with several categories of medical equipment, ITC India also provides broader <a href=\"/iec-60601-testing\">IEC 60601 medical electrical equipment testing</a> services."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What Is IEC 60601-1?",
+      "paragraphs": [
+        "IEC 60601-1 establishes general requirements for the basic safety and essential performance of medical electrical equipment and medical electrical systems.",
+        "The current consolidated international publication is IEC 60601-1:2005 with Amendment 1:2012 and Amendment 2:2020, commonly referred to as Edition 3.2.",
+        "IEC 60601-1 is the foundation of the wider IEC 60601 series. Depending on the equipment, manufacturers may also need to comply with applicable collateral standards and product-specific Part 2 standards.",
+        "Testing should therefore begin with correct classification of the medical equipment, its intended use, applied parts and applicable collateral or particular standards."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Medical Equipment Covered by IEC 60601-1",
+      "paragraphs": [
+        "IEC 60601-1 can apply to a wide range of electrically powered medical equipment, including patient monitoring systems, therapeutic equipment, diagnostic equipment, medical beds, stimulators, respiratory equipment and other devices that fall within the definition of medical electrical equipment.",
+        "Product-specific requirements may also apply. For example, nerve and muscle stimulators require additional evaluation under <a href=\"/iec-60601-2-10\">IEC 60601-2-10 testing</a>, while multifunction patient monitoring equipment may require <a href=\"/iec-80601-2-49-testing\">IEC 80601-2-49 testing</a>.",
+        "Determining all applicable standards before formal testing can reduce repeated testing and compliance delays."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Major IEC 60601-1 Safety Evaluations",
+      "paragraphs": [
+        "The exact test program depends on product design, electrical classification, applied parts, intended environment and essential performance. Typical IEC 60601-1 evaluations can include:",
+        "Manufacturers can also review ITC India’s detailed <a href=\"/electrical-safety-testing-for-medical-device\">electrical safety testing for medical devices</a> information when preparing equipment for evaluation."
+      ],
+      "bullets": [
+        "Protection against electric shock",
+        "Leakage current and patient auxiliary current",
+        "Dielectric strength",
+        "Protective earthing",
+        "Insulation and electrical separation",
+        "Creepage distances and clearances",
+        "Protection against mechanical hazards",
+        "Mechanical strength and stability",
+        "Temperature and excessive heat",
+        "Fire and material-related hazards",
+        "Power input requirements",
+        "Supply mains and component evaluation",
+        "Controls and indicators",
+        "Abnormal and single-fault conditions",
+        "Applied-part classification",
+        "Essential performance assessment",
+        "Marking, labelling and accompanying documents"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IEC 60601-1 and EMC Testing",
+      "paragraphs": [
+        "IEC 60601-1 primarily addresses general basic safety and essential performance. Electromagnetic compatibility requirements for medical electrical equipment are covered by the collateral standard IEC 60601-1-2.",
+        "Medical devices containing electronic circuits, wireless functions, power supplies, sensors or control systems may need EMC emission and immunity testing in addition to IEC 60601-1 electrical safety testing.",
+        "ITC India provides dedicated <a href=\"/iec-60601-1-2-emc-testing\">IEC 60601-1-2 EMC testing</a> for medical electrical equipment. Planning electrical safety and EMC evaluations together can help manufacturers develop a more efficient overall compliance program."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "IEC 60601-1 and Medical Device Software",
+      "paragraphs": [
+        "Modern medical equipment increasingly relies on embedded software and programmable electrical medical systems. Where software contributes to device functionality or safety, additional lifecycle and software-related requirements may apply.",
+        "Manufacturers developing software-controlled medical devices can also review ITC India’s <a href=\"/iec-62304-medical-device-software-system-testing\">IEC 62304 medical device software testing</a> services.",
+        "IEC 60601 compliance should therefore be considered as part of the overall product-development process rather than only as a final laboratory test."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Documents Required for IEC 60601-1 Testing",
+      "paragraphs": [
+        "Providing complete technical documentation before testing helps establish the appropriate evaluation plan. Typical documentation can include:",
+        "Requirements vary according to the equipment, so manufacturers should confirm documentation before submitting samples."
+      ],
+      "bullets": [
+        "Product specifications",
+        "Circuit diagrams and schematics",
+        "Critical component list",
+        "Power-supply information",
+        "PCB drawings",
+        "Insulation diagram",
+        "Applied-part information",
+        "Product labels and markings",
+        "User manual and instructions",
+        "Risk-management documentation",
+        "Mechanical drawings",
+        "Intended-use description",
+        "Applicable product-specific standards"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Why Choose ITC India for IEC 60601-1 Testing?",
+      "paragraphs": [
+        "ITC India supports medical electrical equipment manufacturers with safety testing, compliance evaluation and identification of technical non-conformities.",
+        "Testing during product development can reveal concerns involving leakage currents, insulation systems, protective earthing, excessive temperatures, mechanical construction and critical components before final regulatory evaluation.",
+        "Manufacturers can also review ITC India’s broader <a href=\"/electrical-testing\">Electrical Testing Services</a> and current <a href=\"/nabl-scope-certificate-india\">NABL scope and accreditation information</a> when evaluating laboratory capabilities.",
+        "For IEC 60601-1 testing in India, submit your device specifications, applicable standards and technical documentation through the <a href=\"/inquiry\">ITC India testing inquiry form</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is IEC 60601-1 testing?",
+      "paragraphs": [
+        "IEC 60601-1 testing evaluates medical electrical equipment against general requirements for basic safety and essential performance, including electrical, mechanical and thermal safety requirements."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the current edition of IEC 60601-1?",
+      "paragraphs": [
+        "The current consolidated IEC publication is IEC 60601-1:2005+A1:2012+A2:2020, known as Edition 3.2. The edition required for a particular market should still be confirmed before formal testing."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Is IEC 60601-1 enough for every medical device?",
+      "paragraphs": [
+        "No. Depending on the device, applicable collateral standards such as IEC 60601-1-2 and product-specific Part 2 standards may also apply."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the difference between IEC 60601-1 and IEC 60601-1-2?",
+      "paragraphs": [
+        "IEC 60601-1 addresses general basic safety and essential performance. IEC 60601-1-2 contains electromagnetic disturbance and EMC requirements for medical electrical equipment."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What products need IEC 60601-1 testing?",
+      "paragraphs": [
+        "Relevant patient monitors, therapeutic devices, medical beds, respiratory equipment, stimulators and many other electrically operated medical devices may fall within the IEC 60601 framework."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Can ITC India perform IEC 60601-1 testing?",
+      "paragraphs": [
+        "ITC India provides IEC 60601-1 safety-testing services for medical electrical equipment. Manufacturers should submit their product specifications and intended market requirements so the applicable testing scope can be established."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/iec-60601-1-testing/3ee2ad4b237e.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/iec-60601-1-testing/3ee2ad4b237e.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "IEC 60601-1 Testing for Medical Equipment | ITC India",
+  "metaDescription": "IEC 60601-1 basic safety and essential performance testing for medical electrical equipment: leakage current, dielectric, earth bond and more.",
+  "canonical": "https://www.itcindia.org/iec-60601-1-testing/",
+  "robots": "index, follow",
+  "sheetAction": "UPDATE",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
+  "contentHtml": "<p class=\"wp-block-paragraph\">Medical electrical equipment used for diagnosis, monitoring or treatment must provide appropriate protection for patients, operators and other users. IEC 60601-1 is the internationally recognized general standard covering the <strong>basic safety and essential performance of medical electrical equipment</strong>.</p>\n\n<p class=\"wp-block-paragraph\">ITC India provides <strong>IEC 60601-1 testing in India</strong> for manufacturers, product developers and medical-device companies preparing equipment for safety evaluation and regulatory compliance. Testing helps identify electrical, mechanical, thermal and other safety-related non-conformities before certification or market submission.</p>\n\n<p class=\"wp-block-paragraph\">For manufacturers working with several categories of medical equipment, ITC India also provides broader <a href=\"/iec-60601-testing/\">IEC 60601 medical electrical equipment testing</a> services.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2026/10/IEC-60601-1-Medical-Testing-Banner.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2026/10/IEC-60601-1-Medical-Testing-Banner-1024x578.webp\" alt=\"ICU monitors and medical devices with icons for IEC 60601-1 basic safety and essential performance tests\" class=\"wp-image-8067\" width=\"1024\" height=\"578\"></a></figure>\n\n<h2 class=\"wp-block-heading\">What Is IEC 60601-1?</h2>\n\n<p class=\"wp-block-paragraph\">IEC 60601-1 establishes general requirements for the basic safety and essential performance of medical electrical equipment and medical electrical systems.</p>\n\n<p class=\"wp-block-paragraph\">The current consolidated international publication is IEC 60601-1:2005 with Amendment 1:2012 and Amendment 2:2020, commonly referred to as <strong>Edition 3.2</strong>.</p>\n\n<p class=\"wp-block-paragraph\">IEC 60601-1 is the foundation of the wider IEC 60601 series. Depending on the equipment, manufacturers may also need to comply with applicable collateral standards and product-specific Part 2 standards.</p>\n\n<p class=\"wp-block-paragraph\">Testing should therefore begin with correct classification of the medical equipment, its intended use, applied parts and applicable collateral or particular standards.</p>\n\n<h2 class=\"wp-block-heading\">Medical Equipment Covered by IEC 60601-1</h2>\n\n<p class=\"wp-block-paragraph\">IEC 60601-1 can apply to a wide range of electrically powered medical equipment, including patient monitoring systems, therapeutic equipment, diagnostic equipment, medical beds, stimulators, respiratory equipment and other devices that fall within the definition of medical electrical equipment.</p>\n\n<p class=\"wp-block-paragraph\">Product-specific requirements may also apply. For example, nerve and muscle stimulators require additional evaluation under <a href=\"/iec-60601-2-10/\">IEC 60601-2-10 testing</a>, while multifunction patient monitoring equipment may require <a href=\"/iec-80601-2-49-testing/\">IEC 80601-2-49 testing</a>.</p>\n\n<p class=\"wp-block-paragraph\">Determining all applicable standards before formal testing can reduce repeated testing and compliance delays.</p>\n\n<h2 class=\"wp-block-heading\">Major IEC 60601-1 Safety Evaluations</h2>\n\n<p class=\"wp-block-paragraph\">The exact test program depends on product design, electrical classification, applied parts, intended environment and essential performance. Typical IEC 60601-1 evaluations can include:</p>\n\n<ul class=\"wp-block-list\">\n<li>Protection against electric shock</li>\n\n<li>Leakage current and patient auxiliary current</li>\n\n<li>Dielectric strength</li>\n\n<li>Protective earthing</li>\n\n<li>Insulation and electrical separation</li>\n\n<li>Creepage distances and clearances</li>\n\n<li>Protection against mechanical hazards</li>\n\n<li>Mechanical strength and stability</li>\n\n<li>Temperature and excessive heat</li>\n\n<li>Fire and material-related hazards</li>\n\n<li>Power input requirements</li>\n\n<li>Supply mains and component evaluation</li>\n\n<li>Controls and indicators</li>\n\n<li>Abnormal and single-fault conditions</li>\n\n<li>Applied-part classification</li>\n\n<li>Essential performance assessment</li>\n\n<li>Marking, labelling and accompanying documents</li>\n</ul>\n\n<p class=\"wp-block-paragraph\">Manufacturers can also review ITC India’s detailed <a href=\"/electrical-safety-testing-for-medical-device/\">electrical safety testing for medical devices</a> information when preparing equipment for evaluation.</p>\n\n<h2 class=\"wp-block-heading\">IEC 60601-1 and EMC Testing</h2>\n\n<p class=\"wp-block-paragraph\">IEC 60601-1 primarily addresses general basic safety and essential performance. Electromagnetic compatibility requirements for medical electrical equipment are covered by the collateral standard IEC 60601-1-2.</p>\n\n<p class=\"wp-block-paragraph\">Medical devices containing electronic circuits, wireless functions, power supplies, sensors or control systems may need EMC emission and immunity testing in addition to IEC 60601-1 electrical safety testing.</p>\n\n<p class=\"wp-block-paragraph\">ITC India provides dedicated <a href=\"/iec-60601-1-2-emc-testing/\">IEC 60601-1-2 EMC testing</a> for medical electrical equipment. Planning electrical safety and EMC evaluations together can help manufacturers develop a more efficient overall compliance program.</p>\n\n<h2 class=\"wp-block-heading\">IEC 60601-1 and Medical Device Software</h2>\n\n<p class=\"wp-block-paragraph\">Modern medical equipment increasingly relies on embedded software and programmable electrical medical systems. Where software contributes to device functionality or safety, additional lifecycle and software-related requirements may apply.</p>\n\n<p class=\"wp-block-paragraph\">Manufacturers developing software-controlled medical devices can also review ITC India’s <a href=\"/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software testing</a> services.</p>\n\n<p class=\"wp-block-paragraph\">IEC 60601 compliance should therefore be considered as part of the overall product-development process rather than only as a final laboratory test.</p>\n\n<h2 class=\"wp-block-heading\">Documents Required for IEC 60601-1 Testing</h2>\n\n<p class=\"wp-block-paragraph\">Providing complete technical documentation before testing helps establish the appropriate evaluation plan. Typical documentation can include:</p>\n\n<ul class=\"wp-block-list\">\n<li>Product specifications</li>\n\n<li>Circuit diagrams and schematics</li>\n\n<li>Critical component list</li>\n\n<li>Power-supply information</li>\n\n<li>PCB drawings</li>\n\n<li>Insulation diagram</li>\n\n<li>Applied-part information</li>\n\n<li>Product labels and markings</li>\n\n<li>User manual and instructions</li>\n\n<li>Risk-management documentation</li>\n\n<li>Mechanical drawings</li>\n\n<li>Intended-use description</li>\n\n<li>Applicable product-specific standards</li>\n</ul>\n\n<p class=\"wp-block-paragraph\">Requirements vary according to the equipment, so manufacturers should confirm documentation before submitting samples.</p>\n\n<h2 class=\"wp-block-heading\">Why Choose ITC India for IEC 60601-1 Testing?</h2>\n\n<p class=\"wp-block-paragraph\">ITC India supports medical electrical equipment manufacturers with safety testing, compliance evaluation and identification of technical non-conformities.</p>\n\n<p class=\"wp-block-paragraph\">Testing during product development can reveal concerns involving leakage currents, insulation systems, protective earthing, excessive temperatures, mechanical construction and critical components before final regulatory evaluation.</p>\n\n<p class=\"wp-block-paragraph\">Manufacturers can also review ITC India’s broader <a href=\"/electrical-testing/\">Electrical Testing Services</a> and current <a href=\"/nabl-scope-certificate-india/\">NABL scope and accreditation information</a> when evaluating laboratory capabilities.</p>\n\n<p class=\"wp-block-paragraph\">For <strong>IEC 60601-1 testing in India</strong>, submit your device specifications, applicable standards and technical documentation through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>.</p>\n\n<h2 class=\"wp-block-heading\">Frequently Asked Questions</h2>\n\n<h3 class=\"wp-block-heading\">What is IEC 60601-1 testing?</h3>\n\n<p class=\"wp-block-paragraph\">IEC 60601-1 testing evaluates medical electrical equipment against general requirements for basic safety and essential performance, including electrical, mechanical and thermal safety requirements.</p>\n\n<h3 class=\"wp-block-heading\">What is the current edition of IEC 60601-1?</h3>\n\n<p class=\"wp-block-paragraph\">The current consolidated IEC publication is IEC 60601-1:2005+A1:2012+A2:2020, known as Edition 3.2. The edition required for a particular market should still be confirmed before formal testing.</p>\n\n<h3 class=\"wp-block-heading\">Is IEC 60601-1 enough for every medical device?</h3>\n\n<p class=\"wp-block-paragraph\">No. Depending on the device, applicable collateral standards such as IEC 60601-1-2 and product-specific Part 2 standards may also apply.</p>\n\n<h3 class=\"wp-block-heading\">What is the difference between IEC 60601-1 and IEC 60601-1-2?</h3>\n\n<p class=\"wp-block-paragraph\">IEC 60601-1 addresses general basic safety and essential performance. IEC 60601-1-2 contains electromagnetic disturbance and EMC requirements for medical electrical equipment.</p>\n\n<h3 class=\"wp-block-heading\">What products need IEC 60601-1 testing?</h3>\n\n<p class=\"wp-block-paragraph\">Relevant patient monitors, therapeutic devices, medical beds, respiratory equipment, stimulators and many other electrically operated medical devices may fall within the IEC 60601 framework.</p>\n\n<h3 class=\"wp-block-heading\">Can ITC India perform IEC 60601-1 testing?</h3>\n\n<p class=\"wp-block-paragraph\">ITC India provides IEC 60601-1 safety-testing services for medical electrical equipment. Manufacturers should submit their product specifications and intended market requirements so the applicable testing scope can be established.</p>",
+  "contentSource": "https://www.itcindia.org/iec-60601-1-testing/",
+  "contentImportedAt": "2026-11-29T05:46:58.451Z",
+  "wpType": "page",
+  "datePublished": "2026-06-10T07:47:33+00:00",
+  "dateModified": "2026-10-14T04:54:51+00:00",
+  "ogImage": "/wp-content/uploads/2026/10/IEC-60601-1-Medical-Testing-Banner-1024x578.webp",
+  "heroAlt": "Medical device electrical safety test – IEC 60601-1 Testing for Medical Electrical Equipment"
+}

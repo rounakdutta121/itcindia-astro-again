@@ -1,0 +1,218 @@
+---
+/**
+ * /services/ search box and category filter (UI/UX big works #31, Dec 2026).
+ * Filters the existing A–Z list in the browser; the list itself (text, links, order) is unchanged
+ * and stays complete in the HTML for search engines and for visitors without JavaScript.
+ */
+import { builtPages } from '../lib/pages'
+
+const LABELS: Record<string, string> = {
+  electrical: 'Electrical',
+  electronic: 'Electrical',
+  emc: 'EMC / EMI',
+  ip: 'IP / Ingress',
+  photometry: 'Photometry',
+  medical: 'Medical',
+  calibration: 'Calibration',
+  mechanical: 'Mechanical',
+  chemical: 'Chemical',
+  battery: 'Battery',
+}
+
+// path -> category label, for every page the A–Z list links to
+const catOf: Record<string, string> = {}
+for (const { entry, page } of builtPages) {
+  catOf[entry.path] = LABELS[page.category || ''] || 'Other'
+}
+const order = [...new Set(Object.values(LABELS)), 'Other']
+---
+
+<div class="svc-filter" data-svc-filter hidden>
+  <label class="svc-filter__label" for="svc-q">Search all services</label>
+  <div class="svc-filter__field">
+    <svg class="svc-filter__icon" viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+      <circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"></circle>
+      <path d="M20 20l-4.2-4.2" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"></path>
+    </svg>
+    <input
+      id="svc-q"
+      class="svc-filter__input"
+      type="search"
+      autocomplete="off"
+      placeholder="e.g. IEC 60335, LED, IP65"
+    />
+  </div>
+  <div class="svc-filter__cats" role="group" aria-label="Filter by category">
+    <button type="button" class="svc-filter__cat" data-cat="" aria-pressed="true">All</button>
+    {order.map((c) => (
+      <button type="button" class="svc-filter__cat" data-cat={c} aria-pressed="false">{c}</button>
+    ))}
+  </div>
+  <p class="svc-filter__status" aria-live="polite"></p>
+</div>
+<script type="application/json" id="svc-cats" set:html={JSON.stringify(catOf)} />
+
+<script>
+  const box = document.querySelector<HTMLElement>('[data-svc-filter]')
+  const list = document.querySelector<HTMLElement>('.migrated-article__main .prose-content')
+  const data = document.getElementById('svc-cats')
+  if (box && list && data) {
+    const catOf = JSON.parse(data.textContent || '{}') as Record<string, string>
+    const input = box.querySelector<HTMLInputElement>('.svc-filter__input')!
+    const status = box.querySelector<HTMLElement>('.svc-filter__status')!
+    const buttons = Array.from(box.querySelectorAll<HTMLButtonElement>('.svc-filter__cat'))
+    const norm = (s: string) => s.toLowerCase().replace(/[\s\-–_/.:,()]+/g, '')
+
+    // Only the A–Z groups (an H2 letter followed by its list)
+    const groups = Array.from(list.querySelectorAll('h2'))
+      .map((h) => ({ h, ul: h.nextElementSibling }))
+      .filter((g): g is { h: HTMLHeadingElement; ul: HTMLUListElement } => g.ul instanceof HTMLUListElement)
+    const items = groups.flatMap((g) =>
+      Array.from(g.ul.children).map((li) => {
+        const a = li.querySelector('a')
+        const path = a ? new URL(a.href).pathname : ''
+        return { li: li as HTMLElement, text: norm(li.textContent || ''), cat: catOf[path] || 'Other' }
+      }),
+    )
+
+    // Hide category buttons that would show nothing
+    const counts = new Map<string, number>()
+    items.forEach((it) => counts.set(it.cat, (counts.get(it.cat) || 0) + 1))
+    buttons.forEach((b) => {
+      const c = b.dataset.cat || ''
+      const n = c ? counts.get(c) || 0 : items.length
+      if (!n) b.hidden = true
+      else b.insertAdjacentHTML('beforeend', ` <span class="svc-filter__n">${n}</span>`)
+    })
+
+    let cat = ''
+    const apply = () => {
+      const q = norm(input.value)
+      let shown = 0
+      items.forEach((it) => {
+        const on = (!cat || it.cat === cat) && (!q || it.text.includes(q))
+        it.li.hidden = !on
+        if (on) shown++
+      })
+      groups.forEach((g) => {
+        const any = Array.from(g.ul.children).some((li) => !(li as HTMLElement).hidden)
+        g.h.hidden = !any
+        g.ul.hidden = !any
+      })
+      status.textContent =
+        shown === items.length
+          ? `Showing all ${items.length} services`
+          : shown
+            ? `Showing ${shown} of ${items.length} services`
+            : 'No service matches. Try a shorter word, or send us your product details.'
+    }
+
+    input.addEventListener('input', apply)
+    buttons.forEach((b) =>
+      b.addEventListener('click', () => {
+        cat = b.dataset.cat || ''
+        buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)))
+        apply()
+      }),
+    )
+    box.hidden = false
+    apply()
+  }
+</script>
+
+<style>
+  .svc-filter {
+    display: grid;
+    gap: 0.75rem;
+    margin: 0 0 1.75rem;
+    padding: 1rem;
+    background: #f7f4ee;
+    border: 1px solid rgba(20, 33, 61, 0.14);
+  }
+
+  .svc-filter[hidden] {
+    display: none;
+  }
+
+  .svc-filter__label {
+    font-family: var(--display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--navy);
+  }
+
+  .svc-filter__field {
+    position: relative;
+  }
+
+  .svc-filter__icon {
+    position: absolute;
+    top: 50%;
+    left: 0.85rem;
+    transform: translateY(-50%);
+    color: rgba(20, 33, 61, 0.55);
+    pointer-events: none;
+  }
+
+  .svc-filter__input {
+    width: 100%;
+    min-height: 3rem;
+    padding: 0.65rem 0.9rem 0.65rem 2.75rem;
+    font: inherit;
+    font-size: 1rem;
+    color: var(--navy);
+    background: #fff;
+    border: 1.5px solid rgba(20, 33, 61, 0.25);
+    border-radius: 0;
+    appearance: none;
+  }
+
+  .svc-filter__input:focus {
+    outline: 2px solid var(--blue);
+    outline-offset: 1px;
+    border-color: var(--blue);
+  }
+
+  .svc-filter__cats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+  }
+
+  .svc-filter__cat {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 2.5rem;
+    padding: 0.35rem 0.8rem;
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--navy);
+    background: #fff;
+    border: 1px solid rgba(20, 33, 61, 0.2);
+    cursor: pointer;
+  }
+
+  .svc-filter__cat:hover {
+    border-color: var(--blue);
+  }
+
+  .svc-filter__cat[aria-pressed='true'] {
+    color: #fff;
+    background: var(--navy);
+    border-color: var(--navy);
+  }
+
+  .svc-filter__cat :global(.svc-filter__n) {
+    font-size: 0.78rem;
+    font-weight: 500;
+    opacity: 0.7;
+  }
+
+  .svc-filter__status {
+    margin: 0;
+    font-size: 0.9rem;
+    color: rgba(20, 33, 61, 0.7);
+  }
+</style>

@@ -1,0 +1,18 @@
+---
+/**
+ * Fires generate_lead + Google Ads conversion on /thank-you/ (GO-LIVE check #2).
+ */
+import { IS_PRODUCTION } from '../lib/head'
+
+const enabled = IS_PRODUCTION || process.env.ENABLE_TRACKING === '1'
+const AW_IDS = ['AW-16453453104', 'AW-11513766636']
+---
+
+{enabled && (
+  <script is:inline set:html={`
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('event', 'generate_lead', { event_category: 'enquiry', event_label: 'thank_you' });
+${AW_IDS.map((id) => `gtag('event', 'conversion', { send_to: '${id}' });`).join('\n')}
+`} />
+)}

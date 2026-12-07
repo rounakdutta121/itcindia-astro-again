@@ -1,0 +1,185 @@
+{
+  "hero": "/images/page-heroes/shipping-and-transportation-of-module-package-units.webp",
+  "heroPortrait": "/images/page-heroes/shipping-and-transportation-of-module-package-units.webp",
+  "generatedIntro": "/images/page-sections/shipping-and-transportation-of-module-package-units-s1.webp",
+  "generatedMid": "/images/page-sections/shipping-and-transportation-of-module-package-units-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/shipping-and-transportation-of-module-package-units-s1.webp",
+    "/images/page-sections/shipping-and-transportation-of-module-package-units-s2.webp",
+    "/images/page-sections/shipping-and-transportation-of-module-package-units-s3.webp",
+    "/images/page-sections/shipping-and-transportation-of-module-package-units-s4.webp",
+    "/images/page-sections/shipping-and-transportation-of-module-package-units-s5.webp",
+    "/images/page-sections/shipping-and-transportation-of-module-package-units-s6.webp"
+  ],
+  "category": "mechanical",
+  "action": "EXPAND",
+  "note": "180 | thin, in both sitemaps | LOW: expand; list once in sitemap",
+  "slug": "shipping-and-transportation-of-module-package-units",
+  "path": "/shipping-and-transportation-of-module-package-units/",
+  "source": "https://www.itcindia.org/shipping-and-transportation-of-module-package-units/",
+  "ok": true,
+  "title": "Shipping and Transportation of Module Package Units - Electrical Safety Testing Laboratory",
+  "h1": "Shipping and Transportation of Module Package Units",
+  "description": "IEC 62759-1: Shipping and Transportation of Module Package Units The transportation and shipping of module package units (MPUs) can be challenging due to the sensitive nature of these components. In order to reduce the risk of damage during transport, the testing lab conducts testing as per the standardized practices for MPU transportation and shipping based…Read More+",
+  "sections": [
+    {
+      "heading": "IEC 62759-1: Shipping and Transportation of Module Package Units",
+      "paragraphs": [
+        "The transportation and shipping of module package units (MPUs) can be challenging due to the sensitive nature of these components. In order to reduce the risk of damage during transport, the testing lab conducts testing as per the standardized practices for MPU transportation and shipping based on IEC 62759-1: Summarized Standards and Guidelines for Transportation and Shipping of Module Package Units."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What this standard includes:",
+      "paragraphs": [
+        "The standard IEC 62759 describes ways for the simulation of transportation of package units of modules and combined subsequent environmental impacts."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How testing is performed?",
+      "paragraphs": [
+        "This standard is designed so that its test sequence in testing lab can co-ordinate with those of IEC 61215 or IEC 61646, so that a single set of selected samples may be used to perform both the transportation simulation and performance evaluation of a module design."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Where this standard is applied?",
+      "paragraphs": [
+        "This standard applies to photovoltaic modules, but may also be used as a basis for testing of CPV modules and assemblies."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/shipping-and-transportation-of-module-package-units/04159015ecff.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/shipping-and-transportation-of-module-package-units/04159015ecff.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "IEC 62759-1 PV Module Transportation Testing | ITC India",
+  "metaDescription": "IEC 62759-1 transportation testing for PV module package units: what the standard covers, how the test is done and where it applies. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/shipping-and-transportation-of-module-package-units/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "post",
+  "datePublished": "2022-10-13T06:56:43+00:00",
+  "dateModified": "2022-10-22T05:28:29+00:00",
+  "ogImage": "/og/shipping-and-transportation-of-module-package-units.jpg",
+  "heroAlt": "Unmarked cartons stacked on a pallet for transport testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

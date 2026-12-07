@@ -1,0 +1,45 @@
+---
+/**
+ * Article images at their spot in a section. One image: beside the text (float), centred, or
+ * full text width, chosen from its real size. Two or more: a gallery grid. Images are never
+ * cropped or enlarged past their own pixel size. The alt text is the same as before; the old
+ * hidden caption is kept hidden, so the visible text of the page does not change.
+ */
+import type { FigureGroup } from '../../lib/migrated'
+
+type Props = { group: FigureGroup }
+const { group } = Astro.props
+const cols = group.figures.length === 2 || group.figures.length === 4 ? 2 : 3
+/** Tile width: the largest image in the group plus its padding, at most a 2- or 3-column tile. */
+const maxW = Math.max(...group.figures.map((f) => f.w || 400))
+const tile = Math.round(Math.min(maxW + 18, cols === 2 ? 380 : 260))
+---
+
+{
+  group.gallery ? (
+    <div class:list={['mig-gallery', `mig-gallery--${cols}`]} style={`--tile:${tile}px;--cols:${cols}`}>
+      {group.figures.map((f) => (
+        <figure class="mig-gallery__item">
+          <div class="mig-gallery__frame">
+            <img
+              src={f.src}
+              alt={f.alt || ''}
+              width={f.w || 1200}
+              height={f.h || 800}
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          {f.captioned && f.alt ? <figcaption class="mig-fig__caption">{f.alt}</figcaption> : null}
+        </figure>
+      ))}
+    </div>
+  ) : (
+    group.figures.map((f) => (
+      <figure class:list={['mig-fig', `mig-fig--${f.layout}`]} style={f.w ? `--w:${f.w}px` : undefined}>
+        <img src={f.src} alt={f.alt || ''} width={f.w || 1200} height={f.h || 800} loading="lazy" decoding="async" />
+        {f.captioned && f.alt ? <figcaption class="mig-fig__caption">{f.alt}</figcaption> : null}
+      </figure>
+    ))
+  )
+}

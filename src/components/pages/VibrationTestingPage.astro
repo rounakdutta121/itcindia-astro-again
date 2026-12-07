@@ -1,0 +1,252 @@
+---
+import type { PagePack } from '../../lib/pages'
+import { company } from '../../data/content'
+import { vibrationHeroImage, vibrationLabImages, vibrationPage as page } from '../../data/vibration'
+import SiteLink from '../SiteLink.astro'
+import QuoteStrip from '../QuoteStrip.astro'
+import Metrics from '../Metrics.astro'
+
+type Props = { pack: PagePack }
+const { pack } = Astro.props
+// H1 from the SEO sheet (page JSON)
+const h1 = pack.h1
+---
+
+<div class="vib">
+  <section class="vib-hero" id="top">
+    <div class="vib-hero__media">
+      <div class="vib-hero__frame">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset={vibrationHeroImage.portrait}
+            width={1080}
+            height={1920}
+          />
+          <img
+            src={vibrationHeroImage.landscape}
+            alt="Electrodynamic shaker on a seismic base in a vibration testing lab"
+            width={1920}
+            height={1080}
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
+      </div>
+      <div class="vib-hero__veil" />
+    </div>
+
+    <div class="vib-hero__content">
+      <p class="eyebrow vib-hero__eyebrow">ITC India · Laboratory</p>
+      <h1 class="display vib-hero__title">{h1}</h1>
+      <div class="vib-hero__actions">
+        <a class="btn btn-solid" href="#get-testing">{page.cta}</a>
+        <a class="btn btn-line vib-hero__line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+
+  <Metrics />
+
+  <section
+    class="vib-intro factory-bg factory-bg--grid is-pattern-on"
+    id="get-testing"
+  >
+    <div class="wrap vib-intro__grid">
+      <div class="vib-intro__copy">
+        <h2 class="display">What is Vibration Test?</h2>
+        {page.intro.map((p) => (
+          <p>{p}</p>
+        ))}<button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
+      </div>
+      <figure class="vib-intro__media">
+        <img
+          src={vibrationLabImages[4]}
+          alt="Electrodynamic shaker fixture at ITC India"
+          width={900}
+          height={700}
+          loading="lazy"
+        />
+        <figcaption>Vibration shaker · Mohali laboratory</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need vibration testing for your product? Tell us the standard and vibration profile." />
+
+  <section class="vib-why factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-why__layout">
+      <div class="vib-why__label">
+        <h2 class="display">{page.whyTitle}</h2>
+      </div>
+      <div class="vib-why__body">
+        {page.why.map((p) => (
+          <p>{p}</p>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="vib-types vib-types--split factory-bg factory-bg--hex is-pattern-on">
+    <div class="wrap">
+      <header class="vib-types__head">
+        <h2 class="display">{page.typesTitle}</h2>
+        <p>{page.typesIntro}</p>
+      </header>
+
+      <div class="vib-types__pair">
+        <article class="vib-type">
+          <span class="vib-type__index">01</span>
+          <h3>{page.typesList[0]}</h3>
+          <p>{page.sinusoidal}</p>
+        </article>
+        <article class="vib-type">
+          <span class="vib-type__index">02</span>
+          <h3>{page.typesList[1]}</h3>
+          <p>{page.random}</p>
+        </article>
+      </div>
+
+      <p class="vib-types__note">{page.afterTypes}</p>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need sinusoidal or random vibration? Share the profile and duty cycle." />
+
+  <section
+    class="vib-standards factory-bg factory-bg--grid factory-bg--on-dark is-pattern-on"
+    id="standards"
+  >
+    <div class="wrap vib-standards__grid">
+      <div class="vib-standards__copy">
+        <header class="vib-standards__head">
+          <h2 class="display">{page.standardsTitle}</h2>
+          <p>{page.standardsIntro}</p>
+        </header>
+        <ol class="vib-dir vib-dir--compact">
+          {page.popularStandards.map((item, i) => (
+            <li><span class="vib-dir__num">{String(i + 1).padStart(2, '0')}</span>
+              <div class="vib-dir__body">
+                <p class="vib-dir__code">{item.label}</p>
+              </div>
+              {'href' in item && item.href ? (<SiteLink class="vib-dir__link" href={item.href}>View</SiteLink>) : null}</li>
+          ))}
+        </ol>
+        <p class="vib-standards__more">{page.standardsMore}</p>
+      </div>
+      <figure class="vib-standards__figure">
+        <img
+          src={vibrationLabImages[0]}
+          alt="Vibration testing standards overview"
+          width={900}
+          height={700}
+          loading="lazy"
+        />
+      </figure>
+    </div>
+  </section>
+
+  <section
+    class="vib-distinctions factory-bg factory-bg--cross is-pattern-on"
+    id="distinctions"
+  >
+    <div class="wrap">
+      <header class="vib-distinctions__head">
+        <h2 class="display">{page.distinctionsTitle}</h2>
+        <p>{page.distinctionsIntro}</p>
+      </header>
+      <div
+        class="vib-distinctions__table-wrap"
+        role="region"
+        aria-label="Vibration testing standards distinctions"
+      >
+        <table class="vib-distinctions__table">
+          <thead>
+            <tr>
+              <th scope="col">Standard</th>
+              <th scope="col">Description</th>
+            </tr>
+          </thead>
+          <tbody>
+            {page.distinctions.map((item) => (
+              <tr>
+                <th scope="row">{'href' in item && item.href ? (<SiteLink href={item.href}>{item.title}</SiteLink>) : (
+                    item.title
+                  )}</th>
+                <td>{item.text}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need a vibration standard matched to your product? Tell us the method and market." />
+
+  <section class="vib-process factory-bg factory-bg--grid factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-process__layout">
+      <aside class="vib-process__aside">
+        <header class="vib-process__head">
+          <h2 class="display">{page.howTitle}</h2>
+          <p>{page.howIntro}</p>
+        </header>
+        <figure class="vib-process__figure">
+          <img
+            src={vibrationLabImages[2]}
+            alt="Vibration testing setup on electrodynamic shaker"
+            width={900}
+            height={700}
+            loading="lazy"
+          />
+          <figcaption>Shaker bay · How testing is done</figcaption>
+        </figure>
+      </aside>
+      <ol class="vib-timeline">
+        {page.howSteps.map((step, i) => (
+          <li><span class="vib-timeline__node" aria-hidden="true" /><div>
+              <span class="vib-timeline__step">Step {String(i + 1).padStart(2, '0')}</span>
+              <p>{step}</p>
+            </div></li>
+        ))}
+      </ol>
+    </div>
+  </section>
+
+  <section class="vib-faq factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-faq__layout">
+      <header class="vib-faq__head">
+        <h2 class="display">{page.faqTitle}</h2>
+        <p>Still unsure about scope? Call{' '}<a href={`tel:${company.phone}`}>{company.phoneDisplay}</a> or reach
+          us on{' '}<a href={page.whatsappHref} target="_blank" rel="noreferrer">{company.whatsappLabel}</a>.</p>
+      </header>
+      <div class="vib-faq__list">
+        {page.faqs.map((item, i) => (
+          <details class="vib-faq__item">
+            <summary><h3 class="faq-q">{i + 1}. {item.q}</h3></summary>
+            <p><strong>Answer:</strong> {item.a}
+              {'linkSite' in item && item.linkSite ? (
+                <>
+                  <SiteLink href="/contact-us">site</SiteLink>.
+                </>
+              ) : null}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Ready to book vibration testing? Share your specimen details and timeline." />
+
+  <section class="vib-cta factory-bg factory-bg--grid is-pattern-on">
+    <div class="wrap vib-cta__inner">
+      <h2 class="display">{page.cta}</h2>
+      <p>In case of any other doubt or query feel free to reach us on{' '}<a href={page.whatsappHref} target="_blank" rel="noreferrer">{company.whatsappLabel}</a>.</p>
+      <div class="vib-cta__actions">
+        <button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
+        <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+</div>

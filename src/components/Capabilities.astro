@@ -1,0 +1,23 @@
+---
+import { capabilities } from '../data/content'
+---
+
+<section class="caps factory-bg factory-bg--hex" id="capabilities">
+  <div class="wrap caps__layout">
+    <header class="caps__head">
+      <p class="eyebrow">Why ITC India</p>
+      <h2 class="display">Why Manufacturers Choose ITC India</h2>
+    </header>
+
+    <div class="caps__grid">
+      {capabilities.map((item, i) => (
+        <article class="caps__item">
+          <span class="caps__watermark" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+          <span class="caps__index">{String(i + 1).padStart(2, '0')}</span>
+          <h3>{item.title}</h3>
+          <p>{item.text}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

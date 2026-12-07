@@ -1,0 +1,222 @@
+---
+import type { PagePack } from '../../lib/pages'
+import { company } from '../../data/content'
+import { aboutHeroImage, aboutLabImages, aboutPage as page } from '../../data/about'
+import SiteLink from '../SiteLink.astro'
+import QuoteStrip from '../QuoteStrip.astro'
+import Metrics from '../Metrics.astro'
+
+type Props = { pack: PagePack }
+const { pack } = Astro.props
+// H1 from the SEO sheet (page JSON)
+const h1 = pack.h1
+---
+
+<div class="vib about-page">
+  <section class="vib-hero" id="top">
+    <div class="vib-hero__media">
+      <div class="vib-hero__frame">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset={aboutHeroImage.portrait}
+            width={1080}
+            height={1920}
+          />
+          <img
+            src={aboutHeroImage.landscape}
+            alt="ITC India test engineers in the laboratory"
+            width={1920}
+            height={1080}
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
+      </div>
+      <div class="vib-hero__veil" />
+    </div>
+
+    <div class="vib-hero__content">
+      <p class="eyebrow vib-hero__eyebrow">ITC India · Laboratory</p>
+      <h1 class="display vib-hero__title">{h1}</h1>
+      <div class="vib-hero__actions">
+        <a class="btn btn-solid" href="#get-testing">Book an appointment now</a>
+        <a class="btn btn-line vib-hero__line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+
+  <Metrics />
+
+  {/* 1 beige */}
+  <section
+    class="vib-intro factory-bg factory-bg--grid is-pattern-on"
+    id="get-testing"
+  >
+    <div class="wrap vib-intro__grid">
+      <div class="vib-intro__copy">
+        <h2 class="display">About ITC India</h2>
+        {page.intro.map((p) => (
+          <p>{p}</p>
+        ))}<button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
+      </div>
+      <figure class="vib-intro__media">
+        <img
+          src={aboutLabImages.intro}
+          alt="ITC India technical staff reviewing a product test report"
+          width={900}
+          height={700}
+          loading="lazy"
+        />
+        <figcaption>Product testing · Mohali laboratory</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need product testing at ITC India? Tell us the standard and target market." />
+
+  {/* 2 blue */}
+  <section class="vib-why factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-why__layout">
+      <div class="vib-why__label">
+        <h2 class="display">{page.overviewTitle}</h2>
+      </div>
+      <div class="vib-why__body">
+        {page.overview.map((p) => (
+          <p>{p}</p>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  {/* 3 beige */}
+  <section class="vib-types vib-types--split factory-bg factory-bg--hex is-pattern-on">
+    <div class="wrap">
+      <header class="vib-types__head">
+        <h2 class="display">{page.whyTitle}</h2>
+        {page.why.map((p) => (
+          <p>{p}</p>
+        ))}
+      </header>
+
+      <div class="vib-types__pair about-factors">
+        {page.whyFactors.map((item, i) => (
+          <article class="vib-type">
+            <span class="vib-type__index">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{item}</h3>
+          </article>
+        ))}
+      </div>
+
+      <p class="vib-types__note">{page.whyClose}</p>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need durability, electrical, or packaging tests? Share the product and compliance goal." />
+
+  {/* 4 blue */}
+  <section class="vib-standards factory-bg factory-bg--grid factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-standards__grid">
+      <div class="vib-standards__copy">
+        <header class="vib-standards__head">
+          <h2 class="display">{page.accreditationsTitle}</h2>
+        </header>
+        {page.accreditations.map((p) => (
+          <p class="about-accredit__p">{p}</p>
+        ))}
+      </div>
+      <figure class="vib-standards__figure about-accredit__figure">
+        <img
+          src={aboutLabImages.bay}
+          alt="ITC India environmental and mechanical testing bay"
+          width={900}
+          height={700}
+          loading="lazy"
+        />
+        <figcaption>Accredited laboratory · ISO/IEC 17025</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  {/* 5 beige */}
+  <section class="about-flow factory-bg factory-bg--cross is-pattern-on">
+    <div class="wrap about-flow__layout">
+      <aside class="about-flow__aside">
+        <header class="about-flow__head">
+          <h2 class="display">{page.flowTitle}</h2>
+          <p>{page.flowIntro}</p>
+        </header>
+      </aside>
+      <div class="about-flow__main">
+        <ol class="about-flow__timeline">
+          {page.flowSteps.map((step, i) => (
+            <li><span class="about-flow__node" aria-hidden="true" /><div>
+                <span class="about-flow__step">Step {String(i + 1).padStart(2, '0')}</span>
+                <p>{step}</p>
+              </div></li>
+          ))}
+        </ol>
+        <p class="about-flow__close">{page.flowClose}</p>
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need end-to-end lab support for a tender? Tell us the standard and deadline." />
+
+  {/* 6 blue */}
+  <section class="about-choose-section factory-bg factory-bg--hex factory-bg--on-dark is-pattern-on">
+    <div class="wrap">
+      <header class="about-choose-section__head">
+        <h2 class="display">{page.chooseTitle}</h2>
+        <p>{page.chooseIntro}</p>
+      </header>
+
+      <div class="about-choose">
+        {page.choosePoints.map((item, i) => (
+          <article class="about-choose__card">
+            <span class="about-choose__index">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{item}</h3>
+          </article>
+        ))}
+      </div>
+
+      {page.chooseClose.map((p) => (
+        <p class="about-choose-section__note">{p}</p>
+      ))}
+    </div>
+  </section>
+
+  {/* 7 beige */}
+  <section class="vib-faq vib-faq--light factory-bg factory-bg--grid is-pattern-on">
+    <div class="wrap vib-faq__layout">
+      <header class="vib-faq__head">
+        <h2 class="display">{page.faqTitle}</h2>
+        <p>Still unsure? Call{' '}<a href={`tel:${company.phone}`}>{company.phoneDisplay}</a> or reach
+          us on{' '}<a href={page.whatsappHref} target="_blank" rel="noreferrer">{company.whatsappLabel}</a>.</p>
+      </header>
+      <div class="vib-faq__list">
+        {page.faqs.map((item, i) => (
+          <details class="vib-faq__item">
+            <summary><h3 class="faq-q">{i + 1}. {item.q}</h3></summary>
+            <p><strong>Answer:</strong> {item.a}</p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Ready to book an appointment at ITC India? Share your product and test need." />
+
+  {/* 8 blue */}
+  <section class="vib-cta vib-cta--dark factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on">
+    <div class="wrap vib-cta__inner">
+      <h2 class="display">Book an appointment now</h2>
+      <p>{page.cta}</p>
+      <div class="vib-cta__actions">
+        <button type="button" class="btn btn-solid" data-open-quote>Book an appointment now</button>
+        <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+</div>

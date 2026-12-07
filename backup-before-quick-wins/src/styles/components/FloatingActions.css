@@ -1,0 +1,122 @@
+body:has(.nav.is-open) .fab {
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.fab {
+  position: fixed;
+  right: 1rem;
+  bottom: 1.15rem;
+  z-index: 80;
+  display: grid;
+  gap: 0.55rem;
+}
+
+.fab__btn {
+  width: 3rem;
+  height: 3rem;
+  border-radius: 0.55rem;
+  display: grid;
+  place-items: center;
+  color: #fff;
+  box-shadow: 0 12px 28px rgba(13, 21, 40, 0.28);
+  transition:
+    transform 0.2s var(--ease),
+    box-shadow 0.2s var(--ease),
+    opacity 0.25s var(--ease),
+    visibility 0.25s var(--ease);
+}
+
+.fab__btn svg {
+  width: 1.2rem;
+  height: 1.2rem;
+}
+
+.fab__btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 16px 32px rgba(13, 21, 40, 0.34);
+}
+
+.fab__btn--call {
+  background: var(--navy);
+}
+
+.fab__btn--mail {
+  background: var(--blue);
+}
+
+.fab__btn--wa {
+  background: #1fa855;
+}
+
+.fab__btn--top {
+  background: #0f1f3a;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.fab__btn--top.is-on {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+@media (max-width: 640px) {
+  /* Float over content at the bottom — never shrink page width for a side rail */
+  .fab {
+    right: 0.65rem;
+    bottom: 0.75rem;
+    gap: 0.4rem;
+  }
+
+  .fab__btn {
+    width: 2.6rem;
+    height: 2.6rem;
+  }
+}
+
+/* ITC Bot chat widget (components/ItcBot.astro): a fixed iframe in the bottom-right corner.
+   The bot app posts its state; the script toggles .open / .expanded. */
+#itc-bot-frame {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  z-index: 999999;
+  width: 360px;
+  max-width: 100vw;
+  height: 110px;
+  max-height: 100vh;
+  border: 0;
+  background: transparent;
+  color-scheme: normal;
+}
+
+#itc-bot-frame.open {
+  width: 420px;
+  height: 700px;
+}
+
+#itc-bot-frame.expanded {
+  width: 760px;
+  height: 90vh;
+}
+
+@media (max-width: 480px) {
+  #itc-bot-frame.open,
+  #itc-bot-frame.expanded {
+    width: 100vw;
+    height: 100vh;
+  }
+}
+
+/* Lift the call / email / WhatsApp buttons above the bot launcher */
+body:has(#itc-bot-frame) .fab {
+  bottom: calc(110px + 0.85rem);
+}
+
+@media (max-width: 640px) {
+  body:has(#itc-bot-frame) .fab {
+    bottom: calc(110px + 0.55rem);
+  }
+}

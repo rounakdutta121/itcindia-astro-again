@@ -1,0 +1,22 @@
+---
+type Props = {
+  id?: string
+  text?: string
+  href?: string
+  cta?: string
+}
+
+const DEFAULT_TEXT = 'Need a test plan for your product? Tell us the standard and target market.'
+const { id, text = DEFAULT_TEXT, cta = 'Get a Quote' } = Astro.props
+---
+
+<section
+  class="quote-strip factory-bg factory-bg--grid factory-bg--on-dark is-pattern-on"
+  id={id}
+  aria-label="Get a quote"
+>
+  <div class="wrap quote-strip__inner">
+    <p class="quote-strip__text">{text}</p>
+    <button type="button" class="btn btn-solid" data-open-quote>{cta}</button>
+  </div>
+</section>

@@ -1,0 +1,40 @@
+{
+  "name": "itcindia-astro",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "prebuild": "node scripts/sync-pages.mjs && node scripts/build-services-page.mjs",
+    "content:clean": "node scripts/clean-content.mjs",
+    "build": "astro build",
+    "postbuild": "node scripts/verify-build.mjs",
+    "preview": "node scripts/serve-dist.mjs",
+    "check": "astro check",
+    "seo:check": "node scripts/check-seo.mjs",
+    "seo:import-sheet": "node scripts/import-seo-sheet.mjs --xlsx",
+    "seo:import-content": "node scripts/import-itc-content.mjs --data src/data/migrated --csv",
+    "seo:import-wp-meta": "node scripts/import-wp-meta.mjs",
+    "seo:redirects": "node scripts/make-vercel-json.mjs"
+  },
+  "dependencies": {
+    "@astrojs/react": "^7.1.9",
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "astro": "^7.4.13",
+    "gsap": "^3.13.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "@types/node": "^22.20.7",
+    "@types/react": "^19.1.8",
+    "@types/react-dom": "^19.1.6",
+    "cheerio": "^1.2.0",
+    "typescript": "~5.8.3"
+  },
+  "engines": {
+    "node": "22.x"
+  }
+}

@@ -1,0 +1,59 @@
+.placeholder {
+  min-height: min(70vh, 36rem);
+  padding: 5rem 0;
+  background: var(--stone);
+}
+
+.placeholder__inner {
+  max-width: 40rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.placeholder__inner h1 {
+  font-size: clamp(2.2rem, 5vw, 3.4rem);
+}
+
+.placeholder__inner > p {
+  color: var(--mute);
+  font-size: 1.05rem;
+  line-height: 1.65;
+}
+
+.placeholder__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.75rem;
+}
+
+/* 404 page: search box and hub links */
+.placeholder__search {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.placeholder__search input[type='search'] {
+  flex: 1 1 14rem;
+  min-width: 0;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--line, #c9c4b8);
+  background: #fff;
+  font: inherit;
+}
+
+.placeholder__hubs {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr));
+  gap: 0.4rem 1.25rem;
+  margin: 0.5rem 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.placeholder__hubs a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}

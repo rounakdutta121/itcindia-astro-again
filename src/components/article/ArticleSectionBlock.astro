@@ -1,0 +1,88 @@
+---
+import type { StoryBlock } from '../../lib/migrated'
+import { realTables } from '../../lib/migrated'
+import LinkedText from './LinkedText.astro'
+import SectionTables from './SectionTables.astro'
+import FigureGroup from './FigureGroup.astro'
+
+/** anchorId: id for the "On this page" jump list (UI/UX big works, Dec 2026) */
+type Props = { block: StoryBlock; mediaFrame?: boolean; anchorId?: string }
+const { sec, index, groups = [], cells } = Astro.props.block
+const mediaFrame = Boolean(Astro.props.mediaFrame)
+const anchorId = Astro.props.anchorId
+const tables = realTables(sec.tables)
+const level = sec.level && sec.level >= 2 && sec.level <= 6 ? sec.level : 2
+const HeadingTag = `h${level}` as 'h2' | 'h3' | 'h4' | 'h5' | 'h6'
+const asH3Links = sec.bulletsAs === 'h3'
+/**
+ * Images sit where they were on the old page: at the top of the section, after the paragraph
+ * they followed, after the list, or at the end. The text, headings and their order are unchanged.
+ */
+const at = (spot: string) => groups.filter((g) => g.at === spot)
+const hasFigures = groups.length > 0
+---
+
+<section
+  id={anchorId}
+  class:list={[
+    'migrated-article__block',
+    mediaFrame && 'migrated-article__block--tight',
+    hasFigures && 'migrated-article__block--media',
+  ]}
+>
+  <header class="migrated-article__block-head">
+    <span class="migrated-article__index" aria-hidden="true">{String(index).padStart(2, '0')}</span>
+    <HeadingTag class="migrated-article__heading">{sec.heading}</HeadingTag>
+  </header>
+  <div class:list={['migrated-article__block-body', hasFigures && 'migrated-article__block-body--flow']}>
+    {at('start').map((g) => <FigureGroup group={g} />)}
+    {
+      sec.paragraphs.map((p, i) => (
+        <Fragment>
+          <p>
+            <LinkedText text={p} />
+          </p>
+          {at(`p:${i}`).map((g) => (
+            <FigureGroup group={g} />
+          ))}
+        </Fragment>
+      ))
+    }
+    {
+      sec.bullets.length ? (
+        asH3Links ? (
+          <div class="migrated-article__h3-links">
+            {sec.bullets.map((b) => (
+              <h3 class="migrated-article__subhead">
+                <LinkedText text={b} />
+              </h3>
+            ))}
+          </div>
+        ) : (
+          <ul class="migrated-article__bullets">
+            {sec.bullets.map((b) => (
+              <li>
+                <LinkedText text={b} />
+              </li>
+            ))}
+          </ul>
+        )
+      ) : null
+    }
+    {at('bullets').map((g) => <FigureGroup group={g} />)}
+    {
+      (sec.afterBullets || []).map((p, i) => (
+        <Fragment>
+          <p>
+            <LinkedText text={p} />
+          </p>
+          {at(`ab:${i}`).map((g) => (
+            <FigureGroup group={g} />
+          ))}
+        </Fragment>
+      ))
+    }
+    <SectionTables tables={tables} cells={cells} />
+    {at('end').map((g) => <FigureGroup group={g} />)}
+  </div>
+</section>

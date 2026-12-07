@@ -1,0 +1,51 @@
+---
+import { services, siteFooter } from '../data/content'
+import SiteLink from './SiteLink.astro'
+import { FooterSubscribeForm } from './islands/FooterForms'
+---
+
+<footer class="footer factory-bg factory-bg--dots factory-bg--on-dark">
+  <div class="wrap footer__grid">
+    <div class="footer__col footer__brand">
+      <img src="/logo.webp" alt="ITC India" width={140} height={44} />
+      {siteFooter.about.map((p) => (
+        <p>{p}</p>
+      ))}
+    </div>
+
+    <!-- UI/UX quick wins (Dec 2026): the second inquiry form (the page already has a quote form
+         and "Get a quote" buttons) is replaced by links to the 12 testing categories. -->
+    <div class="footer__col">
+      <h3>{siteFooter.services.title}</h3>
+      <ul class="footer__links">
+        {services.map((s) => (
+          <li><SiteLink href={s.href}>{s.title}</SiteLink></li>
+        ))}
+        <li><SiteLink href={siteFooter.services.allHref}>{siteFooter.services.allLabel}</SiteLink></li>
+      </ul>
+    </div>
+
+    <div class="footer__col">
+      <h3>{siteFooter.subscribe.title}</h3>
+      <FooterSubscribeForm client:idle placeholder={siteFooter.subscribe.placeholder} />
+    </div>
+
+    <div class="footer__col">
+      <h3>{siteFooter.contact.title}</h3>
+      <p>{siteFooter.contact.company}</p>
+      <p>{siteFooter.contact.address}</p>
+      <p>Tel :{' '}<a href={siteFooter.contact.phoneHref}>{siteFooter.contact.phoneDisplay}</a></p>
+      <p><a href={`mailto:${siteFooter.contact.email}`}>{siteFooter.contact.email}</a></p>
+    </div>
+  </div>
+
+  <div class="footer__base">
+    <div class="wrap footer__base-inner">
+      <nav class="footer__menu" aria-label="Footer">
+        {siteFooter.footerMenu.map((link) => (<SiteLink href={link.href}>{link.label}</SiteLink>))}
+      </nav>
+      <!-- migration audit (READ ME → Footer): copyright line as on the live site, year updates automatically -->
+      <p class="footer__copy">© 2015–{new Date().getFullYear()} ITC India Pvt Ltd</p>
+    </div>
+  </div>
+</footer>

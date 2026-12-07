@@ -1,0 +1,385 @@
+{
+  "hero": "/images/page-heroes/cable-tray-testing-laboratory.webp",
+  "heroPortrait": "/images/page-heroes/cable-tray-testing-laboratory.webp",
+  "generatedIntro": "/images/page-sections/cable-tray-testing-laboratory-s1.webp",
+  "generatedMid": "/images/page-sections/cable-tray-testing-laboratory-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/cable-tray-testing-laboratory-s1.webp",
+    "/images/page-sections/cable-tray-testing-laboratory-s2.webp",
+    "/images/page-sections/cable-tray-testing-laboratory-s3.webp",
+    "/images/page-sections/cable-tray-testing-laboratory-s4.webp",
+    "/images/page-sections/cable-tray-testing-laboratory-s5.webp",
+    "/images/page-sections/cable-tray-testing-laboratory-s6.webp",
+    "/images/page-sections/cable-tray-testing-laboratory-s7.webp",
+    "/images/page-sections/cable-tray-testing-laboratory-s8.webp"
+  ],
+  "category": "electrical",
+  "action": "KEEP",
+  "note": "0 / 10 | 880 | 10 img no alt | KEEP",
+  "slug": "cable-tray-testing-laboratory",
+  "path": "/cable-tray-testing-laboratory/",
+  "source": "https://www.itcindia.org/cable-tray-testing-laboratory/",
+  "ok": true,
+  "title": "Cable Tray Testing laboratory | Testing Lab for Cable Tray",
+  "h1": "Cable Tray Testing",
+  "description": "If you are looking for Cable Tray Testing laboratory then your search will end at ITCIndia pvt ltd ITCIndia is do Cable tray test according to IEC standards",
+  "sections": [
+    {
+      "heading": "What Is Cable Tray System?",
+      "paragraphs": [
+        "In electrical wiring of buildings, cable tray system is used to support insulated electric cables used for power distribution and communication. Cable trays are used as an alternative to open wiring or electrical conduit systems, and are commonly used for cable management in commercial and industrial construction. They are especially useful in situations where changes to a wiring system are anticipated, since new cables can be installed by laying them in the tray, instead of pulling them through a pipes."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Are you Looking for Cable Tray Testing laboratory?",
+      "paragraphs": [
+        "If you are looking for cable tray testing laboratory in your area then your search will end at ITC India pvt ltd. ITC India Electrical Safety Testing Laboratory is doing Cable tray testing according to IEC standards. Capable Testing engineer are performing the testing with calibrated machines. So you need not to worry about the quality of testing. Here we like to mention the tests required to test cable tray and the Equipment required as per IEC 61537."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Scope of IEC 61537",
+      "paragraphs": [
+        "IEC 61537 specifies requirements and tests for cable tray systems and cable ladder systems intended for the support and accommodation of cables and possibly other electrical equipment in electrical and/or communication systems installations. Where necessary, cable tray systems and cable ladder systems may be used for the division or arrangement of cables into groups. This standard does not apply to conduit systems, cable trunking systems and cable ducting systems or any current-carrying parts."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Material Classifications of Cable trays:",
+      "paragraphs": [
+        "Non-Metallic Cable Ladder"
+      ],
+      "bullets": [
+        "According to material",
+        "Metallic system component",
+        "Non-metallic system component",
+        "Composite system component"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "General Requirement and Testing",
+      "paragraphs": [
+        "The general requirement of cable tray testing system and cable ladder system shall be so designed and constructed that in normal use, when installed as per manufacturer instruction, they ensure reliable support to cable contained therein. They shall not impose any unreasonable hazard to the user or cable.",
+        "First of all, classification is done and a test of marking and documentation is performed, in which the product is rubbed by soft hand with a cotton cloth soaked in petroleum spirit for 15 sec to check the durability of marking. All the documentation should be in compliance and inspection is done for this. All the dimensions are checked with the help of calibrated Vernier caliper and measuring tape.",
+        "Then all the tests related to clauses are carried out either by inspection or by manual tests as per requirement."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Cable Management System",
+      "paragraphs": [
+        "Cable Management System is a management of electrical installation of Cables. Cables can easily become tangled, Products such as cable trays, cable ladders, and cable baskets are used to support a cable through cabling routes. It is management of Cable which gives support to cables for installation and prevent any accidental damage and Burn."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Types of Cable Trays and Ladders",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "TYPES OF FRP CABLE TRAYS",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "List of Critical Tests Conducted as per IEC/EN 61537",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "S.no",
+            "Clause",
+            "Name of the test",
+            "Equipment used"
+          ],
+          "rows": [
+            [
+              "1",
+              "7.1",
+              "Marking test",
+              "Water, Cotton cloth, petroleum spirit"
+            ],
+            [
+              "2",
+              "8",
+              "Checking of Dimension",
+              "Vernier caliper, measuring tape, slide gauge"
+            ],
+            [
+              "3",
+              "9.3.1",
+              "Mechanical tests on screwed connections",
+              "Slide gauge"
+            ],
+            [
+              "4",
+              "9.6-9.7",
+              "Measurement of regular perforation pattern or regular rung pattern",
+              ""
+            ],
+            [
+              "5",
+              "10.3-10.4",
+              "Deflection measurements at safe working load(SWL)",
+              "Climate chamber of minimum temperature and maximum temperature ( Table 2)"
+            ],
+            [
+              "",
+              "10.7-10.8",
+              "Load(SWL)",
+              "Slide gauge, tape measure, load plates of suitable length and shape, deflection measurement apparatus, fixid rigid support, cant"
+            ],
+            [
+              "6",
+              "10.9",
+              "Test of impact resistance",
+              "Pendulum Hammer"
+            ],
+            [
+              "7",
+              "11.1",
+              "Electrical continuity",
+              "Electrical safety analyser"
+            ],
+            [
+              "8",
+              "11.3.4",
+              "Humidity Treatment",
+              "Environment chamber"
+            ],
+            [
+              "9",
+              "13.1.2,13.1.3",
+              "Contribution to fire and spread of fire",
+              "Glow wire test apparatus"
+            ],
+            [
+              "10",
+              "14",
+              "Resistance to corrosion",
+              "Salt Spray test appratus"
+            ],
+            [
+              "11",
+              "15",
+              "Electromagnetic compatibility",
+              "EMC machine"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Safe Working Load (SWL)Test:",
+      "paragraphs": [
+        "Test type I shall be used when the manufacturer or responsible vendor does not declare any end span limitations and where the joints shall be placed on all installations. In this case, joints can occur anywhere on an installation.",
+        "Test type II shall be used when the manufacturer or responsible vendor declares that on all installations there shall be no joints in the end span. If the manufacturer or responsible vendor declares that on all installations the end span shall be reduced in length, the end span X shall then be declared.",
+        "Test type III shall be used when the standard cable tray length or cable ladder length is equal to the span or multiples of the span and the manufacturer or responsible vendor declares the joint position, relative to the end support, to be used on all installations. Test type III can also be used when the standard cable tray length or cable ladder length is 1,5 times the span and the position of the joint is at 25 % of the span from the support a. The test arrangement is shown in the figures below.",
+        "Test type IV shall be used for products with localized weakness. In this case, the localized weakness is positioned over support b as shown in Figure 3. If this can be achieved by modifying test type I or II by moving the joint by up to ±10 % of L from its specified position, then this shall be done.",
+        "Multi-span test where the span is greater than 4m.",
+        "FAQs"
+      ],
+      "bullets": [
+        "Test type I",
+        "Test type II",
+        "Test type III",
+        "Test type IV",
+        "Test type V",
+        "<a href=\"/cable-tray-safe-working-load-test-swl/\">Cable tray Safe Working Load Test (SWL)</a>"
+      ],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/e23538ec2965.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/adb842daa4bd.webp",
+      "alt": "Metallic Cable Ladder"
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/3836642befca.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/d1d70a3d77d4.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/b4ef6580ae2a.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/e3f1e30e524d.webp",
+      "alt": "Long cable ladder span on steel stands outside the lab during SWL load testing"
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/0d4c8784ff8f.webp",
+      "alt": "Galvanized cable tray on steel supports set up for a safe working load test"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/e23538ec2965.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/adb842daa4bd.webp",
+      "alt": "Metallic Cable Ladder"
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/3836642befca.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/d1d70a3d77d4.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/b4ef6580ae2a.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/e3f1e30e524d.webp",
+      "alt": "Long cable ladder span on steel stands outside the lab during SWL load testing"
+    },
+    {
+      "src": "/images/migrated/cable-tray-testing-laboratory/0d4c8784ff8f.webp",
+      "alt": "Galvanized cable tray on steel supports set up for a safe working load test"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    },
+    {
+      "href": "/calibration-of-surge-generator/",
+      "label": "Calibration of Surge Generators"
+    }
+  ],
+  "seoTitle": "Cable Tray Testing laboratory | Testing Lab for Cable Tray",
+  "metaDescription": "Cable tray testing to IEC 61537: safe working load, deflection, impact, electrical continuity and corrosion tests. NABL lab in India. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/cable-tray-testing-laboratory/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2016-04-21T10:39:08+00:00",
+  "dateModified": "2021-04-12T06:29:16+00:00",
+  "ogImage": "/og/cable-tray-testing-laboratory.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "heroAlt": "Loaded cable tray on supports with a deflection gauge"
+}

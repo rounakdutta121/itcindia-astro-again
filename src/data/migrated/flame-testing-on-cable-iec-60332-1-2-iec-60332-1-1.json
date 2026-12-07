@@ -1,0 +1,260 @@
+{
+  "hero": "/images/page-heroes/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1.webp",
+  "heroPortrait": "/images/page-heroes/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1.webp",
+  "generatedIntro": "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s1.webp",
+  "generatedMid": "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s1.webp",
+    "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s2.webp",
+    "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s3.webp",
+    "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s4.webp",
+    "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s5.webp",
+    "/images/page-sections/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "0 / 5 | 258 | long title, thin, 4 img no alt | EXPAND – keep text, add 400+ words",
+  "slug": "flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1",
+  "path": "/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/",
+  "source": "https://www.itcindia.org/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/",
+  "ok": true,
+  "title": "Flame Testing on Cable",
+  "h1": "Flame Testing on Cable: IEC 60332-1-2 & IEC 60332-1-1",
+  "description": "The Vertical Flame Test to IEC 60332-1-2 is designed to assess the flame retardant properties on a single cable length. Fire performance test",
+  "sections": [
+    {
+      "heading": "Flame Test on Electrical and Optical Fiber Cable",
+      "paragraphs": [
+        "The Vertical Flame Test to IEC 60332-1-2 is designed to assess the flame retardant properties on a single cable length.",
+        "ITC (ISO/IEC 17025 accredited) Testing laboratory Provide the flammability test on electrical and Optical fiber cable",
+        "IEC 60332-1-2 Tests on Electric and optical fibre cables under fire conditions- part 1-2: Test for vertical flame propagation for a single insulated wire or cable-procedure for 1KW pre-mixed flame"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Scope",
+      "paragraphs": [
+        "This part of IEC 60332 specifies the procedure for testing the resistance to vertical flame propagation for a single vertical electrical insulated conductor or cable, or optical fibre cable, under fire conditions. The apparatus is given in IEC 60332-1-1."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Tests on Electrical and Optical Fibre Cable under Fire Conditions",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Standard",
+            "IEC 60332-1-2"
+          ],
+          "rows": [
+            [
+              "Description",
+              "Tests for vertical flame propagation for a single insulated wire or cable – procedure for 1-kW pre-mixed flame"
+            ],
+            [
+              "Length of specimen:",
+              "600 mm / 23.62 inches"
+            ],
+            [
+              "Burner:",
+              "According to IEC 60332-1-1"
+            ],
+            [
+              "Test temperature:",
+              "1 kW flame"
+            ],
+            [
+              "Position of specimen:",
+              "vertical"
+            ],
+            [
+              "Position of flame:",
+              "45° to vertical specimen"
+            ],
+            [
+              "Duration of flame:",
+              "see table 1 (below)"
+            ],
+            [
+              "Conditions:",
+              "Cable must be self-extinguishing. The damage or carbonization may only reach max. 50 mm under the upper fixing clamp."
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Table 1 (Time for flame application)",
+      "paragraphs": [
+        "This fire performance test is performed on a finished cable or the insulated single conductors, meaning all layers of the cable construction are subjected to the burner flame."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Overall Diameter of test piece",
+            "Duration of the flame in second"
+          ],
+          "rows": [
+            [
+              "D ≤ 25",
+              "60 ± 2"
+            ],
+            [
+              "25 < D ≤ 50",
+              "120 ± 2"
+            ],
+            [
+              "50 < D ≤ 75",
+              "240 ± 2"
+            ],
+            [
+              "D > 75",
+              "480 ± 2"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/11b4777d0a7d.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/7494b96fdef8.webp",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/11b4777d0a7d.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/7494b96fdef8.webp",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Cable Flame Test IEC 60332-1-2 | ITC India",
+  "metaDescription": "The vertical flame test to IEC 60332-1-1/-1-2 checks flame propagation on a single cable. Book cable fire performance testing at ITC India. Get a quote today.",
+  "canonical": "https://www.itcindia.org/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 30%).",
+  "contentHtml": "<h2 class=\"wp-block-heading\" id=\"h-flame-test-on-electrical-and-optical-fiber-cable\">Flame Test on Electrical and Optical Fiber Cable</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The Vertical Flame Test to IEC 60332-1-2 is designed to assess the flame&nbsp;retardant properties on a single cable length.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>ITC&nbsp; (ISO/IEC 17025 accredited) Testing laboratory Provide the flammability test&nbsp; on </strong><strong>electrical and Optical fiber cable</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>IEC 60332-1-2 Tests on Electric and optical fibre cables under fire conditions- part 1-2: Test for vertical flame propagation for a single insulated wire or cable-procedure for 1KW pre-mixed flame</strong></p>\n\n<h2 class=\"wp-block-heading\" id=\"h-scope\">Scope</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">This part of IEC 60332 specifies the procedure for testing the resistance to vertical flame propagation for a single vertical electrical insulated conductor or cable, or optical fibre cable, under fire conditions. The apparatus is given in IEC 60332-1-1.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-tests-on-electrical-and-optical-fibre-cable-under-fire-conditions\">Tests on Electrical and Optical Fibre Cable under Fire Conditions</h2>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>Standard</strong></td><td><strong>IEC 60332-1-2</strong></td></tr><tr><td><strong>Description</strong></td><td>Tests for vertical flame propagation for a single insulated wire or cable – procedure for 1-kW pre-mixed flame</td></tr><tr><td><strong>Length of specimen:</strong></td><td>600 mm / 23.62 inches</td></tr><tr><td><strong>Burner:</strong></td><td>According to IEC 60332-1-1</td></tr><tr><td><strong>Test temperature:</strong></td><td>1 kW flame</td></tr><tr><td><strong>Position of specimen:</strong></td><td>vertical</td></tr><tr><td><strong>Position of flame:</strong></td><td>45° to vertical specimen</td></tr><tr><td><strong>Duration of flame:</strong></td><td>see table 1 (below)</td></tr><tr><td><strong>Conditions:</strong></td><td>Cable must be self-extinguishing. The damage or carbonization may only reach max. 50 mm under the upper fixing clamp.</td></tr></tbody></table></figure>\n\n<div class=\"wp-block-group\"><div class=\"wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow\">\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2022/06/flame-test-on-cable.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2022/06/flame-test-on-cable.webp\" alt=\"\" class=\"wp-image-2282\" width=\"146\" height=\"200\" srcset=\"/wp-content/uploads/2022/06/flame-test-on-cable.webp 275w, /wp-content/uploads/2022/06/flame-test-on-cable-218x300.webp 218w\" sizes=\"(max-width: 146px) 100vw, 146px\"></a></figure></div>\n</div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2022/06/flame-testing-on-cable.jpg\"><img decoding=\"async\" width=\"970\" height=\"400\" src=\"/wp-content/uploads/2022/06/flame-testing-on-cable.jpg\" alt=\"Technician observing a burner flame on a vertical cable sample inside a cable flame test cabinet\" class=\"wp-image-2283\" srcset=\"/wp-content/uploads/2022/06/flame-testing-on-cable.jpg 970w, /wp-content/uploads/2022/06/flame-testing-on-cable-300x124.jpg 300w, /wp-content/uploads/2022/06/flame-testing-on-cable-768x317.jpg 768w\" sizes=\"(max-width: 970px) 100vw, 970px\"></a></figure>\n</div>\n</div>\n</div></div>\n\n<h2 class=\"wp-block-heading\" id=\"h-table-1-time-for-flame-application\">Table 1 (Time for flame application)</h2>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong><u>Overall Diameter of test piece</u></strong></td><td><strong><u>Duration of the flame in second</u></strong></td></tr><tr><td>D ≤ 25</td><td>60 ± 2</td></tr><tr><td>25 &lt; D ≤ 50</td><td>120 ± 2</td></tr><tr><td>50 &lt; D ≤ 75</td><td>240 ± 2</td></tr><tr><td>D &gt; 75</td><td>480 ± 2</td></tr></tbody></table></figure>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">This fire performance test is performed on a finished cable or the insulated single conductors, meaning all layers of the cable construction are subjected to the burner flame.&nbsp;&nbsp;&nbsp;&nbsp;</p>",
+  "contentSource": "https://www.itcindia.org/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/",
+  "contentImportedAt": "2026-11-29T05:46:57.362Z",
+  "wpType": "page",
+  "datePublished": "2022-06-24T10:08:11+00:00",
+  "dateModified": "2022-06-24T10:08:12+00:00",
+  "ogImage": "/wp-content/uploads/2022/06/flame-test-on-cable.webp",
+  "heroAlt": "Flame propagation test on a cable – Flame Testing on Cable: IEC 60332-1-2 & IEC 60332-1-1"
+}

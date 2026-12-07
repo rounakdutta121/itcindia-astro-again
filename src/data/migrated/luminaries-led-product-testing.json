@@ -1,0 +1,230 @@
+{
+  "hero": "/images/page-heroes/luminaries-led-product-testing.webp",
+  "heroPortrait": "/images/page-heroes/luminaries-led-product-testing.webp",
+  "generatedIntro": "/images/page-sections/luminaries-led-product-testing-s1.webp",
+  "generatedMid": "/images/page-sections/luminaries-led-product-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/luminaries-led-product-testing-s1.webp",
+    "/images/page-sections/luminaries-led-product-testing-s2.webp",
+    "/images/page-sections/luminaries-led-product-testing-s3.webp",
+    "/images/page-sections/luminaries-led-product-testing-s4.webp",
+    "/images/page-sections/luminaries-led-product-testing-s5.webp",
+    "/images/page-sections/luminaries-led-product-testing-s6.webp"
+  ],
+  "category": "photometry",
+  "action": "EXPAND",
+  "note": "0 / 1 | 235 | thin, 2 img no alt, few links | EXPAND – 3,185 backlinks; never change URL",
+  "slug": "luminaries-led-product-testing",
+  "path": "/luminaries-led-product-testing/",
+  "source": "https://www.itcindia.org/luminaries-led-product-testing/",
+  "ok": true,
+  "title": "Luminaries LED Product Testing",
+  "h1": "Luminaires / LED Product Testing",
+  "description": "Itc India providing Luminaries LED Product Testing on LED-lamps , LED bulb , LED based street ,flood, tube lights , DC or AC supplied electronic control gear for LED modules , Indoor-outdoor LED luminaires & etc..",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "ITC can do Electrical Safety testing against Luminaries/LED equipment for following types of products/standards:",
+        "Fixed general purpose luminaries, Luminaries for road and street lighting, Aquarium luminaries, Lighting chains, Emergency lighting.",
+        "LED-lamps , LED bulb , LED based street lights ,flood lights , tube lights , DC or AC supplied electronic control gear for LED modules , Indoor-outdoor LED luminaires etc",
+        "Popular standards for LED Product testing are LM 79 ,IS 16106:2012 ,IEC 61347-2-13 ,IEC 62384,IEC62722-2-1,IEC 62031,IS 15885(part2/sec13),IS 16103,IS 16102,IEC 62612,IEC 60969 etc"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "General Safety Testing for Luminaries",
+      "paragraphs": [],
+      "bullets": [
+        "Marking",
+        "Construction",
+        "External and internal wiring"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Provision for Earthing",
+      "paragraphs": [],
+      "bullets": [
+        "Protection against electric c shock",
+        "Resistance to Dust, Solid objective and Moisture",
+        "Insulation Resistance and electric Strength.",
+        "Creepage and Clearances distances",
+        "Endurance and Thermal Test",
+        "Resistance to Heat ,Fire and Tracking"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Screw Terminals",
+      "paragraphs": [],
+      "bullets": [
+        "Screwless terminals and Electrical Connections"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "List of Major standards under Luminaire",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Self-ballasted led lamps for general lighting services",
+            "IS 16102 (Part 1)",
+            "IEC 62560"
+          ],
+          "rows": [
+            [
+              "Led modules for general lighting part 1 safety requirements",
+              "IS 16103 (Part 1)",
+              "IEC 62031"
+            ],
+            [
+              "Safety Of Lamp Controlgear – Part 1: General and safety requirements",
+              "IS 15885 (Part 1)",
+              "IEC 61347-1"
+            ],
+            [
+              "Safety of Lamp Controlgear – part 2 particular requirements – section 13 d.c. or a.c. supplied electronic controlgear for led modules",
+              "IS 15885 (Part 2/sec 13)",
+              "IEC 61347-2-13"
+            ],
+            [
+              "Single-capped /Self-ballasted fluorescent lamps – Safety requirements",
+              "IS 15687 (Part 1)",
+              "IEC 60968"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/luminaries-led-product-testing/cbdd8d8145a2.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/luminaries-led-product-testing/cbdd8d8145a2.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "LED Luminaire & Lamp Testing | ITC India",
+  "metaDescription": "Testing of LED lamps, bulbs, street, flood and tube lights and their control gear: safety, photometry and EMC at ITC India's NABL lab. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/luminaries-led-product-testing/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2015-03-27T04:16:53+00:00",
+  "dateModified": "2020-11-23T08:07:02+00:00",
+  "ogImage": "/wp-content/uploads/2015/03/21.jpg",
+  "heroAlt": "Photometric test of an LED luminaire – Luminaires / LED Product Testing"
+}

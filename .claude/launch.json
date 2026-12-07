@@ -1,0 +1,29 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "astro-dev",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "itc-astro-main",
+        "run",
+        "dev"
+      ],
+      "port": 4321
+    },
+    {
+      "name": "dist-preview",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": [
+        "--prefix",
+        "itc-astro-main",
+        "run",
+        "preview",
+        "--",
+        "4173"
+      ],
+      "port": 4173
+    }
+  ]
+}

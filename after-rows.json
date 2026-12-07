@@ -1,0 +1,1908 @@
+[
+ {
+  "page": "/about-us/bluetooth-testing/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "What is Bluetooth technology? (1)",
+   "Enhanced Data Rate (EDR) (1)",
+   "Latest Bluetooth Technology (2)"
+  ]
+ },
+ {
+  "page": "/ac-dc-rectifier-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "How does a rectifier work? (1)",
+   "Rectifier testing procedures (1)"
+  ]
+ },
+ {
+  "page": "/antenna-and-convertor-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "ANALOG AND DIGITAL ANTENNA EQUIPMENTS AND CONVERTORS (1)"
+  ]
+ },
+ {
+  "page": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "How to conduct the Anti Rodent Test? (1)"
+  ]
+ },
+ {
+  "page": "/anti-static-electrical-resistance-testing/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (2)",
+   "What are the benefits of Anti-static Electrical Resistance Testing? (1)"
+  ]
+ },
+ {
+  "page": "/astm-d999-vibration-testing-of-shipping-containers/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Purpose and significance of vibration testing for shipping containers (1)",
+   "Types of vibration tests covered by ASTM D999 (1)",
+   "Benefits of using ASTM D999 for shipping container testing (1)"
+  ]
+ },
+ {
+  "page": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/battery-testing/",
+  "inSec": 0,
+  "end": 1,
+  "secs": []
+ },
+ {
+  "page": "/biodegradable-standard/",
+  "inSec": 3,
+  "end": 1,
+  "secs": [
+   "Overview (1)",
+   "ASTM D 5338 (1)",
+   "ASTM D 5511 (1)"
+  ]
+ },
+ {
+  "page": "/blood-pressure-monitor-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (2)"
+  ]
+ },
+ {
+  "page": "/bs-en-iec-60335-2-16/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "BS EN/ IEC 60335-2-16 Particular requirements for food waste disposers (1)"
+  ]
+ },
+ {
+  "page": "/bs-en-iec-60335-2-7/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "BS EN/ IEC 60335-2-7 (1)"
+  ]
+ },
+ {
+  "page": "/bs-en-iec-60947-1/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "BS EN / IEC 60947-1 General Rules Low-voltage switchgear and control gear (1)"
+  ]
+ },
+ {
+  "page": "/cable-tray-testing-laboratory/",
+  "inSec": 6,
+  "end": 1,
+  "secs": [
+   "Material Classifications of Cable trays: (2)",
+   "Types of Cable Trays and Ladders (1)",
+   "TYPES OF FRP CABLE TRAYS (1)",
+   "Safe Working Load (SWL)Test: (2)"
+  ]
+ },
+ {
+  "page": "/calibrating-a-uv-intensity-meter/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "UV Instrument (1)"
+  ]
+ },
+ {
+  "page": "/calibration-for-impulse-measuring-system/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Types of Calibration (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-electrical-fast-transients/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Block Diagram of Calibration Set up (2)",
+   "Specification of calibration (2)"
+  ]
+ },
+ {
+  "page": "/calibration-of-humidity-chamber/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The benefits of calibrated humidity chambers (1)",
+   "Why do you need to calibrate your humidity chamber? (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-humidity-sensor/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What is a humidity sensor? (1)",
+   "What are the benefits of calibrating a humidity sensor? (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-micrometer/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "How to calibrate a micrometer? (1)",
+   "Why is it important to calibrate a micrometer? (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-pressure-gauge/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Types of Pressure Gauges (1)",
+   "Why Calibrate a Pressure Gauge? (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-profile-projectors/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What is a profile projector? (1)",
+   "The benefits of calibrating a profile projector (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-pyranometer/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Where & What are Pyranometers Used for? (1)",
+   "Calibration & it’s Importance (1)",
+   "Pyranometer Calibration Importance & Standards (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-temperature-sensor/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Different types of temperature sensors (1)",
+   "Why is sensor calibration important? (1)",
+   "How often should calibration be done? (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-voltage-dips-and-short-interruption/",
+  "inSec": 8,
+  "end": 0,
+  "secs": [
+   "Voltage Dips and Short Interruptions (6)",
+   "Calibration Setup (1)",
+   "Waveform (1)"
+  ]
+ },
+ {
+  "page": "/calibration-of-volumetric-glassware/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "What is calibration of volumetric glassware? (1)",
+   "Pros and Cons of calibration of volumetric glassware (1)",
+   "Why is calibration of volumetric glassware important? (1)"
+  ]
+ },
+ {
+  "page": "/camera-ip-testing/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Purpose of Camera IP Testing (1)",
+   "Why is Camera IP Testing Important? (1)",
+   "Tips for Choosing a Camera IP Testing Service (1)"
+  ]
+ },
+ {
+  "page": "/chemical-analysis-testing/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The different types of chemical analysis tests (1)",
+   "How to choose the right chemical analysis test for you (1)"
+  ]
+ },
+ {
+  "page": "/chemical-impurities-detection-testing/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The Different types of testing (1)",
+   "Pros and Cons of Chemical Impurities detection testing (1)"
+  ]
+ },
+ {
+  "page": "/cispr-15/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/cispr-22/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/cispr-32-en-55032/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "CISPR 32/ EN 55032 (1)",
+   "Test set up (1)",
+   "Radiated Emission- Test set up: Radiated Emissions below 1 GHz (1)",
+   "Radiated Emissions above 1 GHz (1)"
+  ]
+ },
+ {
+  "page": "/cm4-calibration-as-per-iso-9060/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Why Calibration Matters (1)",
+   "3. Lamp-Based Calibration (Laboratory Alternative) (1)"
+  ]
+ },
+ {
+  "page": "/conduit-testing-iec-61386-23/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Flexible Conduit Testing lab IEC 61386-23/IS 9537-3 (1)",
+   "Need of Conduit Testing IEC 61386-23/IS 9537 (1)"
+  ]
+ },
+ {
+  "page": "/corrosion-testing/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "Salt Spray Testing (1)"
+  ]
+ },
+ {
+  "page": "/crash-test-as-per-iec-61010-1/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What is a crash test? (1)",
+   "What are the benefits of crash testing? (1)"
+  ]
+ },
+ {
+  "page": "/disposable-glove-testing-en-455/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Requirements needed for Disposable gloves Testing- EN 455 (1)"
+  ]
+ },
+ {
+  "page": "/drone-information-security-testing/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Client Questions (1)",
+   "4. Integrating Fault Detection and Runtime Verification (1)",
+   "What trends are shaping the next wave of drone-security? (1)"
+  ]
+ },
+ {
+  "page": "/drop-ball-impact-test/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "What is the Drop Ball impact Test? (1)"
+  ]
+ },
+ {
+  "page": "/ear-probe-for-audiometry/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What is an ear probe for audiometry? (1)",
+   "How does an ear probe for audiometry work? (1)"
+  ]
+ },
+ {
+  "page": "/earthing-enhancing-testing-according-to-iec-62561-72018/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview of IEC 62561-7:2018 (1)"
+  ]
+ },
+ {
+  "page": "/efficiency-test-method-iec-60034-2-1/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/electric-cable-testing-for-photovoltaic-systems/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Type of Electric cables for photovoltaic systems (2)"
+  ]
+ },
+ {
+  "page": "/electric-shaver-safety-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/electrical-kitchen-machine-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/electrical-surgical-unit-esu/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "⚙️ Why Choose ITC India for ESU Testing? (1)",
+   "🔍 What is Electrical Surgical Unit Testing? (2)"
+  ]
+ },
+ {
+  "page": "/electrical-testing-for-automotive-components-2/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Major Technical Capabilities in automotive testing: (2)"
+  ]
+ },
+ {
+  "page": "/electronic-push-button-telephone-testing/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "Equipment under Test (EUT): (1)"
+  ]
+ },
+ {
+  "page": "/emc-emi-testing/",
+  "inSec": 5,
+  "end": 0,
+  "secs": [
+   "Overview (2)",
+   "EMI EMC Pre-Compliance Testing Options available for You: (1)",
+   "EMC EMI testing standard :CISPR 16 (1)",
+   "EMI EMC standard for testing: IEC 61000 (1)"
+  ]
+ },
+ {
+  "page": "/en-301-489-1-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/en-301-489-52-v1-2-1-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/endoscopic-equipment-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (2)"
+  ]
+ },
+ {
+  "page": "/endurance-test-as-per-iec-60947-1/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Test Principle as per Endurance Test as per IEC 60947-1 (1)"
+  ]
+ },
+ {
+  "page": "/energy-meter-calibration-testing-nabl/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "Why calibrate your energy meter? (1)"
+  ]
+ },
+ {
+  "page": "/environmental-testing-services/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "High Accelerated Stress Testing – HAST Testing (1)"
+  ]
+ },
+ {
+  "page": "/face-mask-testing-lab/",
+  "inSec": 8,
+  "end": 0,
+  "secs": [
+   "How is Facemask testing done in a Lab? (1)",
+   "Difference Between a Respirator and Face mask (2)",
+   "Mask Varieties (3)",
+   "The N95 respirator is one of the most distinguished respirators assigned by the NIOSH. (1)",
+   "(BFE & PFE) filtration testing for Face mask (1)"
+  ]
+ },
+ {
+  "page": "/flame-retardant-test-as-per-iso-340/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Why is it Important? (1)",
+   "How is the Testing Done? (1)"
+  ]
+ },
+ {
+  "page": "/flammability-test-on-conveyor-belt-en-iso-340/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Flammability Test on Conveyor Belt (3)"
+  ]
+ },
+ {
+  "page": "/flexible-cord-testing-iec-60227-1/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Tests for PVC insulated cables (1)",
+   "How to do the test? (1)"
+  ]
+ },
+ {
+  "page": "/flicker-test-on-led-luminaries/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Flicker Test on LED Luminaries (1)",
+   "SIMPLE PERIODIC WAVEFORM PROPERTIES and FLICKER METRICS (1)",
+   "Instrument to measure Flicker metrics (1)"
+  ]
+ },
+ {
+  "page": "/g-mark-certification/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Categories of G-mark (1)",
+   "Saber product certification and shipment certificate (1)"
+  ]
+ },
+ {
+  "page": "/grp-electrical-enclosure-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (2)"
+  ]
+ },
+ {
+  "page": "/high-frequency-surgical-equipment/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What are High Frequency Surgical Equipment? (1)",
+   "These High Frequency surgical Equipment uses High Frequency to function: (1)"
+  ]
+ },
+ {
+  "page": "/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "How Does High voltage & short circuit test facility Work? (1)",
+   "How to Set Up a Test Facility (1)"
+  ]
+ },
+ {
+  "page": "/household/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60034-5-electrical-machines/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "IEC 60034-5 is a key international standard for rotating electrical machines, focusing on insulation, protection, and operational safety. Compliance ensures motors and generators operate reliably and safely in industrial, commercial, and energy applications. (2)",
+   "Get IEC Compliance Guidance (1)"
+  ]
+ },
+ {
+  "page": "/iec-60068-2-6-vibration-testing-2-2/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60068-environmental-conditioning/",
+  "inSec": 3,
+  "end": 1,
+  "secs": [
+   "Dry heat tests for heat-dissipating specimens are performed with a progressive increase in temperature, Bd; a constant increase in temperature, specimen. (1)",
+   "IEC 60068-2-14 Testing – Change of temperature testing (1)",
+   "IEC 60068-2-13 Low Air Pressure Testing (1)"
+  ]
+ },
+ {
+  "page": "/iec-60269-general-rules-low-voltage-power-fuses/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Application category & time current characteristics (1)",
+   "For example (2)"
+  ]
+ },
+ {
+  "page": "/iec-60335-1-safety-testing-india/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-11-particular-requirements-for-tumble-dryers/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "What is IEC 60335-11? (1)",
+   "The Different Types of Tumble Dryers (1)",
+   "What are the Particular Requirements for Tumble Dryers? (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-2-12-warming-plate-testing-india/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-2-23-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-2-3-safety-testing-india/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The different types of dishwashers covered by IEC 60335-2-5 (1)",
+   "How to find the right IEC 60335-2-5 standard for your dish (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-2-76-safety-of-electric-fence-energizers-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "IEC 60335-2-76 (1)",
+   "What to Look for When Purchasing an Electric Fence Energizer (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "What are commercial refrigerating appliances and ice-makers? (1)",
+   "How is IEC 60335-2-89 Used? (1)",
+   "How can I get started with IEC 60335-2-89? (1)"
+  ]
+ },
+ {
+  "page": "/iec-60335-2-9-electrical-cooking-appliances-testing/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What is IEC 60335-2-9 Electrical COOKING APPLIANCES TESTING? (1)",
+   "What does this standard cover? (1)",
+   "What are the requirements for testing? (1)"
+  ]
+ },
+ {
+  "page": "/iec-60571-testing-services-india/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-1-2-emc-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-1-defibrillation-proof-applied-parts/",
+  "inSec": 5,
+  "end": 0,
+  "secs": [
+   "Why Defibrillation Proof Applied Parts should be Isolated ? (2)",
+   "High Frequency Surgical Generators (1)",
+   "ENT Dermatology Surgical Cautery (1)",
+   "Medical Monitoring Equipment (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-2-10/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-2-2-testing-services/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Achieve Global Compliance with Confidence (1)",
+   "IEC 60601-1 vs IEC 60601-2-2 – Detailed Comparison (1)",
+   "Regulatory Support (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-2-20-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-2-27-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "What is electro cardiographic monitoring equipment? (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Why is this standard necessary? (1)",
+   "How does this standard compare to other standards? (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-60601-testing/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "Some of the requirements of the standard are: (1)"
+  ]
+ },
+ {
+  "page": "/iec-60896-11/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "PART 11 : VENTED TYPES: GENERAL REQUIREMENTS AND METHODS OF TESTS (1)"
+  ]
+ },
+ {
+  "page": "/iec-61000-6-1-emc-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61000-6-3-emc-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61010-2-010-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61010-2-011-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61010-2-051-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61010-2-101-testing-services/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61010-testing-lab/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "What is EMC testing? (1)",
+   "When is EMC Testing Required? (1)",
+   "The Test Results (1)"
+  ]
+ },
+ {
+  "page": "/iec-61373-vibration-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-61537-testing-ensuring-reliability-in-cable-tray-systems/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (2)"
+  ]
+ },
+ {
+  "page": "/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "What is IEC 62208 testing? (1)",
+   "Why is IEC 62208 testing important? (2)"
+  ]
+ },
+ {
+  "page": "/iec-62304-medical-device-software-system-testing/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "What is IEC 62304 medical device software? (1)",
+   "What are the different types of system tests? (1)",
+   "Conclusion (1)"
+  ]
+ },
+ {
+  "page": "/iec-62368-1-2023-testing/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "IEC 62368-1:2023 Audio/Video, Information and Communication Technology Equipment – Part 1: Safety Requirements (2)",
+   "Transition from the Legacy Standards into HBSE (Hazard Based Safety Evaluation) (2)"
+  ]
+ },
+ {
+  "page": "/iec-62444-for-cable-gland-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Who conducts the IEC 62444 test? (1)"
+  ]
+ },
+ {
+  "page": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The Different Types of Lamps Covered Under IEC 62471 Photobiological safety of lamps and lamp systems (1)",
+   "How to Use IEC 62471 (1)"
+  ]
+ },
+ {
+  "page": "/iec-63356-12022-prv-led-light-source-characteristics/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-80601-2-12-certification-for-critical-care-ventilators/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-80601-2-74/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iec-en-60073/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "IEC/ EN 60073 (1)"
+  ]
+ },
+ {
+  "page": "/iec-en-60445-1/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "IEC/ EN 60445-1 (2)"
+  ]
+ },
+ {
+  "page": "/importance-of-emi-emc-proof-pcb-design/",
+  "inSec": 5,
+  "end": 0,
+  "secs": [
+   "Course Overview: (1)",
+   "Experts/Tutors Introduction (2)",
+   "PCB Layout Considerations for EMI/EMC (1)",
+   "EMI Sources and Mitigation Strategies (1)"
+  ]
+ },
+ {
+  "page": "/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019/",
+  "inSec": 7,
+  "end": 0,
+  "secs": [
+   "Limits and Methods for the Assessment of Wired Network Ports (3)",
+   "Types of Radiated Emissions Test Sites (3)",
+   "Limits and Methods for the Assessment of the Enclosure Port (1)"
+  ]
+ },
+ {
+  "page": "/infrared-heater-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/infrared-optometer-calibration-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "How to Calibrate an INFRARED Optometer during Infrared Optometer Calibration TESTING (1)"
+  ]
+ },
+ {
+  "page": "/ip-67-waterproof-testing/",
+  "inSec": 3,
+  "end": 1,
+  "secs": [
+   "Overview (1)",
+   "Why is it important? (1)",
+   "What are the benefits? (1)"
+  ]
+ },
+ {
+  "page": "/ip-68-upto-5bar-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/ip-testing-procedure/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "IP codes (1)"
+  ]
+ },
+ {
+  "page": "/ip41-protection-rating/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/ip42-protection-rating-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/",
+  "inSec": 7,
+  "end": 0,
+  "secs": [
+   "Understanding “Ingress Protection 65” (IP) Testing (1)",
+   "Why IP65 (Ingress Protection 65) Testing Matters for Your Gadgets (1)",
+   "Proper Maintenance for Longevity (1)",
+   "The Future of IP65 Testing (4)"
+  ]
+ },
+ {
+  "page": "/ip69k-protection-rating-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/is-7872-testing-deep-freezers/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What is the IS 7872 Testing? (1)",
+   "The Benefits of the IS 7872 Testing (1)"
+  ]
+ },
+ {
+  "page": "/is-8448-automatic-line-voltage-correctorsalvc/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Reasons to have Automatic Line Voltage Corrector (1)"
+  ]
+ },
+ {
+  "page": "/iso-10218-1-industrial-robots/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Introduction (1)",
+   "Classification of industrial robots (1)",
+   "Requirements for performance, safety and reliability (1)",
+   "Test methods (1)"
+  ]
+ },
+ {
+  "page": "/iso-10218-robotics-safety-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iso-13482-safety-requirement-for-personal-care-robots/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Personal Care Robots (3)",
+   "How to Choose a Personal Care Robot (1)"
+  ]
+ },
+ {
+  "page": "/iso-17088-testing-plastics-organic-recycling-compostable-plastics/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Why ISO 17088? (1)",
+   "ISO 17088- Organic Recycling- Compostable plastics (1)"
+  ]
+ },
+ {
+  "page": "/iso-20653-ip-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What are the requirements for safety management systems for service robots? (1)",
+   "How will ISO 31101 impact the development and deployment of service robots? (1)"
+  ]
+ },
+ {
+  "page": "/iso-54122022-compostable-plastic-shopping-bags-testing/",
+  "inSec": 3,
+  "end": 1,
+  "secs": [
+   "What is ISO 5412:2022? (1)",
+   "What are the requirements for compostable plastic shopping bags? (1)",
+   "Evaluation (1)"
+  ]
+ },
+ {
+  "page": "/iso-7175-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Safety Requirement as per ISO 7175 -1 (1)"
+  ]
+ },
+ {
+  "page": "/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Terms and definitions (1)",
+   "Clinical investigations (1)",
+   "Transport, storage and packaging (1)"
+  ]
+ },
+ {
+  "page": "/iso-8768-complete-filled-transport-packages-toppling-test/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The benefits of the ISO 8768 standard (1)"
+  ]
+ },
+ {
+  "page": "/iso-9847-calibration-of-field-pyranometers/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "ISO 9847 Calibration of Field Pyranometers by Comparison to a Reference Pyranometer. (1)"
+  ]
+ },
+ {
+  "page": "/ista-1a-1b-1c-1d-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The Different Types of ISTA 1A/ 1B/ 1C/ 1D TESTING (1)"
+  ]
+ },
+ {
+  "page": "/ista-2a-2b-2c/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What are the benefits of ISTA 2A/ 2B/ 2C? (1)"
+  ]
+ },
+ {
+  "page": "/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "ITC India Pvt Ltd receives NABL and BIS accreditation for Testing Luminaries, Adapters and LED Drivers (2)"
+  ]
+ },
+ {
+  "page": "/jss-0256-01-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/jss-50101-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/jss-55555-2012-mil-std-461-g/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/jss-5855-11-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/laptop-and-monitor-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Laptop, Notebook and Monitors (2)"
+  ]
+ },
+ {
+  "page": "/laser-power-meter-calibration/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "🔬 Precision Calibration: Mastering the Art of Laser Power Meter Setup (1)",
+   "🛠️ A Step-by-Step Calibration Flowchart: From Novice to Pro (1)"
+  ]
+ },
+ {
+  "page": "/lithium-ion-battery-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Lithium Ion Battery over Lead Acid battery (2)"
+  ]
+ },
+ {
+  "page": "/lm-79-testing/",
+  "inSec": 0,
+  "end": 1,
+  "secs": []
+ },
+ {
+  "page": "/luminaire-ip-testing-ensuring-quality-and-safety/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Why is Luminaire IP Testing Important? (1)"
+  ]
+ },
+ {
+  "page": "/luminance-radiance-illuminance-and-irradiance/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/luminaries-led-product-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/machinery-equipment-testing-2/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Machinery safety testing to IEC 60204-1 (1)"
+  ]
+ },
+ {
+  "page": "/measuring-uv-intensity/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "UV Instrument (1)"
+  ]
+ },
+ {
+  "page": "/medical-electrical-equipment/",
+  "inSec": 7,
+  "end": 0,
+  "secs": [
+   "High Frequency Surgical Equipment (1)",
+   "Cardiac Defibrillators (1)",
+   "Therapeutic and Diagnostic Ultrasound Equipment (1)",
+   "Medical Lasers (1)",
+   "Patient Ventilators (1)",
+   "Infant Incubators and Warmers (1)",
+   "Medical Beds (1)"
+  ]
+ },
+ {
+  "page": "/metal-iso-9227-salt-spray-test/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What is the ISO 9227 Salt Spray Test? (1)",
+   "Why is it important for metal products? (1)",
+   "Common uses of the ISO 9227 Salt Spray Test (1)"
+  ]
+ },
+ {
+  "page": "/midmeasuring-instrument-directive-instruction/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "What is MID? (1)"
+  ]
+ },
+ {
+  "page": "/mil-std-810-g-test-method-505-5-solar-radiation-sunshine/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "Application (1)"
+  ]
+ },
+ {
+  "page": "/mil-std-810h-vibration-shock-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/mixed-flowing-gas-mfg-testing/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What is MFG Testing? (1)",
+   "Why is MFG Testing Important? (1)"
+  ]
+ },
+ {
+  "page": "/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "The specific requirements for language support on mobile phone handsets shall be as follows: (1)",
+   "The specific requirements for the display of Indian languages on mobile phone handsets are as follows: (1)"
+  ]
+ },
+ {
+  "page": "/motor-torque-and-speed-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "How to test motor torque and speed (1)"
+  ]
+ },
+ {
+  "page": "/nabl-scope-certificate-india/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/non-destructive-testing-ndt/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "NDT Means: (2)"
+  ]
+ },
+ {
+  "page": "/packaging/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/particle-counter-calibration/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Ensure Accurate Particle Measurements with Expert Particle Counter Calibration from ITC India (2)"
+  ]
+ },
+ {
+  "page": "/photovoltaic-energy-system-iec-61427/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The standard defines the requirements for PV system testing, including: (2)"
+  ]
+ },
+ {
+  "page": "/photovoltatc-pv-modules-testing/",
+  "inSec": 1,
+  "end": 1,
+  "secs": [
+   "General Safety Testing for PV Modules (1)"
+  ]
+ },
+ {
+  "page": "/pirpassive-infrared-sensor-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What are the benefits of PIR(passive infrared sensor) Testing ? (1)"
+  ]
+ },
+ {
+  "page": "/power-inverter-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Inverter Testing (2)"
+  ]
+ },
+ {
+  "page": "/power-supply-equipment-testing/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Exclusions of this standard: (3)",
+   "Test Requirement (1)"
+  ]
+ },
+ {
+  "page": "/precision-calibration-of-standard-lamps/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Calibration is critical to (1)"
+  ]
+ },
+ {
+  "page": "/presenting-power-safety-of-mccb-panel-board/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Presenting Power Safety of MCCB Panel Board (2)",
+   "General Tests as per IEC 61439-1 :- (1)"
+  ]
+ },
+ {
+  "page": "/protection-against-patient-entrapment-in-non-moving-parts/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "IEC 60601-2-52 (1)"
+  ]
+ },
+ {
+  "page": "/pulse-oximeter-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What is Pulse Oximeter? (2)"
+  ]
+ },
+ {
+  "page": "/rain-test-services-india/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/rdso-environmental-testing-for-led-based-luminaries/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/rdso-photometry-testing-led-luminaries/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/rdso-tl-0091-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/reach-certification-services/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "ITC India Pvt Ltd (1)"
+  ]
+ },
+ {
+  "page": "/recyclability-test/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "This test method provides an analysis of (1)"
+  ]
+ },
+ {
+  "page": "/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What is BS EN 50262? (1)",
+   "The Testing Methods Used (1)"
+  ]
+ },
+ {
+  "page": "/rohs-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What is the RoHS standard? (1)",
+   "What is RoHS Compliance? (1)"
+  ]
+ },
+ {
+  "page": "/rr-index/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "What is the Recycle Reuse Index? (1)"
+  ]
+ },
+ {
+  "page": "/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "– Switches (1)"
+  ]
+ },
+ {
+  "page": "/safety-standard-as-per-iec-60335-8/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The Benefits of IEC 60335-8 (1)"
+  ]
+ },
+ {
+  "page": "/safety-testing-for-face-shield-mask-respirators-mask/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Why Tested Mask Must used? (1)"
+  ]
+ },
+ {
+  "page": "/secondary-battery-and-their-application/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Pictures of Nickel Cadmium (Ni-Cd) battery (1)",
+   "Pictures of Nickel Cadmium Nickel-Metal Hydride (Ni-MH) battery (1)",
+   "Pictures of Lead-Acid Battery (1)"
+  ]
+ },
+ {
+  "page": "/secondary-cells-and-batteries/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Applications Secondary cells and batteries: (1)"
+  ]
+ },
+ {
+  "page": "/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/shipping-and-transportation-of-module-package-units/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "IEC 62759-1: Shipping and Transportation of Module Package Units (1)"
+  ]
+ },
+ {
+  "page": "/smp-10-calibration-pyranometer/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (2)"
+  ]
+ },
+ {
+  "page": "/smps-units-and-transformers-for-smps-units-iec-61558-2-16/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "What test this standard covers in testing lab? (2)"
+  ]
+ },
+ {
+  "page": "/sodium-ion-cell-battery-testing/",
+  "inSec": 3,
+  "end": 1,
+  "secs": [
+   "What is a sodium ion cell/battery? (1)",
+   "What are the benefits of sodium ion cell/batteries? (2)"
+  ]
+ },
+ {
+  "page": "/solar-radiation-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/spectroradiometer-wavelength-calibration-services/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "ITC India Spectroradiometer Wavelength Calibration Services (1)",
+   "Benefits of Spectroradiometer Wavelength Calibration Services (2)"
+  ]
+ },
+ {
+  "page": "/standards-and-specifications-of-some-major-foods/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/stationary-lead-acid-battery/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/submerged-motor-ip-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What is an IP test? (1)"
+  ]
+ },
+ {
+  "page": "/surface-coolant-temperature-by-using-ir-camera-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "How to measure surface coolant temperature (1)",
+   "The benefits of using IR camera testing (1)"
+  ]
+ },
+ {
+  "page": "/swaat-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/switch-test-as-per-iec-60669-1/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "How does IEC 60669-1 switch testing works? (1)",
+   "SWITCH Test Procedure as per IEC60669-1 (1)",
+   "CONNECTION TO THE ACTIVE PARTS of SWITCHES according to the IEC 60669 -1 and IEC 60829 (1)"
+  ]
+ },
+ {
+  "page": "/testing-of-chemical-composition/",
+  "inSec": 3,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "The elements that are included in the Testing of Chemical composition (1)",
+   "How is the composition tested? (1)"
+  ]
+ },
+ {
+  "page": "/testing-of-luminaries-by-itc-india-pvt-ltd/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/testing-of-micro-wave-ovens/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Hazards in a Microwave Oven (1)"
+  ]
+ },
+ {
+  "page": "/testing-of-uv-light-bulbs/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Test Chamber (1)"
+  ]
+ },
+ {
+  "page": "/ul-50e-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/un-38-3-lithium-ion-batteries-transpotation-testing/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "What is UN 38.3 lithium-ion batteries transpotation testing? (1)",
+   "Why is UN 38.3 important for lithium-ion batteries? (1)",
+   "Which lithium-ion battery chemistries are covered under UN 38.3? (1)"
+  ]
+ },
+ {
+  "page": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+  "inSec": 6,
+  "end": 0,
+  "secs": [
+   "Why Calibration Matters: (1)",
+   "Duration of course: 4 Hours (1)",
+   "Welcome to Our Training Course on the Importance of Calibration in Integrating Sphere Testing (1)",
+   "What will you learn? (1)",
+   "Calibration Keys Benefits :- (2)"
+  ]
+ },
+ {
+  "page": "/ups-testing/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "UPS (Uninterruptible Power Supply) (2)"
+  ]
+ },
+ {
+  "page": "/usability-file/",
+  "inSec": 4,
+  "end": 0,
+  "secs": [
+   "Ergonomics and “Hedonomics” (1)",
+   "Device-User Interface (1)",
+   "Device use Errors (2)"
+  ]
+ },
+ {
+  "page": "/usability-testing-of-medical-devices-iec-62366/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "OPERATING PRINCIPLE (1)"
+  ]
+ },
+ {
+  "page": "/useful-lumens/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "“Useful Lumens”Directional Lamps verses Non directional Lamp (1)"
+  ]
+ },
+ {
+  "page": "/valve-regulated-lead-acid-batteries-vrla/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/washing-machine-safety-testing/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ },
+ {
+  "page": "/what-is-infant-incubator/",
+  "inSec": 2,
+  "end": 0,
+  "secs": [
+   "Overview (1)",
+   "Infant Incubator Monitors: (1)"
+  ]
+ },
+ {
+  "page": "/what-is-nema-certification/",
+  "inSec": 14,
+  "end": 0,
+  "secs": [
+   "Types of enclosures (13)",
+   "Conversion of NEMA Types to IEC IP Designations (1)"
+  ]
+ },
+ {
+  "page": "/what-is-photometry-testing/",
+  "inSec": 5,
+  "end": 0,
+  "secs": [
+   "What is photometry testing? (5)"
+  ]
+ },
+ {
+  "page": "/what-is-tm-21/",
+  "inSec": 7,
+  "end": 0,
+  "secs": [
+   "TM 21 uses the below data of LM 80 for calculation (Lumen maintenance) (1)",
+   "Step 2 : Sample Size (1)",
+   "Step 5: Adjust results (X- times rule) (1)",
+   "Step 6 Interpolation of the result (1)",
+   "Step 7 Result reporting notation (1)",
+   "Step 3: Use latest data for curve fit (1)",
+   "Step 4: Curve fit and projection (1)"
+  ]
+ },
+ {
+  "page": "/why-safety-testing-compliance-of-batteries-is-important/",
+  "inSec": 1,
+  "end": 0,
+  "secs": [
+   "Overview (1)"
+  ]
+ }
+]

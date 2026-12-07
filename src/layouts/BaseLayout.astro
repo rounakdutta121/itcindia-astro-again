@@ -1,0 +1,73 @@
+---
+/**
+ * Every page: <head> SEO tags from lib/head.ts, the site chrome (top bar, header, footer,
+ * floating actions) and the page motion script. Same markup as the React site's SiteLayout.
+ */
+// Fonts served from our own domain (UI/UX big works, Dec 2026) instead of Google Fonts
+import '@fontsource/barlow/400.css'
+import '@fontsource/barlow/400-italic.css'
+import '@fontsource/barlow/500.css'
+import '@fontsource/barlow/600.css'
+import '@fontsource/barlow/700.css'
+import '@fontsource/barlow-condensed/600.css'
+import '@fontsource/barlow-condensed/700.css'
+import '@fontsource/barlow-condensed/800.css'
+import '../styles/site.css'
+import { buildHead, headHtml, NOT_FOUND_HEAD } from '../lib/head'
+import type { PagePack } from '../lib/pages'
+import TopBar from '../components/TopBar.astro'
+import Footer from '../components/Footer.astro'
+import FloatingActions from '../components/FloatingActions.astro'
+import ItcBot from '../components/ItcBot.astro'
+import Tracking from '../components/Tracking.astro'
+import ThankYouConversion from '../components/ThankYouConversion.astro'
+import SiteSearch from '../components/SiteSearch.astro'
+import { Nav } from '../components/islands/Nav'
+import { QuoteModal } from '../components/islands/QuoteModal'
+import { resolveQuoteService } from '../lib/quoteService'
+
+type Props = {
+  /** The page's data; null for the 404 page. */
+  page: PagePack | null
+  /** Long migrated articles: native scroll and light motion only. */
+  article?: boolean
+}
+
+const { page, article = false } = Astro.props
+const head = headHtml(page ? buildHead(page) : NOT_FOUND_HEAD)
+const isThankYou = page?.path === '/thank-you/'
+const quoteService = page
+  ? resolveQuoteService(page.path, (page as PagePack & { category?: string }).category)
+  : ''
+---
+
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/webp" href="/logo.webp" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <Fragment set:html={head} />
+    <Tracking />
+    <link rel="preload" as="image" href="/logo.webp" />
+  </head>
+  <body>
+    <div class="site" data-article={article ? '' : undefined}>
+      <a class="skip-link" href="#main">Skip to content</a>
+      <TopBar />
+      <Nav client:load />
+      <SiteSearch />
+      <main id="main">
+        <slot />
+      </main>
+      <Footer />
+      <FloatingActions />
+      <ItcBot />
+      <QuoteModal client:load defaultService={quoteService} />
+    </div>
+    {isThankYou && <ThankYouConversion />}
+    <script>
+      import '../scripts/site'
+    </script>
+  </body>
+</html>

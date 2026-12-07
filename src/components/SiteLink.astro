@@ -1,0 +1,13 @@
+---
+/**
+ * Every internal link goes through here: trailing slash added, absolute itcindia.org links
+ * made relative, old URLs pointed straight at their redirect target (lib/site.ts).
+ */
+import type { HTMLAttributes } from 'astro/types'
+import { hrefFor } from '../lib/site'
+
+type Props = HTMLAttributes<'a'> & { href: string }
+const { href, ...rest } = Astro.props
+---
+
+<a href={hrefFor(href)} {...rest}><slot /></a>

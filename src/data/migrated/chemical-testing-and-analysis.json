@@ -1,0 +1,319 @@
+{
+  "hero": "/images/page-heroes/chemical-testing-and-analysis.webp",
+  "heroPortrait": "/images/page-heroes/chemical-testing-and-analysis.webp",
+  "generatedIntro": "/images/page-sections/chemical-testing-and-analysis-s1.webp",
+  "generatedMid": "/images/page-sections/chemical-testing-and-analysis-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/chemical-testing-and-analysis-s1.webp",
+    "/images/page-sections/chemical-testing-and-analysis-s2.webp",
+    "/images/page-sections/chemical-testing-and-analysis-s3.webp",
+    "/images/page-sections/chemical-testing-and-analysis-s4.webp",
+    "/images/page-sections/chemical-testing-and-analysis-s5.webp",
+    "/images/page-sections/chemical-testing-and-analysis-s6.webp"
+  ],
+  "category": "emc",
+  "action": "REWRITE",
+  "note": "14 / 7 | 469 | no meta, no H2, 6 img no alt, few links | REWRITE – P5 (full text in Content tab)",
+  "slug": "chemical-testing-and-analysis",
+  "path": "/chemical-testing-and-analysis/",
+  "source": "https://www.itcindia.org/chemical-testing-and-analysis/",
+  "ok": true,
+  "title": "Chemical Testing and Analysis - Electrical Safety Testing Laboratory",
+  "h1": "Chemical Testing and Analysis Lab",
+  "description": "Exacting Standards, Trusted ResultsThank you for reading this post, don't forget to subscribe! Chemical testing and analysis are pivotal for ensuring adherence to regulatory standards and gaining insights into the quality and composition of chemical substances across diverse sectors. These activities are fundamental to product innovation, industrial operations, and manufacturing processes. Achieving dependable and precise…Read More+",
+  "sections": [
+    {
+      "heading": "Chemical testing lab in Mohali, Punjab",
+      "paragraphs": [
+        "ITC India's chemical testing lab in Mohali, Punjab, near Chandigarh, analyses the composition of products and materials and checks them against regulatory limits. Manufacturers, importers and exporters use our chemical analysis for RoHS and REACH compliance, material checks, quality control and investigations."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What chemical testing and analysis involves",
+      "paragraphs": [
+        "Chemical testing finds out which substances a sample contains (qualitative analysis) and how much of each is present (quantitative analysis). The result is compared with a limit, a specification or a reference sample.",
+        "For products, the most common questions are whether restricted substances such as lead, cadmium or certain phthalates are below the legal limits, and whether a material is what the supplier says it is."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Exacting Standards, Trusted Results",
+      "paragraphs": [
+        "Chemical testing and analysis are pivotal for ensuring adherence to regulatory standards and gaining insights into the quality and composition of chemical substances across diverse sectors. These activities are fundamental to product innovation, industrial operations, and manufacturing processes. Achieving dependable and precise results demands specialized industry acumen and mastery in employing the most pertinent methodologies, including quantitative analysis chemistry and inorganic qualitative analysis.",
+        "At ITC (INDIA), we employ cutting-edge analytical methods such as Inductively Coupled Plasma OES (ICP-OES) and Chromatography to tackle intricate issues and accurately ascertain the composition of substances. Our testing methods include Wet Chemical Analysis, Volumetric Analysis (acid-base titration), and Trace Metal Analysis, ensuring comprehensive chemical analysis. We adhere to globally recognized standards, including ISO 17025, Good Laboratory Practice (GLP), and Good Manufacturing Practice (cGMP), ensuring that our testing procedures are both thorough and reliable.",
+        "Our rigorous approach to method validation guarantees that our processes, including optical emission spectrometry and DOC analysis, are precise, dependable, and perfectly suited to their intended applications. We offer water quality testing to assess water potability, measuring TDS for drinkable water, COD (Chemical Oxygen Demand), BOD (Biological Oxygen Demand Test), dissolved oxygen, and alkalinity levels.",
+        "ITC (INDIA) brings expertise and a commitment to Total Quality Assurance to every project. Our testing services help ensure that products meet stringent quality standards and regulatory requirements. We analyze the composition and purity of chemicals, identify impurities, and assess the performance characteristics of products, including organic compound analysis and oil elemental analysis.",
+        "Our work includes the analysis of the following:"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Agrochemical Sector",
+      "paragraphs": [],
+      "bullets": [
+        "ISO/TS 20917: Fertilizers, soil conditioners, and beneficial substances."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Consumer Products",
+      "paragraphs": [],
+      "bullets": [
+        "ISO 10540-3: Animal and Vegetable Fats and Oils—Determination of Phosphorus content.",
+        "ISO 24047: Plastics—Polyethylene (PE) and Polypropylene (PP) Thermoplastics."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Drinking Water",
+      "paragraphs": [],
+      "bullets": [
+        "IS 10500: Drinking water—Specification.",
+        "BS 1427: Guide to test methods for the analysis of waters.",
+        "IS 3025: Water and Wastewater—Methods of sampling and testing (physical and chemical)."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Building Materials",
+      "paragraphs": [],
+      "bullets": [
+        "IS 9103: Admixture.",
+        "IS 4032: Ordinary Portland Cement.",
+        "ASTM C494: Standard Specification for Chemical Admixtures for Concrete.",
+        "IS 17227: Pulverized Fuel Ash/Fly Ash."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Ceramics",
+      "paragraphs": [
+        "ITC (INDIA) provides an extensive array of tests and analyses, beyond those mentioned, with the ability to tailor testing solutions to meet your specific requirements.",
+        "Conclusion: ITC (INDIA)’s Chemical Testing and Analysis services are built on a foundation of specialized knowledge, advanced techniques, and a commitment to quality. By operating under recognized industry standards and tailoring our methods to meet the unique needs of each project, ITC (INDIA) provides its clients with the accurate and reliable results they need to succeed. We are dedicated to helping our clients achieve their goals and maintain the highest standards of quality and compliance."
+      ],
+      "bullets": [
+        "ISO 17161: Fine Ceramics—Ceramic composites.",
+        "ISO 14720-2: Testing of ceramic raw and basic materials—Part 2: ICP-OES analysis or ion chromatography after burning in an oxygen flow."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Chemical tests we offer",
+      "paragraphs": [
+        "Each service has its own page with the standard and method:"
+      ],
+      "bullets": [
+        "<a href=\"/rohs-testing/\">RoHS testing</a>",
+        "<a href=\"/rohs-3-testing-nabl-report/\">RoHS 3 testing with NABL report</a>",
+        "<a href=\"/reach-certification-services/\">REACH (SVHC) compliance</a>",
+        "<a href=\"/testing-of-chemical-composition/\">Testing of chemical composition</a>",
+        "<a href=\"/chemical-analysis-testing/\">Chemical analysis testing</a>",
+        "<a href=\"/chemical-impurities-detection-testing/\">Chemical impurities detection</a>",
+        "<a href=\"/biodegradability/\">Biodegradability testing</a>",
+        "<a href=\"/iso-17088-testing-plastics-organic-recycling-compostable-plastics/\">Compostable plastics, ISO 17088</a>",
+        "<a href=\"/recyclability-test/\">Recyclability test</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Methods used in chemical analysis",
+      "paragraphs": [
+        "The method depends on the sample and the substance. Common methods include X-ray fluorescence (XRF) for fast screening of metals in solid materials, ICP spectrometry for precise metal content, and chromatography or infrared spectroscopy for organic substances such as phthalates and flame retardants. We use the method the standard asks for, for example IEC 62321 for RoHS."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How to send samples for chemical testing",
+      "paragraphs": [
+        "Most chemical testing projects follow these four steps:"
+      ],
+      "bullets": [
+        "Tell us the product or material, the substances or standard to test for, and the market.",
+        "We confirm the tests, the sample quantity, the cost and the timeline.",
+        "Samples are prepared and analysed in our laboratory.",
+        "You receive a test report with the measured values and the limits."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related testing services",
+      "paragraphs": [
+        "Other services often booked with chemical testing:"
+      ],
+      "bullets": [
+        "<a href=\"/electrical-testing/\">Electrical testing services</a>",
+        "<a href=\"/electronic-testing/\">Electronic product testing</a>",
+        "<a href=\"/mechanical-testing/\">Mechanical testing</a>",
+        "<a href=\"/nabl-scope-certificate-india/\">NABL scope and certificates</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is chemical testing?",
+      "paragraphs": [
+        "Chemical testing is the laboratory analysis of a product or material to find out which substances it contains and in what amounts. It is used to check compliance with limits such as RoHS and REACH, to verify materials and to investigate quality problems."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is the difference between chemical testing and chemical analysis?",
+      "paragraphs": [
+        "The terms are often used for the same work. Chemical analysis is the measurement itself; chemical testing usually means analysis against a standard or limit, with a pass or fail result in the report."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Which substances does RoHS restrict?",
+      "paragraphs": [
+        "RoHS restricts ten substances in electrical and electronic equipment: lead, mercury, cadmium, hexavalent chromium, PBB, PBDE and four phthalates (DEHP, BBP, DBP and DIBP). See <a href=\"/rohs-testing/\">RoHS testing</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Where is your chemical testing lab?",
+      "paragraphs": [
+        "Our laboratory is at Plot No. 146, JLPL Industrial Area, Sector 82, Mohali, Punjab 160062, near Chandigarh. Call +91 93164 73033 or email info@itcindia.org to plan your samples."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Chemical Testing and Analysis Lab in India | ITC India",
+  "metaDescription": "Chemical testing lab in India for products and materials: composition, RoHS, heavy metals, plastics and biodegradability analysis. Get a quote.",
+  "canonical": "https://www.itcindia.org/chemical-testing-and-analysis/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – audit doc, tab \"Ready-to-Use Content\" → chemical page (keep the \"what is chemical testing\" paragraph from WordPress)",
+  "wpType": "page",
+  "datePublished": "2024-08-23T11:25:29+00:00",
+  "dateModified": "2024-08-24T05:05:39+00:00",
+  "heroAlt": "Glassware inside a fume hood in a chemical testing laboratory",
+  "ogImage": "/og/chemical-testing-and-analysis.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630,
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+}

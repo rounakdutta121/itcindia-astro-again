@@ -1,0 +1,79 @@
+{
+  "hero": "/images/page-heroes/training.webp",
+  "heroPortrait": "/images/page-heroes/training.webp",
+  "generatedIntro": "/images/page-sections/training-s1.webp",
+  "generatedMid": "/images/page-sections/training-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/training-s1.webp",
+    "/images/page-sections/training-s2.webp",
+    "/images/page-sections/training-s3.webp",
+    "/images/page-sections/training-s4.webp",
+    "/images/page-sections/training-s5.webp",
+    "/images/page-sections/training-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "0 / 4 | 12 | no meta, thin, few links | EXPAND – list all courses",
+  "slug": "training",
+  "path": "/training/",
+  "source": "https://www.itcindia.org/training/",
+  "ok": true,
+  "title": "Training - Electrical Safety Testing Laboratory",
+  "h1": "Training",
+  "description": "Training from ITC India engineers on electrical control panels and EMC-aware PCB design.",
+  "sections": [
+    {
+      "heading": "Training at the laboratory",
+      "paragraphs": [
+        "ITC India runs technical training for manufacturers and quality teams. Current programmes cover electrical control panels and EMC-aware PCB design. Dates are confirmed when you enquire, because each batch is scheduled with the engineers."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Courses",
+      "paragraphs": [
+        "The control panel programme is hands-on work on the design, wiring, safety and testing of electrical control panels. The EMC programme is for engineers who need a PCB that is more likely to pass an EMC test."
+      ],
+      "bullets": [
+        "<a href=\"/control-panel-training-program/\">Control panel training programme</a>",
+        "<a href=\"/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/\">EMC-proof PCB course</a>",
+        "<a href=\"/importance-of-emi-emc-proof-pcb-design/\">Why EMC-proof PCB design matters</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How to enrol",
+      "paragraphs": [
+        "Email info@itcindia.org or call +91 93164 73033 with the course name, the number of people and the preferred month. We confirm whether that batch is open."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "Control panel training programme"
+    },
+    {
+      "href": "/contact-us/",
+      "label": "Contact the laboratory"
+    }
+  ],
+  "seoTitle": "Training Programs | ITC India",
+  "metaDescription": "Training programs from ITC India's engineers on product safety, EMC-proof PCB design and control panels. See upcoming courses. Serving clients across India.",
+  "canonical": "https://www.itcindia.org/training/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2022-05-11T10:04:57+00:00",
+  "dateModified": "2022-05-11T10:07:19+00:00",
+  "heroAlt": "Engineers in a technical training session at ITC India"
+}

@@ -1,0 +1,29 @@
+---
+import { aboutSection } from '../data/content'
+import SiteLink from './SiteLink.astro'
+---
+
+<section class="facility" id="facility">
+  <div class="facility__media">
+    <img
+      src="/images/facility.webp"
+      alt="ITC India testing facility building"
+      width={1400}
+      height={1050}
+      loading="lazy"
+    />
+  </div>
+  <div class="facility__panel factory-bg factory-bg--hatch factory-bg--on-dark">
+    <p class="eyebrow">{aboutSection.eyebrow}</p>
+    <h2 class="display">{aboutSection.title}</h2>
+    {aboutSection.paragraphs.map((p) => (
+      <p>{p}</p>
+    ))}
+    <ul>
+      {aboutSection.bullets.map((item) => (
+        <li><SiteLink href={item.href}>{item.label}</SiteLink></li>
+      ))}
+    </ul>
+    <SiteLink class="btn btn-solid" href={aboutSection.ctaHref}>{aboutSection.cta}</SiteLink>
+  </div>
+</section>

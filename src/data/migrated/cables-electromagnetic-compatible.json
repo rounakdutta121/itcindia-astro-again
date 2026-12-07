@@ -1,0 +1,93 @@
+{
+  "hero": "/images/page-heroes/cables-electromagnetic-compatible.webp",
+  "heroPortrait": "/images/page-heroes/cables-electromagnetic-compatible.webp",
+  "generatedIntro": "/images/page-sections/cables-electromagnetic-compatible-s1.webp",
+  "generatedMid": "/images/page-sections/cables-electromagnetic-compatible-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/cables-electromagnetic-compatible-s1.webp",
+    "/images/page-sections/cables-electromagnetic-compatible-s2.webp",
+    "/images/page-sections/cables-electromagnetic-compatible-s3.webp",
+    "/images/page-sections/cables-electromagnetic-compatible-s4.webp",
+    "/images/page-sections/cables-electromagnetic-compatible-s5.webp",
+    "/images/page-sections/cables-electromagnetic-compatible-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "165 | thin | LOW: expand or merge into /emc-emi-testing/",
+  "slug": "cables-electromagnetic-compatible",
+  "path": "/cables-electromagnetic-compatible/",
+  "source": "https://www.itcindia.org/cables-electromagnetic-compatible/",
+  "ok": true,
+  "title": "Are your cables Electromagnetic Compatible?",
+  "h1": "Are your cables Electromagnetic Compatible?",
+  "description": "Are your cables Electromagnetic Compatible that is used in Electronic Equipment’s play a significant role in overall EMC situation either in a positive or negative way",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Are your cables Electromagnetic Compatible",
+      "paragraphs": [
+        "Cables that are used in Electronic Equipment’s play a significant role in overall EMC situation either in positive or negative way…",
+        "The electromagnetic compatibility (EMC) principle of cables is that communication signals should be kept inside the cables, and outside electromagnetic fields should not disturb the data transmission inside the cable.",
+        "Requirement for COAXIAL Cables designed for Broadcast and communication Technology to avoid interference problem",
+        "Majority of Coaxial cables available in market do not full fill the above said requirement that lead to EMC and Mechanical weakness. Thus , affects the immunity of the equipment."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Sr. No",
+            "Metrics",
+            ""
+          ],
+          "rows": [
+            [
+              "1",
+              "Impedance",
+              "Less than 5 mΩ/m from 5 to 30 MHZ"
+            ],
+            [
+              "2",
+              "Screening Attenuation",
+              "85 dB from 30 – 1000MHZ( Screening Class A , in IEC 61196-6 )"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/cables-electromagnetic-compatible/0e7943f6ed51.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/cables-electromagnetic-compatible/0e7943f6ed51.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [],
+  "seoTitle": "Are Your Cables Electromagnetically Compatible? | ITC India",
+  "metaDescription": "Cables play a big role in a product's EMC performance. Learn how cable design affects emissions and immunity, and how EMC testing finds issues.",
+  "canonical": "https://www.itcindia.org/cables-electromagnetic-compatible/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
+  "contentHtml": "<p><img decoding=\"async\" src=\"/wp-content/uploads/2020/02/Are-your-cables-Electromagnetic-Compatible.webp\" alt=\"Coloured cable cores and a stripped cable showing jacket, insulation and copper wire, relevant to cable EMC\" width=\"700\" height=\"271\"></p>\n<h2><strong>Are your cables Electromagnetic Compatible </strong></h2>\n<p><span>Cables that are used in Electronic Equipment’s play a significant role in overall EMC situation either in positive or negative way…</span></p>\n<p><span>The electromagnetic compatibility (EMC) principle of cables is that communication signals should be kept inside the cables, and outside electromagnetic fields should not disturb the data transmission inside the cable.</span></p>\n<p><span>Requirement for COAXIAL Cables designed for Broadcast and communication Technology&nbsp; to avoid interference &nbsp;problem</span></p>\n\n<table>\n<tbody>\n<tr>\n<td width=\"98\"><span>Sr. No</span></td>\n<td width=\"281\"><span>Metrics</span></td>\n<td width=\"189\">&nbsp;</td>\n</tr>\n<tr>\n<td width=\"98\"><span>1</span></td>\n<td width=\"281\"><span>Impedance</span></td>\n<td width=\"189\"><span>Less than 5 mΩ/m from 5 to 30 MHZ</span></td>\n</tr>\n<tr>\n<td width=\"98\"><span>2</span></td>\n<td width=\"281\"><span>Screening Attenuation</span></td>\n<td width=\"189\"><span>85 dB from 30 – 1000MHZ( Screening Class A , in IEC 61196-6 )</span></td>\n</tr>\n</tbody>\n</table>\n\n<p><span>Majority of Coaxial cables available in market do not full fill the above said requirement that lead to EMC and Mechanical weakness. Thus , affects the immunity of the equipment.</span></p>\n<h3><span>For EMC testing please contact ITC India Pvt Ltd <a href=\"/\"><span>www.itcindia.org</span></a> or&nbsp; Wrire to <span><a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></span></span></h3>",
+  "contentSource": "https://www.itcindia.org/cables-electromagnetic-compatible/",
+  "contentImportedAt": "2026-11-29T05:47:03.440Z",
+  "wpType": "post",
+  "datePublished": "2020-02-22T04:36:22+00:00",
+  "ogImage": "/og/cables-electromagnetic-compatible.jpg",
+  "heroAlt": "Cable on a copper ground plane with a probe for EMC testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

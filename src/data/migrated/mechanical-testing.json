@@ -1,0 +1,248 @@
+{
+  "hero": "/images/page-heroes/mechanical-testing.webp",
+  "heroPortrait": "/images/page-heroes/mechanical-testing.webp",
+  "generatedIntro": "/images/page-sections/mechanical-testing-s1.webp",
+  "generatedMid": "/images/page-sections/mechanical-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/mechanical-testing-s1.webp",
+    "/images/page-sections/mechanical-testing-s2.webp",
+    "/images/page-sections/mechanical-testing-s3.webp",
+    "/images/page-sections/mechanical-testing-s4.webp",
+    "/images/page-sections/mechanical-testing-s5.webp",
+    "/images/page-sections/mechanical-testing-s6.webp"
+  ],
+  "category": "mechanical",
+  "action": "REWRITE",
+  "note": "hub page – exact 8 content links from live itcindia.org/mechanical-testing",
+  "slug": "mechanical-testing",
+  "path": "/mechanical-testing/",
+  "source": "https://www.itcindia.org/mechanical-testing/",
+  "ok": true,
+  "title": "Mechanical Testing Laboratory in India | ITC India",
+  "h1": "Mechanical Testing Lab",
+  "description": "Mechanical testing at ITC India covering masks, cable glands, vibration, cable trays and corrosion testing programmes.",
+  "sections": [
+    {
+      "heading": "Mechanical testing lab in Mohali, Punjab",
+      "paragraphs": [
+        "ITC India's mechanical testing lab in Mohali, Punjab, near Chandigarh, checks how products, enclosures, cables and packaging stand up to impact, vibration, shock, load and corrosion. Tests follow IS, IEC, ISO, ASTM and ISTA methods, and the results are reported in a test report you can use for product approval, tenders and customer audits.",
+        "Mechanical testing is usually part of a wider product standard, for example the impact and drop tests in IEC 61010-1, the IK impact rating in IEC 62262 or the load tests for cable trays in IEC 61537. We plan the test programme around the standard your product has to meet."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Mechanical Testing Services",
+      "paragraphs": [],
+      "bullets": [
+        "<a href=\"/face-mask-testing-lab/\">All about masks</a>",
+        "<a href=\"/face-mask-testing-lab/\">Understanding Quality Of Masks</a>",
+        "<a href=\"/safety-testing-for-face-shield-mask-respirators-mask/\">Safety Testing Of Masks</a>",
+        "<a href=\"/face-mask-testing-lab/\">CE marking Of Masks</a>",
+        "<a href=\"/cable-gland-testing/\">Cable Gland Testing</a>",
+        "<a href=\"/vibration-testing/\">Vibration Testing</a>",
+        "<a href=\"/cable-tray-testing-laboratory/\">Cable Tray Testing</a>",
+        "<a href=\"/corrosion-testing/\">Corrosion Testing</a>"
+      ],
+      "bulletsAs": "h3",
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Impact, drop and crash tests",
+      "paragraphs": [
+        "Impact tests show whether an enclosure or product survives knocks and falls without becoming unsafe."
+      ],
+      "bullets": [
+        "<a href=\"/drop-ball-impact-test/\">Drop ball impact test</a>",
+        "<a href=\"/en-iec-62262-impact-testing/\">IK impact rating, EN / IEC 62262</a>",
+        "<a href=\"/crash-test-as-per-iec-61010-1/\">Crash test as per IEC 61010-1</a>",
+        "<a href=\"/iso-8768-complete-filled-transport-packages-toppling-test/\">Toppling test for transport packages, ISO 8768</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Vibration and shock testing",
+      "paragraphs": [
+        "Vibration and shock tests simulate transport and service conditions for electronics, railway, defence and industrial equipment."
+      ],
+      "bullets": [
+        "<a href=\"/vibration-testing/\">Vibration testing lab</a>",
+        "<a href=\"/iec-60068-2-6-vibration-testing-2-2/\">Sine vibration, IEC 60068-2-6</a>",
+        "<a href=\"/mil-std-810h-vibration-shock-testing/\">Vibration and shock, MIL-STD-810H</a>",
+        "<a href=\"/iec-61373-vibration-testing/\">Railway equipment, IEC 61373</a>",
+        "<a href=\"/astm-d999-vibration-testing-of-shipping-containers/\">Shipping containers, ASTM D999</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Load, strength and endurance tests",
+      "paragraphs": [
+        "These tests check that a product carries its rated load and keeps working through its rated number of operations."
+      ],
+      "bullets": [
+        "<a href=\"/cable-tray-safe-working-load-test-swl/\">Cable tray safe working load (SWL) test</a>",
+        "<a href=\"/iec-61537-testing-ensuring-reliability-in-cable-tray-systems/\">Cable tray systems, IEC 61537</a>",
+        "<a href=\"/safe-working-load-test-on-medical-beds/\">Safe working load test on medical beds</a>",
+        "<a href=\"/endurance-test-as-per-iec-60947-1/\">Endurance test, IEC 60947-1</a>",
+        "<a href=\"/motor-torque-and-speed-testing/\">Motor torque and speed testing</a>",
+        "<a href=\"/geometrical-accuracy-test-as-per-is-14877/\">Geometrical accuracy test, IS 14877</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Corrosion and environmental resistance",
+      "paragraphs": [
+        "Corrosion tests show how coatings, metals and enclosures resist salt, humidity and corrosive gases."
+      ],
+      "bullets": [
+        "<a href=\"/salt-spray-testing/\">Salt spray test, ASTM B117 / ISO 9227</a>",
+        "<a href=\"/swaat-testing/\">SWAAT testing</a>",
+        "<a href=\"/mixed-flowing-gas-mfg-testing/\">Mixed flowing gas (MFG) testing</a>",
+        "<a href=\"/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262/\">Salt and sulphur dioxide atmospheres, BS EN 50262</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Packaging and transport testing",
+      "paragraphs": [
+        "Packaging tests check that a product reaches the customer undamaged."
+      ],
+      "bullets": [
+        "<a href=\"/packaging/\">Packaging testing laboratory</a>",
+        "<a href=\"/ista-1a-1b-1c-1d-testing/\">ISTA 1A, 1B, 1C and 1D</a>",
+        "<a href=\"/ista-2a-2b-2c/\">ISTA 2A, 2B and 2C</a>",
+        "<a href=\"/testing-of-packing-for-transportations-lithium-ion-batteries/\">Packaging for lithium-ion battery transport</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Protective equipment and materials",
+      "paragraphs": [
+        "Mechanical and physical tests for protective equipment and materials:"
+      ],
+      "bullets": [
+        "<a href=\"/face-mask-testing-lab/\">Face mask testing, N95 / EN 149</a>",
+        "<a href=\"/gowns-drapes-testing/\">Gowns and drapes testing</a>",
+        "<a href=\"/disposable-glove-testing-en-455/\">Disposable gloves, EN 455</a>",
+        "<a href=\"/flame-retardant-test-as-per-iso-340/\">Flame retardant test, ISO 340</a>",
+        "<a href=\"/anti-rodent-test-for-cables/\">Anti-rodent test for cables</a>",
+        "<a href=\"/non-destructive-testing-ndt/\">Non-destructive testing (NDT)</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Related testing services",
+      "paragraphs": [
+        "Mechanical tests are often combined with these services:"
+      ],
+      "bullets": [
+        "<a href=\"/environmental-testing-services/\">Environmental testing</a>",
+        "<a href=\"/ip-testing-laboratory-india/\">IP (ingress protection) testing</a>",
+        "<a href=\"/electrical-testing/\">Electrical testing services</a>",
+        "<a href=\"/chemical-testing-and-analysis/\">Chemical testing and analysis</a>"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is mechanical testing?",
+      "paragraphs": [
+        "Mechanical testing measures how a product or material behaves under force: impact, drop, vibration, shock, load, pressure and repeated operation. For finished products it shows whether the product stays safe and working after the stresses it will meet in transport and use."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Which mechanical tests does ITC India perform?",
+      "paragraphs": [
+        "Impact and drop tests, IK rating, vibration and shock, load and endurance tests, corrosion and salt spray, packaging (ISTA) tests and tests on protective equipment. Each test has its own page with the standard and method."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Can mechanical and environmental tests be done together?",
+      "paragraphs": [
+        "Yes. Many standards ask for mechanical tests in a sequence with climatic tests, for example vibration after temperature cycling. We plan the sequence as the standard requires."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What do I need to send for a mechanical testing quotation?",
+      "paragraphs": [
+        "Send the product description, size and weight, the standard or test method, and the number of samples. We reply with the scope, cost and timeline."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Where is your mechanical testing lab?",
+      "paragraphs": [
+        "The laboratory is at Plot No. 146, JLPL Industrial Area, Sector 82, Mohali, Punjab 160062, near Chandigarh. Call +91 93164 73033 or email info@itcindia.org."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/face-mask-testing-lab/",
+      "label": "All about masks"
+    },
+    {
+      "href": "/face-mask-testing-lab/",
+      "label": "Understanding Quality Of Masks"
+    },
+    {
+      "href": "/safety-testing-for-face-shield-mask-respirators-mask/",
+      "label": "Safety Testing Of Masks"
+    },
+    {
+      "href": "/face-mask-testing-lab/",
+      "label": "CE marking Of Masks"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "Vibration Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/corrosion-testing/",
+      "label": "Corrosion Testing"
+    }
+  ],
+  "seoTitle": "Mechanical Testing Lab in India | ITC India",
+  "metaDescription": "Mechanical testing lab in India: impact, drop, vibration, crash, endurance and strength tests for products, enclosures and packaging. Get a quote.",
+  "canonical": "https://www.itcindia.org/mechanical-testing/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "NEW TEXT – handover doc → \"Mechanical hub\"",
+  "wpType": "page",
+  "datePublished": "2020-04-12T11:42:44+00:00",
+  "dateModified": "2020-11-23T08:17:04+00:00",
+  "heroAlt": "Mechanical and NDT testing – Mechanical Testing Lab",
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+}

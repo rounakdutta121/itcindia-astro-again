@@ -1,0 +1,158 @@
+{
+  "hero": "/images/page-heroes/iec-63356-12022-prv-led-light-source-characteristics.webp",
+  "heroPortrait": "/images/page-heroes/iec-63356-12022-prv-led-light-source-characteristics.webp",
+  "generatedIntro": "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s1.webp",
+  "generatedMid": "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s1.webp",
+    "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s2.webp",
+    "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s3.webp",
+    "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s4.webp",
+    "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s5.webp",
+    "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s6.webp"
+  ],
+  "category": "photometry",
+  "action": "EXPAND",
+  "note": "95 | no meta, thin | LOW: expand to 600+ words",
+  "slug": "iec-63356-12022-prv-led-light-source-characteristics",
+  "path": "/iec-63356-12022-prv-led-light-source-characteristics/",
+  "source": "https://www.itcindia.org/iec-63356-12022-prv-led-light-source-characteristics/",
+  "ok": true,
+  "title": "IEC 63356-1:2022 PRV-LED light source characteristics - Electrical Safety Testing Laboratory",
+  "h1": "IEC 63356-1:2022 PRV-LED light source characteristics",
+  "description": "IEC 63356 standard testing specifies LED lamps data sheets and LED modules with parameters per data sheet for LED light source that takes  interchangeability between products from different LED light source characteristics.Thank you for reading this post, don't forget to subscribe! The testing  is done in testing lab and it covers Design parameters and values…Read More+",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "IEC 63356 standard testing specifies LED lamps data sheets and LED modules with parameters per data sheet for LED light source that takes interchangeability between products from different LED light source characteristics.",
+        "The testing is done in testing lab and it covers Design parameters and values in standard IEC 63356-1:2022 PRV-LED light source characteristics – Part 1: Data sheets",
+        "Also it includes testing of IEC 63356-2:2022 PRV- LED light source characteristics – Part 2: Design parameters and value"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/0044c2ca13cd.webp",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/0044c2ca13cd.webp",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "IEC 63356-1:2022 LED Light Source Characteristics | ITC India",
+  "metaDescription": "IEC 63356-1:2022 defines how to state LED light source characteristics on product data. What it covers and how to test. Serving clients across India.",
+  "canonical": "https://www.itcindia.org/iec-63356-12022-prv-led-light-source-characteristics/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2022-10-27T06:34:19+00:00",
+  "dateModified": "2022-10-27T06:34:20+00:00",
+  "ogImage": "/wp-content/uploads/2022/10/Picture7.webp",
+  "heroAlt": "Photometric test of an LED luminaire – IEC 63356-1:2022 PRV-LED light source characteristics"
+}

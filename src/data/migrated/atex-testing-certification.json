@@ -1,0 +1,829 @@
+{
+  "hero": "/images/page-heroes/atex-testing-certification.webp",
+  "heroPortrait": "/images/page-heroes/atex-testing-certification.webp",
+  "generatedIntro": "/images/page-sections/atex-testing-certification-s1.webp",
+  "generatedMid": "/images/page-sections/atex-testing-certification-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/atex-testing-certification-s1.webp",
+    "/images/page-sections/atex-testing-certification-s2.webp",
+    "/images/page-sections/atex-testing-certification-s3.webp",
+    "/images/page-sections/atex-testing-certification-s4.webp",
+    "/images/page-sections/atex-testing-certification-s5.webp",
+    "/images/page-sections/atex-testing-certification-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "EXPAND",
+  "note": "4 / 13 | 1776 | no H2, 24 img no alt | EXPAND – P8 (fix 3 H1s) + CTR FIX",
+  "slug": "atex-testing-certification",
+  "path": "/atex-testing-certification/",
+  "source": "https://www.itcindia.org/atex-testing-certification/",
+  "ok": true,
+  "title": "Atex Testing & Certification - Electrical Safety Testing Laboratory",
+  "h1": "ATEX Testing & Certification in India",
+  "description": "Get reliable ATEX certification in India for explosion-protected equipment. Ensure safety, compliance and global access with expert testing at affordable cost.",
+  "sections": [
+    {
+      "heading": "What are Ex equipment’s?",
+      "paragraphs": [
+        "Ex equipment is specially designed and tested explosion-proof electrical equipment for your applications developed in hazardous location, designed to reliably prevent contact between an explosive atmosphere and ignition sources and thus preclude explosions.",
+        "More precisely, In India, according to PESO Rule 102 of the Petroleum Rules, 2002 lays down that no electrical wiring shall be installed and no electrical apparatus shall be used in Petroleum Refinery, storage installation, storage shed, service station or any other place where petroleum is refined, blended, stored, loaded/filled or unloaded unless it is approved by the Chief Controller of Explosives. It is in this context that electrical equipment which has to be used in an Hazardous area covered under Petroleum Rules, 2002 shall require approval from the Chief Controller of Explosives."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Zones classification and Ex equipment protection level(EPL)",
+      "paragraphs": [
+        "Zone 0/zone 20 : That part of a hazardous area in which a flammable atmosphere is continually present or present for long periods.(1000 Hrs)",
+        "Zone 1 / zone 21 : That part of a hazardous area in which a flammable atmosphere is likely to occur in normal operation.(10-1000 Hrs)",
+        "Zone 2/ zone 22 : That part of a hazardous area in which a flammable atmosphere is not likely to occur in normal operation and, if it occurs, will exist for a short period(1-10 Hrs)"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Our Testing facility for Ex equipment’s",
+      "paragraphs": [
+        "ITC Pvt. Ltd. has developed testing facility for Ex electrical and non-electrical equipment in accordance with EN harmonized standards as well IEC/IS standards, some of which are given below:",
+        "EN/IEC/IS 60079-0 provides general requirements for the design, construction, testing, and marking of electrical equipment and components intended for use in explosive gas atmospheres. It sets out principles and provides guidance on the assessment of hazards and risks associated with explosive atmospheres, aiming to prevent the ignition of explosive gases and vapors.",
+        "EN 60079-0 (IEC 60079-0) is necessary for every Ex (explosive atmosphere) product because it serves as the foundational standard that sets out general requirements and principles for ensuring the safety of electrical equipment used in explosive atmospheres.",
+        "However, EN/IEC/IS 60079-0 cannot be used alone as a standalone standard for certification or compliance. Instead, it serves as a foundational document within the broader EN 60079 series, specifically addressing general requirements for electrical equipment used in explosive gas atmospheres."
+      ],
+      "bullets": [
+        "EN/IEC/IS 60079-0 : Explosive atmospheres – Part 0: Equipment – General requirements"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "S.No.",
+            "Clause",
+            "Type of Test/Inspection"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.3",
+              "Opening time test *"
+            ],
+            [
+              "2",
+              "6.3",
+              "Capacitance discharge timing test *"
+            ],
+            [
+              "3",
+              "17.2.1",
+              "Ingress Protection – IP Code 1X-2X – Protected Against Solid foreign objects on ventilation openings *"
+            ],
+            [
+              "4",
+              "26.4.2",
+              "Resistance to impact *"
+            ],
+            [
+              "5",
+              "26.4.3",
+              "Drop test *"
+            ],
+            [
+              "6",
+              "26.4.5",
+              "Degree of protection (IP) by enclosures – dust test *"
+            ],
+            [
+              "7",
+              "26.4.5",
+              "Degree of protection (IP) by enclosures – water test *"
+            ],
+            [
+              "8",
+              "26.5.1",
+              "Temperature measurement tests *"
+            ],
+            [
+              "9",
+              "26.5.2",
+              "Thermal shock test *"
+            ],
+            [
+              "10",
+              "26.5.3",
+              "Small component ignition test (Group I and Group II)"
+            ],
+            [
+              "11",
+              "26.6",
+              "Torque test for bushings *"
+            ],
+            [
+              "12",
+              "26.8",
+              "Thermal endurance to heat *"
+            ],
+            [
+              "13",
+              "26.9",
+              "Thermal endurance to cold *"
+            ],
+            [
+              "14",
+              "26.10",
+              "Resistance to UV light"
+            ],
+            [
+              "15",
+              "26.11",
+              "Resistance to chemical agents for Group I equipment *"
+            ],
+            [
+              "16",
+              "26.12",
+              "Earth continuity *"
+            ],
+            [
+              "17",
+              "26.13",
+              "Surface resistance test of parts of parts of enclosures of non-metallic materials *"
+            ],
+            [
+              "18",
+              "26.14",
+              "Measurement of capacitance *"
+            ],
+            [
+              "19",
+              "26.15",
+              "Verification of ratings of ventilating fans"
+            ],
+            [
+              "20",
+              "26.16",
+              "Alternative qualification of elastomeric sealing O-rings"
+            ],
+            [
+              "21",
+              "26.17",
+              "Transferred charge test *"
+            ],
+            [
+              "22",
+              "A.3.1",
+              "Tests of clamping of non-armoured and braided cables *"
+            ],
+            [
+              "23",
+              "A.3.2",
+              "Tests of clamping of armoured cables *"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Type of tests under EN/IEC/EN 60079-0 Standard",
+      "paragraphs": [
+        "The construction standard EN 60079-1 defines flameproof as: ‘An enclosure in which the parts which can ignite an explosive atmosphere are placed and which can withstand the pressure developed during an internal explosion of an explosive mixture, and which prevents the transmission of the explosion to the explosive atmosphere surrounding the enclosure’. It has a wide range of applications, typically junction boxes, lighting fittings, electric motors, cable glands, switchgears etc.",
+        "Zone of Use:zone 1,zone 2, zone 21, zone 22 Suitable Gas Groups: IIC, IIB & IIA",
+        "Note: Can be used in zone 0 and zone 20 for catalytic sensors of portable gas detectors."
+      ],
+      "bullets": [
+        "EN 60079-1 : Explosive atmospheres – Part 1: Equipment protection by flameproof enclosures”d”"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Type of tests",
+      "paragraphs": [
+        "Definition ‘A protection method in which increased measures are taken to prevent the possibility of excessive HEAT, ARCS or SPARKS occurring on internal or external parts of the apparatus in normal operation’.",
+        "EN 60079-7 defines the requirements for increased safety (Ex e) electrical equipment, ensuring that such equipment is designed and tested to prevent ignition in explosive atmospheres through robust design features and rigorous testing procedures. Manufacturers must adhere to these requirements to ensure the safety and reliability of their products in hazardous environments.",
+        "Zone of Use: 1 & 2 Ambient Temperatures: Increased Safety enclosures are normally designed for use in ambient temperatures in the range -20 °C to +40 °C unless otherwise marked. Equipment that normally causes sparks is excluded from use within this method of explosion protection.",
+        "Intrinsic Safety is a widely used method of explosion protection. It is used for very low power applications only, and typical examples are control and instrumentation circuits.",
+        "Definition ‘A type of protection based on the restriction of electrical energy within apparatus and of interconnecting wiring exposed to the potentially explosive atmosphere to a level below that which can cause ignition by either sparking or heating effects. Zones of use: 0, 1 & 2 (Ex ia) (based on traditional approach) 1 & 2 (Ex ib) 2 (Ex ic)"
+      ],
+      "bullets": [
+        "EN 60079-7 : Explosive atmospheres – Part 7: Equipment protection by increased safety “e”",
+        "EN 60079-11: Explosive atmospheres – Part 11: Equipment protection by intrinsic safety ”i”"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "S.no.",
+            "clause",
+            "Type of test"
+          ],
+          "rows": [
+            [
+              "1",
+              "5",
+              "Verification and tests * e.g. Measurement of flamepaths and enclosure dimensions"
+            ],
+            [
+              "2",
+              "15.2.2",
+              "Determination of Reference Pressure *"
+            ],
+            [
+              "3",
+              "15.2.3",
+              "Overpressure test *"
+            ],
+            [
+              "4",
+              "15.3",
+              "Test for non-transmission of an internal ignition *"
+            ],
+            [
+              "5",
+              "15.4",
+              "Tests of flameproof enclosures with breathing and draining devices"
+            ],
+            [
+              "6",
+              "15.5",
+              "Tests for “dc” devices *"
+            ],
+            [
+              "7",
+              "B.1.2",
+              "Sintered metal elements – bubble test pore size"
+            ],
+            [
+              "8",
+              "B.1.3",
+              "Sintered metal elements – Density"
+            ],
+            [
+              "9",
+              "B.1.4",
+              "Sintered metal elements – Open porosity and/or fluid permeability"
+            ],
+            [
+              "10",
+              "C.3.1",
+              "Cable glands – Sealing test *"
+            ],
+            [
+              "11",
+              "C.3.3.1 C.3.4.1",
+              "Type tests for Ex blanking elements – Torque test *"
+            ],
+            [
+              "12",
+              "C.3.4.2",
+              "Impact test for thread adapters *"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "S.no.",
+            "clause",
+            "Type of test"
+          ],
+          "rows": [
+            [
+              "1",
+              "6.1",
+              "Dielectric strength *"
+            ],
+            [
+              "2",
+              "6.2 6.2.1",
+              "Rotating electrical machines Determination of starting current ratio IA/ IN and the time tE"
+            ],
+            [
+              "3",
+              "6.2.3 6.2.3.1",
+              "Additional tests Stator winding insulation"
+            ],
+            [
+              "4",
+              "6.2.3.2",
+              "Cage rotor"
+            ],
+            [
+              "5",
+              "6.2.4",
+              "Overspeed test of cemented magnets"
+            ],
+            [
+              "6",
+              "6.3 6.3.2",
+              "Luminaires Impact and drop tests*"
+            ],
+            [
+              "7",
+              "6.3.3",
+              "Mechanical tests for screw lampholders other than E10 *"
+            ],
+            [
+              "8",
+              "6.3.4",
+              "Abnormal operation of luminaires"
+            ],
+            [
+              "9",
+              "6.3.5",
+              "Sulphur dioxide test for level of protection “eb” for the connection of bi-pin lamp caps to lampholders"
+            ],
+            [
+              "10",
+              "6.3.6",
+              "Vibration test for level of protection “eb” for luminaires with bi-pin lamps"
+            ],
+            [
+              "11",
+              "6.3.7",
+              "Tests for wiring of luminaries subject to high-voltage impulses from ignitors"
+            ],
+            [
+              "12",
+              "6.3.8",
+              "Tests for electronic starters for tubular fluorescent lamps and for ignitors in level of protection “ec” for discharge lamps"
+            ],
+            [
+              "13",
+              "6.3.9",
+              "Test for starter holders for luminaires in Level of Protection “ec”"
+            ],
+            [
+              "14",
+              "6.4",
+              "Measuring instruments and instrument transformers*"
+            ],
+            [
+              "15",
+              "6.5",
+              "Transformers and other than instrument transformers*"
+            ],
+            [
+              "16",
+              "6.6 6.6.2",
+              "Verification and tests for cells and batteries of Level of Protection “eb” Insulation test *"
+            ],
+            [
+              "17",
+              "6.6.3",
+              "Mechanical shock test"
+            ],
+            [
+              "18",
+              "6.6.4",
+              "Test for Level of Protection “eb” ventilation of battery container"
+            ],
+            [
+              "19",
+              "6.7",
+              "Verification and tests for cells and batteries of Level of Protection “ec”"
+            ],
+            [
+              "20",
+              "6.8",
+              "General purpose junction boxes*"
+            ],
+            [
+              "21",
+              "6.9",
+              "Resistance heating devices (not trace heating) *"
+            ],
+            [
+              "22",
+              "6.10",
+              "Terminal insulating material tests – thermal conditioning then pull test *"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Type of tests",
+      "paragraphs": [],
+      "bullets": [
+        "EN 80079-36 : Explosive atmospheres – Part 36: Non electrical equipment for explosive atmospheres – Basic method and requirements"
+      ],
+      "tables": [
+        {
+          "headers": [
+            "S.no.",
+            "Clause",
+            "Type of test"
+          ],
+          "rows": [
+            [
+              "1",
+              "10.1",
+              "Spark ignition test *"
+            ],
+            [
+              "2",
+              "10.2",
+              "Temperature tests *"
+            ],
+            [
+              "3",
+              "10.3",
+              "Dielectric strength tests *"
+            ],
+            [
+              "4",
+              "10.4",
+              "Determination of parameters of loosely specified components *"
+            ],
+            [
+              "5",
+              "10.5",
+              "Tests for cells and batteries *"
+            ],
+            [
+              "6",
+              "10.6",
+              "Mechanical tests *"
+            ],
+            [
+              "7",
+              "10.7",
+              "Tests for apparatus containing piezoelectric devices *"
+            ],
+            [
+              "8",
+              "10.8",
+              "Type tests for diode safety barriers and safety shunts *"
+            ],
+            [
+              "9",
+              "10.9",
+              "Cable pull tests *"
+            ],
+            [
+              "10",
+              "10.10",
+              "Transformer tests *"
+            ],
+            [
+              "11",
+              "10.11",
+              "Optical isolators tests *"
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "S.no.",
+            "Clause",
+            "Type of tests"
+          ],
+          "rows": [
+            [
+              "1",
+              "8.2.1",
+              "Determination of the maximum surface temperature *"
+            ],
+            [
+              "2",
+              "8.2.2",
+              "Hot surface ignition test *"
+            ],
+            [
+              "3",
+              "8.3.1",
+              "Resistance to impact *"
+            ],
+            [
+              "4",
+              "8.3.2",
+              "Drop test *"
+            ],
+            [
+              "5",
+              "8.4.1",
+              "Additional tests of non-metallic parts. Test temperatures"
+            ],
+            [
+              "6",
+              "8.4.2",
+              "Additional tests of non-metallic parts. Tests for Group I equipment"
+            ],
+            [
+              "7",
+              "8.4.3",
+              "Additional tests of non-metallic parts. Tests for Group II equipment"
+            ],
+            [
+              "8",
+              "8.4.4",
+              "Additional tests of non-metallic parts. Thermal endurance to heat *"
+            ],
+            [
+              "9",
+              "8.4.5",
+              "Additional tests of non-metallic parts. Thermal endurance to cold *"
+            ],
+            [
+              "10",
+              "8.4.6",
+              "Additional tests of non-metallic parts. Resistance to chemical substances for Group I equipment"
+            ],
+            [
+              "11",
+              "8.4.7",
+              "Additional tests of non-metallic parts. Mechanical resistance tests"
+            ],
+            [
+              "12",
+              "8.4.8",
+              "Additional tests of non-metallic parts. Surface resistivity test *"
+            ],
+            [
+              "13",
+              "8.4.9",
+              "Additional tests of non-metallic parts. Thermal shock test *"
+            ],
+            [
+              "14",
+              "Annex D D.4.2.1",
+              "Determination of the most efficient charging method * Rubbing with pure polyamide cloth"
+            ],
+            [
+              "15",
+              "Annex D D.4.2.2",
+              "Determination of the most efficient charging method * Rubbing with cotton cloth"
+            ],
+            [
+              "16",
+              "Annex D D.4.2.3",
+              "Determination of the most efficient charging method * Charging with a DC high voltage power supply"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "ATEX CERTIFICATION",
+      "paragraphs": [
+        "ATEX certification refers to a set of regulations and directives governing equipment and protective systems intended for use in potentially explosive atmospheres. The term “ATEX” comes from the French phrase “Atmosphères Explosibles” and is derived from the European Union directive 2014/34/EU. It applies to equipment and protective systems intended for use in environments where there is a risk of explosion due to the presence of flammable gases, vapors, mists, or combustible dusts.",
+        "To launch the Ex equipment in europian econimic area, ATEX certification is madatory for Ex equipments"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "ATEX certification procedure map",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "2. IECEx CERTIFICATION",
+      "paragraphs": [
+        "IECEx certification, short for the International Electrotechnical Commission System for Certification to Standards Relating to Equipment for Use in Explosive Atmospheres, is a global certification system for electrical and non-electrical equipment intended for use in hazardous areas where the risk of explosion is present due to flammable gases, vapors, liquids, or combustible dusts.",
+        "This certification system ensures that equipment complies with international standards for safety in explosive atmospheres, promoting uniformity and facilitating trade across different countries and regions. The IECEx scheme covers various aspects of equipment design, construction, testing, and performance to mitigate the risk of ignition and ensure safe operation in potentially hazardous environments."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "3. PESO CERTIFICATION",
+      "paragraphs": [
+        "PESO certification, also known as Petroleum and Explosives Safety Organization certification, is a regulatory requirement in India for ensuring the safety and quality of equipment and materials used in hazardous industries such as oil and gas, petrochemicals, explosives manufacturing, and mining. PESO is an organization under the Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry, Government of India.",
+        "The PESO certification process involves evaluating equipment and materials to ensure compliance with relevant Indian standards and regulations related to safety, quality, and performance.",
+        "Please check below link to see requirements for PESO approval of Ex equipment:",
+        "https://peso.gov.in/web/updates/procedure-approval-ex-electrical-equipment"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Who can avail Certification",
+      "paragraphs": [
+        "Cable glands, Automatic Lubricator, Electric Pumps, Motors, Fans, Blowers, Mechanical Brakes, Gears, Valves, HVAC, Chillers, Storage Cabinets, Junction Boxes, Empty Panels, Plugs & Socket Outlets, Flame Arrests, Spark Arresters, Transmitter ,Thermocouples, RTD’s, load cells Barrier/Electronic, Machines, and Non Electrical Assembly are among the items that manufacturers and exporters can certify for ATEX compliance."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/atex-testing-certification/e36fceacdb97.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/6635173e8e92.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/f46e1fd60e73.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/578de3726e8c.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/ee6b2f09f185.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/56b4f7bccd08.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/5dc86b565822.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/55cb6ab3550e.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/2342231addf4.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/db620b523d7e.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/b2a5baa93968.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/20bba564fcf5.webp",
+      "alt": ""
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/atex-testing-certification/e36fceacdb97.webp",
+      "alt": "Electrical Safety Testing Laboratory"
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/6635173e8e92.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/f46e1fd60e73.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/578de3726e8c.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/ee6b2f09f185.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/56b4f7bccd08.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/5dc86b565822.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/55cb6ab3550e.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/2342231addf4.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/db620b523d7e.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/b2a5baa93968.webp",
+      "alt": ""
+    },
+    {
+      "src": "/images/migrated/atex-testing-certification/20bba564fcf5.webp",
+      "alt": ""
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    },
+    {
+      "href": "/calibration-of-surge-generator",
+      "label": "Calibration of Surge Generators"
+    }
+  ],
+  "seoTitle": "Atex Testing & Certification | ITC India",
+  "metaDescription": "Get reliable ATEX certification in India for explosion-protected equipment. Ensure safety, compliance and global access with expert testing at affordable cost.",
+  "canonical": "https://www.itcindia.org/atex-testing-certification/",
+  "robots": "index, follow",
+  "sheetAction": "UPDATE",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
+  "contentHtml": "\n\n<p class=\"wp-block-paragraph\"><strong>What are Ex equipment’s?</strong><strong></strong></p>\n\n<p class=\"wp-block-paragraph\">Ex equipment is&nbsp;specially designed and tested explosion-proof electrical equipment for your applications developed in hazardous location, designed to reliably prevent contact between an explosive atmosphere and ignition sources and thus preclude explosions.</p>\n\n<p class=\"wp-block-paragraph\">More precisely, In India, according to PESO Rule 102 of the Petroleum Rules, 2002 lays down that no electrical wiring shall be installed and no electrical apparatus shall be used in Petroleum Refinery, storage installation, storage shed, service station or any other place where petroleum is refined, blended, stored, loaded/filled or unloaded unless it is approved by the Chief Controller of Explosives. It is in this context that electrical equipment which has to be used in an Hazardous area covered under Petroleum Rules, 2002 shall require approval from the Chief Controller of Explosives.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Zones classification and Ex equipment protection level(EPL)</strong><strong>:</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Zone 0/zone 20 : </strong><strong>That part of a hazardous area in which a flammable atmosphere is continually present or present for long periods.(1000 Hrs)</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Zone 1 / zone 21&nbsp; : </strong><strong>That part of a hazardous area in which a flammable atmosphere is likely to occur in normal operation.(10-1000 Hrs)</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Zone 2/ zone 22&nbsp; : That part of a hazardous area in which a flammable atmosphere is not likely to occur in normal operation and, if it occurs, will exist for a short period(1-10 Hrs)</strong></p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image.webp\"><img decoding=\"async\" width=\"1006\" height=\"613\" src=\"/wp-content/uploads/2024/07/image.webp\" alt=\"\" class=\"wp-image-5591\" srcset=\"/wp-content/uploads/2024/07/image.webp 1006w, /wp-content/uploads/2024/07/image-300x183.webp 300w, /wp-content/uploads/2024/07/image-768x468.webp 768w\" sizes=\"(max-width: 1006px) 100vw, 1006px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><strong><br></strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Our Testing facility for Ex equipment’s:</strong></p>\n\n<p class=\"wp-block-paragraph\">ITC Pvt. Ltd. has developed testing facility for Ex electrical&nbsp;and non-electrical equipment&nbsp;&nbsp;in accordance with EN harmonized standards as well IEC/IS standards, some of which are given below:</p>\n\n<ol class=\"wp-block-list\" type=\"1\"><li><strong>EN/IEC/IS 60079-0 : Explosive atmospheres – Part 0: Equipment – General requirements</strong></li></ol>\n\n<p class=\"wp-block-paragraph\">EN/IEC/IS 60079-0 provides general requirements for the design, construction, testing, and marking of electrical equipment and components intended for use in explosive gas atmospheres. It sets out principles and provides guidance on the assessment of hazards and risks associated with explosive atmospheres, aiming to prevent the ignition of explosive gases and vapors.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-1.webp\"></a></figure>\n\n<p class=\"wp-block-paragraph\">EN 60079-0 (IEC 60079-0) is necessary for every Ex (explosive atmosphere) product because it serves as the foundational standard that sets out general requirements and principles for ensuring the safety of electrical equipment used in explosive atmospheres.</p>\n\n<p class=\"wp-block-paragraph\">However, EN/IEC/IS 60079-0 cannot be used alone as a standalone standard for certification or compliance. Instead, it serves as a foundational document within the broader EN 60079 series, specifically addressing general requirements for electrical equipment used in explosive gas atmospheres.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-2.webp\"><img decoding=\"async\" width=\"405\" height=\"301\" src=\"/wp-content/uploads/2024/07/image-2.webp\" alt=\"\" class=\"wp-image-5593\" srcset=\"/wp-content/uploads/2024/07/image-2.webp 405w, /wp-content/uploads/2024/07/image-2-300x223.webp 300w\" sizes=\"(max-width: 405px) 100vw, 405px\"></a></figure>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td width=\"15%\"><strong>S.No.</strong><strong></strong></td><td width=\"15%\"><strong>Clause</strong><strong></strong></td><td width=\"70%\"><strong>Type of Test/Inspection</strong><strong></strong></td></tr><tr><td><strong>1</strong></td><td><strong>6.3</strong></td><td><strong>Opening time test *</strong></td></tr><tr><td><strong>2</strong></td><td><strong>6.3</strong></td><td><strong>Capacitance discharge timing test *</strong></td></tr><tr><td><strong>3</strong></td><td><strong>17.2.1</strong></td><td><strong>Ingress Protection – IP Code 1X-2X – Protected Against Solid foreign objects on ventilation openings *</strong></td></tr><tr><td><strong>4</strong></td><td><strong>26.4.2</strong></td><td><strong>Resistance to impact *</strong></td></tr><tr><td><strong>5</strong></td><td><strong>26.4.3</strong></td><td><strong>Drop test *</strong></td></tr><tr><td><strong>6</strong></td><td><strong>26.4.5</strong></td><td><strong>Degree of protection (IP) by enclosures – dust test *</strong></td></tr><tr><td><strong>7</strong></td><td><strong>26.4.5</strong></td><td><strong>Degree of protection (IP) by enclosures – water test *</strong></td></tr><tr><td><strong>8</strong></td><td><strong>26.5.1</strong></td><td><strong>Temperature measurement tests *</strong></td></tr><tr><td><strong>9</strong></td><td><strong>26.5.2</strong></td><td><strong>Thermal shock test *</strong></td></tr><tr><td><strong>10</strong></td><td><strong>26.5.3</strong></td><td><strong>Small component ignition test (Group I and Group II)</strong></td></tr><tr><td><strong>11</strong></td><td><strong>26.6</strong></td><td><strong>Torque test for bushings *</strong></td></tr><tr><td><strong>12</strong></td><td><strong>26.8</strong></td><td><strong>Thermal endurance to heat *</strong></td></tr><tr><td><strong>13</strong></td><td><strong>26.9</strong></td><td><strong>Thermal endurance to cold *</strong></td></tr><tr><td><strong>14</strong></td><td><strong>26.10</strong></td><td><strong>Resistance to UV light</strong></td></tr><tr><td><strong>15</strong></td><td><strong>26.11</strong></td><td><strong>Resistance to chemical agents for Group I equipment *</strong></td></tr><tr><td><strong>16</strong></td><td><strong>26.12</strong></td><td><strong>Earth continuity *</strong></td></tr><tr><td><strong>17</strong></td><td><strong>26.13</strong></td><td><strong>Surface resistance test of parts of parts of enclosures of non-metallic materials *</strong></td></tr><tr><td><strong>18</strong></td><td><strong>26.14</strong></td><td><strong>Measurement of capacitance *</strong></td></tr><tr><td><strong>19</strong></td><td><strong>26.15</strong></td><td><strong>Verification of ratings of ventilating fans</strong></td></tr><tr><td><strong>20</strong></td><td><strong>26.16</strong></td><td><strong>Alternative qualification of elastomeric sealing O-rings</strong></td></tr><tr><td><strong>21</strong></td><td><strong>26.17</strong></td><td><strong>Transferred charge test *</strong></td></tr><tr><td><strong>22</strong></td><td><strong>A.3.1</strong></td><td><strong>Tests of clamping of non-armoured and braided cables *</strong></td></tr><tr><td><strong>23</strong></td><td><strong>A.3.2</strong></td><td><strong>Tests of clamping of armoured cables *</strong></td></tr></tbody></table></figure>\n\n<p class=\"wp-block-paragraph\">&nbsp;<strong>Type of tests under EN/IEC/EN 60079-0 Standard:</strong></p>\n\n<ul class=\"wp-block-list\"><li><strong>EN</strong>&nbsp;<strong>60079-1 :&nbsp;Explosive atmospheres – Part 1: Equipment protection by flameproof enclosures”d”</strong></li></ul>\n\n<p class=\"wp-block-paragraph\"><a href=\"https://i0.wp.com/www.itcindia.org/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-23-at-11.18.58-AM.jpeg\"></a>The construction standard EN 60079-1 defines flameproof as:<br>‘An enclosure in which the parts which can ignite an explosive atmosphere are placed and which can withstand the pressure developed during an internal explosion of an explosive mixture, and which prevents the transmission of the explosion to the explosive atmosphere surrounding the enclosure’.<br>It has a wide range of applications, typically junction boxes, lighting fittings, electric motors, cable glands, switchgears etc.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-3.webp\"><img decoding=\"async\" width=\"389\" height=\"377\" src=\"/wp-content/uploads/2024/07/image-3.webp\" alt=\"\" class=\"wp-image-5594\" srcset=\"/wp-content/uploads/2024/07/image-3.webp 389w, /wp-content/uploads/2024/07/image-3-300x291.webp 300w\" sizes=\"(max-width: 389px) 100vw, 389px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><br>Zone of Use:zone 1,zone 2, zone 21, zone 22 Suitable Gas Groups: IIC, IIB &amp; IIA</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-4.webp\"><img decoding=\"async\" width=\"684\" height=\"326\" src=\"/wp-content/uploads/2024/07/image-4.webp\" alt=\"\" class=\"wp-image-5595\" srcset=\"/wp-content/uploads/2024/07/image-4.webp 684w, /wp-content/uploads/2024/07/image-4-300x143.webp 300w\" sizes=\"(max-width: 684px) 100vw, 684px\"></a></figure>\n\n<p class=\"wp-block-paragraph\">Note: Can be used in zone 0 and zone 20 for catalytic sensors of portable gas detectors.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Type&nbsp; of&nbsp; tests:</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td width=\"15%\"><strong>S.no.</strong><strong></strong></td><td width=\"15%\"><strong>clause</strong><strong></strong></td><td width=\"70%\"><strong>Type of test</strong><strong></strong></td></tr><tr><td><strong>1</strong></td><td><strong>5</strong></td><td><strong>Verification and tests *</strong> <strong>e.g. Measurement of flamepaths and enclosure dimensions</strong></td></tr><tr><td><strong>2</strong></td><td><strong>15.2.2</strong></td><td><strong>Determination of Reference Pressure *</strong></td></tr><tr><td><strong>3</strong></td><td><strong>15.2.3</strong></td><td><strong>Overpressure test *</strong></td></tr><tr><td><strong>4</strong></td><td><strong>15.3</strong></td><td><strong>Test for non-transmission of an internal ignition *</strong></td></tr><tr><td><strong>5</strong></td><td><strong>15.4</strong></td><td><strong>Tests of flameproof enclosures with breathing and draining devices</strong></td></tr><tr><td><strong>6</strong></td><td><strong>15.5</strong></td><td><strong>Tests for “dc” devices *</strong></td></tr><tr><td><strong>7</strong></td><td><strong>B.1.2</strong></td><td><strong>Sintered metal elements – bubble test pore size</strong><strong></strong></td></tr><tr><td><strong>8</strong></td><td><strong>B.1.3</strong></td><td><strong>Sintered metal elements – Density</strong><strong></strong></td></tr><tr><td><strong>9</strong></td><td><strong>B.1.4</strong></td><td><strong>Sintered metal elements – Open porosity and/or fluid permeability</strong></td></tr><tr><td><strong>10</strong></td><td><strong>C.3.1</strong></td><td><strong>Cable glands – Sealing test *</strong></td></tr><tr><td><strong>11</strong></td><td><strong>C.3.3.1</strong> <strong>C.3.4.1</strong></td><td><strong>Type tests for Ex blanking elements – Torque test *</strong></td></tr><tr><td><strong>12</strong></td><td><strong>C.3.4.2</strong></td><td><strong>Impact test for thread adapters *</strong></td></tr></tbody></table></figure>\n\n<ul class=\"wp-block-list\"><li><strong>EN</strong>&nbsp;<strong>60079-7 : Explosive atmospheres – Part 7: Equipment protection by increased safety “e”</strong></li></ul>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-5.webp\"><img decoding=\"async\" width=\"472\" height=\"302\" src=\"/wp-content/uploads/2024/07/image-5.webp\" alt=\"\" class=\"wp-image-5596\" srcset=\"/wp-content/uploads/2024/07/image-5.webp 472w, /wp-content/uploads/2024/07/image-5-300x192.webp 300w\" sizes=\"(max-width: 472px) 100vw, 472px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><a href=\"https://i0.wp.com/www.itcindia.org/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-23-at-11.18.58-AM-2-1.jpeg\"></a><strong>Definition</strong><br>‘A protection method in which increased measures are taken to prevent the possibility of excessive HEAT, ARCS or SPARKS occurring on internal or external parts of the apparatus in normal operation’.</p>\n\n<p class=\"wp-block-paragraph\">EN 60079-7 defines the requirements for increased safety (Ex e) electrical equipment, ensuring that such equipment is designed and tested to prevent ignition in explosive atmospheres through robust design features and rigorous testing procedures. Manufacturers must adhere to these requirements to ensure the safety and reliability of their products in hazardous environments.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-6.webp\"><img decoding=\"async\" width=\"326\" height=\"244\" src=\"/wp-content/uploads/2024/07/image-6.webp\" alt=\"\" class=\"wp-image-5597\" srcset=\"/wp-content/uploads/2024/07/image-6.webp 326w, /wp-content/uploads/2024/07/image-6-300x225.webp 300w\" sizes=\"(max-width: 326px) 100vw, 326px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><br><strong>Zone of Use: 1 &amp; 2<br></strong>Ambient Temperatures:<br>Increased Safety enclosures are normally designed for use in ambient temperatures in the range -20 °C to +40 °C unless otherwise marked.<br>Equipment that normally causes sparks is excluded from use within this method of explosion protection.</p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td width=\"15%\"><strong>S.no. </strong><strong></strong></td><td width=\"15%\"><strong>clause</strong><strong></strong></td><td width=\"70%\"><strong>Type of test</strong><strong></strong></td></tr><tr><td><strong>1</strong></td><td><strong>6.1</strong></td><td><strong>Dielectric strength *</strong></td></tr><tr><td><strong>2</strong></td><td><strong>6.2</strong> <strong>6.2.1</strong></td><td><strong>Rotating electrical machines</strong> <strong>Determination of starting current ratio IA/ IN and the time tE</strong></td></tr><tr><td><strong>3</strong></td><td><strong>6.2.3</strong> <strong>6.2.3.1</strong></td><td><strong>Additional tests</strong> <strong>Stator winding insulation</strong></td></tr><tr><td><strong>4</strong></td><td><strong>6.2.3.2</strong></td><td><strong>Cage rotor</strong></td></tr><tr><td><strong>5</strong></td><td><strong>6.2.4</strong></td><td><strong>Overspeed test of cemented magnets</strong><strong></strong></td></tr><tr><td><strong>6</strong></td><td><strong>6.3</strong> <strong>6.3.2</strong></td><td><strong>Luminaires</strong> <strong>Impact and drop tests*</strong></td></tr><tr><td><strong>7</strong></td><td><strong>6.3.3</strong></td><td><strong>Mechanical tests for screw lampholders other than E10 *</strong><strong></strong></td></tr><tr><td><strong>8</strong></td><td><strong>6.3.4</strong></td><td><strong>Abnormal operation of luminaires </strong><strong></strong></td></tr><tr><td><strong>9</strong></td><td><strong>6.3.5</strong></td><td><strong>Sulphur dioxide test for level of protection “eb” for the connection of bi-pin lamp caps to lampholders </strong><strong></strong></td></tr><tr><td><strong>10</strong></td><td><strong>6.3.6</strong></td><td><strong>Vibration test for level of protection “eb” for luminaires with bi-pin lamps</strong><strong></strong></td></tr><tr><td><strong>11</strong></td><td><strong>6.3.7</strong></td><td><strong>Tests for wiring of </strong><strong>luminaries</strong><strong> subject to high-voltage impulses from ignitors</strong><strong></strong></td></tr><tr><td><strong>12</strong></td><td><strong>6.3.8</strong></td><td><strong>Tests for electronic starters for tubular fluorescent lamps and for ignitors in level</strong> <strong>of protection “ec” for discharge lamps</strong><strong></strong></td></tr><tr><td><strong>13</strong></td><td><strong>6.3.9</strong></td><td><strong>Test for starter holders for luminaires in Level of Protection “ec”</strong><strong></strong></td></tr><tr><td><strong>14</strong></td><td><strong>6.4</strong></td><td><strong>Measuring instruments and instrument transformers*</strong><strong></strong></td></tr><tr><td><strong>15</strong></td><td><strong>6.5</strong></td><td><strong>Transformers and other than instrument transformers*</strong><strong></strong></td></tr><tr><td><strong>16</strong></td><td><strong>6.6</strong> <strong>6.6.2</strong></td><td><strong>Verification and tests for cells and batteries of Level of Protection “eb”</strong> <strong>Insulation test *</strong></td></tr><tr><td><strong>17</strong></td><td><strong>6.6.3</strong></td><td><strong>Mechanical shock test</strong></td></tr><tr><td><strong>18</strong></td><td><strong>6.6.4</strong></td><td><strong>Test for Level of Protection “eb” ventilation of battery container</strong></td></tr><tr><td><strong>19</strong></td><td><strong>6.7</strong></td><td><strong>Verification and tests for cells and batteries of Level of Protection “ec”</strong></td></tr><tr><td><strong>20</strong></td><td><strong>6.8</strong></td><td><strong>General purpose junction boxes</strong><strong>*</strong><strong></strong></td></tr><tr><td><strong>21</strong></td><td><strong>6.9</strong></td><td><strong>Resistance heating devices (not trace heating)</strong><strong> *</strong><strong></strong></td></tr><tr><td><strong>22</strong></td><td><strong>6.10</strong></td><td><strong>Terminal insulating material tests – thermal conditioning then pull test</strong><strong> *</strong><strong></strong></td></tr></tbody></table></figure>\n\n<ul class=\"wp-block-list\"><li><strong>EN</strong>&nbsp;<strong>60079-11: Explosive atmospheres – Part 11: Equipment protection by intrinsic safety ”i”</strong></li></ul>\n\n<p class=\"wp-block-paragraph\"></p>\n\n<p class=\"wp-block-paragraph\">Intrinsic Safety is a widely used method of explosion protection. It is used for very low power applications only, and typical examples are control and instrumentation circuits.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-7.webp\"><img decoding=\"async\" width=\"384\" height=\"365\" src=\"/wp-content/uploads/2024/07/image-7.webp\" alt=\"\" class=\"wp-image-5598\" srcset=\"/wp-content/uploads/2024/07/image-7.webp 384w, /wp-content/uploads/2024/07/image-7-300x285.webp 300w\" sizes=\"(max-width: 384px) 100vw, 384px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><br>Definition<br>‘A type of protection based on the restriction of electrical energy within apparatus and of interconnecting wiring exposed to the potentially explosive atmosphere to a level below that which can cause ignition by either sparking or heating effects.<br>Zones of use:<br>0, 1 &amp; 2 (Ex ia) (based on traditional approach)<br>1 &amp; 2 (Ex ib)<br>2 (Ex ic)</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-8.webp\"><img decoding=\"async\" width=\"786\" height=\"343\" src=\"/wp-content/uploads/2024/07/image-8.webp\" alt=\"Intrinsically safe loop: simple apparatus in the hazardous area wired via an intrinsic safety barrier to the control room\" class=\"wp-image-5599\" srcset=\"/wp-content/uploads/2024/07/image-8.webp 786w, /wp-content/uploads/2024/07/image-8-300x131.webp 300w, /wp-content/uploads/2024/07/image-8-768x335.webp 768w\" sizes=\"(max-width: 786px) 100vw, 786px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><strong>Type of tests:</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>S.no.</strong><strong></strong></td><td><strong>Clause</strong><strong></strong></td><td><strong>Type of test</strong><strong></strong></td></tr><tr><td><strong>1</strong></td><td><strong>10.1</strong></td><td><strong>Spark ignition test *</strong></td></tr><tr><td><strong>2</strong></td><td><strong>10.2</strong></td><td><strong>Temperature tests *</strong></td></tr><tr><td><strong>3</strong></td><td><strong>10.3</strong></td><td><strong>Dielectric strength tests *</strong></td></tr><tr><td><strong>4</strong></td><td><strong>10.4</strong></td><td><strong>Determination of parameters of loosely specified components *</strong></td></tr><tr><td><strong>5</strong></td><td><strong>10.5</strong></td><td><strong>Tests for cells and batteries *</strong></td></tr><tr><td><strong>6</strong></td><td><strong>10.6</strong></td><td><strong>Mechanical tests *</strong></td></tr><tr><td><strong>7</strong></td><td><strong>10.7</strong></td><td><strong>Tests for apparatus containing piezoelectric devices *</strong></td></tr><tr><td><strong>8</strong></td><td><strong>10.8</strong></td><td><strong>Type tests for diode safety barriers and safety shunts *</strong></td></tr><tr><td><strong>9</strong></td><td><strong>10.9</strong></td><td><strong>Cable pull tests *</strong></td></tr><tr><td><strong>10</strong></td><td><strong>10.10</strong></td><td><strong>Transformer tests *</strong></td></tr><tr><td><strong>11</strong></td><td><strong>10.11</strong></td><td><strong>Optical isolators tests *</strong></td></tr></tbody></table></figure>\n\n<ul class=\"wp-block-list\"><li><strong>EN</strong>&nbsp;<strong>80079-36 : Explosive atmospheres – Part 36: Non electrical equipment for explosive atmospheres – Basic method and requirements</strong></li></ul>\n\n<h2 class=\"has-normal-font-size wp-block-heading\" id=\"h-this-part-of-en-80079-specifies-the-basic-method-and-requirements-for-design-construction-testing-and-marking-of-non-electrical-ex-equipment-ex-components-protective-systems-devices-and-assemblies-of-these-products-that-have-their-own-potential-ignition-sources-and-are-intended-for-use-in-explosive-atmosphere\"><a href=\"https://i0.wp.com/www.itcindia.org/wp-content/uploads/2024/04/WhatsApp-Image-2024-04-23-at-11.18.59-AM-2.jpeg\"></a>This part of EN 80079 specifies the basic method and requirements for design, construction, testing and marking of non-electrical Ex equipment, Ex Components, protective systems, devices and assemblies of these products that have their own potential ignition sources and are intended for use in explosive atmosphere</h2>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-9.webp\"><img decoding=\"async\" width=\"357\" height=\"352\" src=\"/wp-content/uploads/2024/07/image-9.webp\" alt=\"\" class=\"wp-image-5600\" srcset=\"/wp-content/uploads/2024/07/image-9.webp 357w, /wp-content/uploads/2024/07/image-9-300x296.webp 300w\" sizes=\"(max-width: 357px) 100vw, 357px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"></p>\n\n<p class=\"wp-block-paragraph\"></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>S.no.</strong></td><td><strong>Clause</strong><strong></strong></td><td><strong>Type of tests</strong><strong></strong></td></tr><tr><td><strong>1</strong></td><td><strong>8.2.1</strong><strong></strong></td><td><strong>Determination of the maximum surface temperature *</strong></td></tr><tr><td><strong>2</strong></td><td><strong>8.2.2</strong><strong></strong></td><td><strong>Hot surface ignition test *</strong><strong></strong></td></tr><tr><td><strong>3</strong></td><td><strong>8.3.1 </strong><strong></strong></td><td><strong>Resistance to impact *</strong><strong></strong></td></tr><tr><td><strong>4</strong></td><td><strong>8.3.2 </strong><strong></strong></td><td><strong>Drop test *</strong><strong></strong></td></tr><tr><td><strong>5</strong></td><td><strong>8.4.1</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Test temperatures</strong><strong></strong></td></tr><tr><td><strong>6</strong></td><td><strong>8.4.2</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Tests for Group I equipment</strong><strong></strong></td></tr><tr><td><strong>7</strong></td><td><strong>8.4.3</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Tests for Group II equipment</strong><strong></strong></td></tr><tr><td><strong>8</strong></td><td><strong>8.4.4</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Thermal endurance to heat *</strong><strong></strong></td></tr><tr><td><strong>9</strong></td><td><strong>8.4.5</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Thermal endurance to cold *</strong><strong></strong></td></tr><tr><td><strong>10</strong></td><td><strong>8.4.6</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Resistance to chemical substances for Group I equipment</strong><strong></strong></td></tr><tr><td><strong>11</strong></td><td><strong>8.4.7</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Mechanical resistance tests</strong><strong></strong></td></tr><tr><td><strong>12</strong></td><td><strong>8.4.8</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Surface resistivity test *</strong><strong></strong></td></tr><tr><td><strong>13</strong></td><td><strong>8.4.9</strong><strong></strong></td><td><strong>Additional tests of non-metallic parts. Thermal shock test *</strong><strong></strong></td></tr><tr><td><strong>14</strong></td><td><strong>Annex D </strong><strong></strong> <strong>D.4.2.1 </strong><strong></strong></td><td><strong>Determination of the most efficient charging method *</strong><strong></strong> <strong>Rubbing with pure polyamide cloth</strong><strong></strong></td></tr><tr><td><strong>15</strong></td><td><strong>Annex D </strong><strong></strong> <strong>D.4.2.2</strong><strong></strong></td><td><strong>Determination of the most efficient charging method *</strong><strong></strong> <strong>Rubbing with cotton cloth </strong><strong></strong></td></tr><tr><td><strong>16</strong></td><td><strong>Annex D </strong><strong></strong> <strong>D.4.2.3</strong><strong></strong></td><td><strong>Determination of the most efficient charging method *</strong><strong></strong> <strong>Charging with a DC high voltage power supply</strong><strong></strong></td></tr></tbody></table></figure>\n\n<p class=\"wp-block-paragraph\"><strong>Types of certification we provide:</strong></p>\n\n<ol class=\"wp-block-list\" type=\"1\"><li><strong>ATEX CERTIFICATION</strong></li></ol>\n\n<p class=\"wp-block-paragraph\">ATEX certification refers to a set of regulations and directives governing equipment and protective systems intended for use in potentially explosive atmospheres. The term “ATEX” comes from the French phrase “Atmosphères Explosibles” and is derived from the European Union directive 2014/34/EU. It applies to equipment and protective systems intended for use in environments where there is a risk of explosion due to the presence of flammable gases, vapors, mists, or combustible dusts.</p>\n\n<p class=\"wp-block-paragraph\">To launch the Ex equipment in europian econimic area, ATEX certification is madatory for Ex equipments</p>\n\n<p class=\"wp-block-paragraph\"><strong>ATEX certification procedure map:</strong></p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-10.webp\"><img decoding=\"async\" width=\"1024\" height=\"825\" src=\"/wp-content/uploads/2024/07/image-10-1024x825.webp\" alt=\"\" class=\"wp-image-5601\" srcset=\"/wp-content/uploads/2024/07/image-10-1024x825.webp 1024w, /wp-content/uploads/2024/07/image-10-300x242.webp 300w, /wp-content/uploads/2024/07/image-10-768x619.webp 768w, /wp-content/uploads/2024/07/image-10.webp 1034w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><a href=\"https://i0.wp.com/www.itcindia.org/wp-content/uploads/2024/04/ATEX-certication-procedure-Map.jpg\"></a>2. <strong>IECEx CERTIFICATION</strong></p>\n\n<p class=\"wp-block-paragraph\">IECEx certification, short for the International Electrotechnical Commission System for Certification to Standards Relating to Equipment for Use in Explosive Atmospheres, is a global certification system for electrical and non-electrical equipment intended for use in hazardous areas where the risk of explosion is present due to flammable gases, vapors, liquids, or combustible dusts.</p>\n\n<p class=\"wp-block-paragraph\">This certification system ensures that equipment complies with international standards for safety in explosive atmospheres, promoting uniformity and facilitating trade across different countries and regions. The IECEx scheme covers various aspects of equipment design, construction, testing, and performance to mitigate the risk of ignition and ensure safe operation in potentially hazardous environments.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/07/image-11.webp\"><img decoding=\"async\" width=\"865\" height=\"902\" src=\"/wp-content/uploads/2024/07/image-11.webp\" alt=\"\" class=\"wp-image-5602\" srcset=\"/wp-content/uploads/2024/07/image-11.webp 865w, /wp-content/uploads/2024/07/image-11-288x300.webp 288w, /wp-content/uploads/2024/07/image-11-768x801.webp 768w\" sizes=\"(max-width: 865px) 100vw, 865px\"></a></figure>\n\n<p class=\"wp-block-paragraph\">3. <strong>PESO CERTIFICATION</strong></p>\n\n<p class=\"wp-block-paragraph\">PESO certification, also known as Petroleum and Explosives Safety Organization certification, is a regulatory requirement in India for ensuring the safety and quality of equipment and materials used in hazardous industries such as oil and gas, petrochemicals, explosives manufacturing, and mining. PESO is an organization under the Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry, Government of India.</p>\n\n<p class=\"wp-block-paragraph\">The PESO certification process involves evaluating equipment and materials to ensure compliance with relevant Indian standards and regulations related to safety, quality, and performance.</p>\n\n<p class=\"wp-block-paragraph\">Please check below link to see requirements for PESO approval of Ex equipment:</p>\n\n<p class=\"wp-block-paragraph\"><a href=\"https://peso.gov.in/web/updates/procedure-approval-ex-electrical-equipment\">https://peso.gov.in/web/updates/procedure-approval-ex-electrical-equipment</a></p>\n\n<p class=\"wp-block-paragraph\"><strong>Who can avail Certification:</strong></p>\n\n<p class=\"wp-block-paragraph\">Cable glands, Automatic Lubricator, Electric Pumps, Motors, Fans, Blowers, Mechanical Brakes, Gears, Valves, HVAC, Chillers, Storage Cabinets, Junction Boxes, Empty Panels, Plugs &amp; Socket Outlets, Flame Arrests, Spark Arresters, Transmitter ,Thermocouples, RTD’s, load cells Barrier/Electronic, Machines, and Non Electrical Assembly are among the items that manufacturers and exporters can certify for ATEX compliance.<strong></strong></p>",
+  "contentSource": "https://www.itcindia.org/atex-testing-certification/",
+  "contentImportedAt": "2026-11-29T05:46:50.729Z",
+  "wpType": "page",
+  "datePublished": "2024-04-20T06:29:50+00:00",
+  "dateModified": "2025-03-31T10:21:21+00:00",
+  "ogImage": "/og/atex-testing-certification.jpg",
+  "heroAlt": "Flameproof enclosure with bolted flanges prepared for hazardous-area testing",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

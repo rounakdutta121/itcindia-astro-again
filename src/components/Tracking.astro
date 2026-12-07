@@ -1,0 +1,47 @@
+---
+/**
+ * GA4 / GTM / Google Ads tags from the live WordPress site (GO-LIVE check #2).
+ * Loaded when SITE_ENV=production or ENABLE_TRACKING=1.
+ * IDs from migration audit: GTM-T8MHH6B4, GTM-TRRT8XCH, G-5TKFFSQJTN,
+ * AW-16453453104, AW-11513766636.
+ */
+import { IS_PRODUCTION } from '../lib/head'
+
+const enabled = IS_PRODUCTION || process.env.ENABLE_TRACKING === '1'
+const GTM_IDS = ['GTM-T8MHH6B4', 'GTM-TRRT8XCH']
+const GA_ID = 'G-5TKFFSQJTN'
+const AW_IDS = ['AW-16453453104', 'AW-11513766636']
+---
+
+{enabled && (
+  <>
+    {GTM_IDS.map((id) => (
+      <script is:inline set:html={`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+})(window,document,'script','dataLayer','${id}');`} />
+    ))}
+    <script is:inline set:html={`
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GA_ID}');
+${AW_IDS.map((id) => `gtag('config', '${id}');`).join('\n')}
+`} />
+    <script async src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}></script>
+  </>
+)}
+
+{enabled &&
+  GTM_IDS.map((id) => (
+    <noscript>
+      <iframe
+        src={`https://www.googletagmanager.com/ns.html?id=${id}`}
+        height="0"
+        width="0"
+        style="display:none;visibility:hidden"
+        title="Google Tag Manager"
+      ></iframe>
+    </noscript>
+  ))}

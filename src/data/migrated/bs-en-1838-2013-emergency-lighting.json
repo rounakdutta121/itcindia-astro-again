@@ -1,0 +1,263 @@
+{
+  "hero": "/images/page-heroes/bs-en-1838-2013-emergency-lighting.webp",
+  "heroPortrait": "/images/page-heroes/bs-en-1838-2013-emergency-lighting.webp",
+  "generatedIntro": "/images/page-sections/bs-en-1838-2013-emergency-lighting-s1.webp",
+  "generatedMid": "/images/page-sections/bs-en-1838-2013-emergency-lighting-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/bs-en-1838-2013-emergency-lighting-s1.webp",
+    "/images/page-sections/bs-en-1838-2013-emergency-lighting-s2.webp",
+    "/images/page-sections/bs-en-1838-2013-emergency-lighting-s3.webp",
+    "/images/page-sections/bs-en-1838-2013-emergency-lighting-s4.webp",
+    "/images/page-sections/bs-en-1838-2013-emergency-lighting-s5.webp",
+    "/images/page-sections/bs-en-1838-2013-emergency-lighting-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "KEEP",
+  "note": "0 / 6 | 1037 | – | KEEP",
+  "slug": "bs-en-1838-2013-emergency-lighting",
+  "path": "/bs-en-1838-2013-emergency-lighting/",
+  "source": "https://www.itcindia.org/bs-en-1838-2013-emergency-lighting/",
+  "ok": true,
+  "title": "BS EN 1838:2013 Emergency Lighting - ITCIndia",
+  "h1": "BS EN 1838:2013 Emergency Lighting",
+  "description": "BS EN 1838:2013 Emergency Lighting Testing, First of all, What is BS EN 1838:2013 standard? This standard states general rules for emergency escape",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "BS EN 1838:2013 Emergency Lighting Testing",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "S.No",
+            "Type of lightning",
+            "Objective"
+          ],
+          "rows": [
+            [
+              "1",
+              "Emergency lighting",
+              "to ensure the safety lighting is provided on the dot in a specified area when the normal mains power supply to the usual lighting installation fails."
+            ],
+            [
+              "2",
+              "Emergency Escape lightning",
+              "to enable a safe exit from a location and/or building in the event of failure of the mains’ normal supply"
+            ],
+            [
+              "3",
+              "Emergency Escape route lightning",
+              "to enable the safe exit from a location or building for occupants by providing appropriate visual conditions and direction finding on escape routes, and in special locations, and to ensure that firefighting and safety equipment can be readily located and used."
+            ],
+            [
+              "4",
+              "Anti Panic Lightning",
+              "to enable safe movement of occupants towards escape routes by providing appropriate visual conditions and direction finding."
+            ],
+            [
+              "5",
+              "High-Risk task area lightning",
+              "to the safety of people involved in a potentially dangerous process or situation and to enable proper shutdown procedures to be carried out for the safety of other occupants of the location or the building."
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "2. Electrical Contractor",
+      "paragraphs": [
+        "3. Landlords, employers and any individual with responsibility for premises such as hospitals, care homes, hotels, schools, laboratories, theatres, cinemas, concert halls, sports halls, libraries, shops, museums and sports stadium. Revised editions of BS EN 1838 has :",
+        "Every employer is required to carry out a risk assessment to identify the risks to people who enter the employer’s premises;",
+        "Measures to be taken on basis of Risk Assessment",
+        "· Provision of safe means of escape",
+        "· Emergency lightning",
+        "· take into account the needs of people with disabilities",
+        "Illumination of the points of emphasis has been clarified and improved and external illuminations have been clarified as needed to extend to a place of safety Illumination of fire alarm call points and first aid posts are now consistent, regardless of location The colour and style of safety signs is amended to the revised ISO format A deviation of some countries has been amended."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "2. The time span of the emergency lighting",
+      "paragraphs": [
+        "3. Discover emergency escape routes and take account of possible dangers.",
+        "4. Find the locations of fire alarm call points, firefighting equipment and fire safety signs"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "6. Means of isolation for testing and/or maintenance",
+      "paragraphs": [
+        "7. Coordination/interface with luminaire manufacturers where main luminaires are to be converted into emergency lighting luminaires"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "9. Find any high-risk areas",
+      "paragraphs": [
+        "10. Open areas larger than 60m² floor areas need to be identified",
+        "11. Need for external illumination outside final exit doors and on a route to a place of safety."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Locations",
+      "paragraphs": [
+        "It is paramount that the emergency luminaires are placed to give suitable illuminance in the event of a failure of the normal lighting."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "S.no",
+            "Area",
+            "Details"
+          ],
+          "rows": [
+            [
+              "1",
+              "Open Area",
+              "Open areas are often called anti-panic lighting. These are areas larger than 60m² floor area or maybe areas identified by the fire risk assessment as requiring safety illumination"
+            ],
+            [
+              "2",
+              "Emergency Exit and escape route",
+              "Emergency exits and escape routes should be provided with signs"
+            ],
+            [
+              "3",
+              "External areas in the immediate vicinity of exits",
+              "In order to assist dispersal to a place of safety, the external areas in the immediate vicinity of final exits should be illuminated in accordance with the illumination level for escape routes, given in EN 1838 (BS 5266-7) of not less than 1 Lux"
+            ],
+            [
+              "4",
+              "Lift cars",
+              "Lift present a problem because the experience of being confined in the dark within a small space for an indefinite period of time is not only unpleasant but may cause harm to those who are nervous or suffer from claustrophobia"
+            ],
+            [
+              "5",
+              "Moving stairways and walkways",
+              "Moving stairways and walkways should be illuminated as if they were part of an escape route in the event of mains failure."
+            ],
+            [
+              "6",
+              "Toilet Facilities",
+              "Toilet facilities exceeding 8 metres squared gross area should be provided with emergency lighting as if they were open areas."
+            ],
+            [
+              "7",
+              "Switch rooms and plant rooms",
+              "Emergency lighting should be provided in all motor generator rooms, control rooms, plant rooms, switch rooms and adjacent to main switchgear or control equipment associated with the provision of normal and emergency lighting to the premises."
+            ],
+            [
+              "8",
+              "Covered car parks",
+              "The pedestrian escape routes from covered and multi-storey car parks should be provided with emergency lighting."
+            ]
+          ]
+        }
+      ],
+      "images": []
+    },
+    {
+      "heading": "Duration of battery backup",
+      "paragraphs": [
+        "The battery back-up of the emergency lighting system will depend on the use of the building and the evacuation strategy. 3-hour duration is required in places of entertainment (cinemas, theatres, etc) and for buildings that have a sleeping risk (hotels and guesthouses, etc.). Lumination Levels",
+        "The level of illuminance required depends on the function of an area.",
+        "Certain specific locations require a specific illuminance and response time the below table gives the locations and response time."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Location",
+            "Minimum luminance(Lux)"
+          ],
+          "rows": [
+            [
+              "Kitchens",
+              "15"
+            ],
+            [
+              "First aid rooms",
+              "15"
+            ],
+            [
+              "Treatment rooms",
+              "50"
+            ],
+            [
+              "Refuges",
+              "5"
+            ],
+            [
+              "PlaPlant rooms, switch rooms & emergency winding facilities for lifts rooms, switch rooms & emergency winding facilities for lifts",
+              "15"
+            ],
+            [
+              "Fire alarm control and indicating equipment",
+              "15"
+            ],
+            [
+              "Reception areas",
+              "15"
+            ],
+            [
+              "Panic bars & pads or security devices",
+              "5"
+            ],
+            [
+              "Swimming pool surrounds and diving area",
+              "5"
+            ]
+          ]
+        }
+      ],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/bs-en-1838-2013-emergency-lighting/e94330cffbac.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/bs-en-1838-2013-emergency-lighting/e94330cffbac.jpg",
+      "alt": "Electrical Safety Testing Laboratory"
+    }
+  ],
+  "relatedLinks": [],
+  "seoTitle": "BS EN 1838:2013 Emergency Lighting | ITC India",
+  "metaDescription": "BS EN 1838:2013 Emergency Lighting Testing, First of all, What is BS EN 1838:2013 standard? This standard states general rules for emergency escape",
+  "canonical": "https://www.itcindia.org/bs-en-1838-2013-emergency-lighting/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
+  "contentHtml": "\n<div class=\"wp-caption alignnone\"><img decoding=\"async\" src=\"/wp-content/uploads/2018/10/BS-EN-1838-2013.jpg\" alt=\"BS EN 1838:2013 Emergency Lighting\" width=\"572\" height=\"342\"><p class=\"wp-caption-text\">BS EN 1838:2013 Emergency Lighting</p></div>\n<h2>BS EN 1838:2013 Emergency Lighting Testing</h2>\n<table>\n<tbody>\n<tr>\n<td width=\"638\">First of all, <strong>What is BS EN 1838:2013 standard?</strong> This standard states general rules for emergency escape lighting and standby lighting systems installed in an office, property, site, building or working place where such systems are required. These areas are predominantly where the public or workers have access.\n\n<p><strong><em>Use of BS EN 1838 can help save life and unnecessary anxiety and confusion can be alleviated by strategically placed visible signs indicating the way out of a location</em></strong>.</p>\n\n<p>BS EN 1838 sets the lighting levels and durations for emergency lighting. It is used together with BS 5266-1, the UK code of practice for designing, installing and maintaining emergency lighting, and EN 50172, which covers emergency escape lighting systems.</p>\n</td>\n</tr>\n<tr>\n<td width=\"638\"><strong>Types of emergency lighting at a location with the objective :</strong>\n<table>\n<tbody>\n<tr>\n<td width=\"43\"><strong>S.No</strong></td>\n<td width=\"107\"><strong>Type of lightning</strong></td>\n<td width=\"462\"><strong>Objective</strong></td>\n</tr>\n<tr>\n<td width=\"43\"><strong>1</strong></td>\n<td width=\"107\"><strong>Emergency lighting</strong></td>\n<td width=\"462\">to ensure the safety lighting is provided on the dot in a specified area when the normal mains power supply to the usual lighting installation fails.</td>\n</tr>\n<tr>\n<td width=\"43\"><strong>2</strong></td>\n<td width=\"107\"><strong>Emergency Escape lightning</strong></td>\n<td width=\"462\">to enable a safe exit from a location and/or building in the event of failure of the mains’ normal supply</td>\n</tr>\n<tr>\n<td width=\"43\"><strong>3</strong></td>\n<td width=\"107\"><strong>Emergency Escape route lightning</strong></td>\n<td width=\"462\">to enable the safe exit from a location or building for occupants by providing appropriate visual conditions and direction finding on escape routes, and in special locations, and to ensure that firefighting and safety equipment can be readily located and used.</td>\n</tr>\n<tr>\n<td width=\"43\"><strong>4</strong></td>\n<td width=\"107\"><strong>Anti Panic Lightning</strong></td>\n<td width=\"462\">to enable safe movement of occupants towards escape routes by providing appropriate visual conditions and direction finding.</td>\n</tr>\n<tr>\n<td width=\"43\"><strong>5</strong></td>\n<td width=\"107\"><strong>High-Risk task area lightning</strong></td>\n<td width=\"462\">to the safety of people involved in a potentially dangerous process or situation and to enable proper shutdown procedures to be carried out for the safety of other occupants of the location or the building.</td>\n</tr>\n</tbody>\n</table>\n<p><strong>&nbsp;</strong></p>\n<p><strong>&nbsp;</strong></p></td>\n</tr>\n<tr>\n<td width=\"638\"><strong>This standard is for :</strong>\n<p><strong>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>Lightning Engineers</p>\n<p><strong>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>Electrical Contractor</p>\n<p><strong>3.&nbsp;&nbsp;&nbsp; </strong>Landlords, employers and any individual with responsibility for premises such as hospitals, care homes, hotels, schools, laboratories, theatres, cinemas, concert halls, sports halls, libraries, shops, museums and sports stadium.</p></td>\n</tr>\n<tr>\n<td width=\"638\"><strong>Revised editions of BS EN 1838 has :</strong>\n\n<table>\n<tbody>\n<tr>\n<td width=\"593\">\n<ul>\n<li>Illumination of the points of emphasis has been clarified and improved and external illuminations have been clarified as needed to extend to a place of safety</li>\n<li>Illumination of fire alarm call points and first aid posts are now consistent, regardless of location</li>\n<li>The colour and style of safety signs is amended to the revised ISO format</li>\n<li>A deviation of some countries has been amended.</li>\n</ul>\n</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n<tr>\n<td width=\"638\">&nbsp;\n<p>Every employer is required to carry out a risk assessment to identify the risks to people who enter the employer’s premises;</p>\n<p><strong>Measures to be taken on basis of Risk Assessment</strong></p>\n<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Provision of safe means of escape</p>\n<p>·&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Emergency lightning</p>\n<p>·&nbsp;take into account the needs of people with disabilities</p>\n\n</td>\n</tr>\n<tr>\n<td width=\"638\"><strong>Emergency Lightning Design Checklist :</strong>\n<p><strong>&nbsp;</strong></p>\n<p><strong>1.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>Inspection of the risk assessment</p>\n<p><strong>2.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>The time span of the emergency lighting</p>\n<p><strong>3.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>Discover emergency escape routes and take account of possible dangers.</p>\n<p><strong>4.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>&nbsp;Find the locations of fire alarm call points, firefighting equipment and fire safety signs</p>\n<p><strong>5.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>&nbsp;Determine the type of emergency lighting system</p>\n<p><strong>6.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>&nbsp;Means of isolation for testing and/or maintenance</p>\n<p><strong>7.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>&nbsp;Coordination/interface with luminaire manufacturers where main luminaires are to be converted into emergency lighting luminaires</p>\n<p><strong>8.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>Discover the exit sign requirements</p>\n<p><strong>9.&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong>&nbsp;Find any high-risk areas</p>\n<p><strong>10.&nbsp;&nbsp; </strong>&nbsp;Open areas larger than 60m² floor areas need to be identified</p>\n<p><strong>11.&nbsp;&nbsp; </strong>Need for external illumination outside final exit doors and on a route to a place of safety.</p>\n</td>\n</tr>\n<tr>\n<td width=\"638\"><strong>Locations :</strong>\n<p>It is paramount that the emergency luminaires are placed to give suitable illuminance in the event of a failure of the normal lighting.</p>\n<table>\n<tbody>\n<tr>\n<td width=\"48\">S.no</td>\n<td width=\"132\">Area</td>\n<td width=\"443\">Details</td>\n</tr>\n<tr>\n<td width=\"48\">1</td>\n<td width=\"132\">Open Area</td>\n<td width=\"443\">Open areas are often called anti-panic lighting. These are areas larger than 60m² floor area or maybe areas identified by the fire risk assessment as requiring safety illumination</td>\n</tr>\n<tr>\n<td width=\"48\">2</td>\n<td width=\"132\">Emergency Exit and escape route</td>\n<td width=\"443\">Emergency exits and escape routes should be provided with signs</td>\n</tr>\n<tr>\n<td width=\"48\">3</td>\n<td width=\"132\">External areas in the immediate vicinity of exits</td>\n<td width=\"443\">In order to assist dispersal to a place of safety, the external areas in the immediate vicinity of final exits should be illuminated in accordance with the illumination level for escape routes, given in EN 1838 (BS 5266-7) of not less than 1 Lux</td>\n</tr>\n<tr>\n<td width=\"48\">4</td>\n<td width=\"132\">Lift cars</td>\n<td width=\"443\">Lift present a problem because the experience of being confined in the dark within a small space for an indefinite period of time is not only unpleasant but may cause harm to those who are nervous or suffer from claustrophobia</td>\n</tr>\n<tr>\n<td width=\"48\">5</td>\n<td width=\"132\">Moving stairways and walkways</td>\n<td width=\"443\">Moving stairways and walkways should be illuminated as if they were part of an escape route in the event of mains failure.</td>\n</tr>\n<tr>\n<td width=\"48\">6</td>\n<td width=\"132\">Toilet Facilities</td>\n<td width=\"443\">Toilet facilities exceeding 8 metres squared gross area should be provided with emergency lighting as if they were open areas.</td>\n</tr>\n<tr>\n<td width=\"48\">7</td>\n<td width=\"132\">Switch rooms and plant rooms</td>\n<td width=\"443\">Emergency lighting should be provided in all motor generator rooms, control rooms, plant rooms, switch rooms and adjacent to main switchgear or control equipment associated with the provision of normal and emergency lighting to the premises.</td>\n</tr>\n<tr>\n<td width=\"48\">8</td>\n<td width=\"132\">Covered car parks</td>\n<td width=\"443\">The pedestrian escape routes from covered and multi-storey car parks should be provided with emergency lighting.</td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n<tr>\n<td width=\"638\"><strong>&nbsp;</strong>\n<p><strong>Duration of battery backup:</strong></p>\n<p>The battery back-up of the emergency lighting system will depend on the use of the building and the evacuation strategy. 3-hour duration is required in places of entertainment (cinemas, theatres, etc) and for buildings that have a sleeping risk (hotels and guesthouses, etc.).</p></td>\n</tr>\n<tr>\n<td width=\"638\"><strong>Lumination Levels</strong>\n<p>The level of illuminance required depends on the function of an area.</p>\n\n<p>Certain specific locations require a specific illuminance and response time the below table gives the locations and response time.</p>\n\n<table>\n<tbody>\n<tr>\n<td width=\"294\"><strong>Location</strong></td>\n<td width=\"294\"><strong>Minimum luminance(Lux)</strong></td>\n</tr>\n<tr>\n<td width=\"294\">Kitchens</td>\n<td width=\"294\"><strong>15</strong></td>\n</tr>\n<tr>\n<td width=\"294\">First aid rooms</td>\n<td width=\"294\"><strong>15</strong></td>\n</tr>\n<tr>\n<td width=\"294\">Treatment rooms</td>\n<td width=\"294\"><strong>50</strong></td>\n</tr>\n<tr>\n<td width=\"294\">Refuges</td>\n<td width=\"294\"><strong>5</strong></td>\n</tr>\n<tr>\n<td width=\"294\">PlaPlant rooms, switch rooms &amp; emergency winding facilities for lifts rooms, switch rooms &amp; emergency winding facilities for lifts</td>\n<td width=\"294\"><strong>15</strong></td>\n</tr>\n<tr>\n<td width=\"294\">Fire alarm control and indicating equipment</td>\n<td width=\"294\"><strong>15</strong></td>\n</tr>\n<tr>\n<td width=\"294\">Reception areas</td>\n<td width=\"294\"><strong>15</strong></td>\n</tr>\n<tr>\n<td width=\"294\">Panic bars &amp; pads or security devices</td>\n<td width=\"294\"><strong>5</strong></td>\n</tr>\n<tr>\n<td width=\"294\">Swimming pool surrounds and diving area</td>\n<td width=\"294\"><strong>5</strong></td>\n</tr>\n</tbody>\n</table>\n</td>\n</tr>\n</tbody>\n</table>\n",
+  "contentSource": "https://www.itcindia.org/bs-en-1838-2013-emergency-lighting/",
+  "contentImportedAt": "2026-11-29T05:46:55.022Z",
+  "wpType": "post",
+  "datePublished": "2018-10-23T09:30:58+00:00",
+  "dateModified": "2018-10-23T09:34:43+00:00",
+  "ogImage": "/wp-content/uploads/2018/10/BS-EN-1838-2013.jpg",
+  "ogImageWidth": 572,
+  "ogImageHeight": 342,
+  "heroAlt": "Photometric test of an LED luminaire – BS EN 1838:2013 Emergency Lighting"
+}

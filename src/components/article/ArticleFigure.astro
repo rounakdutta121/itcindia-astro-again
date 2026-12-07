@@ -1,0 +1,18 @@
+---
+import type { Figure } from '../../lib/migrated'
+
+type Props = { image: Figure }
+const { image } = Astro.props
+---
+
+<figure class="migrated-article__figure">
+  <img
+    src={image.src}
+    alt={image.alt || ''}
+    width={1200}
+    height={800}
+    loading="lazy"
+    decoding="async"
+  />
+  {image.captioned && image.alt ? <figcaption>{image.alt}</figcaption> : null}
+</figure>

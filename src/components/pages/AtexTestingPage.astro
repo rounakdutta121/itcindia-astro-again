@@ -1,0 +1,353 @@
+---
+/**
+ * Handcrafted ATEX / Ex testing page — zone ladder, protection methods,
+ * certification routes and 60079-0 test scope (not the migrated prose dump).
+ */
+import type { PagePack } from '../../lib/pages'
+import { company } from '../../data/content'
+import { atexDiagrams, atexHeroImage, atexLabImages, atexPage as page } from '../../data/atex'
+import { imageSize } from '../../lib/imageSize'
+import SiteLink from '../SiteLink.astro'
+import QuoteStrip from '../QuoteStrip.astro'
+import Metrics from '../Metrics.astro'
+
+type Props = { pack: PagePack }
+const { pack } = Astro.props
+const h1 = pack.h1
+// Restored ATEX diagrams: real width/height (no layout shift, no cropping)
+const dim = (src: string) => imageSize(src) || { w: 800, h: 600 }
+---
+
+<div class="vib atex">
+  <section class="vib-hero" id="top">
+    <div class="vib-hero__media">
+      <div class="vib-hero__frame">
+        <picture>
+          <source
+            media="(max-width: 767px)"
+            srcset={atexHeroImage.portrait}
+            width={1080}
+            height={1920}
+          />
+          <img
+            src={atexHeroImage.landscape}
+            alt="Flameproof Ex enclosure prepared for ATEX and PESO testing"
+            width={1920}
+            height={1080}
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
+      </div>
+      <div class="vib-hero__veil" />
+    </div>
+
+    <div class="vib-hero__content">
+      <p class="eyebrow vib-hero__eyebrow">ITC India · Ex laboratory</p>
+      <h1 class="display vib-hero__title vib-hero__title--long">{h1}</h1>
+      <p class="vib-hero__lede">{page.lede}</p>
+      <div class="vib-hero__actions">
+        <a class="btn btn-solid" href="#get-testing">{page.cta}</a>
+        <a class="btn btn-line vib-hero__line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+
+  <Metrics />
+
+  <section class="vib-intro factory-bg factory-bg--grid is-pattern-on" id="get-testing">
+    <div class="wrap vib-intro__grid">
+      <div class="vib-intro__copy">
+        <p class="eyebrow">Explosion-protected equipment</p>
+        <h2 class="display">{page.introTitle}</h2>
+        {page.intro.map((p) => (
+          <p>{p}</p>
+        ))}
+        <button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
+      </div>
+      <figure class="vib-intro__media">
+        <img
+          src={atexLabImages.enclosure}
+          alt="Heavy-duty flameproof Ex enclosure"
+          width={900}
+          height={700}
+          loading="lazy"
+        />
+        <figcaption>Ex enclosure · flameproof construction</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <QuoteStrip text="Need ATEX, IECEx or PESO testing? Share the Ex mark, zone and target market." />
+
+  <section class="atex-zones factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on" id="zones">
+    <div class="wrap">
+      <header class="atex-zones__head">
+        <p class="eyebrow">Hazardous areas</p>
+        <h2 class="display">{page.zonesTitle}</h2>
+        <p>{page.zonesIntro}</p>
+      </header>
+
+      <div class="atex-zones__ladder" role="list">
+        {page.zones.map((zone, i) => (
+          <article class={`atex-zone atex-zone--${i}`} role="listitem">
+            <div class="atex-zone__rail" aria-hidden="true">
+              <span class="atex-zone__dot" />
+              {i < page.zones.length - 1 ? <span class="atex-zone__line" /> : null}
+            </div>
+            <div class="atex-zone__body">
+              <div class="atex-zone__top">
+                <h3 class="atex-zone__code">{zone.code}</h3>
+                <span class="atex-zone__hours">{zone.hours}</span>
+              </div>
+              <p class="atex-zone__label">{zone.label}</p>
+              <p class="atex-zone__text">{zone.text}</p>
+            </div>
+          </article>
+        ))}
+      </div>
+
+      <!-- Restored from the live page (Pre-Launch SEO Content Pack, Dec 2026): replaces the watermarked screenshot -->
+      <div class="atex-epl">
+        <h3 class="atex-epl__title">{atexDiagrams.eplTitle}</h3>
+        <div class="atex-epl__grid">
+          <div class="vib-distinctions__table-wrap" role="region" aria-label="Zones and permitted equipment protection levels">
+            <table class="vib-distinctions__table">
+              <thead><tr><th scope="col">Zone</th><th scope="col">Permitted EPL</th></tr></thead>
+              <tbody>{atexDiagrams.eplZones.map(([z, e]) => (<tr><th scope="row">{z}</th><td>{e}</td></tr>))}</tbody>
+            </table>
+          </div>
+          <div class="vib-distinctions__table-wrap" role="region" aria-label="Equipment protection levels">
+            <table class="vib-distinctions__table">
+              <thead><tr><th scope="col">EPL</th><th scope="col">Level of protection</th></tr></thead>
+              <tbody>{atexDiagrams.eplLevels.map(([e, l]) => (<tr><th scope="row">{e}</th><td>{l}</td></tr>))}</tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="vib-types vib-types--split factory-bg factory-bg--hex is-pattern-on" id="protection">
+    <div class="wrap">
+      <header class="vib-types__head">
+        <h2 class="display">{page.protectionTitle}</h2>
+        <p>{page.protectionIntro}</p>
+      </header>
+
+      <div class="vib-types__pair vib-types__pair--four atex-protections">
+        {page.protections.map((item, i) => (
+          <article class="vib-type atex-protection">
+            <span class="vib-type__index">{String(i + 1).padStart(2, '0')}</span>
+            <p class="atex-protection__mark">{item.mark}</p>
+            <h3>{item.title}</h3>
+            <p class="atex-protection__std">{item.standard}</p>
+            <p>{item.summary}</p>
+            <p class="atex-protection__meta">{item.meta}</p>
+            {item.note ? <p class="atex-protection__note">{item.note}</p> : null}
+          </article>
+        ))}
+      </div>
+
+      <!-- Restored diagrams from the live page (Pre-Launch SEO Content Pack, Dec 2026) -->
+      <div class="atex-figs atex-figs--three">
+        {atexDiagrams.protection.map((fig) => {
+          const d = dim(fig.src)
+          return (
+            <figure class="atex-fig">
+              <img src={fig.src} alt={fig.alt} width={d.w} height={d.h} loading="lazy" decoding="async" style={`--w:${d.w}px`} />
+              <figcaption>{fig.caption}</figcaption>
+            </figure>
+          )
+        })}
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Unsure whether you need Ex d, Ex e or Ex i? Tell us the product and zone." />
+
+  <section class="vib-why factory-bg factory-bg--grid factory-bg--on-dark is-pattern-on" id="facility">
+    <div class="wrap vib-why__layout">
+      <div class="vib-why__label">
+        <p class="eyebrow">Laboratory</p>
+        <h2 class="display">{page.facilityTitle}</h2>
+      </div>
+      <div class="vib-why__body">
+        {page.facility.map((p) => (
+          <p>{p}</p>
+        ))}
+        <figure class="atex-facility__media">
+          <img
+            src={atexLabImages.spray}
+            alt="IP water-spray apparatus used in Ex enclosure testing"
+            width={1200}
+            height={720}
+            loading="lazy"
+          />
+          <figcaption>Ingress / spray set-up · Mohali laboratory</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="vib-standards salt-standards salt-standards--light factory-bg factory-bg--cross is-pattern-on" id="standards">
+    <div class="wrap">
+      <div class="salt-standards__panel">
+        <header class="salt-standards__head">
+          <p class="eyebrow">Scope</p>
+          <h2 class="display">{page.standardsTitle}</h2>
+        </header>
+        <ol class="salt-standards__list">
+          {page.standards.map((item, i) => (
+            <li>
+              <SiteLink href={item.href}>
+                <span class="salt-standards__num">{String(i + 1).padStart(2, '0')}</span>
+                <span class="salt-standards__name">
+                  <strong>{item.code}</strong>
+                  {' — '}
+                  {item.label}
+                </span>
+                <span class="salt-standards__arrow" aria-hidden="true">→</span>
+              </SiteLink>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="atex-scope factory-bg factory-bg--grid is-pattern-on" id="test-scope">
+    <div class="wrap">
+      <header class="atex-scope__head">
+        <p class="eyebrow">Foundation tests</p>
+        <h2 class="display">{page.foundation.title}</h2>
+        <p>{page.foundation.note}</p>
+      </header>
+      <figure class="atex-fig atex-fig--solo">
+        <img src={atexDiagrams.general.src} alt={atexDiagrams.general.alt} width={dim(atexDiagrams.general.src).w} height={dim(atexDiagrams.general.src).h} loading="lazy" decoding="async" style={`--w:${dim(atexDiagrams.general.src).w}px`} />
+        <figcaption>{atexDiagrams.general.caption}</figcaption>
+      </figure>
+      <div class="atex-scope__table-wrap" role="region" aria-label={page.foundation.title}>
+        <table class="atex-scope__table">
+          <thead>
+            <tr>
+              {page.foundation.headers.map((h) => (
+                <th scope="col">{h}</th>
+              ))}
+            </tr>
+          </thead>
+          <tbody>
+            {page.foundation.rows.map((row) => (
+              <tr>
+                {row.map((cell, ci) => (
+                  <td class:list={[ci === 0 && 'atex-scope__num']}>{cell}</td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="atex-certs factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on" id="certification">
+    <div class="wrap">
+      <header class="atex-certs__head">
+        <p class="eyebrow">Market access</p>
+        <h2 class="display">{page.certsTitle}</h2>
+        <p>{page.certsIntro}</p>
+      </header>
+
+      <div class="atex-certs__grid">
+        {page.certs.map((cert) => (
+          <article class="atex-cert">
+            <span class="atex-cert__index" aria-hidden="true">{cert.index}</span>
+            <p class="atex-cert__market">{cert.market}</p>
+            <h3>{cert.title}</h3>
+            <p>{cert.text}</p>
+            {'linkHref' in cert && cert.linkHref ? (
+              <a class="atex-cert__link" href={cert.linkHref} target="_blank" rel="noreferrer">
+                {cert.linkLabel}
+                <span aria-hidden="true"> →</span>
+              </a>
+            ) : null}
+          </article>
+        ))}
+      </div>
+
+      <!-- Restored flowcharts from the live page (Pre-Launch SEO Content Pack, Dec 2026) -->
+      <div class="atex-figs atex-figs--two">
+        {atexDiagrams.certification.map((fig) => {
+          const d = dim(fig.src)
+          return (
+            <figure class="atex-fig">
+              <img src={fig.src} alt={fig.alt} width={d.w} height={d.h} loading="lazy" decoding="async" style={`--w:${d.w}px`} />
+              <figcaption>{fig.caption}</figcaption>
+            </figure>
+          )
+        })}
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Planning PESO approval for Indian hazardous areas? Share the apparatus and site classification." />
+
+  <section class="atex-products factory-bg factory-bg--hex is-pattern-on" id="products">
+    <div class="wrap">
+      <header class="atex-products__head">
+        <p class="eyebrow">Applications</p>
+        <h2 class="display">{page.productsTitle}</h2>
+        <p>{page.productsIntro}</p>
+      </header>
+      <ul class="atex-products__list">
+        {page.products.map((item) => (
+          <li>{item}</li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <section class="vib-faq factory-bg factory-bg--dots factory-bg--on-dark is-pattern-on" id="faq">
+    <div class="wrap vib-faq__layout">
+      <header class="vib-faq__head">
+        <h2 class="display">{page.faqTitle}</h2>
+        <p>
+          Still unsure about scope? Call{' '}
+          <a href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+          {' '}or reach us on{' '}
+          <a href={page.whatsappHref} target="_blank" rel="noreferrer">{company.whatsappLabel}</a>.
+        </p>
+      </header>
+      <div class="vib-faq__list">
+        {page.faqs.map((item, i) => (
+          <details class="vib-faq__item">
+            <summary>
+              <h3 class="faq-q">
+                {i + 1}. {item.q}
+              </h3>
+            </summary>
+            <p>
+              <strong>Answer:</strong> {item.a}
+            </p>
+          </details>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <QuoteStrip text="Ready to book Ex / ATEX testing? Share the product, standard and timeline." />
+
+  <section class="vib-cta factory-bg factory-bg--grid is-pattern-on">
+    <div class="wrap vib-cta__inner">
+      <h2 class="display">{page.cta}</h2>
+      <p>
+        Tell us the Ex mark, zone and target certification route. We confirm the test scope and turnaround.
+      </p>
+      <div class="vib-cta__actions">
+        <button type="button" class="btn btn-solid" data-open-quote>{page.cta}</button>
+        <a class="btn btn-line" href={`tel:${company.phone}`}>{company.phoneDisplay}</a>
+      </div>
+    </div>
+  </section>
+</div>

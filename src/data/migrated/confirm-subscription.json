@@ -1,0 +1,144 @@
+{
+  "hero": "/images/page-heroes/confirm-subscription.webp",
+  "heroPortrait": "/images/page-heroes/confirm-subscription.webp",
+  "generatedIntro": "/images/page-sections/confirm-subscription-s1.webp",
+  "generatedMid": "/images/page-sections/confirm-subscription-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/confirm-subscription-s1.webp",
+    "/images/page-sections/confirm-subscription-s2.webp",
+    "/images/page-sections/confirm-subscription-s3.webp",
+    "/images/page-sections/confirm-subscription-s4.webp",
+    "/images/page-sections/confirm-subscription-s5.webp",
+    "/images/page-sections/confirm-subscription-s6.webp"
+  ],
+  "category": "electrical",
+  "action": "KEEP",
+  "note": "11 | thin | NOINDEX (keep live)",
+  "slug": "confirm-subscription",
+  "path": "/confirm-subscription/",
+  "source": "https://www.itcindia.org/confirm-subscription/",
+  "ok": true,
+  "title": "Confirm Subscription - Electrical Safety Testing Laboratory",
+  "h1": "Confirm Subscription",
+  "description": "Thank you!Thank you for reading this post, don't forget to subscribe!",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Thank you!"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/anti-static-electrical-resistance-testing/",
+      "label": "Anti-static Electrical Resistance Testing"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    }
+  ],
+  "seoTitle": "Confirm Subscription | ITC India",
+  "metaDescription": "",
+  "canonical": "https://www.itcindia.org/confirm-subscription/",
+  "robots": "noindex, follow",
+  "sheetAction": "NOINDEX",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2018-09-20T06:14:38+00:00",
+  "heroAlt": "Sample submission desk at ITC India laboratory – Confirm Subscription"
+}

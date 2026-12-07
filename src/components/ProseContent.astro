@@ -1,0 +1,9 @@
+---
+/** Page text imported from WordPress (page JSON "contentHtml"), made safe in lib/prose.ts. */
+import { prepareProse } from '../lib/prose'
+
+type Props = { html: string; pageH1: string }
+const { html, pageH1 } = Astro.props
+---
+
+<div class="prose-content" set:html={prepareProse(html, pageH1)} />

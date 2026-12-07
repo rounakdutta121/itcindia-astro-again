@@ -1,0 +1,14 @@
+---
+import { metrics } from '../data/content'
+---
+
+<section class="metrics factory-bg factory-bg--cross" aria-label="Laboratory credentials">
+  <div class="wrap metrics__row">
+    {metrics.map((item) => (
+      <article class="metrics__item">
+        <strong class="display">{item.value}</strong>
+        <span>{item.label}</span>
+      </article>
+    ))}
+  </div>
+</section>

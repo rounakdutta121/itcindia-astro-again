@@ -1,0 +1,24 @@
+---
+import { company, contactSection } from '../data/content'
+import { ContactForm } from './islands/ContactForm'
+---
+
+<section class="contact factory-bg factory-bg--grid is-pattern-on" id="contact">
+  <div class="wrap contact__grid">
+    <div class="contact__copy">
+      <p class="eyebrow">{contactSection.eyebrow}</p>
+      <h2 class="display">{contactSection.title}</h2>
+      <p>{contactSection.text}</p>
+      <div class="contact__facts">
+        <p><strong>Plant</strong>
+          <span>{company.address}</span></p>
+        <p><strong>Phone</strong>
+          <a href={`tel:${company.phone}`}>{company.phoneDisplay}</a></p>
+        <p><strong>Email</strong>
+          <a href={`mailto:${company.email}`}>{company.email}</a></p>
+      </div>
+    </div>
+
+    <ContactForm client:idle />
+  </div>
+</section>

@@ -1,0 +1,237 @@
+{
+  "hero": "/images/page-heroes/anti-static-electrical-resistance-testing.webp",
+  "heroPortrait": "/images/page-heroes/anti-static-electrical-resistance-testing.webp",
+  "generatedIntro": "/images/page-sections/anti-static-electrical-resistance-testing-s1.webp",
+  "generatedMid": "/images/page-sections/anti-static-electrical-resistance-testing-s2.webp",
+  "generatedSections": [
+    "/images/page-sections/anti-static-electrical-resistance-testing-s1.webp",
+    "/images/page-sections/anti-static-electrical-resistance-testing-s2.webp",
+    "/images/page-sections/anti-static-electrical-resistance-testing-s3.webp",
+    "/images/page-sections/anti-static-electrical-resistance-testing-s4.webp",
+    "/images/page-sections/anti-static-electrical-resistance-testing-s5.webp",
+    "/images/page-sections/anti-static-electrical-resistance-testing-s6.webp"
+  ],
+  "category": "mechanical",
+  "action": "KEEP",
+  "note": "1 / 3 | 598 | – | KEEP",
+  "slug": "anti-static-electrical-resistance-testing",
+  "path": "/anti-static-electrical-resistance-testing/",
+  "source": "https://www.itcindia.org/anti-static-electrical-resistance-testing/",
+  "ok": true,
+  "title": "Anti-static Electrical Resistance Testing - Electrical Safety Testing Laboratory",
+  "h1": "Anti-static Electrical Resistance Testing",
+  "description": "Anti-static electrical resistance testing is a critical part of ensuring that any electronic device or system operates safely and efficiently.",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "In the world of digital technology, anti-static electrical resistance testing is a critical part of ensuring that any electronic device or system operates safely and efficiently.",
+        "This type of testing measures the electrical resistance between two points on a given object, which can help identify any potential sources of static electricity.",
+        "It’s important to note that this testing isn’t just for electronic systems—it can also be used in the manufacturing process to ensure that components are properly insulated and won’t cause unwanted electrical shocks.",
+        "In this blog post, we will take a closer look at anti-static electrical resistance testing, what it is, and why it’s important."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is an Anti-static Electrical Resistance Testing?",
+      "paragraphs": [
+        "An anti-static electrical resistance test is a test that measures the ability of a material to dissipate static electricity. The test is performed by applying a high voltage to the material and measuring the resulting current. The material is then classified according to its electrical resistance."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Why is Anti-static Electrical Resistance Testing test important?",
+      "paragraphs": [
+        "This test is important because it helps to ensure that a product is safe to use and will not cause any harm to the user. It also helps to ensure that the product is durable and will last for a long time."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How is the test performed?",
+      "paragraphs": [
+        "When performing anti-static electrical resistance testing, a technician will first take a measurement of the item being tested. This measurement is usually taken with a digital multimeter, and it should be done before and after the item is placed into the anti-static chamber.",
+        "Once the item is in the chamber, the technician will apply a voltage to the item and measure the current that flows through it. The resistance of the item can then be calculated using Ohm’s law."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Who should perform the test?",
+      "paragraphs": [
+        "There are a few factors to consider when deciding who should perform anti-static electrical resistance testing.",
+        "The first is the level of training and experience of the personnel. It is important that the person performing the test has the proper knowledge and skills to do so.",
+        "The second factor is the type of equipment being used. Some types of equipment may require special training or experience to operate.",
+        "Finally, company’s policy on who can perform testing may also play a role in deciding who should do the testing."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What are the benefits of Anti-static Electrical Resistance Testing?",
+      "paragraphs": [
+        "When it comes to protecting your electronics, you can never be too careful. That’s why many companies rely on this testing to ensure their products are safe from harmful static electricity. Static electricity can damage sensitive electronic components, causing them to malfunction or fail entirely. By testing for electrical resistance, companies can identify potential issues before they cause expensive damage. This is a quick and easy way to ensure the safety of your electronics. It’s a small investment that could save you a lot of money in the long run."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Conclusion",
+      "paragraphs": [
+        "Anti-static electrical resistance testing is an important tool for ensuring the safety and reliability of electronic components. It can help to detect potential problems with insulation breakdowns, corrosion, shorts or other issues that could lead to product failure down the road.",
+        "By conducting regular tests on your products, you can rest assured knowing that they are in excellent condition and won’t cause any unexpected issues.",
+        "If you’re looking for a reliable way to test your products before releasing them into the market, anti-static electric resistance testing may be just what you need!"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/anti-static-electrical-resistance-testing/acb51d13536b.webp",
+      "alt": "Coloured test leads connected to a clamped sample in an anti-static resistance test fixture"
+    },
+    {
+      "src": "/images/migrated/anti-static-electrical-resistance-testing/585558e03657.webp",
+      "alt": "Hands positioning a cylindrical electrode on a sample to measure surface resistance"
+    },
+    {
+      "src": "/images/migrated/anti-static-electrical-resistance-testing/45779463bb01.webp",
+      "alt": "Benchtop resistance meter with electrode used for anti-static electrical resistance testing"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/anti-static-electrical-resistance-testing/acb51d13536b.webp",
+      "alt": "Coloured test leads connected to a clamped sample in an anti-static resistance test fixture"
+    },
+    {
+      "src": "/images/migrated/anti-static-electrical-resistance-testing/585558e03657.webp",
+      "alt": "Hands positioning a cylindrical electrode on a sample to measure surface resistance"
+    },
+    {
+      "src": "/images/migrated/anti-static-electrical-resistance-testing/45779463bb01.webp",
+      "alt": "Benchtop resistance meter with electrode used for anti-static electrical resistance testing"
+    }
+  ],
+  "relatedLinks": [
+    {
+      "href": "/control-panel-training-program/",
+      "label": "“Control Panel Training Program”"
+    },
+    {
+      "href": "/ac-dc-rectifier-testing/",
+      "label": "AC DC Rectifier testing"
+    },
+    {
+      "href": "/antenna-and-convertor-testing/",
+      "label": "Antenna and Convertor Testing"
+    },
+    {
+      "href": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+      "label": "Anti Rodent Test as as per TEC/GR/FA/DWC-034/02/AUG-19"
+    },
+    {
+      "href": "/vibration-testing/",
+      "label": "ASTM D999 – Vibration testing of shipping containers"
+    },
+    {
+      "href": "/atex-testing-certification/",
+      "label": "Atex Testing & Certification"
+    },
+    {
+      "href": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+      "label": "Automatic data processing machine- IS 13252(Part 1) IEC-60950"
+    },
+    {
+      "href": "/battery-testing/",
+      "label": "Battery Testing"
+    },
+    {
+      "href": "/biodegradability/",
+      "label": "Biodegradability"
+    },
+    {
+      "href": "/biodegradable-standard/",
+      "label": "Biodegradable Standard"
+    },
+    {
+      "href": "/blog/",
+      "label": "Blog"
+    },
+    {
+      "href": "/blood-pressure-monitor-testing/",
+      "label": "Blood Pressure Monitor Testing"
+    },
+    {
+      "href": "/cable-gland-testing/",
+      "label": "Cable Gland Testing"
+    },
+    {
+      "href": "/cable-tray-testing-laboratory/",
+      "label": "Cable Tray Testing"
+    },
+    {
+      "href": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+      "label": "Calibrate your Photometric equipment (Integrating sphere) to pass ALL third party Inspecti"
+    },
+    {
+      "href": "/calibrating-a-uv-intensity-meter/",
+      "label": "Calibrating a UV intensity Meter"
+    },
+    {
+      "href": "/calibration-for-impulse-measuring-system/",
+      "label": "Calibration for Impulse Measuring System"
+    },
+    {
+      "href": "/calibration-of-electrical-fast-transients/",
+      "label": "Calibration of Electrical Fast Transients"
+    },
+    {
+      "href": "/calibration-of-humidity-chamber/",
+      "label": "calibration of humidity chamber"
+    },
+    {
+      "href": "/calibration-of-humidity-sensor/",
+      "label": "CALIBRATION OF HUMIDITY SENSOR"
+    },
+    {
+      "href": "/calibration-of-micrometer/",
+      "label": "calibration of micrometer"
+    },
+    {
+      "href": "/calibration-of-pressure-gauge/",
+      "label": "CALIBRATION OF PRESSURE GAUGE"
+    },
+    {
+      "href": "/calibration-of-profile-projectors/",
+      "label": "CALIBRATION OF PROFILE PROJECTORS"
+    },
+    {
+      "href": "/calibration-of-surge-generator/",
+      "label": "Calibration of Surge Generators"
+    }
+  ],
+  "seoTitle": "Anti-Static Electrical Resistance Testing | ITC India",
+  "metaDescription": "Anti-static (ESD) resistance testing of materials, flooring and products: surface and volume resistance measurements at ITC India. Testing since 2009.",
+  "canonical": "https://www.itcindia.org/anti-static-electrical-resistance-testing/",
+  "robots": "index, follow",
+  "sheetAction": "KEEP",
+  "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
+  "wpType": "page",
+  "datePublished": "2023-02-14T10:40:46+00:00",
+  "dateModified": "2023-02-14T10:40:47+00:00",
+  "heroAlt": "Surface resistance electrodes on a floor tile",
+  "ogImage": "/og/anti-static-electrical-resistance-testing.jpg",
+  "ogImageWidth": 1200,
+  "ogImageHeight": 630
+}

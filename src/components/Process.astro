@@ -1,0 +1,19 @@
+---
+import { processSteps } from '../data/content'
+---
+
+<section class="process factory-bg factory-bg--chevron factory-bg--on-dark" id="process">
+  <div class="wrap">
+    <header class="process__head">
+      <p class="eyebrow">How it works</p>
+      <h2 class="display">How Testing Works at ITC India</h2>
+    </header>
+    <ol class="process__line">
+      {processSteps.map((step) => (
+        <li class="process__step"><span class="process__num">{step.step}</span>
+          <h3>{step.title}</h3>
+          <p>{step.text}</p></li>
+      ))}
+    </ol>
+  </div>
+</section>

@@ -1,0 +1,10 @@
+---
+/** Scraped text with <a href> links: the links become real (resolved) links, the rest stays text. */
+import { linkedParts } from '../../lib/migrated'
+import SiteLink from '../SiteLink.astro'
+
+type Props = { text: string }
+const parts = linkedParts(Astro.props.text)
+---
+
+{parts.map((p) => ('href' in p ? <SiteLink href={p.href} class="migrated-inline-link">{p.label}</SiteLink> : p.text))}

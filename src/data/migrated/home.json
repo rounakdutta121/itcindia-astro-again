@@ -1,0 +1,20 @@
+{
+  "path": "/",
+  "slug": "home",
+  "ok": false,
+  "seoOnly": true,
+  "source": "https://www.itcindia.org/",
+  "sections": [],
+  "images": [],
+  "hero": null,
+  "seoTitle": "NABL Accredited Electrical Safety Testing Lab | ITC India",
+  "metaDescription": "NABL-accredited electrical safety & product testing lab in India. EMC, IP, vibration, battery, medical & calibration testing. Get a quote. Testing since 2009.",
+  "h1": "Electrical Safety Testing Laboratory",
+  "canonical": "https://www.itcindia.org/",
+  "robots": "index, follow",
+  "sheetAction": "REWRITE",
+  "contentTask": "KEEP staging home page (built to spec). Add SEO fields; H1 = \"Electrical Safety Testing Laboratory\".",
+  "wpType": "page",
+  "datePublished": "2020-11-09T08:29:22+00:00",
+  "dateModified": "2026-07-23T11:49:20+00:00"
+}

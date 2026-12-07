@@ -1,0 +1,321 @@
+﻿Priority,Page URL,H1,Page type,Template on new site,Emphasised phrases on old site (body text),Kept,Now a heading / table header,Lost (plain text now),Text not found on new page,Still prominent %,Lost: standards,Lost: accreditation,Lost: contact/CTA,Lost: lead-in labels,Examples of lost phrases
+High,http://localhost:4321/atex-testing-certification/,ATEX Testing & Certification in India,handcrafted page,handcrafted,219,1,7,71,140,10%,1,0,0,1,EN/IEC/IS 60079-0 : Explosive atmospheres – Part 0: Equip… | Opening time test * | Capacitance discharge timing test *
+High,http://localhost:4321/stationary-lead-acid-battery/,Stationary Lead Acid Battery,blog post,section template,96,0,22,72,2,23%,1,0,0,1,Objective of IEC 60896-22 :- It specify the methods of te… | In a static location: not generally moved from place to p… | There is a list of tests performed on the batteries for s…
+High,http://localhost:4321/drone-information-security-testing/,Drone Information Security Testing,service page,section template,56,0,17,31,8,35%,0,1,0,20,Technical Findings: | Introduction: | 3.2. “Will testing void my warranty or violate aviation l…
+High,http://localhost:4321/iot-embedded-system-testing-services/,IoT & Embedded System Testing Services,blog post,section template,68,0,3,62,3,5%,7,2,0,3,"CE, FCC, BIS, ISO/IEC 29119 | NABL-accredited | ISO/IEC/IEEE 29119"
+High,http://localhost:4321/spectroradiometer-wavelength-calibration-services/,Spectroradiometer Wavelength Calibration Services,blog post,section template,44,0,3,41,0,7%,2,3,5,10,Contact: | Email: | Want to learn more about our lighting and optical calibra…
+High,http://localhost:4321/electrical-surgical-unit-esu/,Electrical Surgical Unit (ESU),blog post,section template,56,0,7,49,0,13%,3,3,3,0,NABL-Accredited Lab | IEC 60601-2-2 | IEC 60601-1
+High,http://localhost:4321/chemical-testing-and-analysis/,Chemical Testing and Analysis Lab,service page,section template,19,0,6,13,0,32%,10,0,0,1,ISO 10540-3 | ISO 24047 | IS 10500
+High,http://localhost:4321/swaat-testing/,SWAAT Testing,blog post,section template,59,0,16,39,4,29%,0,1,0,1,Industry-Certified Methodology | (Sea Water Acetic Acid Test) – The Future of Corrosion Re… | SWAAT (Sea Water Acetic Acid Test)
+High,http://localhost:4321/secondary-battery-and-their-application/,Different Types of Secondary Battery and their application,blog post,section template,27,0,0,27,0,0%,5,1,6,2,any query related battery testing as per IS/IEC standards… | or email us on | info@itcindia.org
+High,http://localhost:4321/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/,CMP Series Pyranometer Calibration: Ensuring Precision in Solar Measurements,blog post,section template,44,0,10,31,3,24%,2,1,3,1,Contact ITC India Pvt Ltd: | ISO 17025-accredited | ISO 9060 and ISO 9847
+High,http://localhost:4321/particle-counter-calibration/,Particle Counter Calibration,service page,section template,17,0,3,14,0,18%,2,1,0,11,Internationally Recognized Standards: | ISO 21501-4: | ISO 11171:
+High,http://localhost:4321/iec-61000-6-1-emc-testing/,IEC 61000-6-1 EMC Immunity Testing in India,service page,section template,12,0,1,11,0,8%,8,0,0,1,"IEC 61000-6-1:2016, Edition 3.0 | Electrostatic discharge immunity — IEC 61000-4-2 | Radiated RF electromagnetic-field immunity — IEC 61000-4-3"
+High,http://localhost:4321/power-supply-equipment-testing/,Power Supply Equipment Testing,service page,section template,21,0,6,14,1,30%,0,0,0,10,Power Interface:- | Durability Test:- | Protection From Electric:-
+High,http://localhost:4321/iec-60034-5-electrical-machines/,IEC 60034-5 – Electrical Machines Safety & Protection Standard,service page,section template,22,0,1,19,2,5%,2,0,0,2,IEC 60034 series | IEC 60034-5 | Insulation Classes:
+High,http://localhost:4321/iec-61537-testing-ensuring-reliability-in-cable-tray-systems/,IEC 61537 Testing: Ensuring Reliability in Cable Tray Systems,blog post,section template,23,0,0,23,0,0%,3,0,0,8,IEC 61537 | IEC 60364 | IEC 61537 tells you the “how well”
+High,http://localhost:4321/electrical-testing-for-automotive-components-2/,Electrical Testing for Automotive Components,service page,section template,8,0,0,8,0,0%,8,0,0,5,AIS : 048/IEC 60254 | IEC 62969-1: | IEC 60721-3-5:
+High,http://localhost:4321/electronic-push-button-telephone-testing/,Electronic Push Button Telephone Testing,service page,section template,11,0,2,9,0,18%,0,0,0,8,Protection From Electric:- | Shock And Energy Hazards:- | Stability:-
+High,http://localhost:4321/iec-61373-vibration-testing/,IEC 61373 Vibration & Shock Testing for Railway Equipment,service page,section template,7,0,0,7,0,0%,3,0,0,5,IEC 61373 vibration testing | IEC 61373:2026 vibration and shock testing | IEC 61373:2026
+High,http://localhost:4321/secondary-cells-and-batteries/,Secondary cells and batteries,blog post,section template,23,0,4,12,7,25%,4,1,6,0,ITC India Electrical Safety Testing Laboratory Accreditat… | info@itcindia.org | ) or Visit our Website (
+High,http://localhost:4321/luminaire-ip-testing-ensuring-quality-and-safety/,Luminaire IP Testing: Ensuring Quality and Safety,service page,section template,8,0,0,8,0,0%,0,0,0,8,Safety: | Performance: | Compliance:
+Medium,http://localhost:4321/automatic-data-processing-machine-is-13252part-1-iec-60950/,Automatic Data Processing Machine Testing – IS 13252 (Part 1) / IEC 60950,service page,section template,14,1,0,11,2,8%,2,4,0,0,IS 13252 (Part 1) | Bureau of Indian Standards (BIS) | Compulsory Registration Scheme (CRS)
+Medium,http://localhost:4321/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/,IP65 Testing: What It Means and How It Is Done,blog post,section template,27,0,4,23,0,15%,4,1,0,1,"IP65 testing (Ingress Protection 65) | IP65, or Ingress Protection 65 | Why IP65 Testing Matters for Your Gadgets"
+Medium,http://localhost:4321/laser-power-meter-calibration/,Laser Power Meter Calibration,blog post,section template,28,0,0,28,0,0%,0,0,2,0,Contact | Email | calibration
+Medium,http://localhost:4321/reach-certification-services/,REACH Certification Services,blog post,section template,28,0,2,26,0,7%,0,1,3,0,IUCLID technical dossier | Call Now | Email
+Medium,http://localhost:4321/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/,IEC 60601-2-19:2020 Infant Incubators,service page,section template,21,0,0,15,6,0%,0,0,0,3,Class I: | Class II: | Class III:
+Medium,http://localhost:4321/cispr-11-en-55011/,CISPR 11/ EN 55011,blog post,section template,30,0,12,18,0,40%,3,0,0,0,"CISPR 11 is a broadly used international standard for ele… | CISPR 11 applies to a very huge variety of equipment incl… | CISPR 11, EN 55011 is a standard covering radiated and co…"
+Medium,http://localhost:4321/iso-20653-ip-testing/,ISO 20653 IP Testing for Automotive Electrical Equipment,service page,section template,9,0,0,9,0,0%,5,0,0,1,"ISO 20653 IP testing for automotive electrical and electr… | ISO 20653:2023, Edition 3 | IP5KX and IP6KX"
+Medium,http://localhost:4321/precision-calibration-of-standard-lamps/,Precision Calibration of Standard Lamps,blog post,section template,31,0,3,26,2,10%,0,0,2,0,Types of Standard Lamps (Is your Standard calibrated ? if… | info@itcindia.org | ) and Their Calibration Needs
+Medium,http://localhost:4321/jss-55555-2012-mil-std-461-g/,JSS 55555 Environmental & MIL-STD-461G EMC Testing,service page,section template,9,0,0,9,0,0%,4,1,0,2,"JSS 55555 environmental testing and MIL-STD-461G EMC testing | JSS 55555:2012 is now a superseded revision | JSS 55555:2025, Fifth Revision"
+Medium,http://localhost:4321/cable-tray-safe-working-load-test-swl/,Cable tray Safe Working Load Test (SWL),blog post,section template,16,0,0,16,0,0%,0,1,0,0,ITC is a photometric calibration lab which owns a number … | Safe working load is one of the mechanical requirements a… | No mechanical defects or failure are observed when tested…
+Medium,http://localhost:4321/emc-emi-testing/,EMC / EMI Testing Laboratory in India,service page,section template,14,0,3,9,2,25%,0,0,0,4,We can do the following EMC testing on your product. | EMC: | EME:
+Medium,http://localhost:4321/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/,Integrating Sphere Calibration for Photometric Measurements,service page,section template,21,0,2,11,8,15%,0,0,0,0,Do you face customer audits of third party inspections ? … | Accurate test result. | Ready to shine a light on precision? Reserve your spot to…
+Medium,http://localhost:4321/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/,ISO 80601-2-61:2017 Pulse Oximeter Equipment Requirements,service page,section template,11,0,0,11,0,0%,0,0,0,6,There are two types of pulse oximeters: | The intended use of the equipment: | The accuracy and precision of the equipment:
+Medium,http://localhost:4321/testing-of-micro-wave-ovens/,Microwave Oven Testing,service page,section template,10,0,1,9,0,10%,0,0,0,7,Temperature Hazard: | Metal Object: | Direct Microwave Exposure:
+Medium,http://localhost:4321/face-mask-testing-lab/,N95 / EN 149 Face Mask Testing Lab,service page,section template,10,0,2,8,0,20%,1,0,0,5,Annex B of EN 14683:2019 | Cloth: | Surgical or Procedure Masks:
+Medium,http://localhost:4321/rdso-photometry-testing-led-luminaries/,RDSO Photometry Testing for Railway LED Luminaires,service page,section template,8,0,0,8,0,0%,0,0,0,6,RDSO photometry testing for LED luminaires | Luminous flux: | Luminous efficacy:
+Medium,http://localhost:4321/room-heater-testing/,Room Heater Testing,service page,section template,27,0,15,11,1,58%,0,0,0,1,"Test | For your better understanding, we are going to show you t… | Room Heater Test report"
+Medium,http://localhost:4321/what-is-photometry-testing/,What is Photometry Testing?,service page,section template,10,0,2,8,0,20%,0,0,1,6,If you’re Buyers Demanding for Photometry Testing– Contac… | Luminous Flux: | Illuminance:
+Medium,http://localhost:4321/battery-testing/,Battery Testing Lab – IS 1651 & IEC 60896,service page,section template,13,0,4,9,0,31%,0,0,0,1,Test of capacity (12.5) test of voltage during discharge … | Ampere-hour and watt hour efficiency tests (clause 12.9): | Test for loss of capacity on storage (clause 12.7)
+Medium,http://localhost:4321/earthing-enhancing-testing-according-to-iec-62561-72018/,Earthing Enhancing Testing According to IEC 62561-7:2018,service page,section template,7,0,0,7,0,0%,0,0,0,7,a) Electrical conductivity of the soil: | b) Impulse current injection: | c) Power frequency current injection:
+Medium,http://localhost:4321/en-301-489-1-testing/,EN 301 489-1 EMC Testing for Radio Equipment,service page,section template,6,0,0,6,0,0%,3,0,0,0,EN 301 489-1 testing for radio equipment and wireless pro… | ETSI EN 301 489-1 V2.2.3 | ETSI EN 301 489-1 V2.2.3 (2019-11)
+Medium,http://localhost:4321/iec-60269-2-low-voltage-fuses/,IEC 60269-2 Low-voltage fuses,blog post,section template,18,0,6,11,1,35%,3,1,0,0,BS 88 | BS 88 Offset blade | UL 248 Class J & class L
+Medium,http://localhost:4321/ip-66-ingress-protection-testing/,IP 66 – Ingress Protection Testing,service page,section template,7,0,0,7,0,0%,0,0,0,4,Dust resistance test: | water resistance test: | During wet testing
+Medium,http://localhost:4321/iec-60335-1-safety-testing-india/,IEC 60335-1 Safety Testing for Household Appliances in India,service page,section template,5,0,0,5,0,0%,4,0,0,2,"IEC 60335-1 safety testing for household and similar elec… | IEC 60335-1 or IS 302 Part 1 appliance safety testing | IEC 60335-1:2020, Edition 6.0"
+Medium,http://localhost:4321/nabl-scope-certificate-india/,NABL Accredited Testing Laboratory in India,service page,section template,6,0,1,5,0,17%,1,4,0,0,NABL-accredited testing and calibration laboratory | ISO/IEC 17025 | National Accreditation Board for Testing and Calibration …
+Medium,http://localhost:4321/cable-tray-testing-laboratory/,Cable Tray Testing,service page,section template,12,0,4,6,2,40%,0,0,0,0,Test type I | Test type II | Test type III
+Medium,http://localhost:4321/ip42-protection-rating-testing/,IP42 Protection Rating & IEC 60529 Testing,service page,section template,7,0,0,7,0,0%,1,0,0,0,IP42 rating | 1 mm diameter test wire or probe | 15° on either side of the vertical
+Medium,http://localhost:4321/non-destructive-testing-ndt/,Non-Destructive Testing (NDT),service page,section template,7,0,0,6,1,0%,1,3,0,0,"ITC INDIA is ISO 17025 Accredited lab for All type of Tes… | recognized | by NABL, TEC & BIS."
+Medium,http://localhost:4321/ip-68-upto-5bar-testing/,IP68 Testing Up to 5 Bar | IEC 60529 Lab | ITC India,service page,section template,4,0,0,4,0,0%,3,0,1,0,"IP6X dust ingress testing | IP68 itself does not automatically require testing at 5 bar. | “IP68 up to 5 bar,”"
+Medium,http://localhost:4321/iso-17088-testing-plastics-organic-recycling-compostable-plastics/,ISO 17088 Compostable Plastics Testing,service page,section template,12,0,3,8,1,27%,1,0,0,1,"ISO 17088 Testing Plastics — Organic recycling — composta… | There is many benefits of organic recycling, including:- | reduce"
+Medium,http://localhost:4321/jss-50101-testing/,JSS 50101 Environmental Testing for Electronic Components,service page,section template,5,0,1,4,0,20%,3,0,0,2,JSS 50101:2022 (Second Revision) | JSS 50101:2022 Test No. 11 | JSS 50101 environmental testing
+Medium,http://localhost:4321/en-301-489-52-v1-2-1-testing/,EN 301 489-52 EMC Testing for Cellular & 5G User Equipment,service page,section template,4,0,0,4,0,0%,3,0,0,0,"EN 301 489-52 EMC testing in India | EN 301 489-52 V1.3.1 | EN 301 489-52 cellular, LTE or 5G EMC testing in India"
+Medium,http://localhost:4321/high-frequency-surgical-equipment/,What are High Frequency Surgical Equipment?,blog post,section template,9,0,0,9,0,0%,2,0,2,0,IEC 60601-2-22 | IEC 60601-1 | info@itcindia.org
+Medium,http://localhost:4321/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019/,EMC/EMI Testing as per CISPR 11:2019,service page,section template,7,0,2,5,0,29%,0,0,0,4,Group 1 Equipment: G | Group 2 Equipment: | Class A:
+Medium,http://localhost:4321/ip-testing-laboratory-india/,IP Testing Laboratory (IEC 60529),service page,section template,5,0,1,4,0,20%,0,1,1,2,If you have any query regarding IP Testing and Certificat… | We are waiting for your earliest reply.You can Call or Ma… | ITC can do Electrical Safety testing against IP Testing f…
+Medium,http://localhost:4321/iso-7175-testing/,ISO 7175 Testing,blog post,section template,17,0,5,10,2,33%,1,0,1,1,before and after testing as per ISO 7175 part 2 | info@itcindia.org | Part 2: Test Methods of Children Cots and Folding cots fo…
+Medium,http://localhost:4321/mil-std-810-g-test-method-505-5-solar-radiation-sunshine/,MIL-STD-810 Solar Radiation Testing,service page,section template,8,0,0,8,0,0%,0,1,0,0,"ITC is accredited by NABL, TEC & BIS. | Step 1. | Step 2."
+Medium,http://localhost:4321/testing-of-luminaries-by-itc-india-pvt-ltd/,Testing of Luminaries by ITC India Pvt Ltd,blog post,section template,15,2,2,11,0,27%,0,0,1,0,b.vig@itcindia.org | performance testing | testing Laboratory
+Medium,http://localhost:4321/calibration-of-electrical-fast-transients/,Calibration of Electrical Fast Transients,service page,section template,14,0,9,5,0,64%,0,0,1,0,Load @ 5 KHz | Calibration at coaxial 50 Ohm output of the simulator wit… | Calibration at coaxial 50 Ohm output of the simulator wit…
+Medium,http://localhost:4321/electric-shaver-safety-testing/,IEC 60335-2-8 Electric Shaver Safety Testing in India,service page,section template,3,0,0,3,0,0%,3,0,0,2,"IEC 60335-2-8 testing for electric shavers, hair clippers… | IEC 60335-2-8:2022 electric shaver and hair clipper safet… | IEC 60335-2-8:2022, Edition 7.0"
+Medium,http://localhost:4321/electrical-kitchen-machine-testing/,IEC 60335-2-14 Electrical Kitchen Machine Safety Testing,service page,section template,3,0,0,3,0,0%,3,0,0,2,"IEC 60335-2-14 testing for electrical kitchen machines | IEC 60335-2-14:2025 electrical kitchen machine testing | IEC 60335-2-14:2025, Edition 7.0"
+Medium,http://localhost:4321/iec-60068-2-6-vibration-testing-2-2/,IEC 60068-2-6 Sine Vibration Testing Services in India,service page,section template,4,0,0,4,0,0%,2,0,0,1,IEC 60068-2-6 vibration testing in India | IEC 60068-2-6 sine vibration testing in India | Test Fc: Vibration (sinusoidal)
+Medium,http://localhost:4321/iec-60335-2-12-warming-plate-testing-india/,IEC 60335-2-12 Safety Testing for Electric Warming Plates,service page,section template,3,0,0,3,0,0%,3,0,0,2,"IEC 60335-2-12 testing for electric warming plates, warmi… | IEC 60335-2-12:2024, Edition 6.0 | IEC 60335-2-12:2024 warming plate safety testing"
+Medium,http://localhost:4321/iec-60335-2-23-testing/,IEC 60335-2-23 Hair Care Appliance Testing India,service page,section template,3,0,0,3,0,0%,3,0,0,0,IEC 60335-2-23 testing in India | IS 302 (Part 2/Sec 23) | IEC 60335-2-23 or IS 302-2-23 hair-care appliance testing…
+Medium,http://localhost:4321/iec-60601-1-2-emc-testing/,IEC 60601-1-2 EMC Testing for Medical Electrical Equipment,service page,section template,6,0,1,5,0,17%,2,0,0,1,"IEC 60601-1-2:2014 + AMD1:2020, Edition 4.1 | CISPR 11 | basic safety and essential performance"
+Medium,http://localhost:4321/iec-80601-2-74/,ISO 80601-2-74 Respiratory Humidifier Testing | ITC India,service page,section template,4,0,1,3,0,25%,3,0,0,2,"ISO 80601-2-74 testing support for respiratory humidifyin… | ISO 80601-2-74:2026 | ISO 80601-2-74:2026, Edition 3"
+Medium,http://localhost:4321/ip-testing-procedure/,IP Testing Procedure,service page,section template,34,0,26,8,0,76%,0,0,0,0,Protected against | Definition | IP X5 and IPX6
+Medium,http://localhost:4321/washing-machine-safety-testing/,IEC 60335-2-7 Washing Machine Safety Testing in India,service page,section template,3,0,0,3,0,0%,3,0,0,2,"washing machine safety testing as per IEC 60335-2-7 | IEC 60335-2-7:2024, Edition 9.0 | IEC 60335-2-7:2024 washing machine safety testing"
+Medium,http://localhost:4321/about-us/,About Us,handcrafted page,handcrafted,22,0,0,3,19,0%,0,1,1,2,NABL-accredited | Email: | Website:
+Medium,http://localhost:4321/bs-en-iec-60335-2-16/,BS EN/ IEC 60335-2-16,blog post,section template,8,0,0,8,0,0%,0,1,0,0,NABL acceridited Lab | Resonable testing fees | Express testing facility available
+Medium,http://localhost:4321/bs-en-iec-60335-2-7/,BS EN/ IEC 60335-2-7 Household and similar electrical appliances,blog post,section template,12,0,0,8,4,0%,0,1,0,0,NABL acceridited Lab | Attractive testing fees | Express testing facility available
+Medium,http://localhost:4321/iec-61000-6-3-emc-testing/,IEC 61000-6-3 EMC Emissions Testing for Residential Equipment,service page,section template,4,0,0,4,0,0%,2,0,0,0,IEC 61000-6-3 EMC testing in India | IEC 61000-6-3 EMC emissions testing in India | emissions
+Medium,http://localhost:4321/iec-62368-1-2023-testing/,IEC 62368-1:2023 Testing,service page,section template,7,0,2,4,1,33%,2,0,0,0,IEC 62368-1 | ITC (India) Pvt Ltd: Your Partner in IEC 60950 Testing an… | product-specific safety requirements to a hazard-based ap…
+Medium,http://localhost:4321/ul-50e-testing/,UL 50E Testing Services for Electrical Enclosures,service page,section template,4,0,0,4,0,0%,2,2,0,0,"UL 50E testing in India | UL 50E electrical enclosure testing in India | 1, 2, 5, 12, 12K and 13"
+Low,http://localhost:4321/iec-60269-general-rules-low-voltage-power-fuses/,IEC 60269 General Rules Low-voltage power fuses,blog post,section template,13,0,2,9,2,18%,1,0,0,0,IEC 60269 | Scope | The application category is of 2 digit code.
+Low,http://localhost:4321/calibration-of-voltage-dips-and-short-interruption/,Calibration of Voltage Dips and Short Interruption,service page,section template,13,0,7,6,0,54%,0,0,0,0,"Figure 1a) and Figure 1b | Table 1, | short interruptions,"
+Low,http://localhost:4321/iec-61010-2-101-testing-services/,IEC 61010-2-101 Testing for In Vitro Diagnostic (IVD) Equipment,service page,section template,3,0,0,3,0,0%,2,0,0,0,IEC 61010-2-101 testing in India | IEC 61010-2-101 IVD equipment testing in India | in vitro diagnostic medical purposes
+Low,http://localhost:4321/ip55-protection-rating-testing/,IP55 Rating Testing Lab in India | IEC 60529 | ITC India,service page,section template,5,0,0,5,0,0%,0,0,0,0,6.3 mm nozzle | 12.5 litres per minute ±5% | dust protected
+Low,http://localhost:4321/ip56-protection-rating-testing/,IP56 Testing Lab in India | IEC 60529 | ITC India,service page,section template,5,0,0,5,0,0%,0,0,0,0,12.5 mm diameter nozzle | 100 litres per minute ±5% | first digit “5”
+Low,http://localhost:4321/ip69k-protection-rating-testing/,IP69K Testing Lab in India | ISO 20653 | ITC India,service page,section template,3,0,0,3,0,0%,2,0,0,0,IP69K | ISO 20653 | first characteristic numeral 6
+Low,http://localhost:4321/lm-79-testing/,LM-79 Testing Laboratory in India,service page,section template,4,0,0,4,0,0%,0,0,0,1,LM-79 Testing provides us with the following parameters: | Download LM-79 Testing Report. | What does it cover and what it does not cover?
+Low,http://localhost:4321/testing-of-packing-for-transportations-lithium-ion-batteries/,Packaging Testing for Transportation of Lithium ion Batteries,service page,section template,6,0,0,6,0,0%,0,0,0,1,"For each model of battery, there are different requiremen… | UN3480 | UN3482"
+Low,http://localhost:4321/what-is-nema-certification/,What is NEMA Certification?,blog post,section template,10,0,1,9,0,10%,0,0,0,0,"Undamaged by the External Formation of Ice. | Not Dustproof, Snowproof, or Sleetproof. | External Mechanism(s) remain Operable When Ice Laden"
+Low,http://localhost:4321/electric-cable-testing-for-photovoltaic-systems/,Electric Cable Testing for Photovoltaic Systems,service page,section template,5,0,2,3,0,40%,0,1,0,0,"ITC is accredited by NABL, TEC & BIS. | ITC INDIA is the best maintained and Managed Electrical &… | ITC India Pvt Ltd"
+Low,http://localhost:4321/flammability-test-on-conveyor-belt-en-iso-340/,Flammability Test on Conveyor Belt EN ISO 340,service page,section template,2,0,0,2,0,0%,2,1,0,0,ITC (ISO/IEC 17025 accredited) Testing laboratory Provide… | EN ISO 340 Conveyor belts — Laboratory scale flammability…
+Low,http://localhost:4321/iec-60335-2-3-safety-testing-india/,IEC 60335-2-3 Electric Iron Safety Testing in India,service page,section template,3,0,1,2,0,33%,2,0,0,1,"IEC 60335-2-3 testing for electric irons | IEC 60335-2-3:2022+A1:2025, Edition 7.1"
+Low,http://localhost:4321/iec-60601-2-20-testing/,IEC 60601-2-20 Testing for Infant Transport Incubators,service page,section template,4,0,2,2,0,50%,2,0,0,2,IEC 60601-2-20:2020 + AMD1:2023 | IEC 60601-2-20:2020 + Amendment 1:2023
+Low,http://localhost:4321/iec-61010-2-010-testing/,IEC 61010-2-010 Testing Laboratory in India,service page,section template,2,0,0,2,0,0%,2,0,0,0,IEC 61010-2-010 testing in India | IEC 61010-2-010 testing quotation in India
+Low,http://localhost:4321/iec-61010-2-011-testing/,IEC 61010-2-011 Testing for Laboratory Refrigerating Equipment,service page,section template,2,0,0,2,0,0%,2,0,0,0,IEC 61010-2-011 testing in India | IEC 61010-2-011 laboratory refrigerating equipment testin…
+Low,http://localhost:4321/iec-61010-2-051-testing/,IEC 61010-2-051 Testing for Laboratory Mixing & Stirring Equipment,service page,section template,2,0,0,2,0,0%,2,0,0,0,IEC 61010-2-051 testing in India | IEC 61010-2-051 laboratory mixing and stirring equipment …
+Low,http://localhost:4321/midmeasuring-instrument-directive-instruction/,MID (Measuring Instrument Directive),service page,section template,4,0,0,2,2,0%,1,1,0,1,All measuring instruments that fall under the scope of th… | – Specific requirements for utility meters-EN ISO21969:2013
+Low,http://localhost:4321/safety-testing-for-face-shield-mask-respirators-mask/,Safety Testing for Face Shield/Mask/Respirators Mask,service page,section template,3,0,0,3,0,0%,0,0,0,3,N 95 Mask: | Face Shield: | Surgical Mask:
+Low,http://localhost:4321/sodium-ion-cell-battery-testing/,Sodium-ion Cell/Battery Testing,service page,section template,7,0,0,3,4,0%,0,0,0,0,Charge/discharge testing | Open-circuit voltage testing | impedance testing
+Low,http://localhost:4321/solar-radiation-testing/,Solar Radiation Testing as per MIL-STD-810H and IEC 60068,service page,section template,4,0,1,3,0,25%,1,0,0,0,IEC 60068-2-5 | solar radiation testing services | MIL-STD-810H Method 505.7
+Low,http://localhost:4321/astm-d999-vibration-testing-of-shipping-containers/,ASTM D999 – Vibration Testing of Shipping Containers,service page,section template,3,0,0,3,0,0%,0,0,0,0,random vibration test | sinusoidal vibration test | fixed-frequency resonance search method
+Low,http://localhost:4321/calibrating-a-uv-intensity-meter/,Calibrating a UV intensity Meter,service page,section template,4,0,0,3,1,0%,0,0,0,2,Wavelength: | Irradiance: | UV Energy Density
+Low,http://localhost:4321/corrosion-testing/,Corrosion Testing,service page,section template,3,0,0,2,1,0%,1,1,0,0,The ITC India Pvt. Ltd. has been assessed by NABL and mee… | Typical coatings that can be evaluated with this method are
+Low,http://localhost:4321/crash-test-as-per-iec-61010-1/,Crash Test as per IEC 61010-1,service page,section template,4,0,0,4,0,0%,0,0,0,0,crash test | Firstly | Secondly
+Low,http://localhost:4321/environmental-testing-services/,Environmental Testing,service page,section template,8,0,5,2,1,71%,0,1,0,1,The list of test facility which can be performed by ITC I… | Standards
+Low,http://localhost:4321/iec-60601-2-10/,IEC 60601-2-10 Testing Lab for TENS & EMS | ITC India,service page,section template,4,0,1,3,0,25%,1,0,0,1,"IEC 60601-2-10:2012 + AMD1:2016 + AMD2:2023, Edition 2.2 | TENS devices | EMS devices"
+Low,http://localhost:4321/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/,IEC 61439-1 Low-voltage switchgear and controlgear assemblies,blog post,section template,12,0,7,4,1,64%,1,0,0,3,IEC 61439-1 | Part 1: General rules | Scope:
+Low,http://localhost:4321/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/,IEC 62471 Photobiological Safety of Lamps and Lamp Systems,service page,section template,5,0,0,3,2,0%,0,0,0,2,Part 2: Minimum requirements for safe operation | 3) Mitigation measures: | Part 1: Assessment of blue light hazard from solid-state …
+Low,http://localhost:4321/importance-of-emi-emc-proof-pcb-design/,Importance of EMI/EMC-proof PCB Design,service page,section template,11,0,5,4,2,56%,0,0,0,0,Consequences of EMI/EMC issues in PCBs | Twelve years | trained over 500 students and professionals
+Low,http://localhost:4321/is-9537-conduits-testing/,IS 9537 conduits testing,blog post,section template,10,0,5,5,0,50%,0,0,1,0,info@itcindia.org | Electrical safety testing | ITC India pvt ltd
+Low,http://localhost:4321/iso-10218-1-industrial-robots/,ISO 10218-1 Industrial Robots,service page,section template,6,0,1,5,0,17%,0,0,0,0,Manipulator | End effector | Work envelope
+Low,http://localhost:4321/iso-10218-robotics-safety-testing/,ISO 10218 Safety Testing for Industrial Robots & Robot Cells,service page,section template,6,0,3,3,0,50%,1,0,0,1,ISO 10218-1:2025 or ISO 10218-2:2025 safety testing | industrial robots | industrial robot applications and robot cells
+Low,http://localhost:4321/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/,ITC India Pvt Ltd Receives NABL and BIS Accreditation,blog post,section template,9,0,4,5,0,44%,0,0,1,0,info@itcindia.org | Adaptor | LED Drivers
+Low,http://localhost:4321/mil-std-810h-vibration-shock-testing/,MIL-STD-810H Vibration & Shock Testing Laboratory in India,service page,section template,4,0,0,4,0,0%,0,0,0,0,MIL-STD-810H vibration and shock testing in India | Method 514.8 | Method 516.8
+Low,http://localhost:4321/recyclability-test/,Recyclability Test,service page,section template,11,0,6,4,1,60%,0,0,0,0,CEPI recyclability | pulping | screening
+Low,http://localhost:4321/calibration-for-impulse-measuring-system/,Calibration for Impulse Measuring System,service page,section template,2,0,0,2,0,0%,0,0,0,0,Dynamic calibration | Static calibration
+Low,http://localhost:4321/calibration-of-lux-meter/,Calibration of Lux Meter,blog post,section template,3,0,0,3,0,0%,0,1,0,0,ITC is a photometric calibration lab which owns a number … | Illuminance meter or Lux meter is used to measure the amo… | It needs to be calibrated to ensure that it reads accurat…
+Low,http://localhost:4321/household/,Household Appliance Testing Laboratory India,service page,section template,2,0,0,2,0,0%,0,0,0,0,household appliance testing services in India | household appliance testing in India
+Low,http://localhost:4321/how-can-you-avoid-emc-failure/,How can you avoid EMC Failure?,blog post,section template,3,0,0,3,0,0%,0,0,1,0,info@itcindia.org | EMC testing | www.itcindia.org
+Low,http://localhost:4321/iec-60335-11-particular-requirements-for-tumble-dryers/,IEC 60335-2-11 Particular Requirements for Tumble Dryers,service page,section template,4,0,0,4,0,0%,0,0,0,0,vented tumble dryer | condenser tumble dryer | Heat pump tumble dryers
+Low,http://localhost:4321/iec-60571-testing-services-india/,IEC 60571 Testing Services for Railway Electronic Equipment in India,service page,section template,2,0,0,2,0,0%,1,0,0,0,IEC 60571 testing services | Railway applications – Electronic equipment used on rolli…
+Low,http://localhost:4321/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants/,IEC 60601-2-5 Testing for Ultrasonic Physiotherapy Equipment,service page,section template,3,0,1,2,0,33%,1,0,0,1,"IEC 60601-2-5:2009, Edition 3.0 | ultrasonic physiotherapy equipment"
+Low,http://localhost:4321/iec-60896-11/,IEC 60896-11 Stationary Lead-Acid Batteries Part 11,blog post,section template,6,0,2,3,1,40%,0,0,0,0,endurance test | Capacity test | charge retention test
+Low,http://localhost:4321/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/,IEC 61326 Electromagnetic Compatibility (EMC) for Electrical Equipment Testing,service page,section template,3,0,0,3,0,0%,0,0,0,0,EMC testing | Firstly | Secondly
+Low,http://localhost:4321/ista-2a-2b-2c/,ISTA 2A/ 2B/ 2C,service page,section template,3,0,0,3,0,0%,0,0,0,0,ISTA 2A | ISTA 2B | ISTA 2C
+Low,http://localhost:4321/packaging/,Packaging Testing Laboratory for Transport & Shipping Packages,service page,section template,2,0,0,2,0,0%,0,0,0,0,packaging testing services in India | packaging testing in India
+Low,http://localhost:4321/what-is-infant-incubator/,What is Infant Incubator?,blog post,section template,3,0,0,3,0,0%,1,0,1,0,IEC 60601-2-19 | info@itcindia.org | www.itcindia.org
+Low,http://localhost:4321/why-safety-testing-compliance-of-batteries-is-important/,Why Safety Testing/Compliance of Batteries is Important?,blog post,section template,7,0,1,5,1,17%,0,0,0,0,Compliance testing | Loss of one (or more) of the battery service functions | The Electrical & Chemical hazards
+Low,http://localhost:4321/about-us/bluetooth-testing/,Bluetooth Testing,service page,section template,3,0,0,3,0,0%,0,0,0,0,Logical Link Control and Adaptation Protocol (L2CAP) | BLUETOOTH CLASSIC (5.0 and above) – | BLUETOOTH LOW ENERGY
+Low,http://localhost:4321/antenna-and-convertor-testing/,Antenna and Convertor Testing,service page,section template,2,0,0,1,1,0%,1,0,0,0,Safety Standards for Antenna and Convertors (IEC 60950-1 …
+Low,http://localhost:4321/anti-static-electrical-resistance-testing/,Anti-static Electrical Resistance Testing,service page,section template,3,0,0,3,0,0%,0,0,0,0,The first | The second | Finally
+Low,http://localhost:4321/blood-pressure-monitor-testing/,Blood Pressure Monitor Testing,service page,section template,1,0,0,1,0,0%,1,0,0,1,cope of IEC 60601-2-34 :
+Low,http://localhost:4321/cm4-calibration-as-per-iso-9060/,CM4 Calibration as per ISO 9060,service page,section template,2,0,1,1,0,50%,1,0,0,0,ISO 9060 and ISO 12131
+Low,http://localhost:4321/grp-electrical-enclosure-testing/,GRP Electrical Enclosure Testing,service page,section template,4,0,1,3,0,25%,0,0,0,0,First | Second | Third
+Low,http://localhost:4321/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/,IEC 60335-2-5 the Safety of Electric Dishwashers for Household,service page,section template,1,0,0,1,0,0%,1,0,0,0,IEC 60335-2-5
+Low,http://localhost:4321/iec-60601-testing/,IEC 60601 Medical Device Testing Lab,service page,section template,4,0,1,2,1,33%,0,0,0,0,Know More on Medical Device Testing | ITC India Pvt Ltd
+Low,http://localhost:4321/iec-80601-2-12-certification-for-critical-care-ventilators/,IEC 80601-2-12 Certification for Critical Care Ventilators,service page,section template,1,0,0,1,0,0%,1,0,0,1,ISO 80601-2-12:2023
+Low,http://localhost:4321/is-8448-automatic-line-voltage-correctorsalvc/,IS 8448 – Automatic Line Voltage Correctors (ALVC),service page,section template,3,0,0,3,0,0%,0,0,0,0,single-phase | two-wire | three-wire
+Low,http://localhost:4321/iso-13482-safety-requirement-for-personal-care-robots/,ISO 13482 – Safety Requirement for Personal Care Robots,service page,section template,1,0,0,1,0,0%,1,0,0,0,ISO 13482
+Low,http://localhost:4321/iso-9847-calibration-of-field-pyranometers/,ISO 9847 Calibration of Field Pyranometers,blog post,section template,3,0,0,3,0,0%,0,0,1,0,info@itcindia.org | ITC India Pvt Ltd | www.itcindi.org
+Low,http://localhost:4321/jss-0256-01-testing/,JSS 0256-01 Environmental Testing for Missile Systems,service page,section template,3,0,2,1,0,67%,1,0,0,1,JSS 0256-01:2023 (Revision No. 4)
+Low,http://localhost:4321/jss-55555-testing/,JSS 55555 Testing Laboratory in India,handcrafted page,handcrafted,10,1,0,1,8,50%,1,0,0,0,JSS 55555 environmental testing
+Low,http://localhost:4321/laptop-and-monitor-testing/,Laptop and Monitor Testing,service page,section template,2,0,0,1,1,0%,1,0,0,0,Safety Standards for Laptops and Monitors (IEC 60950-1 an…
+Low,http://localhost:4321/led-ot-light-testing/,LED OT Light Testing,service page,full-text template,1,0,0,1,0,0%,1,0,0,0,ITC India Can do LED OT light Testing as per IEC 60601-1 …
+Low,http://localhost:4321/lithium-ion-battery-testing/,Lithium Ion Battery Testing,blog post,section template,4,0,1,3,0,25%,1,0,0,0,IEC 62133/ IS 16046 | ITC India Pvt Ltd | advantages
+Low,http://localhost:4321/lm-80-testing/,LM 80 Testing,service page,section template,6,0,3,3,0,50%,0,0,0,0,complete | measuring | lumen maintenance
+Low,http://localhost:4321/measuring-uv-intensity/,Measuring UV Intensity,blog post,section template,5,0,2,3,0,40%,0,0,0,2,Wavelength: | Irradiance: | UV Energy Density
+Low,http://localhost:4321/medical-electrical-equipment/,What is Medical Electrical Equipment?,blog post,section template,3,0,0,3,0,0%,0,0,1,0,info@itcindia.org | here | www.itcindia.org
+Low,http://localhost:4321/pirpassive-infrared-sensor-testing/,PIR (Passive Infrared Sensor) Testing,service page,section template,3,0,0,3,0,0%,0,0,0,0,"Firstly, | Secondly, | Thirdly,"
+Low,http://localhost:4321/power-inverter-testing/,Power Inverter Testing,service page,section template,1,0,0,1,0,0%,1,0,0,0,Safety Standards for Laptops and Monitors (IEC 62040-1 an…
+Low,http://localhost:4321/presenting-power-safety-of-mccb-panel-board/,Presenting Power Safety of MCCB Panel Board,blog post,section template,6,0,3,3,0,50%,0,0,0,2,What is MCCB Panel board :- | What Is Function of MCCB in electrical Circuit :- | Term Safety
+Low,http://localhost:4321/rdso-environmental-testing-for-led-based-luminaries/,RDSO Environmental Testing for Railway LED Luminaires,service page,section template,3,0,1,2,0,33%,0,0,0,0,RDSO environmental testing of LED based railway luminaires | RDSO/PE/SPEC/TL/0091-2026 (Rev. 2)
+Low,http://localhost:4321/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262/,Resistance to Salt and Sulphur Dioxide-Laden Atmospheres as per BS EN 50262,service page,section template,1,0,0,1,0,0%,1,0,0,0,BS EN 50262
+Low,http://localhost:4321/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/,Safety of Power Converters for PV Systems (up to 20 kVA) – IEC 62109-1 / IS 16221 (Part 1),service page,section template,1,0,0,1,0,0%,1,0,0,1,IEC 62109-1/IS 16221(Part 1) testing can be conducted on …
+Low,http://localhost:4321/standards-and-specifications-of-some-major-foods/,Standards and Specifications of Major Foods,service page,section template,3,0,0,3,0,0%,0,0,0,0,Composition standards | Physical standards | Quality standards
+Low,http://localhost:4321/submerged-motor-ip-testing/,Submerged Motor IP Testing,service page,section template,3,0,0,3,0,0%,0,0,0,0,First | Second | Third
+Low,http://localhost:4321/terms-conditions/,Terms & Conditions,service page,section template,9,0,6,2,1,75%,0,0,0,0,Payment | Refunds
+Low,http://localhost:4321/usability-file/,Usability File,service page,section template,14,0,7,2,5,78%,0,0,0,0,What are human factors & usability? | Design Controls
+Low,http://localhost:4321/valve-regulated-lead-acid-batteries-vrla/,Valve Regulated Lead Acid Batteries (VRLA),blog post,section template,6,0,3,3,0,50%,1,0,0,0,IS 15549. | Lead Acid (SLA) | ITC India pvt ltd
+Low,http://localhost:4321/bs-en-iec-60947-1/,BS EN / IEC 60947-1 General Rules Low-voltage switchgear and control gear,blog post,section template,5,0,3,2,0,60%,1,0,0,0,"IEC 60947-1 | electrical, electronics and luminaries."
+Low,http://localhost:4321/calibration-of-temperature-sensor/,Temperature Sensor Calibration (NABL),service page,section template,6,0,0,1,5,0%,0,0,0,1,Resistance Temperature Detectors (RTDs):
+Low,http://localhost:4321/cispr-22/,CISPR 22,blog post,section template,7,0,5,2,0,71%,0,1,0,0,(An EMC standard for Information Technology (IT) Equipment) | ITC India Pvt Ltd
+Low,http://localhost:4321/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/,Comparative Evaluation between ANSI/IES Standards LM-79-19 and LM-79-08,service page,section template,5,0,0,2,3,0%,0,0,0,0,LM-79-19 | LM-79-08
+Low,http://localhost:4321/efficiency-test-method-iec-60034-2-1/,Efficiency Test Method IEC 60034-2-1,blog post,section template,3,0,2,1,0,67%,1,0,0,0,Rotating Electric Machine: IEC 60034 is introducing to es…
+Low,http://localhost:4321/flame-retardant-test-as-per-iso-340/,Flame Retardant Test as per ISO 340,service page,section template,1,0,0,1,0,0%,0,0,0,0,Flame Retardant Test
+Low,http://localhost:4321/flexible-cord-testing-iec-60227-1/,PVC insulated cables testing IEC 60227-1,blog post,section template,2,0,1,1,0,50%,1,0,0,0,IEC 60227
+Low,http://localhost:4321/flicker-test-on-led-luminaries/,Flicker Test on LED Luminaries,blog post,section template,2,0,0,2,0,0%,0,0,1,0,b.vig@itcindia.org | www.itcindia.org
+Low,http://localhost:4321/geometrical-accuracy-test-as-per-is-14877/,Geometrical Accuracy Test as per IS 14877,service page,section template,3,0,1,2,0,33%,0,0,0,0,Absolute standards | Relative standards
+Low,http://localhost:4321/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/,High Voltage & Short Circuit Test Facility for MCC and Fuse,service page,section template,2,0,0,2,0,0%,0,0,0,0,"First, | Second,"
+Low,http://localhost:4321/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing/,IEC 60335-2-89 Commercial Refrigerating Appliances and Ice-Makers Testing,service page,section template,6,0,0,1,5,0%,0,0,0,0,ice-makers
+Low,http://localhost:4321/iec-60601-1-defibrillation-proof-applied-parts/,IEC 60601-1 Defibrillation Proof Applied Parts,blog post,section template,2,0,0,2,0,0%,0,0,1,0,info@itcindia.org | www.itcindia.org
+Low,http://localhost:4321/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/,Mobile Phone Handsets Part 3 – Indian Language Support – IS 16333 (Part 3),service page,section template,6,0,1,1,4,50%,0,0,0,0,Lots of people in India want to use their own language wi…
+Low,http://localhost:4321/protection-against-patient-entrapment-in-non-moving-parts/,Protection Against Patient Entrapment in Non Moving Parts,blog post,section template,5,0,2,3,0,40%,0,0,0,0,Types of injuries caused due to entrapment in Medical beds … | cone TOOL | cylinder TOOL
+Low,http://localhost:4321/solar-fence-energizer-testing/,Solar Fence Energizer Testing,service page,section template,1,0,0,1,0,0%,0,0,0,0,Test Report of the tested solar fence energizer: Full rep…
+Low,http://localhost:4321/useful-lumens/,Useful Lumens,blog post,section template,3,0,0,3,0,0%,0,0,0,0,Directional lamp | Non Directional | Lamps
+Low,http://localhost:4321/calibration-of-micrometer/,Calibration of Micrometer,service page,section template,1,0,0,1,0,0%,0,0,0,0,micrometer
+Low,http://localhost:4321/camera-ip-testing/,Camera IP Testing,service page,section template,2,0,1,1,0,50%,0,0,0,0,1. Waterproof Rating
+Low,http://localhost:4321/iec-60896-22-stationary-lead-acid-batteries-part-22/,IEC 60896-22 Stationary lead-acid batteries – Part 22,blog post,section template,2,0,0,2,0,0%,0,0,0,0,Scope | Objective
+Low,http://localhost:4321/iec-en-60445-1/,IEC/ EN 60445-1,blog post,section template,1,0,0,1,0,0%,0,0,0,1,Scope:
+Low,http://localhost:4321/luminaries-led-product-testing/,Luminaires / LED Product Testing,service page,section template,1,0,0,1,0,0%,0,0,0,0,Luminaries/LED
+Low,http://localhost:4321/machinery-equipment-testing-2/,Machinery Equipment Testing,service page,section template,2,0,0,1,1,0%,0,0,0,0,Machinery
+Low,http://localhost:4321/pulse-oximeter-testing/,Pulse Oximeter Testing,service page,section template,1,0,0,1,0,0%,0,0,0,0,i.e
+Low,http://localhost:4321/rain-test-services-india/,Rain Test Services in India | Water Ingress Lab | ITC India,service page,section template,1,0,0,1,0,0%,0,0,0,0,MIL-STD-810H Method 506.6
+Low,http://localhost:4321/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/,Servo-motor operated automatic line voltage correctors (20kVA) for single phase – IS 9815 (Part 1),service page,section template,1,0,0,1,0,0%,0,0,0,0,S 9815
+Low,http://localhost:4321/testing-of-chemical-composition/,Testing of Chemical Composition,service page,section template,2,0,1,1,0,50%,0,0,0,0,composition
+None,http://localhost:4321/,Electrical Safety Testing Laboratory,handcrafted page,handcrafted,5,0,0,0,5,0%,0,0,0,0,
+None,http://localhost:4321/about-us/tec-fee-schedule/,TEC Fee Schedule,service page,full-text template,6,6,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/ac-dc-rectifier-testing/,AC DC Rectifier Testing,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/,Anti-Rodent Test as per TEC/GR/FA/DWC-034/02/AUG-19,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/anti-rodent-test-for-cables/,Anti Rodent Test for Cables,blog post,full-text template,21,21,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/atex-certification/,ATEX Certification,blog post,full-text template,37,35,2,0,0,100%,0,0,0,0,
+None,http://localhost:4321/batteries-for-portable-products-testing-lab-is-16046-iec-62133/,Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133),service page,full-text template,3,3,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/biodegradability/,Biodegradability Testing,service page,full-text template,38,38,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/biodegradable-standard/,Biodegradable Standard,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/blog/,ITC India Blog,blog post,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/bs-en-1838-2013-emergency-lighting/,BS EN 1838:2013 Emergency Lighting,blog post,full-text template,24,24,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/cable-gland-testing/,Cable Gland Testing,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/cables-electromagnetic-compatible/,Are your cables Electromagnetic Compatible?,blog post,full-text template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/calibration-of-humidity-chamber/,Calibration of Humidity Chamber,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/calibration-of-humidity-sensor/,Calibration of Humidity Sensor,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/calibration-of-pressure-gauge/,Calibration of Pressure Gauge,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/calibration-of-profile-projectors/,Calibration of Profile Projectors,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/calibration-of-pyranometer/,Calibration of Pyranometer,blog post,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/calibration-of-surge-generator/,Calibration of Surge Generators,service page,full-text template,8,8,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/calibration-of-volumetric-glassware/,Calibration of Volumetric Glassware,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/cct-calibration-procedure-for-a-standard-lamp/,CCT Calibration for a Standard Lamp,blog post,full-text template,13,13,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/chemical-analysis-testing/,Chemical Analysis Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/chemical-impurities-detection-testing/,Chemical Impurities Detection Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/cispr-15/,CISPR 15,blog post,section template,3,0,2,0,1,100%,0,0,0,0,
+None,http://localhost:4321/cispr-32-en-55032/,CISPR 32/ EN 55032,blog post,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/conduit-testing-iec-61386-23/,Flexible Conduit Testing IEC 61386-23,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/confirm-subscription/,Confirm Subscription,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/contact-us/,Contact Us,service page,full-text template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/control-panel-training-program/,Control Panel Training Program,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/customer-support/,Customer Support,service page,full-text template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/disposable-glove-testing-en-455/,Disposable Glove Testing – EN 455,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/drone-testing-services-by-itc-india/,Drone Testing Services by ITC India,blog post,full-text template,36,32,4,0,0,100%,0,0,0,0,
+None,http://localhost:4321/drop-ball-impact-test/,Drop Ball Impact Test,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/ear-probe-for-audiometry/,Ear Probe for Audiometry,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/electrical-motor-testing-lab/,Electrical Motor Testing,service page,full-text template,4,4,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/electrical-safety-in-hospitals-and-medical-locations/,Electrical Safety in Hospitals and Medical Locations,blog post,full-text template,108,107,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/electrical-safety-testing-for-lighting-products/,Electrical Safety Testing for Lighting Products,service page,section template,31,1,30,0,0,100%,0,0,0,0,
+None,http://localhost:4321/electrical-safety-testing-for-medical-device/,Electrical Safety Testing for Medical Devices,service page,full-text template,53,53,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/electrical-testing/,Electrical Testing Services,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/electro-medical-equipments-testing/,Electrical Safety Testing of Electromedical Equipment,service page,full-text template,1,1,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/electronic-testing/,Electronic Testing Services,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/emc-testing-for-electronic-and-electrical-products/,EMC Testing For Electronic And Electrical Products,blog post,full-text template,1,1,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/emi-emc-for-medical-devices/,EMI/EMC for Medical Devices,blog post,full-text template,34,34,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/en-12966-testing/,EN 12966 Testing,service page,full-text template,34,34,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/en-301-489-19-testing/,EN 301 489-19 V2.2.1 Testing – EMC for GNSS Receivers,service page,full-text template,3,3,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/en-62304-2006-a1-2015/,EN 62304:2006+A1:2015,service page,full-text template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/en-iec-62262-impact-testing/,EN/ IEC 62262 Impact Testing,blog post,full-text template,11,11,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/endoscopic-equipment-testing/,Endoscopic Equipment Testing,service page,section template,1,0,0,0,1,0%,0,0,0,0,
+None,http://localhost:4321/endurance-test-as-per-iec-60947-1/,Endurance Test as per IEC 60947-1,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/energy-meter-calibration-testing-nabl/,Energy Meter Calibration & Testing (NABL),service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/expert-infusion-pump-testing/,Expert Infusion Pump Testing,blog post,full-text template,36,36,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/explosion-proof-test/,Explosion Proof Test,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/,Flame Testing on Cable: IEC 60332-1-2 & IEC 60332-1-1,service page,full-text template,15,14,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/g-mark-certification/,G-Mark Certification,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/gowns-drapes-testing/,Gowns & Drapes Testing,service page,full-text template,2,2,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/hast-test-highly-accelerated-stress-test/,HAST Test (Highly Accelerated Stress Test),service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-60068-2-5-solar-radiation-test-why-its-essential-for-outdoor-electronics/,IEC 60068-2-5 Solar Radiation Test: Why It's Essential for Outdoor Electronics,blog post,full-text template,22,21,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-60068-environmental-conditioning/,IEC 60068- Environmental Conditioning,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-60204-1-testing/,IEC 60204-1 Testing,service page,full-text template,9,9,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-60335-2-24-safety-testing-india/,IEC 60335-2-24 Testing for Refrigerators in India,service page,full-text template,3,3,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-60335-2-76-safety-of-electric-fence-energizers-testing/,IEC 60335-2-76 Safety of Electric Fence Energizers Testing,service page,section template,5,0,0,0,5,0%,0,0,0,0,
+None,http://localhost:4321/iec-60335-2-9-electrical-cooking-appliances-testing/,IEC 60335-2-9 Electrical Cooking Appliances Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-60601-1-testing/,IEC 60601-1 Testing for Medical Electrical Equipment,service page,full-text template,3,3,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-60601-1/,What is IEC 60601-1?,blog post,full-text template,4,4,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-60601-2-2-testing-services/,IEC 60601-2-2 Testing Services for High-Frequency Surgical Equipment Manufacturers,service page,section template,7,0,7,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-60601-2-27-testing/,IEC 60601-2-27 Testing for ECG Monitoring Equipment,service page,section template,4,0,0,0,4,0%,0,0,0,0,
+None,http://localhost:4321/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/,IEC 60601-2-34 Invasive Blood Pressure Monitoring Equipment,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-60601-2-52-the-safety-standard-for-medical-beds/,IEC 60601-2-52: The Safety Standard for Medical Beds,blog post,full-text template,30,30,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/,IEC 60884-1 Plugs and Socket-Outlets for Household and Similar Purpose,service page,full-text template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-60947-4-1-low-voltage-switchgear-and-controlgear/,IEC 60947-4-1 Low-voltage switchgear and controlgear – Part 4-1,blog post,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-61010-1-testing/,IEC 61010-1 Safety Testing for Laboratory & Measuring Equipment,service page,full-text template,3,3,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iec-61010-testing-lab/,IEC 61010 Testing Lab in India | ITC India,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/,IEC 62208 Testing – Empty Enclosures for Low-Voltage Switchgear,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-62304-medical-device-software-system-testing/,IEC 62304 Medical Device Software System Testing,service page,section template,3,0,0,0,3,0%,0,0,0,0,
+None,http://localhost:4321/iec-62444-for-cable-gland-testing/,IEC 62444 for Cable Gland Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-63356-12022-prv-led-light-source-characteristics/,IEC 63356-1:2022 PRV-LED light source characteristics,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-80601-2-49-testing/,IEC 80601-2-49 Testing for Multifunction Patient Monitoring Equipment,service page,full-text template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iec-en-60073/,IEC/ EN 60073,blog post,section template,5,0,5,0,0,100%,0,0,0,0,
+None,http://localhost:4321/infrared-heater-testing/,Infrared Heater Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/infrared-optometer-calibration-testing/,Infrared Optometer Calibration Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/inquiry/,Send a Testing Inquiry,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/insulation-resistance-test-on-cable-as-per-is-10810/,Insulation Resistance Test on Cable as per IS 10810,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/ip-67-waterproof-testing/,IP 67 Waterproof Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/ip41-protection-rating/,IP41 Protection Rating – Testing Guide,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/is-7872-testing-deep-freezers/,IS 7872 Testing – Deep Freezers,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/is-iec-60529-1-degrees-of-protection/,IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code),blog post,full-text template,14,14,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/,ISO 31101 – Services Provided by Service Robots – Safety Management Systems Requirements,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iso-54122022-compostable-plastic-shopping-bags-testing/,ISO 5412:2022 compostable plastic shopping bags Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/iso-8768-complete-filled-transport-packages-toppling-test/,"ISO 8768 – Complete, Filled Transport Packages – Toppling Test",service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/ista-1a-1b-1c-1d-testing/,ISTA 1A/ 1B/ 1C/ 1D Testing,service page,section template,4,0,0,0,4,0%,0,0,0,0,
+None,http://localhost:4321/it-equipments-testing/,Information Technology Testing,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/jobs/,Careers at ITC India,service page,full-text template,16,14,2,0,0,100%,0,0,0,0,
+None,http://localhost:4321/jss-5855-11-testing/,JSS 5855-11 Testing for Optical & Electro-Optical Equipment,service page,section template,1,0,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/laser-testing-iec-60825-1/,Laser Testing IEC 60825-1,blog post,full-text template,29,29,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/led-driver-and-lamp-control-gear-testing/,LED Driver and Lamp Control Gear Testing,service page,full-text template,16,16,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/,EMC/EMI Testing as per IEC 61547:2020 & CISPR 15:2018,service page,full-text template,13,13,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/luminance-radiance-illuminance-and-irradiance/,"Difference Between Luminance, radiance , illuminance and irradiance",blog post,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/mechanical-testing/,Mechanical Testing Lab,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/metal-iso-9227-salt-spray-test/,Metal – ISO 9227 – Salt Spray Test,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/mixed-flowing-gas-mfg-testing/,Mixed Flowing Gas (MFG) Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/motor-torque-and-speed-testing/,Motor Torque and Speed Testing,service page,section template,5,0,0,0,5,0%,0,0,0,0,
+None,http://localhost:4321/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/,Optical and Electrical Measurements of Solid-State Lighting as per LM-79,service page,full-text template,8,8,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/payment/,Payment,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/photometry-testing/,Photometry Testing Lab,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/photovoltaic-energy-system-iec-61427/,Photovoltaic Energy System IEC 61427,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/photovoltatc-pv-modules-testing/,Photovoltaic (PV) Modules Testing,service page,section template,2,0,2,0,0,100%,0,0,0,0,
+None,http://localhost:4321/precision-lumen-calibration-for-halogen-lamps/,Precision Lumen Calibration for Halogen Lamps,blog post,full-text template,31,31,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/privacy-policy/,Privacy Policy,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/products/,Products We Test,service page,full-text template,1,0,0,0,1,0%,0,0,0,0,
+None,http://localhost:4321/professional-grade-infant-incubator-testing/,Professional-Grade Infant Incubator Testing,blog post,full-text template,23,22,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/rdso-tl-0091-testing/,RDSO TL 0091 Testing for Railway LED Luminaires in India,service page,section template,2,0,2,0,0,100%,0,0,0,0,
+None,http://localhost:4321/refrigerator-testing/,Refrigerator Testing,service page,full-text template,14,13,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/rohs-3-testing-nabl-report/,RoHS 3 Testing – NABL Report,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/rohs-testing-and-certification/,RoHS Testing and Certification,service page,full-text template,4,4,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/rohs-testing/,RoHS Testing,service page,section template,2,0,2,0,0,100%,0,0,0,0,
+None,http://localhost:4321/rr-index/,RRI (Recycle Reuse Index),service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/safe-working-load-test-on-medical-beds/,Safe Working Load Test on Medical Beds,blog post,full-text template,2,2,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/safety-standard-as-per-iec-60335-8/,Safety Standard as per IEC 60335-8,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/salt-spray-testing/,"Salt Spray Test Lab (ASTM B117, ISO 9227)",handcrafted page,handcrafted,6,0,0,0,6,0%,0,0,0,0,
+None,http://localhost:4321/services/,All Testing Services,service page,full-text template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/shipping-and-transportation-of-module-package-units/,Shipping and Transportation of Module Package Units,blog post,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/smp-10-calibration-pyranometer/,SMP 10 Calibration Pyranometer,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/smps-units-and-transformers-for-smps-units-iec-61558-2-16/,SMPS Units and Transformers for SMPS Units – IEC 61558-2-16,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/software-testing/,Software Testing Services,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/surface-coolant-temperature-by-using-ir-camera-testing/,Surface Coolant Temperature by Using IR Camera Testing,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/switch-test-as-per-iec-60669-1/,Switch test as per IEC 60669-1,blog post,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/testing-for-high-voltage-fuse-as-per-iec-60282-1/,Testing for High-voltage fuse as per IEC 60282-1,service page,full-text template,3,3,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/,Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1,service page,full-text template,5,5,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/testing-of-sensors-as-per-standard-iec-60751/,Sensor Testing as per Standard IEC 60751,service page,full-text template,11,11,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/testing-of-uv-light-bulbs/,UV Testing: Testing of UV Light Bulbs,service page,section template,3,0,2,0,1,100%,0,0,0,0,
+None,http://localhost:4321/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/,Testing Wavelength Calibration of Spectrometer – A Detailed Guide by ITC India,blog post,full-text template,29,29,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/thank-you/,Thank You,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/training/,Training,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/un-38-3-lithium-ion-batteries-transpotation-testing/,UN 38.3 Lithium-ion Batteries Transportation Testing,service page,section template,7,0,0,0,7,0%,0,0,0,0,
+None,http://localhost:4321/ups-testing/,UPS Testing,service page,section template,1,0,0,0,1,0%,0,0,0,0,
+None,http://localhost:4321/usability-testing-of-medical-devices-iec-62366/,Usability Testing of Medical Devices – IEC 62366,service page,section template,0,0,0,0,0,,0,0,0,0,
+None,http://localhost:4321/vibration-testing/,Vibration Testing Lab,handcrafted page,handcrafted,2,0,1,0,1,100%,0,0,0,0,
+None,http://localhost:4321/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/,Get Your PCB in an EMC-Proof Way – Course,service page,full-text template,1,1,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/what-is-g-mark-certification/,What is G Mark Certification,blog post,full-text template,32,31,1,0,0,100%,0,0,0,0,
+None,http://localhost:4321/what-is-ip/,What Is IP?,blog post,full-text template,58,58,0,0,0,100%,0,0,0,0,
+None,http://localhost:4321/what-is-tm-21/,What is TM 21?,blog post,section template,0,0,0,0,0,,0,0,0,0,
