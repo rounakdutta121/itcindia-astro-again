@@ -2,9 +2,9 @@
  * UI/UX big works (Dec 2026). Loaded last, so these rules override the older ones.
  * Look only: no text, heading or link is changed by this file.
  *
- *  #29 Service pages: one reading column, Barlow headings (set in global.css), no box inside a
- *      box (one paper card; sections and list items are no longer separate cards), the
- *      related-tests list moves under the article, "On this page" list at the top.
+ *  #29 Service pages: Barlow headings (set in global.css), no box inside a box (one paper card;
+ *      sections and list items are no longer separate cards), "On this page" list at the top.
+ *      PC: article left + sticky "Other testing services" sidebar right. Mobile: list under article.
  *  #32 Tap-to-zoom for article images (see scripts/image-zoom.ts).
  *  #34 Lighter background patterns; small labels in normal case instead of CAPITALS.
  */
@@ -50,12 +50,35 @@
    #29 Service pages (template: components/pages/MigratedPage.astro)
    ========================================================================== */
 
-/* One reading column, centred */
+/*
+  Reading column + related-tests rail.
+  Mobile / tablet: single column (list under the article).
+  PC (≥1100px): article left, sticky sidebar right — overrides the older "list under article" look.
+*/
 .migrated-page--media-pilot .migrated-article {
   display: block;
   max-width: 56rem;
   margin-inline: auto;
   padding-inline: clamp(0.75rem, 2.5vw, 1.5rem);
+}
+
+@media (min-width: 1100px) {
+  .migrated-page--media-pilot .migrated-article {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(15.5rem, 18.5rem);
+    column-gap: clamp(1.1rem, 2vw, 1.6rem);
+    align-items: start;
+    max-width: min(72rem, 100%);
+    margin-inline: auto;
+    padding-left: clamp(1rem, 2.5vw, 1.75rem);
+    padding-right: calc(var(--mig-fab-clear, 4.5rem) + 0.85rem);
+  }
+
+  .migrated-page--media-pilot .migrated-article__main {
+    grid-column: 1;
+    width: 100%;
+    max-width: none;
+  }
 }
 
 /* The one paper card */
@@ -244,7 +267,7 @@
   text-underline-offset: 0.15em;
 }
 
-/* --- Related tests: under the article, full width, light ----------------- */
+/* --- Related tests: light panel; under article on mobile, sticky rail on PC --- */
 .migrated-page--media-pilot .migrated-article__side {
   position: static;
   width: 100%;
@@ -275,6 +298,8 @@
   font-size: 1.35rem;
   font-weight: 700;
   color: var(--mig-ink);
+  text-transform: none;
+  letter-spacing: -0.01em;
 }
 
 .migrated-page--media-pilot .migrated-side__head > p:not(.migrated-side__title) {
@@ -289,12 +314,15 @@
 
 .migrated-page--media-pilot .migrated-side__nav ul {
   display: grid;
-  gap: 0 1.5rem;
+  gap: 0;
+  grid-template-columns: 1fr;
 }
 
-@media (min-width: 768px) {
+/* Tablet only: two columns while the list is still under the article */
+@media (min-width: 768px) and (max-width: 1099px) {
   .migrated-page--media-pilot .migrated-side__nav ul {
     grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0 1.5rem;
   }
 }
 
@@ -319,6 +347,54 @@
 
 .migrated-page--media-pilot .migrated-side__nav a:hover .migrated-side__num {
   color: var(--blue, #7a1f2b);
+}
+
+@media (min-width: 1100px) {
+  .migrated-page--media-pilot .migrated-article__side {
+    grid-column: 2;
+    position: sticky;
+    top: 6.25rem;
+    width: 100%;
+    height: min(72vh, 38rem);
+    margin-top: 0;
+    z-index: 4;
+  }
+
+  .migrated-page--media-pilot .migrated-side {
+    height: 100%;
+    max-height: none;
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+    box-shadow: 0 14px 32px rgba(20, 33, 61, 0.06);
+  }
+
+  .migrated-page--media-pilot .migrated-side__head {
+    padding: 1rem 1.05rem 0.75rem;
+    border-bottom: 1px solid var(--mig-line);
+  }
+
+  .migrated-page--media-pilot .migrated-side__title {
+    font-size: 1.15rem;
+  }
+
+  .migrated-page--media-pilot .migrated-side__nav {
+    overflow: auto;
+    min-height: 0;
+    padding: 0.15rem 1.05rem 0.9rem;
+    scrollbar-width: thin;
+  }
+
+  .migrated-page--media-pilot .migrated-side__nav ul {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .migrated-page--media-pilot .migrated-side__nav a {
+    padding: 0.55rem 0;
+    font-size: 0.88rem;
+    line-height: 1.35;
+  }
 }
 
 /* ==========================================================================
