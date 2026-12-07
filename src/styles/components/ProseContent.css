@@ -78,6 +78,52 @@
   text-underline-offset: 3px;
 }
 
+/* /blog/ index cards (imported WordPress listing) */
+.prose-content .blog-card {
+  margin: 0;
+  padding: 1.15rem 0 1.35rem;
+  border-bottom: 1px solid rgba(20, 33, 61, 0.12);
+}
+
+.prose-content .blog-card:first-child {
+  padding-top: 0.2rem;
+}
+
+.prose-content .blog-card h2 {
+  margin: 0;
+  font-size: clamp(1.2rem, 2.1vw, 1.45rem);
+}
+
+.prose-content .blog-card h2 a {
+  color: var(--mig-ink, var(--ink));
+  text-decoration: none;
+}
+
+.prose-content .blog-card h2 a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.prose-content .blog-card__date {
+  margin: 0.35rem 0 0.55rem;
+  font-size: 0.92rem;
+  color: var(--mute);
+}
+
+.prose-content .blog-card__more {
+  margin: 0.55rem 0 0;
+}
+
+.prose-content .blog-card__more a {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.prose-content .blog-card__more a:hover {
+  text-decoration: underline;
+}
+
 .prose-content a:hover {
   color: var(--blue-bright);
 }

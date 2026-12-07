@@ -1,1620 +1,1705 @@
 [
- {
-  "path": "/",
-  "h1": "Electrical Safety Testing Laboratory",
-  "kind": "handcrafted"
- },
- {
-  "path": "/about-us/",
-  "h1": "About Us",
-  "kind": "handcrafted"
- },
- {
-  "path": "/about-us/bluetooth-testing/",
-  "h1": "Bluetooth Testing",
-  "kind": "article"
- },
- {
-  "path": "/about-us/tec-fee-schedule/",
-  "h1": "TEC Fee Schedule",
-  "kind": "article"
- },
- {
-  "path": "/ac-dc-rectifier-testing/",
-  "h1": "AC DC Rectifier Testing",
-  "kind": "article"
- },
- {
-  "path": "/antenna-and-convertor-testing/",
-  "h1": "Antenna and Convertor Testing",
-  "kind": "article"
- },
- {
-  "path": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
-  "h1": "Anti-Rodent Test as per TEC/GR/FA/DWC-034/02/AUG-19",
-  "kind": "article"
- },
- {
-  "path": "/anti-rodent-test-for-cables/",
-  "h1": "Anti Rodent Test for Cables",
-  "kind": "article"
- },
- {
-  "path": "/anti-static-electrical-resistance-testing/",
-  "h1": "Anti-static Electrical Resistance Testing",
-  "kind": "article"
- },
- {
-  "path": "/astm-d999-vibration-testing-of-shipping-containers/",
-  "h1": "ASTM D999 – Vibration Testing of Shipping Containers",
-  "kind": "article"
- },
- {
-  "path": "/atex-certification/",
-  "h1": "ATEX Certification",
-  "kind": "article"
- },
- {
-  "path": "/atex-testing-certification/",
-  "h1": "ATEX Testing & Certification in India",
-  "kind": "article"
- },
- {
-  "path": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
-  "h1": "Automatic Data Processing Machine Testing – IS 13252 (Part 1) / IEC 60950",
-  "kind": "article"
- },
- {
-  "path": "/batteries-for-portable-products-testing-lab-is-16046-iec-62133/",
-  "h1": "Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133)",
-  "kind": "article"
- },
- {
-  "path": "/battery-testing/",
-  "h1": "Battery Testing Lab – IS 1651 & IEC 60896",
-  "kind": "article"
- },
- {
-  "path": "/biodegradability/",
-  "h1": "Biodegradability Testing",
-  "kind": "article"
- },
- {
-  "path": "/biodegradable-standard/",
-  "h1": "Biodegradable Standard",
-  "kind": "article"
- },
- {
-  "path": "/blog/",
-  "h1": "ITC India Blog",
-  "kind": "article"
- },
- {
-  "path": "/blood-pressure-monitor-testing/",
-  "h1": "Blood Pressure Monitor Testing",
-  "kind": "article"
- },
- {
-  "path": "/bs-en-1838-2013-emergency-lighting/",
-  "h1": "BS EN 1838:2013 Emergency Lighting",
-  "kind": "article"
- },
- {
-  "path": "/bs-en-iec-60335-2-16/",
-  "h1": "BS EN/ IEC 60335-2-16",
-  "kind": "article"
- },
- {
-  "path": "/bs-en-iec-60335-2-7/",
-  "h1": "BS EN/ IEC 60335-2-7 Household and similar electrical appliances",
-  "kind": "article"
- },
- {
-  "path": "/bs-en-iec-60947-1/",
-  "h1": "BS EN / IEC 60947-1 General Rules Low-voltage switchgear and control gear",
-  "kind": "article"
- },
- {
-  "path": "/cable-gland-testing/",
-  "h1": "Cable Gland Testing",
-  "kind": "article"
- },
- {
-  "path": "/cable-tray-safe-working-load-test-swl/",
-  "h1": "Cable tray Safe Working Load Test (SWL)",
-  "kind": "article"
- },
- {
-  "path": "/cable-tray-testing-laboratory/",
-  "h1": "Cable Tray Testing",
-  "kind": "article"
- },
- {
-  "path": "/cables-electromagnetic-compatible/",
-  "h1": "Are your cables Electromagnetic Compatible?",
-  "kind": "article"
- },
- {
-  "path": "/calibrating-a-uv-intensity-meter/",
-  "h1": "Calibrating a UV intensity Meter",
-  "kind": "article"
- },
- {
-  "path": "/calibration-services/",
-  "h1": "NABL Calibration Lab & Calibration Services",
-  "kind": "article"
- },
- {
-  "path": "/calibration-for-impulse-measuring-system/",
-  "h1": "Calibration for Impulse Measuring System",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-electrical-fast-transients/",
-  "h1": "Calibration of Electrical Fast Transients",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-humidity-chamber/",
-  "h1": "Calibration of Humidity Chamber",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-humidity-sensor/",
-  "h1": "Calibration of Humidity Sensor",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-lux-meter/",
-  "h1": "Calibration of Lux Meter",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-micrometer/",
-  "h1": "Calibration of Micrometer",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-pressure-gauge/",
-  "h1": "Calibration of Pressure Gauge",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-profile-projectors/",
-  "h1": "Calibration of Profile Projectors",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-pyranometer/",
-  "h1": "Calibration of Pyranometer",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-surge-generator/",
-  "h1": "Calibration of Surge Generators",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-temperature-sensor/",
-  "h1": "Temperature Sensor Calibration (NABL)",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-voltage-dips-and-short-interruption/",
-  "h1": "Calibration of Voltage Dips and Short Interruption",
-  "kind": "article"
- },
- {
-  "path": "/calibration-of-volumetric-glassware/",
-  "h1": "Calibration of Volumetric Glassware",
-  "kind": "article"
- },
- {
-  "path": "/camera-ip-testing/",
-  "h1": "Camera IP Testing",
-  "kind": "article"
- },
- {
-  "path": "/cct-calibration-procedure-for-a-standard-lamp/",
-  "h1": "CCT Calibration for a Standard Lamp",
-  "kind": "article"
- },
- {
-  "path": "/chemical-analysis-testing/",
-  "h1": "Chemical Analysis Testing",
-  "kind": "article"
- },
- {
-  "path": "/chemical-impurities-detection-testing/",
-  "h1": "Chemical Impurities Detection Testing",
-  "kind": "article"
- },
- {
-  "path": "/chemical-testing-and-analysis/",
-  "h1": "Chemical Testing and Analysis Lab",
-  "kind": "article"
- },
- {
-  "path": "/cispr-11-en-55011/",
-  "h1": "CISPR 11/ EN 55011",
-  "kind": "article"
- },
- {
-  "path": "/cispr-15/",
-  "h1": "CISPR 15",
-  "kind": "article"
- },
- {
-  "path": "/cispr-22/",
-  "h1": "CISPR 22",
-  "kind": "article"
- },
- {
-  "path": "/cispr-32-en-55032/",
-  "h1": "CISPR 32/ EN 55032",
-  "kind": "article"
- },
- {
-  "path": "/cm4-calibration-as-per-iso-9060/",
-  "h1": "CM4 Calibration as per ISO 9060",
-  "kind": "article"
- },
- {
-  "path": "/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/",
-  "h1": "CMP Series Pyranometer Calibration: Ensuring Precision in Solar Measurements",
-  "kind": "article"
- },
- {
-  "path": "/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/",
-  "h1": "Comparative Evaluation between ANSI/IES Standards LM-79-19 and LM-79-08",
-  "kind": "article"
- },
- {
-  "path": "/conduit-testing-iec-61386-23/",
-  "h1": "Flexible Conduit Testing IEC 61386-23",
-  "kind": "article"
- },
- {
-  "path": "/confirm-subscription/",
-  "h1": "Confirm Subscription",
-  "kind": "article",
-  "noindex": true
- },
- {
-  "path": "/contact-us/",
-  "h1": "Contact Us",
-  "kind": "article"
- },
- {
-  "path": "/control-panel-training-program/",
-  "h1": "Control Panel Training Program",
-  "kind": "article"
- },
- {
-  "path": "/corrosion-testing/",
-  "h1": "Corrosion Testing",
-  "kind": "article"
- },
- {
-  "path": "/crash-test-as-per-iec-61010-1/",
-  "h1": "Crash Test as per IEC 61010-1",
-  "kind": "article"
- },
- {
-  "path": "/customer-support/",
-  "h1": "Customer Support",
-  "kind": "article"
- },
- {
-  "path": "/disposable-glove-testing-en-455/",
-  "h1": "Disposable Glove Testing – EN 455",
-  "kind": "article"
- },
- {
-  "path": "/drone-information-security-testing/",
-  "h1": "Drone Information Security Testing",
-  "kind": "article"
- },
- {
-  "path": "/drone-testing-services-by-itc-india/",
-  "h1": "Drone Testing Services by ITC India",
-  "kind": "article"
- },
- {
-  "path": "/drop-ball-impact-test/",
-  "h1": "Drop Ball Impact Test",
-  "kind": "article"
- },
- {
-  "path": "/ear-probe-for-audiometry/",
-  "h1": "Ear Probe for Audiometry",
-  "kind": "article"
- },
- {
-  "path": "/earthing-enhancing-testing-according-to-iec-62561-72018/",
-  "h1": "Earthing Enhancing Testing According to IEC 62561-7:2018",
-  "kind": "article"
- },
- {
-  "path": "/efficiency-test-method-iec-60034-2-1/",
-  "h1": "Efficiency Test Method IEC 60034-2-1",
-  "kind": "article"
- },
- {
-  "path": "/electric-cable-testing-for-photovoltaic-systems/",
-  "h1": "Electric Cable Testing for Photovoltaic Systems",
-  "kind": "article"
- },
- {
-  "path": "/electric-shaver-safety-testing/",
-  "h1": "IEC 60335-2-8 Electric Shaver Safety Testing in India",
-  "kind": "article"
- },
- {
-  "path": "/electrical-kitchen-machine-testing/",
-  "h1": "IEC 60335-2-14 Electrical Kitchen Machine Safety Testing",
-  "kind": "article"
- },
- {
-  "path": "/electrical-motor-testing-lab/",
-  "h1": "Electrical Motor Testing",
-  "kind": "article"
- },
- {
-  "path": "/electrical-safety-in-hospitals-and-medical-locations/",
-  "h1": "Electrical Safety in Hospitals and Medical Locations",
-  "kind": "article"
- },
- {
-  "path": "/electrical-safety-testing-for-lighting-products/",
-  "h1": "Electrical Safety Testing for Lighting Products",
-  "kind": "article"
- },
- {
-  "path": "/electrical-safety-testing-for-medical-device/",
-  "h1": "Electrical Safety Testing for Medical Devices",
-  "kind": "article"
- },
- {
-  "path": "/electrical-surgical-unit-esu/",
-  "h1": "Electrical Surgical Unit (ESU)",
-  "kind": "article"
- },
- {
-  "path": "/electrical-testing-for-automotive-components-2/",
-  "h1": "Electrical Testing for Automotive Components",
-  "kind": "article"
- },
- {
-  "path": "/electrical-testing/",
-  "h1": "Electrical Testing Services",
-  "kind": "article"
- },
- {
-  "path": "/electro-medical-equipments-testing/",
-  "h1": "Electrical Safety Testing of Electromedical Equipment",
-  "kind": "article"
- },
- {
-  "path": "/electronic-push-button-telephone-testing/",
-  "h1": "Electronic Push Button Telephone Testing",
-  "kind": "article"
- },
- {
-  "path": "/electronic-testing/",
-  "h1": "Electronic Testing Services",
-  "kind": "article"
- },
- {
-  "path": "/emc-emi-testing/",
-  "h1": "EMC / EMI Testing Laboratory in India",
-  "kind": "article"
- },
- {
-  "path": "/emc-testing-for-electronic-and-electrical-products/",
-  "h1": "EMC Testing For Electronic And Electrical Products",
-  "kind": "article"
- },
- {
-  "path": "/emi-emc-for-medical-devices/",
-  "h1": "EMI/EMC for Medical Devices",
-  "kind": "article"
- },
- {
-  "path": "/en-12966-testing/",
-  "h1": "EN 12966 Testing",
-  "kind": "article"
- },
- {
-  "path": "/en-301-489-1-testing/",
-  "h1": "EN 301 489-1 EMC Testing for Radio Equipment",
-  "kind": "article"
- },
- {
-  "path": "/en-301-489-19-testing/",
-  "h1": "EN 301 489-19 V2.2.1 Testing – EMC for GNSS Receivers",
-  "kind": "article"
- },
- {
-  "path": "/en-301-489-52-v1-2-1-testing/",
-  "h1": "EN 301 489-52 EMC Testing for Cellular & 5G User Equipment",
-  "kind": "article"
- },
- {
-  "path": "/en-62304-2006-a1-2015/",
-  "h1": "EN 62304:2006+A1:2015",
-  "kind": "article"
- },
- {
-  "path": "/en-iec-62262-impact-testing/",
-  "h1": "EN/ IEC 62262 Impact Testing",
-  "kind": "article"
- },
- {
-  "path": "/endoscopic-equipment-testing/",
-  "h1": "Endoscopic Equipment Testing",
-  "kind": "article"
- },
- {
-  "path": "/endurance-test-as-per-iec-60947-1/",
-  "h1": "Endurance Test as per IEC 60947-1",
-  "kind": "article"
- },
- {
-  "path": "/energy-meter-calibration-testing-nabl/",
-  "h1": "Energy Meter Calibration & Testing (NABL)",
-  "kind": "article"
- },
- {
-  "path": "/environmental-testing-services/",
-  "h1": "Environmental Testing",
-  "kind": "article"
- },
- {
-  "path": "/expert-infusion-pump-testing/",
-  "h1": "Expert Infusion Pump Testing",
-  "kind": "article"
- },
- {
-  "path": "/explosion-proof-test/",
-  "h1": "Explosion Proof Test",
-  "kind": "article"
- },
- {
-  "path": "/face-mask-testing-lab/",
-  "h1": "N95 / EN 149 Face Mask Testing Lab",
-  "kind": "article"
- },
- {
-  "path": "/flame-retardant-test-as-per-iso-340/",
-  "h1": "Flame Retardant Test as per ISO 340",
-  "kind": "article"
- },
- {
-  "path": "/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/",
-  "h1": "Flame Testing on Cable: IEC 60332-1-2 & IEC 60332-1-1",
-  "kind": "article"
- },
- {
-  "path": "/flammability-test-on-conveyor-belt-en-iso-340/",
-  "h1": "Flammability Test on Conveyor Belt EN ISO 340",
-  "kind": "article"
- },
- {
-  "path": "/flexible-cord-testing-iec-60227-1/",
-  "h1": "PVC insulated cables testing IEC 60227-1",
-  "kind": "article"
- },
- {
-  "path": "/flicker-test-on-led-luminaries/",
-  "h1": "Flicker Test on LED Luminaries",
-  "kind": "article"
- },
- {
-  "path": "/g-mark-certification/",
-  "h1": "G-Mark Certification",
-  "kind": "article"
- },
- {
-  "path": "/geometrical-accuracy-test-as-per-is-14877/",
-  "h1": "Geometrical Accuracy Test as per IS 14877",
-  "kind": "article"
- },
- {
-  "path": "/gowns-drapes-testing/",
-  "h1": "Gowns & Drapes Testing",
-  "kind": "article"
- },
- {
-  "path": "/grp-electrical-enclosure-testing/",
-  "h1": "GRP Electrical Enclosure Testing",
-  "kind": "article"
- },
- {
-  "path": "/hast-test-highly-accelerated-stress-test/",
-  "h1": "HAST Test (Highly Accelerated Stress Test)",
-  "kind": "article"
- },
- {
-  "path": "/high-frequency-surgical-equipment/",
-  "h1": "What are High Frequency Surgical Equipment?",
-  "kind": "article"
- },
- {
-  "path": "/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/",
-  "h1": "High Voltage & Short Circuit Test Facility for MCC and Fuse",
-  "kind": "article"
- },
- {
-  "path": "/household/",
-  "h1": "Household Appliance Testing Laboratory India",
-  "kind": "article"
- },
- {
-  "path": "/how-can-you-avoid-emc-failure/",
-  "h1": "How can you avoid EMC Failure?",
-  "kind": "article"
- },
- {
-  "path": "/iec-60034-5-electrical-machines/",
-  "h1": "IEC 60034-5 – Electrical Machines Safety & Protection Standard",
-  "kind": "article"
- },
- {
-  "path": "/iec-60068-2-5-solar-radiation-test-why-its-essential-for-outdoor-electronics/",
-  "h1": "IEC 60068-2-5 Solar Radiation Test: Why It's Essential for Outdoor Electronics",
-  "kind": "article"
- },
- {
-  "path": "/iec-60068-2-6-vibration-testing-2-2/",
-  "h1": "IEC 60068-2-6 Sine Vibration Testing Services in India",
-  "kind": "article"
- },
- {
-  "path": "/iec-60068-environmental-conditioning/",
-  "h1": "IEC 60068- Environmental Conditioning",
-  "kind": "article"
- },
- {
-  "path": "/iec-60204-1-testing/",
-  "h1": "IEC 60204-1 Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-60269-2-low-voltage-fuses/",
-  "h1": "IEC 60269-2 Low-voltage fuses",
-  "kind": "article"
- },
- {
-  "path": "/iec-60269-general-rules-low-voltage-power-fuses/",
-  "h1": "IEC 60269 General Rules Low-voltage power fuses",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-1-safety-testing-india/",
-  "h1": "IEC 60335-1 Safety Testing for Household Appliances in India",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-11-particular-requirements-for-tumble-dryers/",
-  "h1": "IEC 60335-2-11 Particular Requirements for Tumble Dryers",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-12-warming-plate-testing-india/",
-  "h1": "IEC 60335-2-12 Safety Testing for Electric Warming Plates",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-23-testing/",
-  "h1": "IEC 60335-2-23 Hair Care Appliance Testing India",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-24-safety-testing-india/",
-  "h1": "IEC 60335-2-24 Testing for Refrigerators in India",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-3-safety-testing-india/",
-  "h1": "IEC 60335-2-3 / IS 302-2-3 Electric Iron Safety Testing in India",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/",
-  "h1": "IEC 60335-2-5 the Safety of Electric Dishwashers for Household",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-76-safety-of-electric-fence-energizers-testing/",
-  "h1": "IEC 60335-2-76 Safety of Electric Fence Energizers Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing/",
-  "h1": "IEC 60335-2-89 Commercial Refrigerating Appliances and Ice-Makers Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-60335-2-9-electrical-cooking-appliances-testing/",
-  "h1": "IEC 60335-2-9 Electrical Cooking Appliances Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-60571-testing-services-india/",
-  "h1": "IEC 60571 Testing Services for Railway Electronic Equipment in India",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-1-2-emc-testing/",
-  "h1": "IEC 60601-1-2 EMC Testing for Medical Electrical Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-1-defibrillation-proof-applied-parts/",
-  "h1": "IEC 60601-1 Defibrillation Proof Applied Parts",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-1-testing/",
-  "h1": "IEC 60601-1 Testing for Medical Electrical Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-1/",
-  "h1": "What is IEC 60601-1?",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-10/",
-  "h1": "IEC 60601-2-10 Testing Lab for TENS & EMS | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/",
-  "h1": "IEC 60601-2-19:2020 Infant Incubators",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-2-testing-services/",
-  "h1": "IEC 60601-2-2 Testing Services for High-Frequency Surgical Equipment Manufacturers",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-20-testing/",
-  "h1": "IEC 60601-2-20 Testing for Infant Transport Incubators",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-27-testing/",
-  "h1": "IEC 60601-2-27 Testing for ECG Monitoring Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/",
-  "h1": "IEC 60601-2-34 Invasive Blood Pressure Monitoring Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants/",
-  "h1": "IEC 60601-2-5 Testing for Ultrasonic Physiotherapy Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-2-52-the-safety-standard-for-medical-beds/",
-  "h1": "IEC 60601-2-52: The Safety Standard for Medical Beds",
-  "kind": "article"
- },
- {
-  "path": "/iec-60601-testing/",
-  "h1": "IEC 60601 Medical Device Testing Lab",
-  "kind": "article"
- },
- {
-  "path": "/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/",
-  "h1": "IEC 60884-1 Plugs and Socket-Outlets for Household and Similar Purpose",
-  "kind": "article"
- },
- {
-  "path": "/iec-60896-11/",
-  "h1": "IEC 60896-11 Stationary Lead-Acid Batteries Part 11",
-  "kind": "article"
- },
- {
-  "path": "/iec-60896-22-stationary-lead-acid-batteries-part-22/",
-  "h1": "IEC 60896-22 Stationary lead-acid batteries – Part 22",
-  "kind": "article"
- },
- {
-  "path": "/iec-60947-4-1-low-voltage-switchgear-and-controlgear/",
-  "h1": "IEC 60947-4-1 Low-voltage switchgear and controlgear – Part 4-1",
-  "kind": "article"
- },
- {
-  "path": "/iec-61000-6-1-emc-testing/",
-  "h1": "IEC 61000-6-1 EMC Immunity Testing in India",
-  "kind": "article"
- },
- {
-  "path": "/iec-61000-6-3-emc-testing/",
-  "h1": "IEC 61000-6-3 EMC Emissions Testing for Residential Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-61010-1-testing/",
-  "h1": "IEC 61010-1 Safety Testing for Laboratory & Measuring Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-61010-2-010-testing/",
-  "h1": "IEC 61010-2-010 Testing Laboratory in India",
-  "kind": "article"
- },
- {
-  "path": "/iec-61010-2-011-testing/",
-  "h1": "IEC 61010-2-011 Testing for Laboratory Refrigerating Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-61010-2-051-testing/",
-  "h1": "IEC 61010-2-051 Testing for Laboratory Mixing & Stirring Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-61010-2-101-testing-services/",
-  "h1": "IEC 61010-2-101 Testing for In Vitro Diagnostic (IVD) Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-61010-testing-lab/",
-  "h1": "IEC 61010 Testing Lab in India | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/",
-  "h1": "IEC 61326 Electromagnetic Compatibility (EMC) for Electrical Equipment Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-61373-vibration-testing/",
-  "h1": "IEC 61373 Vibration & Shock Testing for Railway Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/",
-  "h1": "IEC 61439-1 Low-voltage switchgear and controlgear assemblies",
-  "kind": "article"
- },
- {
-  "path": "/iec-61537-testing-ensuring-reliability-in-cable-tray-systems/",
-  "h1": "IEC 61537 Testing: Ensuring Reliability in Cable Tray Systems",
-  "kind": "article"
- },
- {
-  "path": "/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/",
-  "h1": "IEC 62208 Testing – Empty Enclosures for Low-Voltage Switchgear",
-  "kind": "article"
- },
- {
-  "path": "/iec-62304-medical-device-software-system-testing/",
-  "h1": "IEC 62304 Medical Device Software System Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-62368-1-2023-testing/",
-  "h1": "IEC 62368-1:2023 Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-62444-for-cable-gland-testing/",
-  "h1": "IEC 62444 for Cable Gland Testing",
-  "kind": "article"
- },
- {
-  "path": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
-  "h1": "IEC 62471 Photobiological Safety of Lamps and Lamp Systems",
-  "kind": "article"
- },
- {
-  "path": "/iec-63356-12022-prv-led-light-source-characteristics/",
-  "h1": "IEC 63356-1:2022 PRV-LED light source characteristics",
-  "kind": "article"
- },
- {
-  "path": "/iec-80601-2-12-certification-for-critical-care-ventilators/",
-  "h1": "IEC 80601-2-12 Certification for Critical Care Ventilators",
-  "kind": "article"
- },
- {
-  "path": "/iec-80601-2-49-testing/",
-  "h1": "IEC 80601-2-49 Testing for Multifunction Patient Monitoring Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iec-80601-2-74/",
-  "h1": "ISO 80601-2-74 Respiratory Humidifier Testing | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/iec-en-60073/",
-  "h1": "IEC/EN 60073 Color Code for Indicator Lights and Push Buttons",
-  "kind": "article"
- },
- {
-  "path": "/iec-en-60445-1/",
-  "h1": "IEC/ EN 60445-1",
-  "kind": "article"
- },
- {
-  "path": "/iec%e2%80%8260601-2-212020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-radiant-warmers/",
-  "h1": "IEC 60601-2-21:2020 Infant Radiant Warmers",
-  "kind": "article"
- },
- {
-  "path": "/importance-of-emi-emc-proof-pcb-design/",
-  "h1": "Importance of EMI/EMC-proof PCB Design",
-  "kind": "article"
- },
- {
-  "path": "/incident-reporting/",
-  "h1": "Information Security Incident Reporting",
-  "kind": "article"
- },
- {
-  "path": "/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019/",
-  "h1": "EMC/EMI Testing as per CISPR 11:2019",
-  "kind": "article"
- },
- {
-  "path": "/infrared-heater-testing/",
-  "h1": "Infrared Heater Testing",
-  "kind": "article"
- },
- {
-  "path": "/infrared-optometer-calibration-testing/",
-  "h1": "Infrared Optometer Calibration Testing",
-  "kind": "article"
- },
- {
-  "path": "/inquiry/",
-  "h1": "Send a Testing Inquiry",
-  "kind": "article"
- },
- {
-  "path": "/insulation-resistance-test-on-cable-as-per-is-10810/",
-  "h1": "Insulation Resistance Test on Cable as per IS 10810",
-  "kind": "article"
- },
- {
-  "path": "/iot-embedded-system-testing-services/",
-  "h1": "IoT & Embedded System Testing Services",
-  "kind": "article"
- },
- {
-  "path": "/ip-66-ingress-protection-testing/",
-  "h1": "IP 66 – Ingress Protection Testing",
-  "kind": "article"
- },
- {
-  "path": "/ip-67-waterproof-testing/",
-  "h1": "IP 67 Waterproof Testing",
-  "kind": "article"
- },
- {
-  "path": "/ip-68-upto-5bar-testing/",
-  "h1": "IP68 Testing Up to 5 Bar | IEC 60529 Lab | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/ip-testing-laboratory-india/",
-  "h1": "IP Testing Laboratory (IEC 60529)",
-  "kind": "article"
- },
- {
-  "path": "/ip-testing-procedure/",
-  "h1": "IP Testing Procedure",
-  "kind": "article"
- },
- {
-  "path": "/ip41-protection-rating/",
-  "h1": "IP41 Protection Rating – Testing Guide",
-  "kind": "article"
- },
- {
-  "path": "/ip42-protection-rating-testing/",
-  "h1": "IP42 Protection Rating & IEC 60529 Testing",
-  "kind": "article"
- },
- {
-  "path": "/ip55-protection-rating-testing/",
-  "h1": "IP55 Rating Testing Lab in India | IEC 60529 | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/ip56-protection-rating-testing/",
-  "h1": "IP56 Testing Lab in India | IEC 60529 | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/",
-  "h1": "IP65 Testing: What It Means and How It Is Done",
-  "kind": "article"
- },
- {
-  "path": "/ip69k-protection-rating-testing/",
-  "h1": "IP69K Testing Lab in India | ISO 20653 | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/is-7872-testing-deep-freezers/",
-  "h1": "IS 7872 Testing – Deep Freezers",
-  "kind": "article"
- },
- {
-  "path": "/is-8448-automatic-line-voltage-correctorsalvc/",
-  "h1": "IS 8448 – Automatic Line Voltage Correctors (ALVC)",
-  "kind": "article"
- },
- {
-  "path": "/is-9537-conduits-testing/",
-  "h1": "IS 9537 conduits testing",
-  "kind": "article"
- },
- {
-  "path": "/is-iec-60529-1-degrees-of-protection/",
-  "h1": "IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)",
-  "kind": "article"
- },
- {
-  "path": "/iso-10218-1-industrial-robots/",
-  "h1": "ISO 10218-1 Industrial Robots",
-  "kind": "article"
- },
- {
-  "path": "/iso-10218-robotics-safety-testing/",
-  "h1": "ISO 10218 Safety Testing for Industrial Robots & Robot Cells",
-  "kind": "article"
- },
- {
-  "path": "/iso-13482-safety-requirement-for-personal-care-robots/",
-  "h1": "ISO 13482 – Safety Requirement for Personal Care Robots",
-  "kind": "article"
- },
- {
-  "path": "/iso-17088-testing-plastics-organic-recycling-compostable-plastics/",
-  "h1": "ISO 17088 Compostable Plastics Testing",
-  "kind": "article"
- },
- {
-  "path": "/iso-20653-ip-testing/",
-  "h1": "ISO 20653 IP Testing for Automotive Electrical Equipment",
-  "kind": "article"
- },
- {
-  "path": "/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/",
-  "h1": "ISO 31101 – Services Provided by Service Robots – Safety Management Systems Requirements",
-  "kind": "article"
- },
- {
-  "path": "/iso-54122022-compostable-plastic-shopping-bags-testing/",
-  "h1": "ISO 5412:2022 compostable plastic shopping bags Testing",
-  "kind": "article"
- },
- {
-  "path": "/iso-7175-testing/",
-  "h1": "ISO 7175 Testing",
-  "kind": "article"
- },
- {
-  "path": "/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/",
-  "h1": "ISO 80601-2-61:2017 Pulse Oximeter Equipment Requirements",
-  "kind": "article"
- },
- {
-  "path": "/iso-8768-complete-filled-transport-packages-toppling-test/",
-  "h1": "ISO 8768 – Complete, Filled Transport Packages – Toppling Test",
-  "kind": "article"
- },
- {
-  "path": "/iso-9847-calibration-of-field-pyranometers/",
-  "h1": "ISO 9847 Calibration of Field Pyranometers",
-  "kind": "article"
- },
- {
-  "path": "/ista-1a-1b-1c-1d-testing/",
-  "h1": "ISTA 1A/ 1B/ 1C/ 1D Testing",
-  "kind": "article"
- },
- {
-  "path": "/ista-2a-2b-2c/",
-  "h1": "ISTA 2A/ 2B/ 2C",
-  "kind": "article"
- },
- {
-  "path": "/it-equipments-testing/",
-  "h1": "Information Technology Testing",
-  "kind": "article"
- },
- {
-  "path": "/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/",
-  "h1": "ITC India Pvt Ltd Receives NABL and BIS Accreditation",
-  "kind": "article"
- },
- {
-  "path": "/jobs/",
-  "h1": "Careers at ITC India",
-  "kind": "article"
- },
- {
-  "path": "/jss-0256-01-testing/",
-  "h1": "JSS 0256-01 Environmental Testing for Missile Systems",
-  "kind": "article"
- },
- {
-  "path": "/jss-50101-testing/",
-  "h1": "JSS 50101 Environmental Testing for Electronic Components",
-  "kind": "article"
- },
- {
-  "path": "/jss-55555-2012-mil-std-461-g/",
-  "h1": "JSS 55555 Environmental & MIL-STD-461G EMC Testing",
-  "kind": "article"
- },
- {
-  "path": "/jss-55555-testing/",
-  "h1": "JSS 55555 Testing Laboratory in India",
-  "kind": "handcrafted"
- },
- {
-  "path": "/jss-5855-11-testing/",
-  "h1": "JSS 5855-11 Testing for Optical & Electro-Optical Equipment",
-  "kind": "article"
- },
- {
-  "path": "/laptop-and-monitor-testing/",
-  "h1": "Laptop and Monitor Testing",
-  "kind": "article"
- },
- {
-  "path": "/laser-power-meter-calibration/",
-  "h1": "Laser Power Meter Calibration",
-  "kind": "article"
- },
- {
-  "path": "/laser-testing-iec-60825-1/",
-  "h1": "Laser Testing IEC 60825-1",
-  "kind": "article"
- },
- {
-  "path": "/led-driver-and-lamp-control-gear-testing/",
-  "h1": "LED Driver and Lamp Control Gear Testing",
-  "kind": "article"
- },
- {
-  "path": "/led-ot-light-testing/",
-  "h1": "LED OT Light Testing",
-  "kind": "article"
- },
- {
-  "path": "/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/",
-  "h1": "EMC/EMI Testing as per IEC 61547:2020 & CISPR 15:2018",
-  "kind": "article"
- },
- {
-  "path": "/lithium-ion-battery-testing/",
-  "h1": "Lithium Ion Battery Testing",
-  "kind": "article"
- },
- {
-  "path": "/lm-79-testing/",
-  "h1": "LM-79 Testing Laboratory in India",
-  "kind": "article"
- },
- {
-  "path": "/lm-80-testing/",
-  "h1": "LM 80 Testing",
-  "kind": "article"
- },
- {
-  "path": "/luminaire-ip-testing-ensuring-quality-and-safety/",
-  "h1": "Luminaire IP Testing: Ensuring Quality and Safety",
-  "kind": "article"
- },
- {
-  "path": "/luminance-radiance-illuminance-and-irradiance/",
-  "h1": "Difference Between Luminance, radiance , illuminance and irradiance",
-  "kind": "article"
- },
- {
-  "path": "/luminaries-led-product-testing/",
-  "h1": "Luminaires / LED Product Testing",
-  "kind": "article"
- },
- {
-  "path": "/machinery-equipment-testing-2/",
-  "h1": "Machinery Equipment Testing",
-  "kind": "article"
- },
- {
-  "path": "/measuring-uv-intensity/",
-  "h1": "Measuring UV Intensity",
-  "kind": "article"
- },
- {
-  "path": "/mechanical-testing/",
-  "h1": "Mechanical Testing Lab",
-  "kind": "article"
- },
- {
-  "path": "/medical-electrical-equipment/",
-  "h1": "What is Medical Electrical Equipment?",
-  "kind": "article"
- },
- {
-  "path": "/metal-iso-9227-salt-spray-test/",
-  "h1": "Metal – ISO 9227 – Salt Spray Test",
-  "kind": "article"
- },
- {
-  "path": "/midmeasuring-instrument-directive-instruction/",
-  "h1": "MID (Measuring Instrument Directive)",
-  "kind": "article"
- },
- {
-  "path": "/mil-std-810-g-test-method-505-5-solar-radiation-sunshine/",
-  "h1": "MIL-STD-810 Solar Radiation Testing",
-  "kind": "article"
- },
- {
-  "path": "/mil-std-810h-vibration-shock-testing/",
-  "h1": "MIL-STD-810H Vibration & Shock Testing Laboratory in India",
-  "kind": "article"
- },
- {
-  "path": "/mixed-flowing-gas-mfg-testing/",
-  "h1": "Mixed Flowing Gas (MFG) Testing",
-  "kind": "article"
- },
- {
-  "path": "/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/",
-  "h1": "Mobile Phone Handsets Part 3 – Indian Language Support – IS 16333 (Part 3)",
-  "kind": "article"
- },
- {
-  "path": "/motor-torque-and-speed-testing/",
-  "h1": "Motor Torque and Speed Testing",
-  "kind": "article"
- },
- {
-  "path": "/nabl-scope-certificate-india/",
-  "h1": "NABL Accredited Testing Laboratory in India",
-  "kind": "article"
- },
- {
-  "path": "/non-destructive-testing-ndt/",
-  "h1": "Non-Destructive Testing (NDT)",
-  "kind": "article"
- },
- {
-  "path": "/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/",
-  "h1": "Optical and Electrical Measurements of Solid-State Lighting as per LM-79",
-  "kind": "article"
- },
- {
-  "path": "/packaging/",
-  "h1": "Packaging Testing Laboratory for Transport & Shipping Packages",
-  "kind": "article"
- },
- {
-  "path": "/particle-counter-calibration/",
-  "h1": "Particle Counter Calibration",
-  "kind": "article"
- },
- {
-  "path": "/payment/",
-  "h1": "Payment",
-  "kind": "article",
-  "noindex": true
- },
- {
-  "path": "/photometry-testing/",
-  "h1": "Photometry Testing Lab",
-  "kind": "article"
- },
- {
-  "path": "/photovoltaic-energy-system-iec-61427/",
-  "h1": "Photovoltaic Energy System IEC 61427",
-  "kind": "article"
- },
- {
-  "path": "/photovoltatc-pv-modules-testing/",
-  "h1": "Photovoltaic (PV) Modules Testing",
-  "kind": "article"
- },
- {
-  "path": "/pirpassive-infrared-sensor-testing/",
-  "h1": "PIR (Passive Infrared Sensor) Testing",
-  "kind": "article"
- },
- {
-  "path": "/power-inverter-testing/",
-  "h1": "Power Inverter Testing",
-  "kind": "article"
- },
- {
-  "path": "/power-supply-equipment-testing/",
-  "h1": "Power Supply Equipment Testing",
-  "kind": "article"
- },
- {
-  "path": "/precision-calibration-of-standard-lamps/",
-  "h1": "Precision Calibration of Standard Lamps",
-  "kind": "article"
- },
- {
-  "path": "/precision-lumen-calibration-for-halogen-lamps/",
-  "h1": "Precision Lumen Calibration for Halogen Lamps",
-  "kind": "article"
- },
- {
-  "path": "/presenting-power-safety-of-mccb-panel-board/",
-  "h1": "Presenting Power Safety of MCCB Panel Board",
-  "kind": "article"
- },
- {
-  "path": "/privacy-policy/",
-  "h1": "Privacy Policy",
-  "kind": "article"
- },
- {
-  "path": "/products/",
-  "h1": "Products We Test",
-  "kind": "article"
- },
- {
-  "path": "/professional-grade-infant-incubator-testing/",
-  "h1": "Professional-Grade Infant Incubator Testing",
-  "kind": "article"
- },
- {
-  "path": "/protection-against-patient-entrapment-in-non-moving-parts/",
-  "h1": "Protection Against Patient Entrapment in Non Moving Parts",
-  "kind": "article"
- },
- {
-  "path": "/pulse-oximeter-testing/",
-  "h1": "Pulse Oximeter Testing",
-  "kind": "article"
- },
- {
-  "path": "/rain-test-services-india/",
-  "h1": "Rain Test Services in India | Water Ingress Lab | ITC India",
-  "kind": "article"
- },
- {
-  "path": "/rdso-environmental-testing-for-led-based-luminaries/",
-  "h1": "RDSO Environmental Testing for Railway LED Luminaires",
-  "kind": "article"
- },
- {
-  "path": "/rdso-photometry-testing-led-luminaries/",
-  "h1": "RDSO Photometry Testing for Railway LED Luminaires",
-  "kind": "article"
- },
- {
-  "path": "/rdso-tl-0091-testing/",
-  "h1": "RDSO TL 0091 Testing for Railway LED Luminaires in India",
-  "kind": "article"
- },
- {
-  "path": "/reach-certification-services/",
-  "h1": "REACH Certification Services",
-  "kind": "article"
- },
- {
-  "path": "/recyclability-test/",
-  "h1": "Recyclability Test",
-  "kind": "article"
- },
- {
-  "path": "/refrigerator-testing/",
-  "h1": "Refrigerator Testing",
-  "kind": "article"
- },
- {
-  "path": "/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262/",
-  "h1": "Resistance to Salt and Sulphur Dioxide-Laden Atmospheres as per BS EN 50262",
-  "kind": "article"
- },
- {
-  "path": "/rohs-3-testing-nabl-report/",
-  "h1": "ROHS 3 Testing – NABL Report",
-  "kind": "article"
- },
- {
-  "path": "/rohs-testing-and-certification/",
-  "h1": "RoHS Testing and Certification",
-  "kind": "article"
- },
- {
-  "path": "/rohs-testing/",
-  "h1": "RoHS Testing",
-  "kind": "article"
- },
- {
-  "path": "/room-heater-testing/",
-  "h1": "Room Heater Testing",
-  "kind": "article"
- },
- {
-  "path": "/rr-index/",
-  "h1": "RRI (Recycle Reuse Index)",
-  "kind": "article"
- },
- {
-  "path": "/safe-working-load-test-on-medical-beds/",
-  "h1": "Safe Working Load Test on Medical Beds",
-  "kind": "article"
- },
- {
-  "path": "/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/",
-  "h1": "Safety of Power Converters for PV Systems (up to 20 kVA) – IEC 62109-1 / IS 16221 (Part 1)",
-  "kind": "article"
- },
- {
-  "path": "/safety-standard-as-per-iec-60335-8/",
-  "h1": "Safety Standard as per IEC 60335-8",
-  "kind": "article"
- },
- {
-  "path": "/safety-testing-for-face-shield-mask-respirators-mask/",
-  "h1": "Safety Testing for Face Shield/Mask/Respirators Mask",
-  "kind": "article"
- },
- {
-  "path": "/salt-spray-testing/",
-  "h1": "Salt Spray Test Lab (ASTM B117, ISO 9227)",
-  "kind": "handcrafted"
- },
- {
-  "path": "/secondary-battery-and-their-application/",
-  "h1": "Different Types of Secondary Battery and their application",
-  "kind": "article"
- },
- {
-  "path": "/secondary-cells-and-batteries/",
-  "h1": "Secondary cells and batteries",
-  "kind": "article"
- },
- {
-  "path": "/services/",
-  "h1": "All Testing Services",
-  "kind": "article"
- },
- {
-  "path": "/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/",
-  "h1": "Servo-motor operated automatic line voltage correctors (20kVA) for single phase – IS 9815 (Part 1)",
-  "kind": "article"
- },
- {
-  "path": "/shipping-and-transportation-of-module-package-units/",
-  "h1": "Shipping and Transportation of Module Package Units",
-  "kind": "article"
- },
- {
-  "path": "/smp-10-calibration-pyranometer/",
-  "h1": "SMP 10 Calibration Pyranometer",
-  "kind": "article"
- },
- {
-  "path": "/smps-units-and-transformers-for-smps-units-iec-61558-2-16/",
-  "h1": "SMPS Units and Transformers for SMPS Units – IEC 61558-2-16",
-  "kind": "article"
- },
- {
-  "path": "/sodium-ion-cell-battery-testing/",
-  "h1": "Sodium-ion Cell/Battery Testing",
-  "kind": "article"
- },
- {
-  "path": "/software-testing/",
-  "h1": "Software Testing Services",
-  "kind": "article"
- },
- {
-  "path": "/solar-fence-energizer-testing/",
-  "h1": "Solar Fence Energizer Testing",
-  "kind": "article"
- },
- {
-  "path": "/solar-radiation-testing/",
-  "h1": "Solar Radiation Testing as per MIL-STD-810H and IEC 60068",
-  "kind": "article"
- },
- {
-  "path": "/spectroradiometer-wavelength-calibration-services/",
-  "h1": "Spectroradiometer Wavelength Calibration Services",
-  "kind": "article"
- },
- {
-  "path": "/standards-and-specifications-of-some-major-foods/",
-  "h1": "Standards and Specifications of Major Foods",
-  "kind": "article"
- },
- {
-  "path": "/stationary-lead-acid-battery/",
-  "h1": "Stationary Lead Acid Battery",
-  "kind": "article"
- },
- {
-  "path": "/submerged-motor-ip-testing/",
-  "h1": "Submerged Motor IP Testing",
-  "kind": "article"
- },
- {
-  "path": "/surface-coolant-temperature-by-using-ir-camera-testing/",
-  "h1": "Surface Coolant Temperature by Using IR Camera Testing",
-  "kind": "article"
- },
- {
-  "path": "/swaat-testing/",
-  "h1": "SWAAT Testing",
-  "kind": "article"
- },
- {
-  "path": "/switch-test-as-per-iec-60669-1/",
-  "h1": "Switch test as per IEC 60669-1",
-  "kind": "article"
- },
- {
-  "path": "/terms-conditions/",
-  "h1": "Terms & Conditions",
-  "kind": "article"
- },
- {
-  "path": "/testing-for-high-voltage-fuse-as-per-iec-60282-1/",
-  "h1": "Testing for High-voltage fuse as per IEC 60282-1",
-  "kind": "article"
- },
- {
-  "path": "/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/",
-  "h1": "Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1",
-  "kind": "article"
- },
- {
-  "path": "/testing-of-chemical-composition/",
-  "h1": "Testing of Chemical Composition",
-  "kind": "article"
- },
- {
-  "path": "/testing-of-luminaries-by-itc-india-pvt-ltd/",
-  "h1": "Testing of Luminaries by ITC India Pvt Ltd",
-  "kind": "article"
- },
- {
-  "path": "/testing-of-micro-wave-ovens/",
-  "h1": "Microwave Oven Testing",
-  "kind": "article"
- },
- {
-  "path": "/testing-of-packing-for-transportations-lithium-ion-batteries/",
-  "h1": "Packaging Testing for Transportation of Lithium ion Batteries",
-  "kind": "article"
- },
- {
-  "path": "/testing-of-sensors-as-per-standard-iec-60751/",
-  "h1": "Sensor Testing as per Standard IEC 60751",
-  "kind": "article"
- },
- {
-  "path": "/testing-of-uv-light-bulbs/",
-  "h1": "UV Testing: Testing of UV Light Bulbs",
-  "kind": "article"
- },
- {
-  "path": "/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/",
-  "h1": "Testing Wavelength Calibration of Spectrometer – A Detailed Guide by ITC India",
-  "kind": "article"
- },
- {
-  "path": "/thank-you/",
-  "h1": "Thank You",
-  "kind": "article",
-  "noindex": true
- },
- {
-  "path": "/training/",
-  "h1": "Training",
-  "kind": "article"
- },
- {
-  "path": "/ul-50e-testing/",
-  "h1": "UL 50E Testing Services for Electrical Enclosures",
-  "kind": "article"
- },
- {
-  "path": "/un-38-3-lithium-ion-batteries-transpotation-testing/",
-  "h1": "UN 38.3 Lithium-ion Batteries Transportation Testing",
-  "kind": "article"
- },
- {
-  "path": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
-  "h1": "Integrating Sphere Calibration for Photometric Measurements",
-  "kind": "article"
- },
- {
-  "path": "/ups-testing/",
-  "h1": "UPS Testing",
-  "kind": "article"
- },
- {
-  "path": "/usability-file/",
-  "h1": "Usability File",
-  "kind": "article"
- },
- {
-  "path": "/usability-testing-of-medical-devices-iec-62366/",
-  "h1": "Usability Testing of Medical Devices – IEC 62366",
-  "kind": "article"
- },
- {
-  "path": "/useful-lumens/",
-  "h1": "Useful Lumens",
-  "kind": "article"
- },
- {
-  "path": "/valve-regulated-lead-acid-batteries-vrla/",
-  "h1": "Valve Regulated Lead Acid Batteries (VRLA)",
-  "kind": "article"
- },
- {
-  "path": "/vibration-testing/",
-  "h1": "Vibration Testing Lab",
-  "kind": "handcrafted"
- },
- {
-  "path": "/washing-machine-safety-testing/",
-  "h1": "IEC 60335-2-7 Washing Machine Safety Testing in India",
-  "kind": "article"
- },
- {
-  "path": "/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/",
-  "h1": "Get Your PCB in an EMC-Proof Way – Course",
-  "kind": "article"
- },
- {
-  "path": "/what-is-g-mark-certification/",
-  "h1": "What is G Mark Certification",
-  "kind": "article"
- },
- {
-  "path": "/what-is-infant-incubator/",
-  "h1": "What is Infant Incubator?",
-  "kind": "article"
- },
- {
-  "path": "/what-is-ip/",
-  "h1": "What Is IP?",
-  "kind": "article"
- },
- {
-  "path": "/what-is-nema-certification/",
-  "h1": "What is NEMA Certification?",
-  "kind": "article"
- },
- {
-  "path": "/what-is-photometry-testing/",
-  "h1": "What is Photometry Testing?",
-  "kind": "article"
- },
- {
-  "path": "/what-is-tm-21/",
-  "h1": "What is TM 21?",
-  "kind": "article"
- },
- {
-  "path": "/why-safety-testing-compliance-of-batteries-is-important/",
-  "h1": "Why Safety Testing/Compliance of Batteries is Important?",
-  "kind": "article"
- }
+  {
+    "path": "/",
+    "h1": "Electrical Safety Testing Laboratory",
+    "kind": "handcrafted"
+  },
+  {
+    "path": "/about-us/",
+    "h1": "About Us",
+    "kind": "handcrafted"
+  },
+  {
+    "path": "/about-us/bluetooth-testing/",
+    "h1": "Bluetooth Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/about-us/tec-fee-schedule/",
+    "h1": "TEC Fee Schedule",
+    "kind": "article"
+  },
+  {
+    "path": "/ac-dc-rectifier-testing/",
+    "h1": "AC DC Rectifier Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/antenna-and-convertor-testing/",
+    "h1": "Antenna and Convertor Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/anti-rodent-test-as-as-per-tec-gr-fa-dwc-034-02-aug-19/",
+    "h1": "Anti-Rodent Test as per TEC/GR/FA/DWC-034/02/AUG-19",
+    "kind": "article"
+  },
+  {
+    "path": "/anti-rodent-test-for-cables/",
+    "h1": "Anti Rodent Test for Cables",
+    "kind": "article"
+  },
+  {
+    "path": "/anti-static-electrical-resistance-testing/",
+    "h1": "Anti-static Electrical Resistance Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/astm-d999-vibration-testing-of-shipping-containers/",
+    "h1": "ASTM D999 – Vibration Testing of Shipping Containers",
+    "kind": "article"
+  },
+  {
+    "path": "/atex-certification/",
+    "h1": "ATEX Certification",
+    "kind": "article"
+  },
+  {
+    "path": "/atex-testing-certification/",
+    "h1": "ATEX Testing & Certification in India",
+    "kind": "article"
+  },
+  {
+    "path": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
+    "h1": "Automatic Data Processing Machine Testing – IS 13252 (Part 1) / IEC 60950",
+    "kind": "article"
+  },
+  {
+    "path": "/batteries-for-portable-products-testing-lab-is-16046-iec-62133/",
+    "h1": "Batteries for Portable Products Testing Lab (IS 16046/ IEC 62133)",
+    "kind": "article"
+  },
+  {
+    "path": "/battery-testing/",
+    "h1": "Battery Testing Lab – IS 1651 & IEC 60896",
+    "kind": "article"
+  },
+  {
+    "path": "/biodegradability/",
+    "h1": "Biodegradability Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/biodegradable-standard/",
+    "h1": "Biodegradable Standard",
+    "kind": "article"
+  },
+  {
+    "path": "/blog/",
+    "h1": "ITC India Blog",
+    "kind": "article"
+  },
+  {
+    "path": "/blood-pressure-monitor-testing/",
+    "h1": "Blood Pressure Monitor Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/bs-en-1838-2013-emergency-lighting/",
+    "h1": "BS EN 1838:2013 Emergency Lighting",
+    "kind": "article"
+  },
+  {
+    "path": "/bs-en-iec-60335-2-16/",
+    "h1": "BS EN/ IEC 60335-2-16",
+    "kind": "article"
+  },
+  {
+    "path": "/bs-en-iec-60335-2-7/",
+    "h1": "BS EN/ IEC 60335-2-7 Household and similar electrical appliances",
+    "kind": "article"
+  },
+  {
+    "path": "/bs-en-iec-60947-1/",
+    "h1": "BS EN / IEC 60947-1 General Rules Low-voltage switchgear and control gear",
+    "kind": "article"
+  },
+  {
+    "path": "/cable-gland-testing/",
+    "h1": "Cable Gland Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/cable-tray-safe-working-load-test-swl/",
+    "h1": "Cable tray Safe Working Load Test (SWL)",
+    "kind": "article"
+  },
+  {
+    "path": "/cable-tray-testing-laboratory/",
+    "h1": "Cable Tray Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/cables-electromagnetic-compatible/",
+    "h1": "Are your cables Electromagnetic Compatible?",
+    "kind": "article"
+  },
+  {
+    "path": "/calibrating-a-uv-intensity-meter/",
+    "h1": "Calibrating a UV intensity Meter",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-services/",
+    "h1": "NABL Calibration Lab & Calibration Services",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-for-impulse-measuring-system/",
+    "h1": "Calibration for Impulse Measuring System",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-electrical-fast-transients/",
+    "h1": "Calibration of Electrical Fast Transients",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-humidity-chamber/",
+    "h1": "Calibration of Humidity Chamber",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-humidity-sensor/",
+    "h1": "Calibration of Humidity Sensor",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-lux-meter/",
+    "h1": "Calibration of Lux Meter",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-micrometer/",
+    "h1": "Calibration of Micrometer",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-pressure-gauge/",
+    "h1": "Calibration of Pressure Gauge",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-profile-projectors/",
+    "h1": "Calibration of Profile Projectors",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-pyranometer/",
+    "h1": "Calibration of Pyranometer",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-surge-generator/",
+    "h1": "Calibration of Surge Generators",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-temperature-sensor/",
+    "h1": "Temperature Sensor Calibration (NABL)",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-voltage-dips-and-short-interruption/",
+    "h1": "Calibration of Voltage Dips and Short Interruption",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-volumetric-glassware/",
+    "h1": "Calibration of Volumetric Glassware",
+    "kind": "article"
+  },
+  {
+    "path": "/camera-ip-testing/",
+    "h1": "Camera IP Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/cct-calibration-procedure-for-a-standard-lamp/",
+    "h1": "CCT Calibration for a Standard Lamp",
+    "kind": "article"
+  },
+  {
+    "path": "/chemical-analysis-testing/",
+    "h1": "Chemical Analysis Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/chemical-impurities-detection-testing/",
+    "h1": "Chemical Impurities Detection Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/chemical-testing-and-analysis/",
+    "h1": "Chemical Testing and Analysis Lab",
+    "kind": "article"
+  },
+  {
+    "path": "/cispr-11-en-55011/",
+    "h1": "CISPR 11/ EN 55011",
+    "kind": "article"
+  },
+  {
+    "path": "/cispr-15/",
+    "h1": "CISPR 15",
+    "kind": "article"
+  },
+  {
+    "path": "/cispr-22/",
+    "h1": "CISPR 22",
+    "kind": "article"
+  },
+  {
+    "path": "/cispr-32-en-55032/",
+    "h1": "CISPR 32/ EN 55032",
+    "kind": "article"
+  },
+  {
+    "path": "/cm4-calibration-as-per-iso-9060/",
+    "h1": "CM4 Calibration as per ISO 9060",
+    "kind": "article"
+  },
+  {
+    "path": "/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/",
+    "h1": "CMP Series Pyranometer Calibration: Ensuring Precision in Solar Measurements",
+    "kind": "article"
+  },
+  {
+    "path": "/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/",
+    "h1": "Comparative Evaluation between ANSI/IES Standards LM-79-19 and LM-79-08",
+    "kind": "article"
+  },
+  {
+    "path": "/conduit-testing-iec-61386-23/",
+    "h1": "Flexible Conduit Testing IEC 61386-23",
+    "kind": "article"
+  },
+  {
+    "path": "/confirm-subscription/",
+    "h1": "Confirm Subscription",
+    "kind": "article",
+    "noindex": true
+  },
+  {
+    "path": "/contact-us/",
+    "h1": "Contact Us",
+    "kind": "article"
+  },
+  {
+    "path": "/control-panel-training-program/",
+    "h1": "Control Panel Training Program",
+    "kind": "article"
+  },
+  {
+    "path": "/corrosion-testing/",
+    "h1": "Corrosion Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/crash-test-as-per-iec-61010-1/",
+    "h1": "Crash Test as per IEC 61010-1",
+    "kind": "article"
+  },
+  {
+    "path": "/customer-support/",
+    "h1": "Customer Support",
+    "kind": "article"
+  },
+  {
+    "path": "/disposable-glove-testing-en-455/",
+    "h1": "Disposable Glove Testing – EN 455",
+    "kind": "article"
+  },
+  {
+    "path": "/drone-information-security-testing/",
+    "h1": "Drone Information Security Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/drone-testing-services-by-itc-india/",
+    "h1": "Drone Testing Services by ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/drop-ball-impact-test/",
+    "h1": "Drop Ball Impact Test",
+    "kind": "article"
+  },
+  {
+    "path": "/ear-probe-for-audiometry/",
+    "h1": "Ear Probe for Audiometry",
+    "kind": "article"
+  },
+  {
+    "path": "/earthing-enhancing-testing-according-to-iec-62561-72018/",
+    "h1": "Earthing Enhancing Testing According to IEC 62561-7:2018",
+    "kind": "article"
+  },
+  {
+    "path": "/efficiency-test-method-iec-60034-2-1/",
+    "h1": "Efficiency Test Method IEC 60034-2-1",
+    "kind": "article"
+  },
+  {
+    "path": "/electric-cable-testing-for-photovoltaic-systems/",
+    "h1": "Electric Cable Testing for Photovoltaic Systems",
+    "kind": "article"
+  },
+  {
+    "path": "/electric-shaver-safety-testing/",
+    "h1": "IEC 60335-2-8 Electric Shaver Safety Testing in India",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-kitchen-machine-testing/",
+    "h1": "IEC 60335-2-14 Electrical Kitchen Machine Safety Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-motor-testing-lab/",
+    "h1": "Electrical Motor Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-safety-in-hospitals-and-medical-locations/",
+    "h1": "Electrical Safety in Hospitals and Medical Locations",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-safety-testing-for-lighting-products/",
+    "h1": "Electrical Safety Testing for Lighting Products",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-safety-testing-for-medical-device/",
+    "h1": "Electrical Safety Testing for Medical Devices",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-surgical-unit-esu/",
+    "h1": "Electrical Surgical Unit (ESU)",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-testing-for-automotive-components-2/",
+    "h1": "Electrical Testing for Automotive Components",
+    "kind": "article"
+  },
+  {
+    "path": "/electrical-testing/",
+    "h1": "Electrical Testing Services",
+    "kind": "article"
+  },
+  {
+    "path": "/electro-medical-equipments-testing/",
+    "h1": "Electrical Safety Testing of Electromedical Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/electronic-push-button-telephone-testing/",
+    "h1": "Electronic Push Button Telephone Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/electronic-testing/",
+    "h1": "Electronic Testing Services",
+    "kind": "article"
+  },
+  {
+    "path": "/emc-emi-testing/",
+    "h1": "EMC / EMI Testing Laboratory in India",
+    "kind": "article"
+  },
+  {
+    "path": "/emc-testing-for-electronic-and-electrical-products/",
+    "h1": "EMC Testing For Electronic And Electrical Products",
+    "kind": "article"
+  },
+  {
+    "path": "/emi-emc-for-medical-devices/",
+    "h1": "EMI/EMC for Medical Devices",
+    "kind": "article"
+  },
+  {
+    "path": "/en-12966-testing/",
+    "h1": "EN 12966 Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/en-301-489-1-testing/",
+    "h1": "EN 301 489-1 EMC Testing for Radio Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/en-301-489-19-testing/",
+    "h1": "EN 301 489-19 V2.2.1 Testing – EMC for GNSS Receivers",
+    "kind": "article"
+  },
+  {
+    "path": "/en-301-489-52-v1-2-1-testing/",
+    "h1": "EN 301 489-52 EMC Testing for Cellular & 5G User Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/en-62304-2006-a1-2015/",
+    "h1": "EN 62304:2006+A1:2015",
+    "kind": "article"
+  },
+  {
+    "path": "/en-iec-62262-impact-testing/",
+    "h1": "EN/ IEC 62262 Impact Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/endoscopic-equipment-testing/",
+    "h1": "Endoscopic Equipment Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/endurance-test-as-per-iec-60947-1/",
+    "h1": "Endurance Test as per IEC 60947-1",
+    "kind": "article"
+  },
+  {
+    "path": "/energy-meter-calibration-testing-nabl/",
+    "h1": "Energy Meter Calibration & Testing (NABL)",
+    "kind": "article"
+  },
+  {
+    "path": "/environmental-testing-services/",
+    "h1": "Environmental Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/expert-infusion-pump-testing/",
+    "h1": "Expert Infusion Pump Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/explosion-proof-test/",
+    "h1": "Explosion Proof Test",
+    "kind": "article"
+  },
+  {
+    "path": "/face-mask-testing-lab/",
+    "h1": "N95 / EN 149 Face Mask Testing Lab",
+    "kind": "article"
+  },
+  {
+    "path": "/flame-retardant-test-as-per-iso-340/",
+    "h1": "Flame Retardant Test as per ISO 340",
+    "kind": "article"
+  },
+  {
+    "path": "/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/",
+    "h1": "Flame Testing on Cable: IEC 60332-1-2 & IEC 60332-1-1",
+    "kind": "article"
+  },
+  {
+    "path": "/flammability-test-on-conveyor-belt-en-iso-340/",
+    "h1": "Flammability Test on Conveyor Belt EN ISO 340",
+    "kind": "article"
+  },
+  {
+    "path": "/flexible-cord-testing-iec-60227-1/",
+    "h1": "PVC insulated cables testing IEC 60227-1",
+    "kind": "article"
+  },
+  {
+    "path": "/flicker-test-on-led-luminaries/",
+    "h1": "Flicker Test on LED Luminaries",
+    "kind": "article"
+  },
+  {
+    "path": "/g-mark-certification/",
+    "h1": "G-Mark Certification",
+    "kind": "article"
+  },
+  {
+    "path": "/geometrical-accuracy-test-as-per-is-14877/",
+    "h1": "Geometrical Accuracy Test as per IS 14877",
+    "kind": "article"
+  },
+  {
+    "path": "/gowns-drapes-testing/",
+    "h1": "Gowns & Drapes Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/grp-electrical-enclosure-testing/",
+    "h1": "GRP Electrical Enclosure Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/hast-test-highly-accelerated-stress-test/",
+    "h1": "HAST Test (Highly Accelerated Stress Test)",
+    "kind": "article"
+  },
+  {
+    "path": "/high-frequency-surgical-equipment/",
+    "h1": "What are High Frequency Surgical Equipment?",
+    "kind": "article"
+  },
+  {
+    "path": "/high-voltage-short-circuit-test-facility-for-mcc-and-fuse/",
+    "h1": "High Voltage & Short Circuit Test Facility for MCC and Fuse",
+    "kind": "article"
+  },
+  {
+    "path": "/household/",
+    "h1": "Household Appliance Testing Laboratory India",
+    "kind": "article"
+  },
+  {
+    "path": "/how-can-you-avoid-emc-failure/",
+    "h1": "How can you avoid EMC Failure?",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60034-5-electrical-machines/",
+    "h1": "IEC 60034-5 – Electrical Machines Safety & Protection Standard",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60068-2-5-solar-radiation-test-why-its-essential-for-outdoor-electronics/",
+    "h1": "IEC 60068-2-5 Solar Radiation Test: Why It's Essential for Outdoor Electronics",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60068-2-6-vibration-testing-2-2/",
+    "h1": "IEC 60068-2-6 Sine Vibration Testing Services in India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60068-environmental-conditioning/",
+    "h1": "IEC 60068- Environmental Conditioning",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60204-1-testing/",
+    "h1": "IEC 60204-1 Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60269-2-low-voltage-fuses/",
+    "h1": "IEC 60269-2 Low-voltage fuses",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60269-general-rules-low-voltage-power-fuses/",
+    "h1": "IEC 60269 General Rules Low-voltage power fuses",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-1-safety-testing-india/",
+    "h1": "IEC 60335-1 Safety Testing for Household Appliances in India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-11-particular-requirements-for-tumble-dryers/",
+    "h1": "IEC 60335-2-11 Particular Requirements for Tumble Dryers",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-12-warming-plate-testing-india/",
+    "h1": "IEC 60335-2-12 Safety Testing for Electric Warming Plates",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-23-testing/",
+    "h1": "IEC 60335-2-23 Hair Care Appliance Testing India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-24-safety-testing-india/",
+    "h1": "IEC 60335-2-24 Testing for Refrigerators in India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-3-safety-testing-india/",
+    "h1": "IEC 60335-2-3 / IS 302-2-3 Electric Iron Safety Testing in India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-5-the-safety-of-electric-dishwashers-for-household/",
+    "h1": "IEC 60335-2-5 the Safety of Electric Dishwashers for Household",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-76-safety-of-electric-fence-energizers-testing/",
+    "h1": "IEC 60335-2-76 Safety of Electric Fence Energizers Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing/",
+    "h1": "IEC 60335-2-89 Commercial Refrigerating Appliances and Ice-Makers Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60335-2-9-electrical-cooking-appliances-testing/",
+    "h1": "IEC 60335-2-9 Electrical Cooking Appliances Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60571-testing-services-india/",
+    "h1": "IEC 60571 Testing Services for Railway Electronic Equipment in India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-1-2-emc-testing/",
+    "h1": "IEC 60601-1-2 EMC Testing for Medical Electrical Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-1-defibrillation-proof-applied-parts/",
+    "h1": "IEC 60601-1 Defibrillation Proof Applied Parts",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-1-testing/",
+    "h1": "IEC 60601-1 Testing for Medical Electrical Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-1/",
+    "h1": "What is IEC 60601-1?",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-10/",
+    "h1": "IEC 60601-2-10 Testing Lab for TENS & EMS | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/",
+    "h1": "IEC 60601-2-19:2020 Infant Incubators",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-2-testing-services/",
+    "h1": "IEC 60601-2-2 Testing Services for High-Frequency Surgical Equipment Manufacturers",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-20-testing/",
+    "h1": "IEC 60601-2-20 Testing for Infant Transport Incubators",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-27-testing/",
+    "h1": "IEC 60601-2-27 Testing for ECG Monitoring Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/",
+    "h1": "IEC 60601-2-34 Invasive Blood Pressure Monitoring Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-5-compliance-guide-for-manufacturers-and-regulatory-consultants/",
+    "h1": "IEC 60601-2-5 Testing for Ultrasonic Physiotherapy Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-2-52-the-safety-standard-for-medical-beds/",
+    "h1": "IEC 60601-2-52: The Safety Standard for Medical Beds",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60601-testing/",
+    "h1": "IEC 60601 Medical Device Testing Lab",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/",
+    "h1": "IEC 60884-1 Plugs and Socket-Outlets for Household and Similar Purpose",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60896-11/",
+    "h1": "IEC 60896-11 Stationary Lead-Acid Batteries Part 11",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60896-22-stationary-lead-acid-batteries-part-22/",
+    "h1": "IEC 60896-22 Stationary lead-acid batteries – Part 22",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-60947-4-1-low-voltage-switchgear-and-controlgear/",
+    "h1": "IEC 60947-4-1 Low-voltage switchgear and controlgear – Part 4-1",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61000-6-1-emc-testing/",
+    "h1": "IEC 61000-6-1 EMC Immunity Testing in India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61000-6-3-emc-testing/",
+    "h1": "IEC 61000-6-3 EMC Emissions Testing for Residential Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61010-1-testing/",
+    "h1": "IEC 61010-1 Safety Testing for Laboratory & Measuring Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61010-2-010-testing/",
+    "h1": "IEC 61010-2-010 Testing Laboratory in India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61010-2-011-testing/",
+    "h1": "IEC 61010-2-011 Testing for Laboratory Refrigerating Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61010-2-051-testing/",
+    "h1": "IEC 61010-2-051 Testing for Laboratory Mixing & Stirring Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61010-2-101-testing-services/",
+    "h1": "IEC 61010-2-101 Testing for In Vitro Diagnostic (IVD) Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61010-testing-lab/",
+    "h1": "IEC 61010 Testing Lab in India | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/",
+    "h1": "IEC 61326 Electromagnetic Compatibility (EMC) for Electrical Equipment Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61373-vibration-testing/",
+    "h1": "IEC 61373 Vibration & Shock Testing for Railway Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/",
+    "h1": "IEC 61439-1 Low-voltage switchgear and controlgear assemblies",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-61537-testing-ensuring-reliability-in-cable-tray-systems/",
+    "h1": "IEC 61537 Testing: Ensuring Reliability in Cable Tray Systems",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/",
+    "h1": "IEC 62208 Testing – Empty Enclosures for Low-Voltage Switchgear",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-62304-medical-device-software-system-testing/",
+    "h1": "IEC 62304 Medical Device Software System Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-62368-1-2023-testing/",
+    "h1": "IEC 62368-1:2023 Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-62444-for-cable-gland-testing/",
+    "h1": "IEC 62444 for Cable Gland Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
+    "h1": "IEC 62471 Photobiological Safety of Lamps and Lamp Systems",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-63356-12022-prv-led-light-source-characteristics/",
+    "h1": "IEC 63356-1:2022 PRV-LED light source characteristics",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-80601-2-12-certification-for-critical-care-ventilators/",
+    "h1": "IEC 80601-2-12 Certification for Critical Care Ventilators",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-80601-2-49-testing/",
+    "h1": "IEC 80601-2-49 Testing for Multifunction Patient Monitoring Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-80601-2-74/",
+    "h1": "ISO 80601-2-74 Respiratory Humidifier Testing | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-en-60073/",
+    "h1": "IEC/EN 60073 Color Code for Indicator Lights and Push Buttons",
+    "kind": "article"
+  },
+  {
+    "path": "/iec-en-60445-1/",
+    "h1": "IEC/ EN 60445-1",
+    "kind": "article"
+  },
+  {
+    "path": "/iec%e2%80%8260601-2-212020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-radiant-warmers/",
+    "h1": "IEC 60601-2-21:2020 Infant Radiant Warmers",
+    "kind": "article"
+  },
+  {
+    "path": "/importance-of-emi-emc-proof-pcb-design/",
+    "h1": "Importance of EMI/EMC-proof PCB Design",
+    "kind": "article"
+  },
+  {
+    "path": "/incident-reporting/",
+    "h1": "Information Security Incident Reporting",
+    "kind": "article"
+  },
+  {
+    "path": "/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019/",
+    "h1": "EMC/EMI Testing as per CISPR 11:2019",
+    "kind": "article"
+  },
+  {
+    "path": "/infrared-heater-testing/",
+    "h1": "Infrared Heater Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/infrared-optometer-calibration-testing/",
+    "h1": "Infrared Optometer Calibration Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/inquiry/",
+    "h1": "Send a Testing Inquiry",
+    "kind": "article"
+  },
+  {
+    "path": "/insulation-resistance-test-on-cable-as-per-is-10810/",
+    "h1": "Insulation Resistance Test on Cable as per IS 10810",
+    "kind": "article"
+  },
+  {
+    "path": "/iot-embedded-system-testing-services/",
+    "h1": "IoT & Embedded System Testing Services",
+    "kind": "article"
+  },
+  {
+    "path": "/ip-66-ingress-protection-testing/",
+    "h1": "IP 66 – Ingress Protection Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/ip-67-waterproof-testing/",
+    "h1": "IP 67 Waterproof Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/ip-68-upto-5bar-testing/",
+    "h1": "IP68 Testing Up to 5 Bar | IEC 60529 Lab | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/ip-testing-laboratory-india/",
+    "h1": "IP Testing Laboratory (IEC 60529)",
+    "kind": "article"
+  },
+  {
+    "path": "/ip-testing-procedure/",
+    "h1": "IP Testing Procedure",
+    "kind": "article"
+  },
+  {
+    "path": "/ip41-protection-rating/",
+    "h1": "IP41 Protection Rating – Testing Guide",
+    "kind": "article"
+  },
+  {
+    "path": "/ip42-protection-rating-testing/",
+    "h1": "IP42 Protection Rating & IEC 60529 Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/ip55-protection-rating-testing/",
+    "h1": "IP55 Rating Testing Lab in India | IEC 60529 | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/ip56-protection-rating-testing/",
+    "h1": "IP56 Testing Lab in India | IEC 60529 | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/",
+    "h1": "IP65 Testing: What It Means and How It Is Done",
+    "kind": "article"
+  },
+  {
+    "path": "/ip69k-protection-rating-testing/",
+    "h1": "IP69K Testing Lab in India | ISO 20653 | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/is-7872-testing-deep-freezers/",
+    "h1": "IS 7872 Testing – Deep Freezers",
+    "kind": "article"
+  },
+  {
+    "path": "/is-8448-automatic-line-voltage-correctorsalvc/",
+    "h1": "IS 8448 – Automatic Line Voltage Correctors (ALVC)",
+    "kind": "article"
+  },
+  {
+    "path": "/is-9537-conduits-testing/",
+    "h1": "IS 9537 conduits testing",
+    "kind": "article"
+  },
+  {
+    "path": "/is-iec-60529-1-degrees-of-protection/",
+    "h1": "IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-10218-1-industrial-robots/",
+    "h1": "ISO 10218-1 Industrial Robots",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-10218-robotics-safety-testing/",
+    "h1": "ISO 10218 Safety Testing for Industrial Robots & Robot Cells",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-13482-safety-requirement-for-personal-care-robots/",
+    "h1": "ISO 13482 – Safety Requirement for Personal Care Robots",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-17088-testing-plastics-organic-recycling-compostable-plastics/",
+    "h1": "ISO 17088 Compostable Plastics Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-20653-ip-testing/",
+    "h1": "ISO 20653 IP Testing for Automotive Electrical Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-31101-services-provided-by-service-robots-safety-management-systems-requirements/",
+    "h1": "ISO 31101 – Services Provided by Service Robots – Safety Management Systems Requirements",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-54122022-compostable-plastic-shopping-bags-testing/",
+    "h1": "ISO 5412:2022 compostable plastic shopping bags Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-7175-testing/",
+    "h1": "ISO 7175 Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-80601-2-612017-particular-requirements-for-basic-safety-and-essential-performance-of-pulse-oximeter-equipments/",
+    "h1": "ISO 80601-2-61:2017 Pulse Oximeter Equipment Requirements",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-8768-complete-filled-transport-packages-toppling-test/",
+    "h1": "ISO 8768 – Complete, Filled Transport Packages – Toppling Test",
+    "kind": "article"
+  },
+  {
+    "path": "/iso-9847-calibration-of-field-pyranometers/",
+    "h1": "ISO 9847 Calibration of Field Pyranometers",
+    "kind": "article"
+  },
+  {
+    "path": "/ista-1a-1b-1c-1d-testing/",
+    "h1": "ISTA 1A/ 1B/ 1C/ 1D Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/ista-2a-2b-2c/",
+    "h1": "ISTA 2A/ 2B/ 2C",
+    "kind": "article"
+  },
+  {
+    "path": "/it-equipments-testing/",
+    "h1": "Information Technology Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/",
+    "h1": "ITC India Pvt Ltd Receives NABL and BIS Accreditation",
+    "kind": "article"
+  },
+  {
+    "path": "/jobs/",
+    "h1": "Careers at ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/jss-0256-01-testing/",
+    "h1": "JSS 0256-01 Environmental Testing for Missile Systems",
+    "kind": "article"
+  },
+  {
+    "path": "/jss-50101-testing/",
+    "h1": "JSS 50101 Environmental Testing for Electronic Components",
+    "kind": "article"
+  },
+  {
+    "path": "/jss-55555-2012-mil-std-461-g/",
+    "h1": "JSS 55555 Environmental & MIL-STD-461G EMC Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/jss-55555-testing/",
+    "h1": "JSS 55555 Testing Laboratory in India",
+    "kind": "handcrafted"
+  },
+  {
+    "path": "/jss-5855-11-testing/",
+    "h1": "JSS 5855-11 Testing for Optical & Electro-Optical Equipment",
+    "kind": "article"
+  },
+  {
+    "path": "/laptop-and-monitor-testing/",
+    "h1": "Laptop and Monitor Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/laser-power-meter-calibration/",
+    "h1": "Laser Power Meter Calibration",
+    "kind": "article"
+  },
+  {
+    "path": "/laser-testing-iec-60825-1/",
+    "h1": "Laser Testing IEC 60825-1",
+    "kind": "article"
+  },
+  {
+    "path": "/led-driver-and-lamp-control-gear-testing/",
+    "h1": "LED Driver and Lamp Control Gear Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/led-ot-light-testing/",
+    "h1": "LED OT Light Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/",
+    "h1": "EMC/EMI Testing as per IEC 61547:2020 & CISPR 15:2018",
+    "kind": "article"
+  },
+  {
+    "path": "/lithium-ion-battery-testing/",
+    "h1": "Lithium Ion Battery Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/lm-79-testing/",
+    "h1": "LM-79 Testing Laboratory in India",
+    "kind": "article"
+  },
+  {
+    "path": "/lm-80-testing/",
+    "h1": "LM 80 Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/luminaire-ip-testing-ensuring-quality-and-safety/",
+    "h1": "Luminaire IP Testing: Ensuring Quality and Safety",
+    "kind": "article"
+  },
+  {
+    "path": "/luminance-radiance-illuminance-and-irradiance/",
+    "h1": "Difference Between Luminance, radiance , illuminance and irradiance",
+    "kind": "article"
+  },
+  {
+    "path": "/luminaries-led-product-testing/",
+    "h1": "Luminaires / LED Product Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/machinery-equipment-testing-2/",
+    "h1": "Machinery Equipment Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/measuring-uv-intensity/",
+    "h1": "Measuring UV Intensity",
+    "kind": "article"
+  },
+  {
+    "path": "/mechanical-testing/",
+    "h1": "Mechanical Testing Lab",
+    "kind": "article"
+  },
+  {
+    "path": "/medical-electrical-equipment/",
+    "h1": "What is Medical Electrical Equipment?",
+    "kind": "article"
+  },
+  {
+    "path": "/metal-iso-9227-salt-spray-test/",
+    "h1": "Metal – ISO 9227 – Salt Spray Test",
+    "kind": "article"
+  },
+  {
+    "path": "/midmeasuring-instrument-directive-instruction/",
+    "h1": "MID (Measuring Instrument Directive)",
+    "kind": "article"
+  },
+  {
+    "path": "/mil-std-810-g-test-method-505-5-solar-radiation-sunshine/",
+    "h1": "MIL-STD-810 Solar Radiation Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/mil-std-810h-vibration-shock-testing/",
+    "h1": "MIL-STD-810H Vibration & Shock Testing Laboratory in India",
+    "kind": "article"
+  },
+  {
+    "path": "/mixed-flowing-gas-mfg-testing/",
+    "h1": "Mixed Flowing Gas (MFG) Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/",
+    "h1": "Mobile Phone Handsets Part 3 – Indian Language Support – IS 16333 (Part 3)",
+    "kind": "article"
+  },
+  {
+    "path": "/motor-torque-and-speed-testing/",
+    "h1": "Motor Torque and Speed Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/nabl-scope-certificate-india/",
+    "h1": "NABL Accredited Testing Laboratory in India",
+    "kind": "article"
+  },
+  {
+    "path": "/non-destructive-testing-ndt/",
+    "h1": "Non-Destructive Testing (NDT)",
+    "kind": "article"
+  },
+  {
+    "path": "/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/",
+    "h1": "Optical and Electrical Measurements of Solid-State Lighting as per LM-79",
+    "kind": "article"
+  },
+  {
+    "path": "/packaging/",
+    "h1": "Packaging Testing Laboratory for Transport & Shipping Packages",
+    "kind": "article"
+  },
+  {
+    "path": "/particle-counter-calibration/",
+    "h1": "Particle Counter Calibration",
+    "kind": "article"
+  },
+  {
+    "path": "/payment/",
+    "h1": "Payment",
+    "kind": "article",
+    "noindex": true
+  },
+  {
+    "path": "/photometry-testing/",
+    "h1": "Photometry Testing Lab",
+    "kind": "article"
+  },
+  {
+    "path": "/photovoltaic-energy-system-iec-61427/",
+    "h1": "Photovoltaic Energy System IEC 61427",
+    "kind": "article"
+  },
+  {
+    "path": "/photovoltatc-pv-modules-testing/",
+    "h1": "Photovoltaic (PV) Modules Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/pirpassive-infrared-sensor-testing/",
+    "h1": "PIR (Passive Infrared Sensor) Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/power-inverter-testing/",
+    "h1": "Power Inverter Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/power-supply-equipment-testing/",
+    "h1": "Power Supply Equipment Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/precision-calibration-of-standard-lamps/",
+    "h1": "Precision Calibration of Standard Lamps",
+    "kind": "article"
+  },
+  {
+    "path": "/precision-lumen-calibration-for-halogen-lamps/",
+    "h1": "Precision Lumen Calibration for Halogen Lamps",
+    "kind": "article"
+  },
+  {
+    "path": "/presenting-power-safety-of-mccb-panel-board/",
+    "h1": "Presenting Power Safety of MCCB Panel Board",
+    "kind": "article"
+  },
+  {
+    "path": "/privacy-policy/",
+    "h1": "Privacy Policy",
+    "kind": "article"
+  },
+  {
+    "path": "/products/",
+    "h1": "Products We Test",
+    "kind": "article"
+  },
+  {
+    "path": "/professional-grade-infant-incubator-testing/",
+    "h1": "Professional-Grade Infant Incubator Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/protection-against-patient-entrapment-in-non-moving-parts/",
+    "h1": "Protection Against Patient Entrapment in Non Moving Parts",
+    "kind": "article"
+  },
+  {
+    "path": "/pulse-oximeter-testing/",
+    "h1": "Pulse Oximeter Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/rain-test-services-india/",
+    "h1": "Rain Test Services in India | Water Ingress Lab | ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/rdso-environmental-testing-for-led-based-luminaries/",
+    "h1": "RDSO Environmental Testing for Railway LED Luminaires",
+    "kind": "article"
+  },
+  {
+    "path": "/rdso-photometry-testing-led-luminaries/",
+    "h1": "RDSO Photometry Testing for Railway LED Luminaires",
+    "kind": "article"
+  },
+  {
+    "path": "/rdso-tl-0091-testing/",
+    "h1": "RDSO TL 0091 Testing for Railway LED Luminaires in India",
+    "kind": "article"
+  },
+  {
+    "path": "/reach-certification-services/",
+    "h1": "REACH Certification Services",
+    "kind": "article"
+  },
+  {
+    "path": "/recyclability-test/",
+    "h1": "Recyclability Test",
+    "kind": "article"
+  },
+  {
+    "path": "/refrigerator-testing/",
+    "h1": "Refrigerator Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/resistance-to-salt-and-sulfur-dioxide-laden-atmospheres-as-per-bs-en-50262/",
+    "h1": "Resistance to Salt and Sulphur Dioxide-Laden Atmospheres as per BS EN 50262",
+    "kind": "article"
+  },
+  {
+    "path": "/rohs-3-testing-nabl-report/",
+    "h1": "ROHS 3 Testing – NABL Report",
+    "kind": "article"
+  },
+  {
+    "path": "/rohs-testing-and-certification/",
+    "h1": "RoHS Testing and Certification",
+    "kind": "article"
+  },
+  {
+    "path": "/rohs-testing/",
+    "h1": "RoHS Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/room-heater-testing/",
+    "h1": "Room Heater Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/rr-index/",
+    "h1": "RRI (Recycle Reuse Index)",
+    "kind": "article"
+  },
+  {
+    "path": "/safe-working-load-test-on-medical-beds/",
+    "h1": "Safe Working Load Test on Medical Beds",
+    "kind": "article"
+  },
+  {
+    "path": "/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/",
+    "h1": "Safety of Power Converters for PV Systems (up to 20 kVA) – IEC 62109-1 / IS 16221 (Part 1)",
+    "kind": "article"
+  },
+  {
+    "path": "/safety-standard-as-per-iec-60335-8/",
+    "h1": "Safety Standard as per IEC 60335-8",
+    "kind": "article"
+  },
+  {
+    "path": "/safety-testing-for-face-shield-mask-respirators-mask/",
+    "h1": "Safety Testing for Face Shield/Mask/Respirators Mask",
+    "kind": "article"
+  },
+  {
+    "path": "/salt-spray-testing/",
+    "h1": "Salt Spray Test Lab (ASTM B117, ISO 9227)",
+    "kind": "handcrafted"
+  },
+  {
+    "path": "/secondary-battery-and-their-application/",
+    "h1": "Different Types of Secondary Battery and their application",
+    "kind": "article"
+  },
+  {
+    "path": "/secondary-cells-and-batteries/",
+    "h1": "Secondary cells and batteries",
+    "kind": "article"
+  },
+  {
+    "path": "/services/",
+    "h1": "All Testing Services",
+    "kind": "article"
+  },
+  {
+    "path": "/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/",
+    "h1": "Servo-motor operated automatic line voltage correctors (20kVA) for single phase – IS 9815 (Part 1)",
+    "kind": "article"
+  },
+  {
+    "path": "/shipping-and-transportation-of-module-package-units/",
+    "h1": "Shipping and Transportation of Module Package Units",
+    "kind": "article"
+  },
+  {
+    "path": "/smp-10-calibration-pyranometer/",
+    "h1": "SMP 10 Calibration Pyranometer",
+    "kind": "article"
+  },
+  {
+    "path": "/smps-units-and-transformers-for-smps-units-iec-61558-2-16/",
+    "h1": "SMPS Units and Transformers for SMPS Units – IEC 61558-2-16",
+    "kind": "article"
+  },
+  {
+    "path": "/sodium-ion-cell-battery-testing/",
+    "h1": "Sodium-ion Cell/Battery Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/software-testing/",
+    "h1": "Software Testing Services",
+    "kind": "article"
+  },
+  {
+    "path": "/solar-fence-energizer-testing/",
+    "h1": "Solar Fence Energizer Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/solar-radiation-testing/",
+    "h1": "Solar Radiation Testing as per MIL-STD-810H and IEC 60068",
+    "kind": "article"
+  },
+  {
+    "path": "/spectroradiometer-wavelength-calibration-services/",
+    "h1": "Spectroradiometer Wavelength Calibration Services",
+    "kind": "article"
+  },
+  {
+    "path": "/standards-and-specifications-of-some-major-foods/",
+    "h1": "Standards and Specifications of Major Foods",
+    "kind": "article"
+  },
+  {
+    "path": "/stationary-lead-acid-battery/",
+    "h1": "Stationary Lead Acid Battery",
+    "kind": "article"
+  },
+  {
+    "path": "/submerged-motor-ip-testing/",
+    "h1": "Submerged Motor IP Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/surface-coolant-temperature-by-using-ir-camera-testing/",
+    "h1": "Surface Coolant Temperature by Using IR Camera Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/swaat-testing/",
+    "h1": "SWAAT Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/switch-test-as-per-iec-60669-1/",
+    "h1": "Switch test as per IEC 60669-1",
+    "kind": "article"
+  },
+  {
+    "path": "/terms-conditions/",
+    "h1": "Terms & Conditions",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-for-high-voltage-fuse-as-per-iec-60282-1/",
+    "h1": "Testing for High-voltage fuse as per IEC 60282-1",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/",
+    "h1": "Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-of-chemical-composition/",
+    "h1": "Testing of Chemical Composition",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-of-luminaries-by-itc-india-pvt-ltd/",
+    "h1": "Testing of Luminaries by ITC India Pvt Ltd",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-of-micro-wave-ovens/",
+    "h1": "Microwave Oven Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-of-packing-for-transportations-lithium-ion-batteries/",
+    "h1": "Packaging Testing for Transportation of Lithium ion Batteries",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-of-sensors-as-per-standard-iec-60751/",
+    "h1": "Sensor Testing as per Standard IEC 60751",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-of-uv-light-bulbs/",
+    "h1": "UV Testing: Testing of UV Light Bulbs",
+    "kind": "article"
+  },
+  {
+    "path": "/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/",
+    "h1": "Testing Wavelength Calibration of Spectrometer – A Detailed Guide by ITC India",
+    "kind": "article"
+  },
+  {
+    "path": "/thank-you/",
+    "h1": "Thank You",
+    "kind": "article",
+    "noindex": true
+  },
+  {
+    "path": "/training/",
+    "h1": "Training",
+    "kind": "article"
+  },
+  {
+    "path": "/ul-50e-testing/",
+    "h1": "UL 50E Testing Services for Electrical Enclosures",
+    "kind": "article"
+  },
+  {
+    "path": "/un-38-3-lithium-ion-batteries-transpotation-testing/",
+    "h1": "UN 38.3 Lithium-ion Batteries Transportation Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
+    "h1": "Integrating Sphere Calibration for Photometric Measurements",
+    "kind": "article"
+  },
+  {
+    "path": "/ups-testing/",
+    "h1": "UPS Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/usability-file/",
+    "h1": "Usability File",
+    "kind": "article"
+  },
+  {
+    "path": "/usability-testing-of-medical-devices-iec-62366/",
+    "h1": "Usability Testing of Medical Devices – IEC 62366",
+    "kind": "article"
+  },
+  {
+    "path": "/useful-lumens/",
+    "h1": "Useful Lumens",
+    "kind": "article"
+  },
+  {
+    "path": "/valve-regulated-lead-acid-batteries-vrla/",
+    "h1": "Valve Regulated Lead Acid Batteries (VRLA)",
+    "kind": "article"
+  },
+  {
+    "path": "/vibration-testing/",
+    "h1": "Vibration Testing Lab",
+    "kind": "handcrafted"
+  },
+  {
+    "path": "/washing-machine-safety-testing/",
+    "h1": "IEC 60335-2-7 Washing Machine Safety Testing in India",
+    "kind": "article"
+  },
+  {
+    "path": "/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/",
+    "h1": "Get Your PCB in an EMC-Proof Way – Course",
+    "kind": "article"
+  },
+  {
+    "path": "/what-is-g-mark-certification/",
+    "h1": "What is G Mark Certification",
+    "kind": "article"
+  },
+  {
+    "path": "/what-is-infant-incubator/",
+    "h1": "What is Infant Incubator?",
+    "kind": "article"
+  },
+  {
+    "path": "/what-is-ip/",
+    "h1": "What Is IP?",
+    "kind": "article"
+  },
+  {
+    "path": "/what-is-nema-certification/",
+    "h1": "What is NEMA Certification?",
+    "kind": "article"
+  },
+  {
+    "path": "/what-is-photometry-testing/",
+    "h1": "What is Photometry Testing?",
+    "kind": "article"
+  },
+  {
+    "path": "/what-is-tm-21/",
+    "h1": "What is TM 21?",
+    "kind": "article"
+  },
+  {
+    "path": "/why-safety-testing-compliance-of-batteries-is-important/",
+    "h1": "Why Safety Testing/Compliance of Batteries is Important?",
+    "kind": "article"
+  },
+  {
+    "path": "/digital-marketing-trends-that-still-matter-in-2026/",
+    "h1": "Digital Marketing Trends That Still Matter in 2026",
+    "kind": "article"
+  },
+  {
+    "path": "/slot-big-bass-bonanza-megaways/",
+    "h1": "Design Range Available Big Bass Bonanza Megaways Slot Styles for Australia Preferences",
+    "kind": "article"
+  },
+  {
+    "path": "/founding-of-youtube-a-short-history/",
+    "h1": "Founding of YouTube A Short History",
+    "kind": "article"
+  },
+  {
+    "path": "/drone-information-security-testing-complete-client-guide-itc/",
+    "h1": "&#8220;Drone Information Security Testing&#8221;- Complete Client Guide | ITC",
+    "kind": "article"
+  },
+  {
+    "path": "/chemical-testing-services/",
+    "h1": "Chemical Testing Services",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-pyranometer-in-nabl-scope/",
+    "h1": "Calibration of Pyranometer in NABL Scope",
+    "kind": "article"
+  },
+  {
+    "path": "/g-mark-and-ce-mark-certification/",
+    "h1": "G Mark and CE Mark Certification",
+    "kind": "article"
+  },
+  {
+    "path": "/biodegradability-testing/",
+    "h1": "Biodegradability Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/calibration-of-eletrical-fast-transients/",
+    "h1": "Calibration of Eletrical Fast Transients",
+    "kind": "article"
+  },
+  {
+    "path": "/uv-light-bulbs-testing/",
+    "h1": "UV Light Bulbs Testing",
+    "kind": "article"
+  },
+  {
+    "path": "/why-iec-60601/",
+    "h1": "Why IEC 60601-1?",
+    "kind": "article"
+  },
+  {
+    "path": "/what-is-iec-60601-1/",
+    "h1": "What is IEC 60601-1?",
+    "kind": "article"
+  },
+  {
+    "path": "/photobiological-safety-of-lamps-and-lamp-systems/",
+    "h1": "Photobiological Safety of Lamps and Lamp Systems",
+    "kind": "article"
+  },
+  {
+    "path": "/recalibrate-pyranometer/",
+    "h1": "Recalibrate pyranometer every 2 years……….",
+    "kind": "article"
+  },
+  {
+    "path": "/thermopile-pyranometer-calibration/",
+    "h1": "Thermopile Pyranometer calibration by ITC India Pvt Ltd",
+    "kind": "article"
+  },
+  {
+    "path": "/en-60204-1-safety-of-machinery/",
+    "h1": "EN 60204-1 Safety of Machinery",
+    "kind": "article"
+  },
+  {
+    "path": "/variable-message-signs-vms/",
+    "h1": "Variable Message Signs (VMS)",
+    "kind": "article"
+  }
 ]

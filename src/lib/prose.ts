@@ -16,7 +16,10 @@ export function prepareProse(html: string, pageH1: string) {
     .replace(WP_BOILERPLATE, ' ')
     .replace(/\son\w+\s*=\s*("[^"]*"|'[^']*'|[^\s>]+)/gi, '')
     .replace(/(href|src)\s*=\s*(["'])\s*javascript:[^"']*\2/gi, '$1="#"')
-    .replace(/\shref="(\/[^"]*)"/g, (_, href: string) => ` href="${hrefFor(href)}"`)
+    .replace(
+      /\shref="((?:https?:\/\/(?:www\.)?itcindia\.org)?\/[^"]*)"/gi,
+      (_, href: string) => ` href="${hrefFor(href)}"`,
+    )
     .replace(/<img\b([^>]*?)\salt=(["'])\s*\2/gi, `<img$1 alt="${alt}"`)
     .replace(/<img\b(?![^>]*\balt=)/gi, `<img alt="${alt}"`)
     .replace(/<img\b(?![^>]*\bloading=)/gi, '<img loading="lazy"')
