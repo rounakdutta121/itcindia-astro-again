@@ -61,11 +61,12 @@ const html = [
 
 const file = packFileForPath('/services/')
 const page = JSON.parse(fs.readFileSync(file, 'utf8'))
-if (page.contentHtml !== html) {
-  page.contentHtml = html
-  page.contentSource = 'scripts/build-services-page.mjs (A–Z list from src/data/pages.json)'
-  page.ok = true
-  delete page.seoOnly
-  writeFileRetry(file, JSON.stringify(page, null, 2))
-}
+// Always rewrite so live-match / imports cannot leave the old marketing sections in place.
+page.contentHtml = html
+page.contentSource = 'scripts/build-services-page.mjs (A–Z list from src/data/pages.json)'
+page.ok = true
+delete page.seoOnly
+// Drop scraped section fallback — this page is the generated A–Z list only.
+page.sections = []
+writeFileRetry(file, JSON.stringify(page, null, 2))
 console.log(`services page: ${services.length} services in ${groups.size} letter groups`)

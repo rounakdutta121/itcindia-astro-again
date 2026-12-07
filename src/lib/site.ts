@@ -1,7 +1,7 @@
 /**
  * Which URLs exist, where their data lives, and how internal links resolve.
  * src/data/pages.json is written by scripts/import-seo-sheet.mjs (from the SEO sheet).
- * src/data/redirects.json is written by scripts/make-vercel-json.mjs (same rules as vercel.json).
+ * src/data/redirects.json feeds scripts/build-redirects.mjs (Apache / nginx / local preview).
  */
 import pagesJson from '../data/pages.json'
 import redirectsJson from '../data/redirects.json'

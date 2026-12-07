@@ -37,7 +37,7 @@ export const siteNav: NavItem[] = [
         "children": [
           {
             "label": "Household Appliances",
-            "href": "/household/",
+            "href": "/household-equipment-testing/",
             "children": [
               {
                 "label": "IEC 60335-1 Safety Testing for Household Appliances in India",
@@ -301,7 +301,7 @@ export const siteNav: NavItem[] = [
           },
           {
             "label": "Household Equipment Testing",
-            "href": "/household/"
+            "href": "/household-equipment-testing/"
           },
           {
             "label": "Electromedical Equipment Test",

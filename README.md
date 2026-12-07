@@ -10,7 +10,7 @@ same text, same design, same SEO tags. The React project is kept unchanged as a 
 npm install
 npm run dev          # http://localhost:4321
 npm run build        # prebuild (data scripts) → astro build → postbuild (verify-build)
-npm run preview      # dist/ + the vercel.json redirects on http://localhost:4173
+npm run preview      # dist/ + server redirects on http://localhost:4173
 npm run seo:check    # every page, redirect, 404, sitemap and PDF against the preview server
 npm run check        # TypeScript / Astro type check
 ```
@@ -37,13 +37,18 @@ npm run check        # TypeScript / Astro type check
   old URLs pointed straight at their 301 target.
 - `/404.html`, `/sitemap.xml`, `/robots.txt` and `/llms.txt` are built too.
 
-## Redirects and status codes (Vercel)
+## Redirects and status codes (server)
 
-`vercel.json` holds every 301 (one hop, to a URL ending in "/"), the `/tag/*` and `/category/*`
-rules, the trailing-slash 301 and the staging `X-Robots-Tag` header. There is no SPA rewrite, so
-unknown URLs get `404.html` with status 404. Regenerate it with
-`npm run seo:redirects -- --from <handover vercel.json> --xlsx <SEO sheet>`
-(extra live-site redirects are in `src/data/redirects-extra.json`).
+`npm run seo:redirects` (`scripts/build-redirects.mjs`) builds every 301 from
+`src/data/redirects.json` + `src/data/redirects-extra.json` into:
+
+- `deploy/redirects.json` — `{ source, destination, permanent: true }` (+ `/:slug/amp/`)
+- `public/.htaccess` — Apache / cPanel (copied into `dist/` on build)
+- `deploy/nginx-redirects.conf` — include inside your nginx `server { }`
+- `src/data/redirect-rules.json` — used by `npm run preview`
+
+Spam URLs return **410** (`public/410.html`). Unknown URLs get `404.html` with status 404.
+There is no SPA rewrite.
 
 ## Files
 
@@ -63,15 +68,15 @@ unknown URLs get `404.html` with status 404. Regenerate it with
 | `build-services-page.mjs` | `/services/` A–Z list (runs every build) |
 | `write-main-pages.mjs` | contact, products and customer-support text (handover doc) |
 | `sync-pages.mjs` | copies H1/noindex from page JSON into `pages.json` (runs every build) |
-| `make-vercel-json.mjs` | writes `vercel.json` and `src/data/redirects.json` |
+| `build-redirects.mjs` | writes `.htaccess`, nginx redirects, and `redirect-rules.json` |
 | `fetch-wp-uploads.mjs` | copies old uploads from the live site |
 | `verify-build.mjs` | after the build: one H1, title, self canonical, robots, linked files exist |
 | `check-seo.mjs` / `serve-dist.mjs` | full SEO check against a local or staging URL |
 
-## Deploying on Vercel
+## Deploying on a server
 
-- Root Directory: `itc-astro` · Framework preset: Astro (the build command and output folder are in `vercel.json`).
-- Staging stays noindex (robots meta, `Disallow: /`, `X-Robots-Tag`).
-- Launch day: set `SITE_ENV=production` and redeploy (pages get `index, follow, max-image-preview:large…`
-  and the launch robots.txt), delete the `X-Robots-Tag` block from `vercel.json`, then run
-  `node scripts/check-seo.mjs https://www.itcindia.org` and submit `/sitemap.xml` in Search Console.
+1. `npm run build` → upload the `dist/` folder as the site root.
+2. **Apache / cPanel:** `dist/.htaccess` is already included — enable `mod_rewrite`.
+3. **Nginx:** include `deploy/nginx-redirects.conf` in the site `server` block, and point `root` at `dist/`.
+4. Staging stays noindex via robots meta / `robots.txt`. Launch: set `SITE_ENV=production`, rebuild,
+   then run `node scripts/check-seo.mjs https://www.itcindia.org` and submit `/sitemap.xml`.

@@ -1636,15 +1636,6 @@
       "oldHeading": "How to Set Up a Test Facility"
     }
   ],
-  "/household/": [
-    {
-      "src": "/images/migrated/household/003934a1bb90.jpg",
-      "section": 0,
-      "heading": "(top of page)",
-      "after": "many household electrical appliances fall within",
-      "oldHeading": "(top of page)"
-    }
-  ],
   "/iec-60034-5-electrical-machines/": [
     {
       "src": "/images/migrated/iec-60034-5-electrical-machines/3c9f378d71a3.jpg",
@@ -4736,6 +4727,15 @@
       "section": 0,
       "heading": "(top of page)",
       "after": "sections",
+      "oldHeading": "(top of page)"
+    }
+  ],
+  "/household-equipment-testing/": [
+    {
+      "src": "/images/migrated/household/003934a1bb90.jpg",
+      "section": 0,
+      "heading": "(top of page)",
+      "after": "many household electrical appliances fall within",
       "oldHeading": "(top of page)"
     }
   ]

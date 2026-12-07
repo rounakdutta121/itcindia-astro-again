@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "astro dev",
-    "prebuild": "node scripts/sync-pages.mjs && node scripts/build-services-page.mjs",
+    "prebuild": "node scripts/sync-pages.mjs && node scripts/build-services-page.mjs && node scripts/build-redirects.mjs",
     "content:clean": "node scripts/clean-content.mjs",
     "build": "astro build",
     "postbuild": "node scripts/verify-build.mjs",
@@ -15,7 +15,7 @@
     "seo:import-sheet": "node scripts/import-seo-sheet.mjs --xlsx",
     "seo:import-content": "node scripts/import-itc-content.mjs --data src/data/migrated --csv",
     "seo:import-wp-meta": "node scripts/import-wp-meta.mjs",
-    "seo:redirects": "node scripts/make-vercel-json.mjs"
+    "seo:redirects": "node scripts/build-redirects.mjs"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",

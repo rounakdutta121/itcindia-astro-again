@@ -30,7 +30,7 @@ const TEXTS = {
   '/products/': `<p>ITC India tests a wide range of electrical, electronic, medical and industrial products at our NABL-accredited lab in Mohali. Find your product family below to see the standards and tests that apply.</p>
 <h2>Product families we test</h2>
 <ul>
-<li><a href="/household/">Household and kitchen appliances</a></li>
+<li><a href="/household-equipment-testing/">Household and kitchen appliances</a></li>
 <li><a href="/electrical-safety-testing-for-lighting-products/">Lighting and LED products</a></li>
 <li><a href="/iec-60601-testing/">Medical electrical equipment</a></li>
 <li><a href="/electronic-testing/">IT, AV and telecom equipment</a></li>
