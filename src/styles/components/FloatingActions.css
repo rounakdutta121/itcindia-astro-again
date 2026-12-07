@@ -293,13 +293,17 @@ body:has(.nav.is-open) .mbar {
 
 #itc-bot-frame.open {
   width: 420px;
+  max-width: min(420px, 100vw);
   height: 700px;
+  max-height: calc(100dvh - 0.75rem);
   clip-path: none;
 }
 
 #itc-bot-frame.expanded {
   width: 760px;
-  height: 90vh;
+  max-width: min(760px, 100vw);
+  height: 90dvh;
+  max-height: calc(100dvh - 0.75rem);
   clip-path: none;
 }
 
@@ -309,13 +313,21 @@ body:has(.nav.is-open) .mbar {
     bottom: calc(3.5rem + env(safe-area-inset-bottom, 0px));
     clip-path: inset(22px 8px 10px 272px round 50%);
   }
-}
 
-@media (max-width: 480px) {
+  /* Open chat: fit inside the visible viewport (dvh avoids mobile browser-chrome overflow).
+     Iframes need explicit width/height — auto + inset collapses them. */
   #itc-bot-frame.open,
   #itc-bot-frame.expanded {
-    width: 100vw;
-    height: 100vh;
+    top: env(safe-area-inset-top, 0px);
+    left: env(safe-area-inset-left, 0px);
+    right: auto;
+    bottom: auto;
+    width: calc(100vw - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px));
+    max-width: 100%;
+    height: calc(100vh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    height: calc(100dvh - env(safe-area-inset-top, 0px) - env(safe-area-inset-bottom, 0px));
+    max-height: 100dvh;
+    clip-path: none;
   }
 }
 
