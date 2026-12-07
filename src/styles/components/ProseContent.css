@@ -39,12 +39,37 @@
   font-weight: 700;
 }
 
+/* Global reset sets list-style: none; restore real bullets/numbers for migrated prose.
+   Avoid display:grid on lists — it suppresses ::marker in browsers. */
 .prose-content ul,
 .prose-content ol {
   margin: 0;
-  padding-left: 1.4rem;
-  display: grid;
-  gap: 0.4rem;
+  padding-left: 1.5rem;
+  display: block;
+}
+
+.prose-content ul {
+  list-style: disc outside;
+}
+
+.prose-content ol {
+  list-style: decimal outside;
+}
+
+.prose-content li {
+  display: list-item;
+  margin: 0.35rem 0;
+  padding-left: 0.15rem;
+}
+
+.prose-content li::marker {
+  color: var(--mig-ink, var(--ink));
+}
+
+.prose-content li > ul,
+.prose-content li > ol {
+  margin-top: 0.35rem;
+  margin-bottom: 0.35rem;
 }
 
 .prose-content a {
@@ -368,10 +393,23 @@
 
 .prose-content--live ul,
 .prose-content--live ol {
-  gap: 0.35rem;
   max-width: none;
   margin: 0;
-  padding-left: 1.15rem;
+  padding-left: 1.35rem;
+  display: block;
+}
+
+.prose-content--live ul {
+  list-style: disc outside;
+}
+
+.prose-content--live ol {
+  list-style: decimal outside;
+}
+
+.prose-content--live li {
+  display: list-item;
+  margin: 0.3rem 0;
 }
 
 .prose-content--live li::marker {
