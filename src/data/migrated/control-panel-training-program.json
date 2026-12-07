@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "10 | images only | ADD – text version of the course",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "control-panel-training-program",
   "path": "/control-panel-training-program/",
   "source": "https://www.itcindia.org/control-panel-training-program/",
@@ -23,40 +23,128 @@
   "description": "Hands-on training on the design, wiring, safety and testing of electrical control panels.",
   "sections": [
     {
-      "heading": "Who the programme is for",
+      "heading": "",
       "paragraphs": [
-        "This is a hands-on programme from ITC India engineers for panel builders, maintenance teams and quality engineers who design, wire or test electrical control panels."
+        "function valid_form() { if(document.getElementById(\"first_name\").value==\"\") { alert(\"Please enter first name\"); document.getElementById(\"first_name\").focus(); return false; } if(document.getElementById(\"last_name\").value==\"\") { alert(\"Please enter last name\"); document.getElementById(\"last_name\").focus(); return false; } if(document.getElementById(\"email\").value==\"\") { alert(\"Please enter Email\"); document.getElementById(\"email\").focus(); return false; } if(document.getElementById(\"phone\").value==\"\") { alert(\"Please enter phone\"); document.getElementById(\"phone\").focus(); return false; } var phone = document.getElementById(\"phone\").value if(phone!=\"\") { if (isNaN(phone)){ alert(\"Phone Should be numerical value\"); document.getElementById(\"phone\").focus(); return false; } } if(document.getElementById(\"company\").value==\"\") { alert(\"Please enter organization\"); document.getElementById(\"company\").focus(); return false; } if(document.getElementById(\"billing_address\").value==\"\") { alert(\"Please enter Billing Address\"); document.getElementById(\"billing_address\").focus(); return false; } if(document.getElementById(\"billing_city\").value==\"\") { alert(\"Please enter Billing City\"); document.getElementById(\"billing_city\").focus(); return false; } if(document.getElementById(\"billing_state\").value==\"\") { alert(\"Please enter Billing State\"); document.getElementById(\"billing_state\").focus(); return false; } if(document.getElementById(\"billing_zip\").value==\"\") { alert(\"Please enter Billing Zip\"); document.getElementById(\"billing_zip\").focus(); return false; } var pincode = document.getElementById(\"billing_zip\").value if(pincode!=\"\") { if (isNaN(pincode)){ alert(\"Pin Code Should be numerical value\"); document.getElementById(\"billing_zip\").focus(); return false; } } if(document.getElementById(\"billing_country\").value==\"\") { alert(\"Please enter Billing Country\"); document.getElementById(\"billing_country\").focus(); return false; } /* if(document.getElementById(\"delivery_address\").value==\"\") { alert(\"Please enter Delivery Address\"); document.getElementById(\"delivery_address\").focus(); return false; } if(document.getElementById(\"delivery_tel\").value==\"\") { alert(\"Please enter Delivery Phone\"); document.getElementById(\"delivery_tel\").focus(); return false; } if(document.getElementById(\"delivery_city\").value==\"\") { alert(\"Please enter Delivery City\"); document.getElementById(\"delivery_city\").focus(); return false; } if(document.getElementById(\"delivery_state\").value==\"\") { alert(\"Please enter Delivery State\"); document.getElementById(\"delivery_state\").focus(); return false; } if(document.getElementById(\"delivery_zip\").value==\"\") { alert(\"Please enter Delivery Zip\"); document.getElementById(\"delivery_zip\").focus(); return false; } if(document.getElementById(\"delivery_country\").value==\"\") { alert(\"Please enter Delivery Country\"); document.getElementById(\"delivery_country\").focus(); return false; }*/ } function same_as_delivery_function() { if(document.getElementById('same_as_delivery').checked == true) { document.getElementById(\"delivery_address\").value = document.getElementById(\"billing_address\").value; document.getElementById(\"delivery_tel\").value = document.getElementById(\"phone\").value; document.getElementById(\"delivery_city\").value = document.getElementById(\"billing_city\").value; document.getElementById(\"delivery_state\").value = document.getElementById(\"billing_state\").value; document.getElementById(\"delivery_zip\").value = document.getElementById(\"billing_zip\").value; document.getElementById(\"delivery_country\").value = document.getElementById(\"billing_country\").value; } else { document.getElementById(\"delivery_address\").value = ''; document.getElementById(\"delivery_tel\").value = ''; document.getElementById(\"delivery_city\").value = ''; document.getElementById(\"delivery_state\").value = ''; document.getElementById(\"delivery_zip\").value = ''; document.getElementById(\"delivery_country\").value = ''; } }"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What the sessions cover",
-      "paragraphs": [
-        "The sessions follow the work a panel actually goes through: reading the layout, wiring the panel, and the safety checks used for electrical equipment of machines. IEC 60204-1 is the standard most panels are discussed against."
-      ],
-      "bullets": [
-        "<a href=\"/iec-60204-1-testing/\">IEC 60204-1 testing for machinery electrical equipment</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "How to book a batch",
-      "paragraphs": [
-        "Tell us how many people will attend and whether you want the session at the Mohali laboratory. We reply with the next date and what to bring."
-      ],
-      "bullets": [
-        "<a href=\"/contact-us/\">Contact the laboratory</a>",
-        "<a href=\"/training/\">All training programmes</a>"
-      ],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/control-panel-training-program/3cc34df43767.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/26f2bfd1ba89.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/571b08669343.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/9b30b095c12b.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/7f1ca59acde2.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/8e1db9faa1a6.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/a0df5c28d0e9.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/418ac75b4387.jpg",
+          "alt": "control-panel-training-program"
+        },
+        {
+          "src": "/images/migrated/control-panel-training-program/a6fb51d1b41c.jpg",
+          "alt": "control-panel-training-program"
+        }
+      ]
     }
   ],
-  "images": [],
-  "scrapedImages": [],
+  "images": [
+    {
+      "src": "/images/migrated/control-panel-training-program/3cc34df43767.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/26f2bfd1ba89.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/571b08669343.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/9b30b095c12b.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/7f1ca59acde2.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/8e1db9faa1a6.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/a0df5c28d0e9.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/418ac75b4387.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/a6fb51d1b41c.jpg",
+      "alt": "control-panel-training-program"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/control-panel-training-program/3cc34df43767.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/26f2bfd1ba89.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/571b08669343.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/9b30b095c12b.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/7f1ca59acde2.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/8e1db9faa1a6.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/a0df5c28d0e9.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/418ac75b4387.jpg",
+      "alt": "control-panel-training-program"
+    },
+    {
+      "src": "/images/migrated/control-panel-training-program/a6fb51d1b41c.jpg",
+      "alt": "control-panel-training-program"
+    }
+  ],
   "relatedLinks": [
     {
       "href": "/ac-dc-rectifier-testing/",
@@ -165,5 +253,6 @@
   "datePublished": "2023-03-09T10:32:41+00:00",
   "dateModified": "2023-06-05T05:22:58+00:00",
   "ogImage": "/wp-content/uploads/2023/03/WhatsApp-Image-2023-03-06-at-12.27.43-PM-1.jpeg",
-  "heroAlt": "Engineers in a technical training session at ITC India – Control Panel Training Program"
+  "heroAlt": "Engineers in a technical training session at ITC India – Control Panel Training Program",
+  "contentHtml": "<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/3cc34df43767.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/26f2bfd1ba89.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/571b08669343.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/9b30b095c12b.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/7f1ca59acde2.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/8e1db9faa1a6.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/a0df5c28d0e9.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/418ac75b4387.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/control-panel-training-program/a6fb51d1b41c.jpg\" alt=\"control-panel-training-program\" /><figcaption>control-panel-training-program</figcaption></figure>\n<p><script> \nfunction valid_form()\n{\n if(document.getElementById(\"first_name\").value==\"\")\n {\n alert(\"Please enter first name\");\n document.getElementById(\"first_name\").focus();\n return false;\n }\n \n \n if(document.getElementById(\"last_name\").value==\"\")\n {\n alert(\"Please enter last name\");\n document.getElementById(\"last_name\").focus();\n return false;\n }\n \n \n if(document.getElementById(\"email\").value==\"\")\n {\n alert(\"Please enter Email\");\n document.getElementById(\"email\").focus();\n return false;\n }\n \n \n if(document.getElementById(\"phone\").value==\"\")\n {\n alert(\"Please enter phone\");\n document.getElementById(\"phone\").focus();\n return false;\n }\n \n var phone = document.getElementById(\"phone\").value\n\n if(phone!=\"\")\n {\n if (isNaN(phone)){ \n\n alert(\"Phone Should be numerical value\");\n document.getElementById(\"phone\").focus();\n return false;\n }\n }\n \n if(document.getElementById(\"company\").value==\"\")\n {\n alert(\"Please enter organization\");\n document.getElementById(\"company\").focus();\n return false;\n }\n \n if(document.getElementById(\"billing_address\").value==\"\")\n {\n alert(\"Please enter Billing Address\");\n document.getElementById(\"billing_address\").focus();\n return false;\n }\n \n if(document.getElementById(\"billing_city\").value==\"\")\n {\n alert(\"Please enter Billing City\");\n document.getElementById(\"billing_city\").focus();\n return false;\n }\n \n if(document.getElementById(\"billing_state\").value==\"\")\n {\n alert(\"Please enter Billing State\");\n document.getElementById(\"billing_state\").focus();\n return false;\n }\n \n if(document.getElementById(\"billing_zip\").value==\"\")\n {\n alert(\"Please enter Billing Zip\");\n document.getElementById(\"billing_zip\").focus();\n return false;\n }\n \n var pincode = document.getElementById(\"billing_zip\").value\n\n if(pincode!=\"\")\n {\n if (isNaN(pincode)){ \n\n alert(\"Pin Code Should be numerical value\");\n document.getElementById(\"billing_zip\").focus();\n return false;\n }\n }\n \n if(document.getElementById(\"billing_country\").value==\"\")\n {\n alert(\"Please enter Billing Country\");\n document.getElementById(\"billing_country\").focus();\n return false;\n }\n \n \n /* if(document.getElementById(\"delivery_address\").value==\"\")\n {\n alert(\"Please enter Delivery Address\");\n document.getElementById(\"delivery_address\").focus();\n return false;\n }\n \n \n if(document.getElementById(\"delivery_tel\").value==\"\")\n {\n alert(\"Please enter Delivery Phone\");\n document.getElementById(\"delivery_tel\").focus();\n return false;\n }\n \n if(document.getElementById(\"delivery_city\").value==\"\")\n {\n alert(\"Please enter Delivery City\");\n document.getElementById(\"delivery_city\").focus();\n return false;\n }\n \n \n if(document.getElementById(\"delivery_state\").value==\"\")\n {\n alert(\"Please enter Delivery State\");\n document.getElementById(\"delivery_state\").focus();\n return false;\n }\n \n \n if(document.getElementById(\"delivery_zip\").value==\"\")\n {\n alert(\"Please enter Delivery Zip\");\n document.getElementById(\"delivery_zip\").focus();\n return false;\n }\n \n if(document.getElementById(\"delivery_country\").value==\"\")\n {\n alert(\"Please enter Delivery Country\");\n document.getElementById(\"delivery_country\").focus();\n return false;\n }*/\n \n}\n\n\nfunction same_as_delivery_function()\n{\n \n if(document.getElementById('same_as_delivery').checked == true)\n {\n document.getElementById(\"delivery_address\").value = document.getElementById(\"billing_address\").value;\n document.getElementById(\"delivery_tel\").value = document.getElementById(\"phone\").value;\n document.getElementById(\"delivery_city\").value = document.getElementById(\"billing_city\").value;\n document.getElementById(\"delivery_state\").value = document.getElementById(\"billing_state\").value;\n document.getElementById(\"delivery_zip\").value = document.getElementById(\"billing_zip\").value;\n document.getElementById(\"delivery_country\").value = document.getElementById(\"billing_country\").value;\n }\n else\n {\n document.getElementById(\"delivery_address\").value = '';\n document.getElementById(\"delivery_tel\").value = '';\n document.getElementById(\"delivery_city\").value = '';\n document.getElementById(\"delivery_state\").value = '';\n document.getElementById(\"delivery_zip\").value = '';\n document.getElementById(\"delivery_country\").value = '';\n } \n \n}\n\n </script></p>"
 }

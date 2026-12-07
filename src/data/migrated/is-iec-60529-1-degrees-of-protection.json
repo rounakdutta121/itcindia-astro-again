@@ -4,8 +4,128 @@
   "ok": false,
   "seoOnly": true,
   "source": "https://www.itcindia.org/is-iec-60529-1-degrees-of-protection/",
-  "sections": [],
-  "images": [],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)",
+        "ITC india pvt ltd is conducting Ingress Protection as per IEC 60529-1. With the help of this enclosures can be accessed against ingress of solid bodies and/ or liquids. As per the IP code identified by the manufacturer, we do the testing to measure the effects of exposure, and give the appropriate IP rating. It is signified with a number like IP65, IP 67 etc.",
+        "This standard applies to the classification of degrees of protection provided by enclosures for electrical equipment with a rated voltage not exceeding 72,5 kV.",
+        "The object of this standard is to give:",
+        "1) Protection of persons against access to hazardous parts inside the enclosure;",
+        "2) Protection of the equipment inside the enclosure against ingress of solid foreign objects;",
+        "3) Protection of the equipment inside the enclosure against harmful effects due to the ingress of water.",
+        "IP Code with optional letters",
+        "First characteristic numeral",
+        "Protected against",
+        "IP0X-Not protectedIP1X>50mmSolid foreign objects of dia 50mm and greaterIP2X>12.5mmSolid foreign objects of dia 12.5mm and greaterIP3X>2.5mmSolid foreign objects of dia 2.5mm and greaterIP4X>1mmSolid foreign objects of dia 1mm and greaterIP5XProtection against DustDust ( protected)IP6XDust TightAccess to hazardous parts with wire Dust",
+        "Second characteristic numeral",
+        "Protected against",
+        "IPX0 Not protectedIPX1Test duration =10 min water equivalent to 1mm rainfall per minuteVertical falling drops /dripping waterIPX2Test duration =10 min water equivalent to 3mm rainfall per minVertical falling drops when enclosure tilted upto 15 ºIPX3Test duration =5 min water volume=0.7 lt/min",
+        "Pressure= 80-100kpaSpraying waterIPX4Test duration =5 min water volume=10 lt/min",
+        "Pressure= 80-100kpaSplashing waterIPX5Test duration =3 min water volume=12.5 lt/min",
+        "Pressure= 30 kpa at 3m distanceWater jetsIPX6Test duration =3 min water volume=100 lt/min",
+        "Pressure=100 kpa at 3m distancePowerful water jetsIPX7Test duration = 30 min",
+        "Immersed at depth of 1mThe effect of temporary immersion in waterIPX8Immersed in depth mentioned by manufacturerThe effect of continuous immersion in waterIPX9-High pressure and temperature water jets",
+        "Additional letters",
+        "LettersDegree of protectionProtected AgainstAAccess with the back of handBAccess with a fingerCAccess with a toolDAccess with a wire",
+        "Supplementary letters",
+        "This is the standard that narrates the degree of protection dispense by the enclosures of electrical equipments. It must not be assumed that all the listed degree of protection is applicable to a particular type of equipment. Manufacturer must be consulted to determine the degree of protection.",
+        "The second edition of IEC 60529 takes account of experienced with the first edition and clarifies the requirements. It provides IP codes by an additional letter A, B, C or D if the actual protection of the persons against access to hazardous parts is higher than that indicated by the first characteristic numerals.",
+        "For any IP testing contact info@itcindia.org, care@itcindia.org",
+        "Call at 9316473033"
+      ],
+      "bullets": [
+        "a) Definitions for degrees of protection provided by enclosures of electrical equipment as regards:",
+        "b) Designations for these degrees of protection.",
+        "c) Requirements for each designation.",
+        "d) Tests to be performed to verify that the enclosure meets the requirements of this standard.",
+        "The full diameter of the object probe must not pass through the opening of the enclosure under test."
+      ],
+      "tables": [
+        {
+          "headers": [
+            "Solid object Protection"
+          ],
+          "rows": [
+            [
+              "Level ( The first digit for solid particle protection )",
+              "Degree of Protection"
+            ],
+            [
+              "Diameter of the solid particle against which testing is performed",
+              ""
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Liquid ingress protection"
+          ],
+          "rows": [
+            [
+              "Level ( The second digit for liquid ingress protection )",
+              "Degree of Protection"
+            ],
+            [
+              "Testing details",
+              ""
+            ]
+          ]
+        },
+        {
+          "headers": [
+            "Additional"
+          ],
+          "rows": []
+        },
+        {
+          "headers": [
+            "Letters",
+            "Importance"
+          ],
+          "rows": [
+            [
+              "H",
+              "High voltage apparatus"
+            ],
+            [
+              "M",
+              "Tested for harmful effects due to ingress of water when the movable parts of the equipments are in motion"
+            ],
+            [
+              "S",
+              "Tested for harmful effects due to ingress of water when the movable parts of the equipments are in stationary"
+            ],
+            [
+              "W",
+              "Suitable for use under specified weather condition"
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/migrated/is-iec-60529-1-degrees-of-protection/fbda45820d7d.jpg",
+          "alt": "is-iec-60529-1-degrees-of-protection"
+        },
+        {
+          "src": "/images/migrated/is-iec-60529-1-degrees-of-protection/d8d2bfaec28f.jpg",
+          "alt": "is-iec-60529-1-degrees-of-protection"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/is-iec-60529-1-degrees-of-protection/fbda45820d7d.jpg",
+      "alt": "is-iec-60529-1-degrees-of-protection"
+    },
+    {
+      "src": "/images/migrated/is-iec-60529-1-degrees-of-protection/d8d2bfaec28f.jpg",
+      "alt": "is-iec-60529-1-degrees-of-protection"
+    }
+  ],
   "hero": null,
   "seoTitle": "IS/IEC 60529 Degrees of Protection (IP Code) | ITC India",
   "metaDescription": "IS/IEC 60529 degrees of protection provided by enclosures (IP code) explained, with the dust and water tests ITC India performs. Serving clients across India.",
@@ -14,12 +134,23 @@
   "robots": "index, follow",
   "sheetAction": "MERGE-LATER",
   "contentTask": "IMPORT FROM WORDPRESS – page missing on staging (\"Coming soon\").",
-  "contentHtml": "<p>IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)</p>\n<p><img decoding=\"async\" src=\"/wp-content/uploads/2017/08/IS-IEC-60529-1-Degrees-of-protection-provided-by-enclosures-IP-Code.webp\" alt=\"\" width=\"490\" height=\"286\"></p>\n<p><strong>ITC india pvt ltd</strong> is conducting Ingress Protection as per IEC 60529-1. With the help of this enclosures can be accessed against ingress of solid bodies and/ or liquids. As per the IP code identified by the manufacturer, we do the testing to measure the effects of exposure, and give the appropriate IP rating. It is signified with a number like IP65, IP 67 etc.</p>\n<p>This standard applies to the classification of degrees of protection provided by enclosures for electrical equipment with a rated voltage not exceeding 72,5 kV.</p>\n<p>The object of this standard is to give:</p>\n<ol>\n<li>a) Definitions for degrees of protection provided by enclosures of electrical equipment as regards:</li>\n</ol>\n<p>&nbsp;1) Protection of persons against access to hazardous parts inside the enclosure;</p>\n<p>2) Protection of the equipment inside the enclosure against ingress of solid foreign objects;</p>\n<p>&nbsp;3) Protection of the equipment inside the enclosure against harmful effects due to the ingress of water.</p>\n<ol>\n<li>b) Designations for these degrees of protection.</li>\n<li>c) Requirements for each designation.</li>\n<li>d) Tests to be performed to verify that the enclosure meets the requirements of this standard.</li>\n</ol>\n<p>IP Code with optional letters</p>\n<p><img decoding=\"async\" src=\"/wp-content/uploads/2017/08/IP-Code-with-optional-letters.webp\" alt=\"\" width=\"518\" height=\"336\"></p>\n<p><strong>First characteristic numeral </strong></p>\n<table width=\"900\">\n<tbody>\n<tr>\n<td colspan=\"3\" width=\"900\"><strong>Solid object Protection</strong></td>\n</tr>\n<tr>\n<td rowspan=\"2\" width=\"210\"><strong>Level </strong>( The first digit for solid particle protection )</td>\n<td colspan=\"2\" width=\"690\"><strong>Degree of Protection</strong></td>\n</tr>\n<tr>\n<td width=\"248\"><strong>Diameter</strong> of the solid particle against which testing is performed</td>\n<td width=\"443\"></td>\n</tr>\n</tbody>\n</table>\n<p>Protected against</p>\n<p>IP0X-Not protectedIP1X&gt;50mmSolid foreign objects of dia 50mm and greaterIP2X&gt;12.5mmSolid foreign objects of dia 12.5mm and greaterIP3X&gt;2.5mmSolid foreign objects of dia 2.5mm and greaterIP4X&gt;1mmSolid foreign objects of dia 1mm and greaterIP5XProtection against DustDust ( protected)IP6XDust TightAccess to hazardous parts with wire Dust</p>\n<ul>\n<li>The full diameter of the object probe must not pass through the opening of the enclosure under test.</li>\n</ul>\n<p><strong>Second characteristic numeral</strong></p>\n<table width=\"900\">\n<tbody>\n<tr>\n<td colspan=\"3\" width=\"900\"><strong>Liquid ingress protection</strong></td>\n</tr>\n<tr>\n<td rowspan=\"2\" width=\"210\"><strong>Level </strong>( The second&nbsp; digit for liquid&nbsp; ingress protection )</td>\n<td colspan=\"2\" width=\"690\"><strong>Degree of Protection</strong></td>\n</tr>\n<tr>\n<td width=\"338\">Testing details</td>\n<td width=\"353\"></td>\n</tr>\n</tbody>\n</table>\n<p>Protected against</p>\n<p>IPX0&nbsp;Not protectedIPX1Test duration =10 min water equivalent to 1mm rainfall per minuteVertical falling drops /dripping waterIPX2Test duration =10 min water equivalent to 3mm rainfall per minVertical falling drops when enclosure tilted upto 15 ºIPX3Test duration =5 min water volume=0.7 lt/min</p>\n<p>Pressure= 80-100kpaSpraying waterIPX4Test duration =5 min water volume=10 lt/min</p>\n<p>Pressure= 80-100kpaSplashing waterIPX5Test duration =3 min water volume=12.5 lt/min</p>\n<p>Pressure= 30 kpa at 3m distanceWater jetsIPX6Test duration =3 min water volume=100&nbsp; lt/min</p>\n<p>Pressure=100 kpa at 3m distancePowerful water jetsIPX7Test duration = 30 min</p>\n<p>Immersed at depth of 1mThe effect of temporary immersion in waterIPX8Immersed in depth mentioned by manufacturerThe effect of continuous immersion in waterIPX9-High pressure and temperature water jets</p>\n<p><strong><br>\nAdditional letters</strong></p>\n\n<table>\n<tbody>\n<tr>\n<td rowspan=\"2\" width=\"160\"><strong>Additional</strong></td>\n</tr>\n</tbody>\n</table>\n<p><strong>Letters</strong><strong>Degree of protection</strong><strong>Protected Against</strong>AAccess with the back of handBAccess with a fingerCAccess with a toolDAccess with a wire</p>\n<p><strong><br>\nSupplementary letters</strong></p>\n<table width=\"812\">\n<tbody>\n<tr>\n<td width=\"200\"><strong>Letters</strong></td>\n<td width=\"612\"><strong>Importance </strong></td>\n</tr>\n<tr>\n<td width=\"200\">H</td>\n<td width=\"612\">High voltage apparatus</td>\n</tr>\n<tr>\n<td width=\"200\">M</td>\n<td width=\"612\">Tested for harmful effects due to ingress of water when the movable parts of the equipments are in motion</td>\n</tr>\n<tr>\n<td width=\"200\">S</td>\n<td width=\"612\">Tested for harmful effects due to ingress of water when the movable parts of the equipments are in stationary</td>\n</tr>\n<tr>\n<td width=\"200\">W</td>\n<td width=\"612\">Suitable for use under specified weather condition</td>\n</tr>\n</tbody>\n</table>\n<p>This is the standard that narrates the degree of protection dispense by the enclosures of electrical equipments. It must not be assumed that all the listed degree of protection is applicable to a particular type of equipment. Manufacturer must be consulted to determine the degree of protection.</p>\n<p>The second edition of IEC 60529 takes account of experienced with the first edition and clarifies the requirements. It provides IP codes by an additional letter A, B, C or D if the actual protection of the persons against access to hazardous parts is higher than that indicated by the first characteristic numerals.</p>\n<p>For any IP testing contact <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>, <a href=\"mailto:care@itcindia.org\">care@itcindia.org</a></p>\n<p>Call at 9316473033</p>",
+  "contentHtml": "<p>IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/is-iec-60529-1-degrees-of-protection/fbda45820d7d.jpg\" alt=\"is-iec-60529-1-degrees-of-protection\" /><figcaption>is-iec-60529-1-degrees-of-protection</figcaption></figure>\n<p><strong>ITC india pvt ltd</strong> is conducting Ingress Protection as per IEC 60529-1. With the help of this enclosures can be accessed against ingress of solid bodies and/ or liquids. As per the IP code identified by the manufacturer, we do the testing to measure the effects of exposure, and give the appropriate IP rating. It is signified with a number like IP65, IP 67 etc.</p>\n<p>This standard applies to the classification of degrees of protection provided by enclosures for electrical equipment with a rated voltage not exceeding 72,5 kV.</p>\n<p>The object of this standard is to give:</p>\n<ol><li><strong>a) Definitions for degrees of protection provided by enclosures of electrical equipment as regards:</strong></li></ol>\n<p>1) Protection of persons against access to hazardous parts inside the enclosure;</p>\n<p>2) Protection of the equipment inside the enclosure against ingress of solid foreign objects;</p>\n<p>3) Protection of the equipment inside the enclosure against harmful effects due to the ingress of water.</p>\n<ol><li><strong>b) Designations for these degrees of protection.</strong></li><li><strong>c) Requirements for each designation.</strong></li><li><strong>d) Tests to be performed to verify that the enclosure meets the requirements of this standard.</strong></li></ol>\n<p>IP Code with optional letters</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/is-iec-60529-1-degrees-of-protection/d8d2bfaec28f.jpg\" alt=\"is-iec-60529-1-degrees-of-protection\" /><figcaption>is-iec-60529-1-degrees-of-protection</figcaption></figure>\n<p><strong>First characteristic numeral </strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"3\"><strong>Solid object Protection</strong></td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>Level </strong>( The first digit for solid particle protection )</td>\n<td colspan=\"2\"><strong>Degree of Protection</strong></td>\n</tr>\n<tr>\n<td><strong>Diameter</strong> of the solid particle against which testing is performed</td>\n<td></td>\n</tr>\n</tbody>\n</table></div>\n<p>Protected against</p>\n<p>IP0X-Not protectedIP1X&gt;50mmSolid foreign objects of dia 50mm and greaterIP2X&gt;12.5mmSolid foreign objects of dia 12.5mm and greaterIP3X&gt;2.5mmSolid foreign objects of dia 2.5mm and greaterIP4X&gt;1mmSolid foreign objects of dia 1mm and greaterIP5XProtection against DustDust ( protected)IP6XDust TightAccess to hazardous parts with wire Dust</p>\n<ul><li><strong>The full diameter of the object probe must not pass through the opening of the enclosure under test.</strong></li></ul>\n<p><strong>Second characteristic numeral</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"3\"><strong>Liquid ingress protection</strong></td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>Level </strong>( The second&nbsp; digit for liquid&nbsp; ingress protection )</td>\n<td colspan=\"2\"><strong>Degree of Protection</strong></td>\n</tr>\n<tr>\n<td>Testing details</td>\n<td></td>\n</tr>\n</tbody>\n</table></div>\n<p>Protected against</p>\n<p>IPX0 Not protectedIPX1Test duration =10 min water equivalent to 1mm rainfall per minuteVertical falling drops /dripping waterIPX2Test duration =10 min water equivalent to 3mm rainfall per minVertical falling drops when enclosure tilted upto 15 ºIPX3Test duration =5 min water volume=0.7 lt/min</p>\n<p>Pressure= 80-100kpaSpraying waterIPX4Test duration =5 min water volume=10 lt/min</p>\n<p>Pressure= 80-100kpaSplashing waterIPX5Test duration =3 min water volume=12.5 lt/min</p>\n<p>Pressure= 30 kpa at 3m distanceWater jetsIPX6Test duration =3 min water volume=100 lt/min</p>\n<p>Pressure=100 kpa at 3m distancePowerful water jetsIPX7Test duration = 30 min</p>\n<p>Immersed at depth of 1mThe effect of temporary immersion in waterIPX8Immersed in depth mentioned by manufacturerThe effect of continuous immersion in waterIPX9-High pressure and temperature water jets</p>\n<p><strong></p>\n<p>Additional letters</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td rowspan=\"2\"><strong>Additional</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Letters</strong><strong>Degree of protection</strong><strong>Protected Against</strong>AAccess with the back of handBAccess with a fingerCAccess with a toolDAccess with a wire</p>\n<p><strong></p>\n<p>Supplementary letters</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>Letters</strong></td>\n<td><strong>Importance </strong></td>\n</tr>\n<tr>\n<td>H</td>\n<td>High voltage apparatus</td>\n</tr>\n<tr>\n<td>M</td>\n<td>Tested for harmful effects due to ingress of water when the movable parts of the equipments are in motion</td>\n</tr>\n<tr>\n<td>S</td>\n<td>Tested for harmful effects due to ingress of water when the movable parts of the equipments are in stationary</td>\n</tr>\n<tr>\n<td>W</td>\n<td>Suitable for use under specified weather condition</td>\n</tr>\n</tbody>\n</table></div>\n<p>This is the standard that narrates the degree of protection dispense by the enclosures of electrical equipments. It must not be assumed that all the listed degree of protection is applicable to a particular type of equipment. Manufacturer must be consulted to determine the degree of protection.</p>\n<p>The second edition of IEC 60529 takes account of experienced with the first edition and clarifies the requirements. It provides IP codes by an additional letter A, B, C or D if the actual protection of the persons against access to hazardous parts is higher than that indicated by the first characteristic numerals.</p>\n<p>For any IP testing contact <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>, <a href=\"mailto:care@itcindia.org\">care@itcindia.org</a></p>\n<p>Call at 9316473033</p>",
   "contentSource": "https://www.itcindia.org/is-iec-60529-1-degrees-of-protection/",
   "contentImportedAt": "2026-11-29T05:46:45.739Z",
   "wpType": "post",
   "datePublished": "2017-08-10T10:47:43+00:00",
   "dateModified": "2017-08-10T10:48:44+00:00",
   "ogImage": "/wp-content/uploads/2017/08/IS-IEC-60529-1-Degrees-of-protection-provided-by-enclosures-IP-Code.webp",
-  "heroAlt": "IP ingress protection test chamber – IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)"
+  "heroAlt": "IP ingress protection test chamber – IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)",
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/is-iec-60529-1-degrees-of-protection/fbda45820d7d.jpg",
+      "alt": "is-iec-60529-1-degrees-of-protection"
+    },
+    {
+      "src": "/images/migrated/is-iec-60529-1-degrees-of-protection/d8d2bfaec28f.jpg",
+      "alt": "is-iec-60529-1-degrees-of-protection"
+    }
+  ],
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org"
 }

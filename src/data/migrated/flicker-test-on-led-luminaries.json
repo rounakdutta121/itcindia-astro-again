@@ -12,8 +12,8 @@
     "/images/page-sections/flicker-test-on-led-luminaries-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "267 | thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "flicker-test-on-led-luminaries",
   "path": "/flicker-test-on-led-luminaries/",
   "source": "https://www.itcindia.org/flicker-test-on-led-luminaries/",
@@ -24,7 +24,9 @@
   "sections": [
     {
       "heading": "Flicker Test on LED Luminaries",
-      "paragraphs": [],
+      "paragraphs": [
+        "Flicker Test on LED Luminaries"
+      ],
       "bullets": [],
       "tables": [],
       "images": []
@@ -34,8 +36,7 @@
       "paragraphs": [],
       "bullets": [
         "Flicker is the perception of temporal changes in the light output( luminance Flicker or colour flicker( chromatic Flicker) of the light.",
-        "Part of a broader problem termed Temporal LIGHT Artifacts (TLA) Stroboscopic Effect that appears when an object with continuous motion is illuminated with a flickering light source",
-        "Phantom array occurs when we make a fast eye movement and the image of the fluctuating light source is transited across retina."
+        "Part of a broader problem termed Temporal LIGHT Artifacts (TLA) Stroboscopic Effect that appears when an object with continuous motion is illuminated with a flickering light source Phantom array occurs when we make a fast eye movement and the image of the fluctuating light source is transited across retina."
       ],
       "tables": [],
       "images": []
@@ -48,74 +49,47 @@
         "Flicker impact workplace comfort and effectiveness while reducing visual task performance and productivity."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is measured?",
-      "paragraphs": [],
-      "bullets": [
-        "IESNA has defined two primary quantities used to characterize flicker Flicker Index"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Flicker Percentage",
       "paragraphs": [
         "Flicker quantification is accomplished with a combination of photo diodes, high speed analog circuits, and high sample rate analog to digital (A/D) converters."
       ],
       "bullets": [
+        "IESNA has defined two primary quantities used to characterize flicker Flicker Index",
+        "Flicker Percentage",
         "Fundamental Flicker frequency is also commonly captured"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "SIMPLE PERIODIC WAVEFORM PROPERTIES and FLICKER METRICS",
-      "paragraphs": [],
+      "paragraphs": [
+        "SIMPLE PERIODIC WAVEFORM PROPERTIES and FLICKER METRICS"
+      ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Instrument to measure Flicker metrics",
       "paragraphs": [
         "Instrument to measure Flicker metrics",
-        "ITC India Pvt Ltd is a NABL and BIS approved LAb for Luminaries. We have all kind of testing facility to test luminaries under one roof. We have the facility to generate report in 24 hrs time. We will be happy to serve you. For any information write at b.vig@itcindia.org or visit <a href=\"/\">www.itcindia.org</a>"
+        "ITC India Pvt Ltd is a NABL and BIS approved LAb for Luminaries. We have all kind of testing facility to test luminaries under one roof. We have the facility to generate report in 24 hrs time. We will be happy to serve you. For any information write at b.vig@itcindia.org or visit www.itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/flicker-test-on-led-luminaries/422df129ebee.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/flicker-test-on-led-luminaries/9764eaf209f4.webp",
-      "alt": "SIMPLE PERIODIC WAVEFORM PROPERTIES and FLICKER METRICS"
-    },
-    {
-      "src": "/images/migrated/flicker-test-on-led-luminaries/cfd899628cd6.webp",
-      "alt": "Instrument to measure Flicker metrics"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/flicker-test-on-led-luminaries/422df129ebee.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/flicker-test-on-led-luminaries/9764eaf209f4.webp",
-      "alt": "SIMPLE PERIODIC WAVEFORM PROPERTIES and FLICKER METRICS"
-    },
-    {
-      "src": "/images/migrated/flicker-test-on-led-luminaries/cfd899628cd6.webp",
-      "alt": "Instrument to measure Flicker metrics"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "Flicker Test on LED Luminaires | ITC India",
   "metaDescription": "Flicker is the change in light output over time. See how flicker is measured on LED luminaires and book flicker testing at ITC India. Testing since 2009.",
@@ -127,5 +101,6 @@
   "datePublished": "2019-04-26T04:23:04+00:00",
   "dateModified": "2019-05-24T08:44:25+00:00",
   "ogImage": "/wp-content/uploads/2019/04/Flicker-Test-on-LED-Luminaries.webp",
-  "heroAlt": "Flicker test on an LED luminaire – Flicker Test on LED Luminaries"
+  "heroAlt": "Flicker test on an LED luminaire – Flicker Test on LED Luminaries",
+  "contentHtml": "<h2>Flicker Test on LED Luminaries</h2>\n<p>Flicker Test on LED Luminaries</p>\n<h2>What is Flicker?</h2>\n<ul><li><strong>Flicker is the perception of temporal changes in the light output( luminance Flicker or colour flicker( chromatic Flicker) of the light.</strong></li><li>Part of a broader problem termed Temporal LIGHT Artifacts (TLA)\n<ul>\n<li>Stroboscopic Effect that appears when an object with continuous motion is illuminated with a flickering light source</li>\n<li>Phantom array occurs when we make a fast eye movement and the image of the fluctuating light source is transited across retina.</li>\n</ul></li></ul>\n<h3>Why Measure FLICKER?</h3>\n<ul><li>Flicker Frequencies from few Hz to 70-100 Hz can be percieved by Humans and long exposure to light flicker causes headaches, migraines, increase eye strain and attention distraction.</li><li><strong>Flicker impact workplace comfort and effectiveness while reducing visual task performance and productivity.</strong></li></ul>\n<h3>What is measured?</h3>\n<ul><li><strong>IESNA has defined two primary quantities used to characterize flicker Flicker Index</strong></li><li><strong>Flicker Percentage</strong></li><li><strong>Fundamental Flicker frequency is also commonly captured</strong></li></ul>\n<p>Flicker quantification is accomplished with a combination of photo diodes, high speed analog circuits, and high sample rate analog to digital (A/D) converters.</p>\n<h3>SIMPLE PERIODIC WAVEFORM PROPERTIES and FLICKER METRICS</h3>\n<p>SIMPLE PERIODIC WAVEFORM PROPERTIES and FLICKER METRICS</p>\n<h3>Instrument to measure Flicker metrics</h3>\n<p>Instrument to measure Flicker metrics</p>\n<p>ITC India Pvt Ltd is a NABL and BIS approved LAb for Luminaries. We have all kind of testing facility to test luminaries under one roof. We have the facility to generate report in 24 hrs time. We will be happy to serve you. For any information write at <a href=\"mailto:b.vig@itcindia.org\"><u>b.vig@itcindia.org</u></a> or visit <a href=\"https://www.itcindia.org\"><u>www.itcindia.org</u></a></p>"
 }

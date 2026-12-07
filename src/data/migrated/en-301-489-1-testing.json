@@ -22,7 +22,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "1064 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "en-301-489-1-testing",
   "path": "/en-301-489-1-testing/",
   "source": "https://www.itcindia.org/en-301-489-1-testing/",
@@ -32,15 +32,20 @@
   "description": "EN 301 489-1 V2.2.3 EMC testing for radio equipment in India. Evaluate emissions, immunity andperformance requirements for RED compliance with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Radio and wireless products must operate reliably in electromagnetic environments without creating excessive electromagnetic disturbances that could affect nearby equipment. Manufacturers targeting European markets therefore need to consider electromagnetic compatibility as an important part of the conformity assessment process.",
         "ITC India provides EN 301 489-1 testing for radio equipment and wireless products, supporting manufacturers with EMC emissions, immunity and product-performance evaluation. ETSI EN 301 489-1 defines common electromagnetic compatibility requirements for radio equipment and services and is generally applied together with the appropriate product-specific part of the EN 301 489 series.",
-        "Manufacturers requiring broader electromagnetic compatibility evaluation can also review ITC India’s <a href=\"/emc-emi-testing/\">EMC Testing Laboratory services</a>."
+        "Manufacturers requiring broader electromagnetic compatibility evaluation can also review ITC India’s EMC Testing Laboratory services."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/en-301-489-1-testing/d3608671d0c8.jpg",
+          "alt": "en-301-489-1-testing"
+        }
+      ]
     },
     {
       "heading": "What Is EN 301 489-1?",
@@ -58,7 +63,7 @@
       "paragraphs": [
         "EN 301 489-1 can form part of the compliance program for many categories of radio-enabled equipment, including:",
         "The applicable test program depends on the radio technology and the corresponding particular part of the EN 301 489 series.",
-        "For Bluetooth-enabled products, manufacturers can also review ITC India’s <a href=\"/about-us/bluetooth-testing/\">Bluetooth Testing services</a>."
+        "For Bluetooth-enabled products, manufacturers can also review ITC India’s Bluetooth Testing services."
       ],
       "bullets": [
         "Wireless communication equipment",
@@ -77,15 +82,8 @@
     {
       "heading": "EN 301 489-1 EMC Testing Requirements",
       "paragraphs": [
-        "An EMC evaluation can include both electromagnetic emissions and immunity testing. The exact tests depend on the equipment type, ports, power supply, operating mode and applicable product-specific standard."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Typical evaluation areas may include",
-      "paragraphs": [
+        "An EMC evaluation can include both electromagnetic emissions and immunity testing. The exact tests depend on the equipment type, ports, power supply, operating mode and applicable product-specific standard.",
+        "Typical evaluation areas may include:",
         "Radio functions may need to remain operational or satisfy specified performance criteria during and after electromagnetic disturbances.",
         "The appropriate performance criteria should be established before testing according to the relevant EN 301 489 particular standard and the normal operation of the equipment."
       ],
@@ -108,8 +106,8 @@
       "heading": "EN 301 489-1 and Product-Specific Standards",
       "paragraphs": [
         "EN 301 489-1 provides common requirements, but particular radio technologies are addressed by additional standards.",
-        "For example, equipment incorporating GNSS functionality may need evaluation against <a href=\"/en-301-489-19-testing/\">EN 301 489-19 testing requirements for GNSS receivers</a> together with EN 301 489-1.",
-        "Likewise, cellular products may require the specific requirements covered by <a href=\"/en-301-489-52-v1-2-1-testing/\">EN 301 489-52 testing for cellular and LTE equipment</a>.",
+        "For example, equipment incorporating GNSS functionality may need evaluation against EN 301 489-19 testing requirements for GNSS receivers together with EN 301 489-1.",
+        "Likewise, cellular products may require the specific requirements covered by EN 301 489-52 testing for cellular and LTE equipment.",
         "Selecting the correct particular standard is important because different radio products can have different operating modes, ports, performance criteria and test configurations."
       ],
       "bullets": [],
@@ -120,32 +118,19 @@
       "heading": "EN 301 489-1 and the Radio Equipment Directive",
       "paragraphs": [
         "EN 301 489 standards are closely associated with electromagnetic compatibility requirements for radio equipment placed on the European market under the Radio Equipment Directive 2014/53/EU (RED).",
-        "Manufacturers preparing radio products for European conformity assessment should consider the complete set of applicable requirements rather than EMC in isolation."
+        "Manufacturers preparing radio products for European conformity assessment should consider the complete set of applicable requirements rather than EMC in isolation.",
+        "Depending on the product, this may include:",
+        "The exact conformity pathway depends on the product, applicable harmonised standards and intended market."
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Depending on the product, this may include",
-      "paragraphs": [],
       "bullets": [
         "EMC requirements",
         "Radio-spectrum requirements",
         "Electrical or product-safety requirements",
         "RF exposure requirements",
         "Technical documentation",
-        "Applicable cybersecurity requirements"
+        "Applicable cybersecurity requirements",
+        "EU Declaration of Conformity"
       ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "EU Declaration of Conformity",
-      "paragraphs": [
-        "The exact conformity pathway depends on the product, applicable harmonised standards and intended market."
-      ],
-      "bullets": [],
       "tables": [],
       "images": []
     },
@@ -164,15 +149,8 @@
     {
       "heading": "Preparing Radio Equipment for EMC Testing",
       "paragraphs": [
-        "Manufacturers should prepare representative production-equivalent samples and complete technical information before testing begins."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Useful documentation can include",
-      "paragraphs": [
+        "Manufacturers should prepare representative production-equivalent samples and complete technical information before testing begins.",
+        "Useful documentation can include:",
         "The equipment should be operated in representative modes during testing so that emissions and immunity performance can be evaluated under realistic conditions."
       ],
       "bullets": [
@@ -196,9 +174,16 @@
       "paragraphs": [
         "ITC India supports manufacturers with electromagnetic compatibility testing for electrical, electronic, communication and radio-enabled products.",
         "A coordinated testing strategy can combine EN 301 489-1 common EMC requirements with the appropriate product-specific ETSI standard, helping manufacturers identify EMC problems before final conformity assessment.",
-        "For products where general immunity requirements also need evaluation, manufacturers can review ITC India’s <a href=\"/iec-61000-6-1-emc-testing/\">IEC 61000-6-1 EMC immunity testing services</a>.",
-        "To discuss the appropriate standards and test configuration for your radio product, submit your technical details through the <a href=\"/inquiry/\">ITC India testing and certification inquiry</a>."
+        "For products where general immunity requirements also need evaluation, manufacturers can review ITC India’s IEC 61000-6-1 EMC immunity testing services.",
+        "To discuss the appropriate standards and test configuration for your radio product, submit your technical details through the ITC India testing and certification inquiry."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -210,7 +195,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current published version of EN 301 489-1?",
@@ -219,7 +205,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is EN 301 489-1 enough for all radio equipment?",
@@ -228,7 +215,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What tests are performed under EN 301 489-1?",
@@ -237,7 +225,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the difference between EN 301 489-1 and EN 301 489-52?",
@@ -246,7 +235,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does EN 301 489-1 testing include RF transmitter testing?",
@@ -255,19 +245,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/en-301-489-1-testing/bc1d2b835081.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/en-301-489-1-testing/d3608671d0c8.jpg",
+      "alt": "en-301-489-1-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/en-301-489-1-testing/bc1d2b835081.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/en-301-489-1-testing/d3608671d0c8.jpg",
+      "alt": "en-301-489-1-testing"
     }
   ],
   "relatedLinks": [
@@ -378,5 +369,6 @@
   "datePublished": "2026-02-19T06:20:28+00:00",
   "dateModified": "2026-10-13T11:06:40+00:00",
   "ogImage": "/wp-content/uploads/2026/10/ITC-India-EN-301-489-1-Testing-Banner-1024x576.webp",
-  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – EN 301 489-1 EMC Testing for Radio Equipment"
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – EN 301 489-1 EMC Testing for Radio Equipment",
+  "contentHtml": "<p>Radio and wireless products must operate reliably in electromagnetic environments without creating excessive electromagnetic disturbances that could affect nearby equipment. Manufacturers targeting European markets therefore need to consider electromagnetic compatibility as an important part of the conformity assessment process.</p>\n<p>ITC India provides <strong>EN 301 489-1 testing for radio equipment and wireless products</strong>, supporting manufacturers with EMC emissions, immunity and product-performance evaluation. ETSI EN 301 489-1 defines common electromagnetic compatibility requirements for radio equipment and services and is generally applied together with the appropriate product-specific part of the EN 301 489 series.</p>\n<p>Manufacturers requiring broader electromagnetic compatibility evaluation can also review ITC India’s <a href=\"https://www.itcindia.org/emc-testing/\">EMC Testing Laboratory services</a>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-301-489-1-testing/d3608671d0c8.jpg\" alt=\"en-301-489-1-testing\" /><figcaption>en-301-489-1-testing</figcaption></figure>\n<h2>What Is EN 301 489-1?</h2>\n<p>ETSI EN 301 489-1 specifies common technical requirements for electromagnetic compatibility of radio equipment and associated ancillary equipment.</p>\n<p>The currently published version is <strong>ETSI EN 301 489-1 V2.2.3</strong>. The standard establishes the common EMC framework, while additional parts of the EN 301 489 series define product- or technology-specific conditions and performance criteria.</p>\n<p>For this reason, EN 301 489-1 should not normally be treated as the only standard required for a wireless device. The applicable radio technology, operating frequency, intended use and equipment configuration must also be considered when identifying the relevant specific standard.</p>\n<h2>What Products May Require EN 301 489-1 Testing?</h2>\n<p>EN 301 489-1 can form part of the compliance program for many categories of radio-enabled equipment, including:</p>\n<ul><li><strong>Wireless communication equipment</strong></li><li><strong>Bluetooth-enabled products</strong></li><li><strong>Wi-Fi devices</strong></li><li><strong>IoT equipment and gateways</strong></li><li><strong>Cellular communication equipment</strong></li><li><strong>GNSS and positioning receivers</strong></li><li><strong>Industrial wireless equipment</strong></li><li><strong>Telemetry and remote-control devices</strong></li><li><strong>Radio modules integrated into finished products</strong></li></ul>\n<p>The applicable test program depends on the radio technology and the corresponding particular part of the EN 301 489 series.</p>\n<p>For Bluetooth-enabled products, manufacturers can also review ITC India’s <a href=\"https://www.itcindia.org/about-us/bluetooth-testing/\">Bluetooth Testing services</a>.</p>\n<h2>EN 301 489-1 EMC Testing Requirements</h2>\n<p>An EMC evaluation can include both electromagnetic emissions and immunity testing. The exact tests depend on the equipment type, ports, power supply, operating mode and applicable product-specific standard.</p>\n<p>Typical evaluation areas may include:</p>\n<ul><li><strong>Radiated electromagnetic emissions</strong></li><li><strong>Conducted emissions</strong></li><li><strong>Electrostatic discharge immunity</strong></li><li><strong>Radiated RF electromagnetic-field immunity</strong></li><li><strong>Conducted RF immunity</strong></li><li><strong>Electrical fast transient and burst immunity</strong></li><li><strong>Surge immunity</strong></li><li><strong>Voltage dips and interruptions</strong></li><li><strong>Continuous RF disturbances</strong></li><li><strong>Performance monitoring during immunity testing</strong></li></ul>\n<p>Radio functions may need to remain operational or satisfy specified performance criteria during and after electromagnetic disturbances.</p>\n<p>The appropriate performance criteria should be established before testing according to the relevant EN 301 489 particular standard and the normal operation of the equipment.</p>\n<h2>EN 301 489-1 and Product-Specific Standards</h2>\n<p>EN 301 489-1 provides common requirements, but particular radio technologies are addressed by additional standards.</p>\n<p>For example, equipment incorporating GNSS functionality may need evaluation against <a href=\"https://www.itcindia.org/en-301-489-19-testing/\">EN 301 489-19 testing requirements for GNSS receivers</a> together with EN 301 489-1.</p>\n<p>Likewise, cellular products may require the specific requirements covered by <a href=\"https://www.itcindia.org/en-301-489-52-v1-2-1-testing/\">EN 301 489-52 testing for cellular and LTE equipment</a>.</p>\n<p>Selecting the correct particular standard is important because different radio products can have different operating modes, ports, performance criteria and test configurations.</p>\n<h2>EN 301 489-1 and the Radio Equipment Directive</h2>\n<p>EN 301 489 standards are closely associated with electromagnetic compatibility requirements for radio equipment placed on the European market under the Radio Equipment Directive <strong>2014/53/EU (RED)</strong>.</p>\n<p>Manufacturers preparing radio products for European conformity assessment should consider the complete set of applicable requirements rather than EMC in isolation.</p>\n<p>Depending on the product, this may include:</p>\n<ul><li><strong>EMC requirements</strong></li><li><strong>Radio-spectrum requirements</strong></li><li><strong>Electrical or product-safety requirements</strong></li><li><strong>RF exposure requirements</strong></li><li><strong>Technical documentation</strong></li><li><strong>Applicable cybersecurity requirements</strong></li><li><strong>EU Declaration of Conformity</strong></li></ul>\n<p>The exact conformity pathway depends on the product, applicable harmonised standards and intended market.</p>\n<h2>Difference Between EMC Testing and RF Testing</h2>\n<p>EMC testing and radio-frequency performance testing serve different purposes.</p>\n<p><strong>EMC testing</strong> evaluates whether equipment creates excessive electromagnetic disturbances and whether it can continue operating acceptably when subjected to electromagnetic interference.</p>\n<p><strong>RF testing</strong>, in contrast, evaluates characteristics of the radio transmitter or receiver, such as output power, occupied bandwidth, unwanted emissions, frequency behaviour and other technology-specific radio parameters.</p>\n<p>A wireless product may therefore require both RF and EMC testing before the manufacturer completes its compliance assessment.</p>\n<h2>Preparing Radio Equipment for EMC Testing</h2>\n<p>Manufacturers should prepare representative production-equivalent samples and complete technical information before testing begins.</p>\n<p>Useful documentation can include:</p>\n<ul><li><strong>Product specification</strong></li><li><strong>Intended use and operating environment</strong></li><li><strong>Radio technologies and frequency bands</strong></li><li><strong>Antenna specifications</strong></li><li><strong>Power-supply information</strong></li><li><strong>I/O and communication-port details</strong></li><li><strong>Normal operating modes</strong></li><li><strong>Firmware and software versions</strong></li><li><strong>User instructions</strong></li><li><strong>Accessories and peripheral equipment</strong></li><li><strong>Previous EMC or pre-compliance results</strong></li></ul>\n<p>The equipment should be operated in representative modes during testing so that emissions and immunity performance can be evaluated under realistic conditions.</p>\n<h2>EN 301 489-1 Testing Support from ITC India</h2>\n<p>ITC India supports manufacturers with electromagnetic compatibility testing for electrical, electronic, communication and radio-enabled products.</p>\n<p>A coordinated testing strategy can combine EN 301 489-1 common EMC requirements with the appropriate product-specific ETSI standard, helping manufacturers identify EMC problems before final conformity assessment.</p>\n<p>For products where general immunity requirements also need evaluation, manufacturers can review ITC India’s <a href=\"https://www.itcindia.org/iec-61000-6-1-emc-testing/\">IEC 61000-6-1 EMC immunity testing services</a>.</p>\n<p>To discuss the appropriate standards and test configuration for your radio product, submit your technical details through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing and certification inquiry</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is EN 301 489-1?</h3>\n<p>EN 301 489-1 is an ETSI electromagnetic compatibility standard specifying common technical EMC requirements for radio equipment and associated ancillary equipment.</p>\n<h3>What is the current published version of EN 301 489-1?</h3>\n<p>The currently published standard is <strong>ETSI EN 301 489-1 V2.2.3 (2019-11)</strong>. Manufacturers should confirm the applicable standards and editions for their intended conformity-assessment route.</p>\n<h3>Is EN 301 489-1 enough for all radio equipment?</h3>\n<p>Usually not. EN 301 489-1 provides common requirements and is generally used together with a product- or technology-specific part of the EN 301 489 series.</p>\n<h3>What tests are performed under EN 301 489-1?</h3>\n<p>Depending on the product and applicable specific standard, testing can include radiated and conducted emissions plus immunity against ESD, radiated RF fields, conducted RF disturbances, EFT, surge and voltage variations.</p>\n<h3>What is the difference between EN 301 489-1 and EN 301 489-52?</h3>\n<p>EN 301 489-1 contains common EMC requirements for radio equipment, while EN 301 489-52 contains specific EMC conditions for certain cellular communication equipment.</p>\n<h3>Does EN 301 489-1 testing include RF transmitter testing?</h3>\n<p>No. EMC testing and RF performance testing are different assessments. Radio transmitters may require separate technology-specific RF standards in addition to the applicable EN 301 489 EMC requirements.</p>"
 }

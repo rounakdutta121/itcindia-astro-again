@@ -20,7 +20,7 @@
   ],
   "category": "mechanical",
   "action": "ADD",
-  "note": "848 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "mil-std-810h-vibration-shock-testing",
   "path": "/mil-std-810h-vibration-shock-testing/",
   "source": "https://www.itcindia.org/mil-std-810h-vibration-shock-testing/",
@@ -30,7 +30,7 @@
   "description": "MIL-STD-810H vibration and shock testing in India for defence and rugged equipment. Test Methods 514.8 and 516.8 with ITC India compliance testing support.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Equipment intended for defence, aerospace, transportation and other demanding applications may experience continuous vibration, repeated mechanical shocks, handling impacts and transportation stresses throughout its service life. These stresses can damage structures, loosen connections, cause component fatigue or lead to functional failures.",
         "ITC India provides MIL-STD-810H vibration and shock testing in India for manufacturers and product developers requiring laboratory evaluation of rugged and mission-critical equipment. Testing can help demonstrate whether equipment can continue to function and maintain structural integrity under environmental conditions representative of transportation, handling, installation and operational use.",
@@ -38,23 +38,21 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/mil-std-810h-vibration-shock-testing/4c05c38607cf.jpg",
+          "alt": "mil-std-810h-vibration-shock-testing"
+        }
+      ]
     },
     {
       "heading": "MIL-STD-810H Method 514.8 – Vibration Testing",
       "paragraphs": [
         "MIL-STD-810H Method 514.8 provides guidance for defining vibration environments that equipment may encounter during its life cycle and for conducting appropriate laboratory vibration tests.",
-        "Vibration exposure can originate from ground vehicles, aircraft, ships, transportation systems, machinery or operational platforms. Depending on the application, equipment may experience random, sinusoidal or combined vibration environments."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Testing can help identify",
-      "paragraphs": [
+        "Vibration exposure can originate from ground vehicles, aircraft, ships, transportation systems, machinery or operational platforms. Depending on the application, equipment may experience random, sinusoidal or combined vibration environments.",
+        "Testing can help identify:",
         "Test levels should be based on the intended platform, mounting arrangement, equipment configuration and expected service environment.",
-        "Manufacturers requiring general mechanical vibration evaluation can also review ITC India’s <a href=\"/vibration-testing/\">Vibration Testing Laboratory</a> and <a href=\"/iec-60068-2-6-vibration-testing/\">IEC 60068-2-6 sine vibration testing</a> services."
+        "Manufacturers requiring general mechanical vibration evaluation can also review ITC India’s Vibration Testing Laboratory and IEC 60068-2-6 sine vibration testing services."
       ],
       "bullets": [
         "Structural fatigue and cracking",
@@ -73,15 +71,8 @@
       "heading": "MIL-STD-810H Method 516.8 – Shock Testing",
       "paragraphs": [
         "MIL-STD-810H Method 516.8 evaluates whether materiel can physically and functionally withstand mechanical shocks likely to occur during handling, transportation and service.",
-        "Depending on the equipment and contractual requirements, shock evaluation may be used to assess functional shock, transportation shock, fragility, transit drop or other relevant mechanical shock environments."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Shock testing can expose weaknesses such as",
-      "paragraphs": [
+        "Depending on the equipment and contractual requirements, shock evaluation may be used to assess functional shock, transportation shock, fragility, transit drop or other relevant mechanical shock environments.",
+        "Shock testing can expose weaknesses such as:",
         "The applicable procedure should be selected according to the equipment’s actual service life rather than applying an arbitrary shock level."
       ],
       "bullets": [
@@ -103,7 +94,7 @@
         "A central principle of MIL-STD-810H is environmental tailoring. There is no single vibration spectrum or shock pulse that applies to every military product.",
         "A vehicle-mounted electronic controller, aircraft component, portable communication device and packaged transport item may experience very different environments.",
         "Before testing, manufacturers should establish the expected transportation modes, operating platform, mounting conditions, service duration, equipment configuration and applicable procurement requirements. These factors help define realistic test levels, frequencies, durations, axes and procedures.",
-        "ITC India also provides broader <a href=\"/environmental-testing-services/\">Environmental Testing Laboratory</a> services when vibration and shock testing form part of a larger environmental qualification programme."
+        "ITC India also provides broader Environmental Testing Laboratory services when vibration and shock testing form part of a larger environmental qualification programme."
       ],
       "bullets": [],
       "tables": [],
@@ -113,9 +104,9 @@
       "heading": "MIL-STD-810H and Other Environmental Tests",
       "paragraphs": [
         "Vibration and shock are only two of the environmental stresses addressed within MIL-STD-810H. Depending on equipment use, qualification programmes may also involve temperature, humidity, rain, dust, altitude, corrosion or solar exposure.",
-        "Outdoor or defence products requiring simulated sunlight exposure can use ITC India’s <a href=\"/solar-radiation-testing/\">MIL-STD-810H Solar Radiation Testing</a> services.",
-        "Products requiring ingress protection evaluation may also need <a href=\"/ip-testing-laboratory-india/\">IP dust and water ingress testing</a>.",
-        "For Indian defence procurement programmes, environmental requirements may additionally reference JSS specifications. Manufacturers can review ITC India’s <a href=\"/jss-55555-testing/\">JSS 55555 Environmental Testing</a> services when the applicable procurement specification requires JSS qualification."
+        "Outdoor or defence products requiring simulated sunlight exposure can use ITC India’s MIL-STD-810H Solar Radiation Testing services.",
+        "Products requiring ingress protection evaluation may also need IP dust and water ingress testing.",
+        "For Indian defence procurement programmes, environmental requirements may additionally reference JSS specifications. Manufacturers can review ITC India’s JSS 55555 Environmental Testing services when the applicable procurement specification requires JSS qualification."
       ],
       "bullets": [],
       "tables": [],
@@ -136,8 +127,15 @@
       "paragraphs": [
         "Manufacturers should provide the applicable standard revision, required methods and procedures, equipment dimensions and weight, mounting arrangement, intended platform, operating modes, test axes and specified test levels.",
         "Where requirements are not already defined, available life-cycle and environmental information should be reviewed before establishing the test programme.",
-        "For MIL-STD-810H vibration and shock testing in India, submit your equipment specifications and qualification requirements through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>."
+        "For MIL-STD-810H vibration and shock testing in India, submit your equipment specifications and qualification requirements through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -149,7 +147,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which MIL-STD-810H method covers vibration?",
@@ -158,7 +157,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which MIL-STD-810H method covers shock?",
@@ -167,7 +167,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is there one standard vibration level for MIL-STD-810H?",
@@ -176,7 +177,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current MIL-STD-810H revision?",
@@ -185,7 +187,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can ITC India perform MIL-STD-810H vibration and shock testing?",
@@ -194,19 +197,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/mil-std-810h-vibration-shock-testing/f71fa8cbcee6.webp",
-      "alt": "ITC India MIL-STD-810H vibration and shock testing banner with rugged equipment on a shaker table"
+      "src": "/images/migrated/mil-std-810h-vibration-shock-testing/4c05c38607cf.jpg",
+      "alt": "mil-std-810h-vibration-shock-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/mil-std-810h-vibration-shock-testing/f71fa8cbcee6.webp",
-      "alt": "ITC India MIL-STD-810H vibration and shock testing banner with rugged equipment on a shaker table"
+      "src": "/images/migrated/mil-std-810h-vibration-shock-testing/4c05c38607cf.jpg",
+      "alt": "mil-std-810h-vibration-shock-testing"
     }
   ],
   "relatedLinks": [
@@ -317,5 +321,6 @@
   "datePublished": "2026-05-01T06:10:45+00:00",
   "dateModified": "2026-10-14T04:15:55+00:00",
   "ogImage": "/wp-content/uploads/2026/10/MIL-STD-810H-Vibration-and-Shock-Testing-1024x578.webp",
-  "heroAlt": "Electrodynamic vibration shaker test – MIL-STD-810H Vibration & Shock Testing Laboratory in India"
+  "heroAlt": "Electrodynamic vibration shaker test – MIL-STD-810H Vibration & Shock Testing Laboratory in India",
+  "contentHtml": "<p>Equipment intended for defence, aerospace, transportation and other demanding applications may experience continuous vibration, repeated mechanical shocks, handling impacts and transportation stresses throughout its service life. These stresses can damage structures, loosen connections, cause component fatigue or lead to functional failures.</p>\n<p>ITC India provides <strong>MIL-STD-810H vibration and shock testing in India</strong> for manufacturers and product developers requiring laboratory evaluation of rugged and mission-critical equipment. Testing can help demonstrate whether equipment can continue to function and maintain structural integrity under environmental conditions representative of transportation, handling, installation and operational use.</p>\n<p>MIL-STD-810H is an environmental engineering standard rather than a single fixed test specification. Test methods, procedures, severities and durations should be tailored according to the equipment’s actual life-cycle environment.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/mil-std-810h-vibration-shock-testing/4c05c38607cf.jpg\" alt=\"mil-std-810h-vibration-shock-testing\" /><figcaption>mil-std-810h-vibration-shock-testing</figcaption></figure>\n<h2>MIL-STD-810H Method 514.8 – Vibration Testing</h2>\n<p>MIL-STD-810H <strong>Method 514.8</strong> provides guidance for defining vibration environments that equipment may encounter during its life cycle and for conducting appropriate laboratory vibration tests.</p>\n<p>Vibration exposure can originate from ground vehicles, aircraft, ships, transportation systems, machinery or operational platforms. Depending on the application, equipment may experience random, sinusoidal or combined vibration environments.</p>\n<p>Testing can help identify:</p>\n<ul><li><strong>Structural fatigue and cracking</strong></li><li><strong>Loose electrical or mechanical connections</strong></li><li><strong>Fastener and mounting failures</strong></li><li><strong>Wire and cable damage</strong></li><li><strong>Component displacement</strong></li><li><strong>Intermittent electrical operation</strong></li><li><strong>Resonance-related weaknesses</strong></li><li><strong>Degradation in functional performance</strong></li></ul>\n<p>Test levels should be based on the intended platform, mounting arrangement, equipment configuration and expected service environment.</p>\n<p>Manufacturers requiring general mechanical vibration evaluation can also review ITC India’s <a href=\"https://www.itcindia.org/vibration-testing/\">Vibration Testing Laboratory</a> and <a href=\"https://www.itcindia.org/iec-60068-2-6-vibration-testing/\">IEC 60068-2-6 sine vibration testing</a> services.</p>\n<h2>MIL-STD-810H Method 516.8 – Shock Testing</h2>\n<p>MIL-STD-810H <strong>Method 516.8</strong> evaluates whether materiel can physically and functionally withstand mechanical shocks likely to occur during handling, transportation and service.</p>\n<p>Depending on the equipment and contractual requirements, shock evaluation may be used to assess functional shock, transportation shock, fragility, transit drop or other relevant mechanical shock environments.</p>\n<p>Shock testing can expose weaknesses such as:</p>\n<ul><li><strong>Broken structural components</strong></li><li><strong>Damaged mounting systems</strong></li><li><strong>Cracked circuit boards</strong></li><li><strong>Connector separation</strong></li><li><strong>Fastener failure</strong></li><li><strong>Displaced internal components</strong></li><li><strong>Loss of functional performance</strong></li><li><strong>Permanent mechanical deformation</strong></li></ul>\n<p>The applicable procedure should be selected according to the equipment’s actual service life rather than applying an arbitrary shock level.</p>\n<h2>Why Test Tailoring Is Important</h2>\n<p>A central principle of MIL-STD-810H is <strong>environmental tailoring</strong>. There is no single vibration spectrum or shock pulse that applies to every military product.</p>\n<p>A vehicle-mounted electronic controller, aircraft component, portable communication device and packaged transport item may experience very different environments.</p>\n<p>Before testing, manufacturers should establish the expected transportation modes, operating platform, mounting conditions, service duration, equipment configuration and applicable procurement requirements. These factors help define realistic test levels, frequencies, durations, axes and procedures.</p>\n<p>ITC India also provides broader <a href=\"https://www.itcindia.org/environmental-testing-services/\">Environmental Testing Laboratory</a> services when vibration and shock testing form part of a larger environmental qualification programme.</p>\n<h2>MIL-STD-810H and Other Environmental Tests</h2>\n<p>Vibration and shock are only two of the environmental stresses addressed within MIL-STD-810H. Depending on equipment use, qualification programmes may also involve temperature, humidity, rain, dust, altitude, corrosion or solar exposure.</p>\n<p>Outdoor or defence products requiring simulated sunlight exposure can use ITC India’s <a href=\"https://www.itcindia.org/solar-radiation-testing-laboratory-in-india/\">MIL-STD-810H Solar Radiation Testing</a> services.</p>\n<p>Products requiring ingress protection evaluation may also need <a href=\"https://www.itcindia.org/ip-testing-laboratory-india/\">IP dust and water ingress testing</a>.</p>\n<p>For Indian defence procurement programmes, environmental requirements may additionally reference JSS specifications. Manufacturers can review ITC India’s <a href=\"https://www.itcindia.org/jss-55555-testing/\">JSS 55555 Environmental Testing</a> services when the applicable procurement specification requires JSS qualification.</p>\n<h2>Products Suitable for MIL-STD-810H Testing</h2>\n<p>MIL-STD-810H vibration and shock evaluation can be relevant to defence electronics, communication equipment, rugged computers, vehicle-mounted systems, control units, power supplies, sensors, navigation equipment, surveillance systems, aerospace equipment and other products designed for severe environments.</p>\n<p>Applicability should always be determined from contractual and environmental requirements rather than from the product category alone.</p>\n<h2>Information Required Before Testing</h2>\n<p>Manufacturers should provide the applicable standard revision, required methods and procedures, equipment dimensions and weight, mounting arrangement, intended platform, operating modes, test axes and specified test levels.</p>\n<p>Where requirements are not already defined, available life-cycle and environmental information should be reviewed before establishing the test programme.</p>\n<p>For <strong>MIL-STD-810H vibration and shock testing in India</strong>, submit your equipment specifications and qualification requirements through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is MIL-STD-810H?</h3>\n<p>MIL-STD-810H is a U.S. Department of Defense environmental engineering and laboratory test-method standard used to evaluate equipment against environmental stresses expected throughout its service life.</p>\n<h3>Which MIL-STD-810H method covers vibration?</h3>\n<p>Method 514.8 covers vibration and provides guidance for defining vibration environments and conducting tailored laboratory vibration tests.</p>\n<h3>Which MIL-STD-810H method covers shock?</h3>\n<p>Method 516.8 addresses mechanical shock environments associated with handling, transportation and operational service.</p>\n<h3>Is there one standard vibration level for MIL-STD-810H?</h3>\n<p>No. MIL-STD-810H emphasizes tailoring. Vibration profiles, durations and procedures should reflect the equipment’s intended platform and environmental life cycle.</p>\n<h3>What is the current MIL-STD-810H revision?</h3>\n<p>The current published version is MIL-STD-810H with Change 1 dated May 18, 2022. Contractual requirements should always be checked before testing.</p>\n<h3>Can ITC India perform MIL-STD-810H vibration and shock testing?</h3>\n<p>ITC India supports vibration, shock and related environmental testing for applicable equipment. The exact programme is established from the required methods, equipment configuration, intended environment and customer specification.</p>"
 }

@@ -21,7 +21,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 1 | 940 | 2 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "jss-50101-testing",
   "path": "/jss-50101-testing/",
   "source": "https://www.itcindia.org/jss-50101-testing/",
@@ -31,7 +31,7 @@
   "description": "JSS 50101 environmental testing in India for service electronic components, including vibration, damp heat, temperature cycling and impact/bump tests.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC India provides JSS 50101 testing support for electronic components and related products that require environmental evaluation for defence and demanding service applications. JSS 50101:2022, Second Revision, is titled “Environmental Test Methods for Service Electronic Components” by the Directorate of Standardisation, Ministry of Defence.",
         "Environmental conditions can affect the reliability, mechanical integrity and functional performance of electronic components. Testing under controlled laboratory conditions helps manufacturers, suppliers and equipment developers evaluate how components respond to environmental stresses before qualification, procurement or integration into larger systems.",
@@ -39,14 +39,19 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/jss-50101-testing/b77bb6321243.jpg",
+          "alt": "jss-50101-testing"
+        }
+      ]
     },
     {
       "heading": "What Is JSS 50101 Testing?",
       "paragraphs": [
         "JSS 50101 defines environmental test methods intended for service electronic components. The current edition listed by the Directorate of Standardisation is JSS 50101:2022 (Second Revision). The earlier JSS 50101:1996 edition is listed separately by the Directorate as a superseded version.",
         "The standard provides controlled environmental test methods that can be selected according to the component and its intended application. Current accredited laboratory scopes reference JSS 50101:2022 for tests including damp heat, impact or bump, temperature cycling or thermal shock, and vibration.",
-        "For wider climatic and mechanical testing capabilities, see ITC India’s <a href=\"/environmental-testing-services/\">Environmental Testing Laboratory</a>."
+        "For wider climatic and mechanical testing capabilities, see ITC India’s Environmental Testing Laboratory."
       ],
       "bullets": [],
       "tables": [],
@@ -68,7 +73,7 @@
       "paragraphs": [
         "Electronic components used in defence and other demanding environments may experience vibration during transportation, installation and operation. These dynamic loads can affect connectors, solder joints, component mounting, housings and other mechanical or electrical interfaces.",
         "Where JSS 50101 vibration testing is specified, the specimen should be configured according to the required mounting arrangement and tested at the prescribed severity and duration.",
-        "For detailed dynamic testing capabilities, visit ITC India’s <a href=\"/vibration-testing/\">Vibration Testing Laboratory</a>."
+        "For detailed dynamic testing capabilities, visit ITC India’s Vibration Testing Laboratory."
       ],
       "bullets": [],
       "tables": [],
@@ -79,7 +84,7 @@
       "paragraphs": [
         "Electronic components can also be affected by temperature extremes, temperature changes and moisture. Environmental conditioning can reveal weaknesses associated with insulation, seals, materials, electrical connections and component construction.",
         "JSS 50101:2022 is referenced in accredited laboratory scopes for damp-heat and temperature-cycling methods. The exact temperature range, humidity level, exposure period and recovery conditions should come from the applicable test requirement.",
-        "Products that separately require international environmental methods can also be evaluated under <a href=\"/iec-60068-environmental-conditioning/\">IEC 60068 Environmental Testing</a>."
+        "Products that separately require international environmental methods can also be evaluated under IEC 60068 Environmental Testing."
       ],
       "bullets": [],
       "tables": [],
@@ -112,7 +117,7 @@
       "paragraphs": [
         "JSS 50101 should be treated as a separate specification rather than assumed to be interchangeable with another environmental standard.",
         "Some products may separately require IEC 60068, JSS 55555 or another defence environmental specification. Where multiple standards are specified, each test method and severity should be reviewed independently.",
-        "For equipment-level defence environmental requirements, also see ITC India’s <a href=\"/jss-55555-testing/\">JSS 55555 Environmental Testing</a> services."
+        "For equipment-level defence environmental requirements, also see ITC India’s JSS 55555 Environmental Testing services."
       ],
       "bullets": [],
       "tables": [],
@@ -129,13 +134,21 @@
       "images": []
     },
     {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "What is JSS 50101?",
       "paragraphs": [
         "JSS 50101 is a Joint Services Specification covering environmental test methods for service electronic components. The Directorate of Standardisation currently lists JSS 50101:2022 as the Second Revision."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What tests are performed under JSS 50101?",
@@ -144,7 +157,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is JSS 50101:1996 still the current revision?",
@@ -153,7 +167,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What information is required for a JSS 50101 testing quotation?",
@@ -162,7 +177,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is JSS 50101 the same as JSS 55555?",
@@ -171,19 +187,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/jss-50101-testing/a6bdb6912a5e.webp",
-      "alt": "ITC India JSS 50101 environmental testing banner showing electronic components on a test chamber shaker"
+      "src": "/images/migrated/jss-50101-testing/b77bb6321243.jpg",
+      "alt": "jss-50101-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/jss-50101-testing/a6bdb6912a5e.webp",
-      "alt": "ITC India JSS 50101 environmental testing banner showing electronic components on a test chamber shaker"
+      "src": "/images/migrated/jss-50101-testing/b77bb6321243.jpg",
+      "alt": "jss-50101-testing"
     }
   ],
   "relatedLinks": [
@@ -294,5 +311,6 @@
   "datePublished": "2026-04-22T10:44:15+00:00",
   "dateModified": "2026-10-13T11:33:35+00:00",
   "ogImage": "/wp-content/uploads/2026/10/JSS-50101-Environmental-Testing-Banner-1024x576.webp",
-  "heroAlt": "Electrodynamic vibration shaker test – JSS 50101 Environmental Testing for Electronic Components"
+  "heroAlt": "Electrodynamic vibration shaker test – JSS 50101 Environmental Testing for Electronic Components",
+  "contentHtml": "<p>ITC India provides <strong>JSS 50101 testing</strong> support for electronic components and related products that require environmental evaluation for defence and demanding service applications. JSS 50101:2022, Second Revision, is titled <strong>“Environmental Test Methods for Service Electronic Components”</strong> by the Directorate of Standardisation, Ministry of Defence.</p>\n<p>Environmental conditions can affect the reliability, mechanical integrity and functional performance of electronic components. Testing under controlled laboratory conditions helps manufacturers, suppliers and equipment developers evaluate how components respond to environmental stresses before qualification, procurement or integration into larger systems.</p>\n<p>The applicable JSS 50101 test method, severity, duration and acceptance criteria should always be determined from the current specification, product requirement, tender or customer test plan.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/jss-50101-testing/b77bb6321243.jpg\" alt=\"jss-50101-testing\" /><figcaption>jss-50101-testing</figcaption></figure>\n<h2>What Is JSS 50101 Testing?</h2>\n<p>JSS 50101 defines environmental test methods intended for service electronic components. The current edition listed by the Directorate of Standardisation is <strong>JSS 50101:2022 (Second Revision)</strong>. The earlier JSS 50101:1996 edition is listed separately by the Directorate as a superseded version.</p>\n<p>The standard provides controlled environmental test methods that can be selected according to the component and its intended application. Current accredited laboratory scopes reference JSS 50101:2022 for tests including damp heat, impact or bump, temperature cycling or thermal shock, and vibration.</p>\n<p>For wider climatic and mechanical testing capabilities, see ITC India’s <a href=\"https://www.itcindia.org/environmental-testing-services/\">Environmental Testing Laboratory</a>.</p>\n<h2>JSS 50101 Environmental Tests</h2>\n<p>A JSS 50101 qualification programme should be based on the specific test numbers and severities identified in the governing requirement.</p>\n<p>Examples documented in current laboratory scopes include damp heat or moisture-resistance testing, impact/bump testing, temperature cycling or thermal-shock testing and vibration testing. For example, current accreditation scopes reference JSS 50101:2022 Test No. 6 for damp heat moisture resistance, Test No. 11 for impact/bump, Test No. 20 for temperature cycling and Test No. 23 for vibration.</p>\n<p>Other environmental tests should be performed only where they are specifically required by the applicable revision, component specification or procurement document.</p>\n<h2>JSS 50101 Vibration Testing</h2>\n<p>Electronic components used in defence and other demanding environments may experience vibration during transportation, installation and operation. These dynamic loads can affect connectors, solder joints, component mounting, housings and other mechanical or electrical interfaces.</p>\n<p>Where JSS 50101 vibration testing is specified, the specimen should be configured according to the required mounting arrangement and tested at the prescribed severity and duration.</p>\n<p>For detailed dynamic testing capabilities, visit ITC India’s <a href=\"https://www.itcindia.org/vibration-testing/\">Vibration Testing Laboratory</a>.</p>\n<h2>Damp Heat and Temperature Testing</h2>\n<p>Electronic components can also be affected by temperature extremes, temperature changes and moisture. Environmental conditioning can reveal weaknesses associated with insulation, seals, materials, electrical connections and component construction.</p>\n<p>JSS 50101:2022 is referenced in accredited laboratory scopes for damp-heat and temperature-cycling methods. The exact temperature range, humidity level, exposure period and recovery conditions should come from the applicable test requirement.</p>\n<p>Products that separately require international environmental methods can also be evaluated under <a href=\"https://www.itcindia.org/iec-60068-environmental-conditioning/\">IEC 60068 Environmental Testing</a>.</p>\n<h2>Impact and Bump Testing</h2>\n<p>Impact and bump testing can be used to evaluate whether electronic components and assemblies can withstand specified mechanical stresses without unacceptable deterioration.</p>\n<p>Current accredited laboratory scopes identify <strong>JSS 50101:2022 Test No. 11</strong> for impact/bump testing.</p>\n<p>The required pulse, severity, number of impacts, mounting configuration and acceptance criteria should be taken from the applicable specification rather than assumed from another environmental standard.</p>\n<h2>JSS 50101 Testing Process</h2>\n<p>Before testing begins, the applicable requirement should be technically reviewed. Manufacturers should provide the product or component name, model or part number, dimensions and weight, applicable JSS 50101 revision, required test number, severity, duration, operating condition, mounting details and acceptance criteria.</p>\n<p>If the requirement originates from a defence tender, customer specification or qualification plan, providing that document helps ensure that the correct test method and severity are selected.</p>\n<p>The test specimen can then be prepared and configured according to the agreed test requirement. Relevant observations, pre-test and post-test checks, environmental conditions and test results can be documented in the laboratory report.</p>\n<h2>JSS 50101 vs Other Environmental Standards</h2>\n<p>JSS 50101 should be treated as a separate specification rather than assumed to be interchangeable with another environmental standard.</p>\n<p>Some products may separately require IEC 60068, JSS 55555 or another defence environmental specification. Where multiple standards are specified, each test method and severity should be reviewed independently.</p>\n<p>For equipment-level defence environmental requirements, also see ITC India’s <a href=\"https://www.itcindia.org/jss-55555-testing/\">JSS 55555 Environmental Testing</a> services.</p>\n<h2>Request JSS 50101 Testing</h2>\n<p>If your electronic component or product requires <strong>JSS 50101 environmental testing</strong>, share the applicable specification, tender requirement or customer test plan with ITC India.</p>\n<p>Including the standard revision, test number, severity, duration, specimen dimensions, weight, mounting arrangement and acceptance criteria will help the technical team review the requirement and determine the appropriate testing configuration.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is JSS 50101?</h3>\n<p>JSS 50101 is a Joint Services Specification covering environmental test methods for service electronic components. The Directorate of Standardisation currently lists JSS 50101:2022 as the Second Revision.</p>\n<h3>What tests are performed under JSS 50101?</h3>\n<p>Depending on the applicable requirement, JSS 50101 testing can include methods such as damp heat, impact/bump, temperature cycling and vibration. The exact test must be selected from the applicable specification.</p>\n<h3>Is JSS 50101:1996 still the current revision?</h3>\n<p>The Directorate of Standardisation currently lists <strong>JSS 50101:2022 (Second Revision)</strong> as the current standard and separately identifies the 1996 revision in its superseded records.</p>\n<h3>What information is required for a JSS 50101 testing quotation?</h3>\n<p>Provide the product or component details, applicable revision, test number, severity, duration, dimensions, weight, mounting requirements, operating condition and acceptance criteria.</p>\n<h3>Is JSS 50101 the same as JSS 55555?</h3>\n<p>No. They are separate Joint Services Specifications. The standard and individual test methods required by the product, tender or qualification document should be followed rather than substituting one specification for another.</p>"
 }

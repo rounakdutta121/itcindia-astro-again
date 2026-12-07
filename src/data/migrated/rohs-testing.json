@@ -13,8 +13,8 @@
     "/images/page-sections/rohs-testing-s7.webp"
   ],
   "category": "chemical",
-  "action": "EXPAND",
-  "note": "1 / 15 | 481 | 4 img no alt, few links | EXPAND – P12",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "rohs-testing",
   "path": "/rohs-testing/",
   "source": "https://www.itcindia.org/rohs-testing/",
@@ -31,41 +31,14 @@
         "The six hazardous and restricted substances in the RoHS2 directive are outlined in Annex II (page L174/100) with maximum concentration values tolerated by weight to homogeneous materials."
       ],
       "bullets": [],
-      "tables": [
+      "tables": [],
+      "images": [
         {
-          "headers": [
-            "Hazardous substance",
-            "By weight in all homogeneous materials"
-          ],
-          "rows": [
-            [
-              "Lead",
-              "0.1%"
-            ],
-            [
-              "Mercury",
-              "0.1%"
-            ],
-            [
-              "Cadmium",
-              "0.01%"
-            ],
-            [
-              "Hexavalent Chromium",
-              "0.1%"
-            ],
-            [
-              "Polybrominated biphenyls",
-              "0.1%"
-            ],
-            [
-              "Polybrominated diphenyl ethers",
-              "0.1%"
-            ]
-          ]
+          "src": "/images/migrated/rohs-testing/ca380d299119.jpg",
+          "alt": "rohs-testing"
         }
       ],
-      "images": []
+      "level": 3
     },
     {
       "heading": "What is RoHS Compliance?",
@@ -74,7 +47,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Why does exporter need RoHS certificate?",
@@ -84,7 +58,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "How is the testing of RoHS done in your laboratory?",
@@ -98,7 +73,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Are solar panels and wind turbines within the scope of RoHS?",
@@ -107,7 +83,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does packaging used for a product need to comply with RoHS regulations?",
@@ -116,7 +93,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Are LEDs within the scope of RoHS?",
@@ -125,27 +103,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/rohs-testing/93d9710d8276.webp",
-      "alt": "Timeline of RoHS standard scope extensions from 2014 to 2019 covering medical devices, monitoring instruments and all EEE"
-    },
-    {
-      "src": "/images/migrated/rohs-testing/7a258d59f744.jpg",
-      "alt": ""
+      "src": "/images/migrated/rohs-testing/ca380d299119.jpg",
+      "alt": "rohs-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/rohs-testing/93d9710d8276.webp",
-      "alt": "Timeline of RoHS standard scope extensions from 2014 to 2019 covering medical devices, monitoring instruments and all EEE"
-    },
-    {
-      "src": "/images/migrated/rohs-testing/7a258d59f744.jpg",
-      "alt": ""
+      "src": "/images/migrated/rohs-testing/ca380d299119.jpg",
+      "alt": "rohs-testing"
     }
   ],
   "relatedLinks": [
@@ -256,5 +227,6 @@
   "datePublished": "2017-01-23T09:55:31+00:00",
   "dateModified": "2024-09-17T07:03:33+00:00",
   "ogImage": "/wp-content/uploads/2017/01/What-is-RoHS-standard.webp",
-  "heroAlt": "RoHS screening with XRF analyser – RoHS Testing"
+  "heroAlt": "RoHS screening with XRF analyser – RoHS Testing",
+  "contentHtml": "<ul></ul>\n<h3>What is the RoHS standard?</h3>\n<p>RoHS is a Directive issued by the European Union. The New Directive of RoHS was published in July 2011 and is popularly known as RoHS2. The new Directive is published as official European legislation 2011/65/EU and will replace previous legislation.</p>\n<p>From 22nd July 2014, the substance restrictions will gradually be extended to new product categories. The provisions of RoHS 2 will also apply for these types of EEE5 from the dates mentioned below:</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/rohs-testing/ca380d299119.jpg\" alt=\"rohs-testing\" /><figcaption>rohs-testing</figcaption></figure>\n<p>The six hazardous and restricted substances in the RoHS2 directive are outlined in Annex II (page L174/100) with maximum concentration values tolerated by weight to homogeneous materials.</p>\n<h2><img fetchpriority=\"high\" decoding=\"async\" class=\" alignleft\" src=\"https://www.itcindia.org/wp-content/uploads/2017/01/RoHS-Training-Flow-chart.jpg.webp\" alt=\"\" width=\"636\" height=\"822\"/></h2>\n<h3>What is RoHS Compliance?</h3>\n<p>RoHS or the directive 2011/65/EC restricts the use of hazardous substances in electrical &amp; electronic products.A s per the directive all the electrical &amp; electronic products which are placed in EU market must be RoHS complaint i.e they either should not contain this restricted material or the quantity present must be under acceptable limits. The substances banned under RoHS are lead (Pb), mercury (Hg), cadmium (Cd), hexavalent chromium (CrVI), polybrominated biphenyls (PBB), polybrominated diphenyl ethers (PBDE), and four different phthalates (DEHP, BBP, BBP, DIBP).</p>\n<h3>Why does exporter need RoHS certificate?</h3>\n<p>Directive 2011/65/EC imposes a mandatory requirement that any person that sells electrical or electronic products, sub-assemblies or components directly to RoHS countries, or sells to resellers, distributors or integrators that in turn sell products to these countries, is bound to pass RoHS compliance. Their product will not be allowed in EU market if they utilize any of the restricted materials.</p>\n<p>The RoHS certification issue by <a href=\"https://eurotechworld.net/\" target=\"_blank\" rel=\"noreferrer noopener\">Eurotech</a> certifies and confirms that the evaluation of the product has been done as per the directive 2011/65/EU and that the product is RoHS compliance. Exporter and manufacturer can use this certificate in EU whenever asked for RoHS compliance.</p>\n<h3>How is the testing of RoHS done in your laboratory?</h3>\n<p>Testing is carried out as per harmonized standards in our laboratory.</p>\n<p>EN 50581:2012 – This standard specifies the Technical documentation that should be compiled by a manufacturer of electrical and electronic product.</p>\n<p>IEC/TR 62476 Edition 1.0 gives detailed guidance for evaluation of products with respect to substances.</p>\n<p>IEC/PAS 62596:2009 gives a guideline for sampling.</p>\n<p>EN 62321: 2009 Electrotechnical products – Determination of levels of six regulated substances (lead, mercury, cadmium, Hexavalent chromium, Polybrominated biphenyls, Polybrominated diphenyl ethers).</p>\n<p>EN 62474:2012 Material declaration for products of and for the Electrotechnical Industry.</p>\n<h3>Are solar panels and wind turbines within the scope of RoHS?</h3>\n<p>Solar panels are excluded from RoHS.</p>\n<h3>Does packaging used for a product need to comply with RoHS regulations?</h3>\n<p>No packaging used for a product need not comply with RoHS regulations.</p>\n<h3>Are LEDs within the scope of RoHS?</h3>\n<p>Yes, LED and all lightings are very much covered by RoHS 2.</p>"
 }

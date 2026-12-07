@@ -12,8 +12,8 @@
     "/images/page-sections/what-is-infant-incubator-s6.webp"
   ],
   "category": "medical",
-  "action": "EXPAND",
-  "note": "0 / 10 | 294 | no meta, thin, 4 img no alt | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "what-is-infant-incubator",
   "path": "/what-is-infant-incubator/",
   "source": "https://www.itcindia.org/what-is-infant-incubator/",
@@ -23,13 +23,18 @@
   "description": "Thank you for reading this post, don't forget to subscribe! A neonatal incubator is a rigid box-like enclosure in which an infant can be kept in a controlled environment for observation and care. The device may include a heater, a fan, a container for water to add humidity, a control valve through which oxygen may…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "A neonatal incubator is a rigid box-like enclosure in which an infant can be kept in a controlled environment for observation and care. The device may include a heater, a fan, a container for water to add humidity, a control valve through which oxygen may be added, and access ports for nursing care."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/what-is-infant-incubator/93783ec96b5a.jpg",
+          "alt": "what-is-infant-incubator"
+        }
+      ]
     },
     {
       "heading": "Infant Incubator Monitors:",
@@ -44,12 +49,17 @@
         "Temperature"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/what-is-infant-incubator/47dad25b379b.jpg",
+          "alt": "what-is-infant-incubator"
+        }
+      ]
     },
     {
       "heading": "Major tests in IEC 60601-2-19:",
       "paragraphs": [
-        "ITC India can assist you to get your product compliance with IEC 60601 &amp; and guide you with product Designing, Marking &amp; Labeling even in the preparation of necessary Documentation required to get CE, UL, and CSA marking. We are NABL, For more information log on to <a href=\"/\">www.itcindia.org</a> ,or mail us at info@itcindia.org or call on +91 9316473033"
+        "ITC India can assist you to get your product compliance with IEC 60601 & and guide you with product Designing, Marking & Labeling even in the preparation of necessary Documentation required to get CE, UL, and CSA marking. We are NABL, For more information log on to www.itcindia.org ,or mail us at info@itcindia.org or call on +91 9316473033"
       ],
       "bullets": [
         "The grounding resistance of equipment",
@@ -59,27 +69,28 @@
         "safety of thermostat"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/what-is-infant-incubator/3820a3b389a9.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/what-is-infant-incubator/93783ec96b5a.jpg",
+      "alt": "what-is-infant-incubator"
     },
     {
-      "src": "/images/migrated/what-is-infant-incubator/92b9c1990850.webp",
-      "alt": ""
+      "src": "/images/migrated/what-is-infant-incubator/47dad25b379b.jpg",
+      "alt": "what-is-infant-incubator"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/what-is-infant-incubator/3820a3b389a9.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/what-is-infant-incubator/93783ec96b5a.jpg",
+      "alt": "what-is-infant-incubator"
     },
     {
-      "src": "/images/migrated/what-is-infant-incubator/92b9c1990850.webp",
-      "alt": ""
+      "src": "/images/migrated/what-is-infant-incubator/47dad25b379b.jpg",
+      "alt": "what-is-infant-incubator"
     }
   ],
   "relatedLinks": [],
@@ -93,5 +104,6 @@
   "datePublished": "2019-05-09T04:47:04+00:00",
   "dateModified": "2019-05-24T07:38:49+00:00",
   "ogImage": "/wp-content/uploads/2019/05/What-is-Infant-Incubator.webp",
-  "heroAlt": "Infant incubator under electrical safety test – What is Infant Incubator?"
+  "heroAlt": "Infant incubator under electrical safety test – What is Infant Incubator?",
+  "contentHtml": "<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-infant-incubator/93783ec96b5a.jpg\" alt=\"what-is-infant-incubator\" /><figcaption>what-is-infant-incubator</figcaption></figure>\n<p>A neonatal incubator is a rigid box-like enclosure in which an infant can be kept in a controlled environment for observation and care. The device may include a heater, a fan, a container for water to add humidity, a control valve through which oxygen may be added, and access ports for nursing care.</p>\n<h2>Infant Incubator Monitors:</h2>\n<ul><li><strong>Heart rate</strong></li><li><strong>Blood pressure</strong></li><li><strong>Breathing</strong></li><li><strong>Oxygen levels</strong></li><li><strong>Temperature</strong></li></ul>\n<p>Infant and transport incubators provide warmth to help an infant, especially the premature babies, maintain a normal body temperature essentially for the infant’s survival. Most incubators warm the infant by a forced or natural flow of heated air. Research shows that thermostat failure that can cause incubator overheating and infant hyperthermia, malfunctions or design defects that can produce fires and electrical shock hazards. Rough handling and ignorance of its safety design especially in the electrical aspect can produce a hazard. After realizing the vital role of safety in life-supporting infant incubators, the International Electrotechnical Commission had set generally accepted minimum requirements to ensure efficacy and safety of this device. The particular standard for basic safety &amp; essential performance of infant incubator is <em><i>IEC 60601-2-19</i></em>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-infant-incubator/47dad25b379b.jpg\" alt=\"what-is-infant-incubator\" /><figcaption>what-is-infant-incubator</figcaption></figure>\n<h3>Major tests in IEC 60601-2-19:</h3>\n<ul><li><strong>The grounding resistance of equipment</strong></li><li><strong>leakage current in equipment</strong></li><li><strong>line voltage of the equipment</strong></li><li><strong>temperature control system safety</strong></li><li><strong>safety of thermostat</strong></li></ul>\n<p>ITC India can assist you to get your product compliance with IEC 60601 &amp; and guide you with product Designing, Marking &amp; Labeling even in the preparation of necessary Documentation required to get CE, UL, and CSA marking. We are NABL, For more information log on to <a href=\"https://www.itcindia.org\"><u>www.itcindia.org</u></a> ,or mail us at <a href=\"mailto:info@itcindia.org\"><u>info@itcindia.org</u></a> or call on +91 9316473033</p>"
 }

@@ -21,7 +21,7 @@
   ],
   "category": "mechanical",
   "action": "ADD",
-  "note": "880 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60068-2-6-vibration-testing-2-2",
   "path": "/iec-60068-2-6-vibration-testing-2-2/",
   "source": "https://www.itcindia.org/iec-60068-2-6-vibration-testing-2-2/",
@@ -31,15 +31,20 @@
   "description": "IEC 60068-2-6 vibration testing in India for electrical and electronic equipment. Evaluate products against sinusoidal vibration Test Fc with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Electrical, electronic and mechanical products can experience vibration during transportation, installation and normal operation. Continuous vibration can loosen fasteners, damage electrical connections, create structural fatigue and reduce equipment performance.",
         "ITC India provides IEC 60068-2-6 vibration testing in India for manufacturers and product developers who need to evaluate equipment under controlled sinusoidal vibration conditions. IEC 60068-2-6 defines Test Fc: Vibration (sinusoidal) and provides a standardized method for determining whether components, equipment and other test specimens can withstand specified vibration severities.",
-        "For manufacturers requiring a wider mechanical test programme, ITC India also provides comprehensive <a href=\"/vibration-testing/\">Vibration Testing Laboratory services</a> for electrical, electronic, industrial, automotive and defence-related products."
+        "For manufacturers requiring a wider mechanical test programme, ITC India also provides comprehensive Vibration Testing Laboratory services for electrical, electronic, industrial, automotive and defence-related products."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60068-2-6-vibration-testing-2-2/2aaad6b8b863.jpg",
+          "alt": "iec-60068-2-6-vibration-testing-2-2"
+        }
+      ]
     },
     {
       "heading": "What Is IEC 60068-2-6 Test Fc?",
@@ -47,7 +52,7 @@
         "IEC 60068-2-6 is part of the IEC 60068 environmental testing series. The test applies controlled sinusoidal vibration to a specimen over defined frequencies and vibration levels.",
         "The purpose is to determine whether vibration causes mechanical weakness, deterioration or unacceptable changes in product performance. Testing can also be used to investigate the dynamic behaviour and mechanical robustness of a product.",
         "IEC currently lists IEC 60068-2-6:2007 as the applicable international publication.",
-        "Manufacturers requiring several environmental tests can review ITC India’s broader <a href=\"/iec-60068-environmental-conditioning/\">IEC 60068 Environmental Testing</a> services."
+        "Manufacturers requiring several environmental tests can review ITC India’s broader IEC 60068 Environmental Testing services."
       ],
       "bullets": [],
       "tables": [],
@@ -56,15 +61,8 @@
     {
       "heading": "Parameters Used in IEC 60068-2-6 Testing",
       "paragraphs": [
-        "An IEC 60068-2-6 test programme is not defined by one universal vibration level. The applicable product specification determines the severity and test parameters."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Important parameters can include",
-      "paragraphs": [
+        "An IEC 60068-2-6 test programme is not defined by one universal vibration level. The applicable product specification determines the severity and test parameters.",
+        "Important parameters can include:",
         "The specimen should be mounted in a manner representative of its intended installation where required by the applicable specification.",
         "Providing these parameters before testing helps the laboratory select the appropriate vibration system, fixture and monitoring arrangement."
       ],
@@ -113,8 +111,8 @@
       "heading": "IEC 60068-2-6 and Other Vibration Standards",
       "paragraphs": [
         "Different industries can specify different vibration methods.",
-        "Defence and rugged equipment may require <a href=\"/mil-std-810h-vibration-shock-testing/\">MIL-STD-810H Vibration and Shock Testing</a>, while railway equipment can require <a href=\"/iec-61373-vibration-testing/\">IEC 61373 vibration and shock testing</a>.",
-        "Indian defence procurement specifications may also require environmental qualification under <a href=\"/jss-55555-testing/\">JSS 55555 testing</a>.",
+        "Defence and rugged equipment may require MIL-STD-810H Vibration and Shock Testing, while railway equipment can require IEC 61373 vibration and shock testing.",
+        "Indian defence procurement specifications may also require environmental qualification under JSS 55555 testing.",
         "These standards are not interchangeable. Test profiles, severities, mounting conditions and acceptance requirements should be determined from the applicable product or procurement specification."
       ],
       "bullets": [],
@@ -125,7 +123,7 @@
       "heading": "IEC 60068 Environmental Qualification",
       "paragraphs": [
         "Vibration is often only one part of an environmental qualification programme. Products may also encounter high and low temperatures, humidity, thermal cycling, mechanical shock, dust, water or solar exposure during their service life.",
-        "ITC India’s <a href=\"/environmental-testing-services/\">Environmental Testing Laboratory</a> services can support manufacturers requiring combinations of vibration, climatic and other environmental tests.",
+        "ITC India’s Environmental Testing Laboratory services can support manufacturers requiring combinations of vibration, climatic and other environmental tests.",
         "Planning related tests as one qualification programme helps ensure that specimen configuration and acceptance criteria remain consistent throughout evaluation."
       ],
       "bullets": [],
@@ -137,8 +135,15 @@
       "paragraphs": [
         "Manufacturers should provide the product dimensions and weight, applicable standard and edition, required frequency range, vibration severity, number of axes, test duration, mounting information and operating condition.",
         "Where available, the product specification, customer test plan or procurement document should also be supplied.",
-        "For IEC 60068-2-6 sine vibration testing in India, submit the product details and required test conditions through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>."
+        "For IEC 60068-2-6 sine vibration testing in India, submit the product details and required test conditions through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -150,7 +155,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current edition of IEC 60068-2-6?",
@@ -159,7 +165,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IEC 60068-2-6 a random vibration test?",
@@ -168,7 +175,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What products can be tested to IEC 60068-2-6?",
@@ -177,7 +185,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which vibration parameters are required before testing?",
@@ -186,7 +195,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can ITC India perform related environmental tests?",
@@ -195,19 +205,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60068-2-6-vibration-testing-2-2/50d9de2aef9d.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60068-2-6-vibration-testing-2-2/2aaad6b8b863.jpg",
+      "alt": "iec-60068-2-6-vibration-testing-2-2"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60068-2-6-vibration-testing-2-2/50d9de2aef9d.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60068-2-6-vibration-testing-2-2/2aaad6b8b863.jpg",
+      "alt": "iec-60068-2-6-vibration-testing-2-2"
     }
   ],
   "relatedLinks": [
@@ -318,5 +329,6 @@
   "datePublished": "2026-05-01T06:47:17+00:00",
   "dateModified": "2026-10-14T04:13:39+00:00",
   "ogImage": "/wp-content/uploads/2026/10/IEC-60068-2-6-Vibration-Testing-Banner-1024x578.webp",
-  "heroAlt": "Cardboard box on a vibration table for IEC 60068-2-6 sine vibration testing"
+  "heroAlt": "Cardboard box on a vibration table for IEC 60068-2-6 sine vibration testing",
+  "contentHtml": "<p>Electrical, electronic and mechanical products can experience vibration during transportation, installation and normal operation. Continuous vibration can loosen fasteners, damage electrical connections, create structural fatigue and reduce equipment performance.</p>\n<p>ITC India provides <strong>IEC 60068-2-6 vibration testing in India</strong> for manufacturers and product developers who need to evaluate equipment under controlled sinusoidal vibration conditions. IEC 60068-2-6 defines <strong>Test Fc: Vibration (sinusoidal)</strong> and provides a standardized method for determining whether components, equipment and other test specimens can withstand specified vibration severities.</p>\n<p>For manufacturers requiring a wider mechanical test programme, ITC India also provides comprehensive <a href=\"https://www.itcindia.org/vibration-testing/\">Vibration Testing Laboratory services</a> for electrical, electronic, industrial, automotive and defence-related products.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60068-2-6-vibration-testing-2-2/2aaad6b8b863.jpg\" alt=\"iec-60068-2-6-vibration-testing-2-2\" /><figcaption>iec-60068-2-6-vibration-testing-2-2</figcaption></figure>\n<h2>What Is IEC 60068-2-6 Test Fc?</h2>\n<p>IEC 60068-2-6 is part of the IEC 60068 environmental testing series. The test applies controlled sinusoidal vibration to a specimen over defined frequencies and vibration levels.</p>\n<p>The purpose is to determine whether vibration causes mechanical weakness, deterioration or unacceptable changes in product performance. Testing can also be used to investigate the dynamic behaviour and mechanical robustness of a product.</p>\n<p>IEC currently lists IEC 60068-2-6:2007 as the applicable international publication.</p>\n<p>Manufacturers requiring several environmental tests can review ITC India’s broader <a href=\"https://www.itcindia.org/iec-60068-environmental-conditioning/\">IEC 60068 Environmental Testing</a> services.</p>\n<h2>Parameters Used in IEC 60068-2-6 Testing</h2>\n<p>An IEC 60068-2-6 test programme is not defined by one universal vibration level. The applicable product specification determines the severity and test parameters.</p>\n<p>Important parameters can include:</p>\n<ul><li><strong>Frequency range</strong></li><li><strong>Vibration amplitude</strong></li><li><strong>Displacement</strong></li><li><strong>Acceleration</strong></li><li><strong>Sweep rate</strong></li><li><strong>Number of sweep cycles</strong></li><li><strong>Test duration</strong></li><li><strong>Test axes</strong></li><li><strong>Operating or non-operating condition</strong></li><li><strong>Specimen mounting arrangement</strong></li><li><strong>Functional monitoring requirements</strong></li><li><strong>Acceptance criteria</strong></li></ul>\n<p>The specimen should be mounted in a manner representative of its intended installation where required by the applicable specification.</p>\n<p>Providing these parameters before testing helps the laboratory select the appropriate vibration system, fixture and monitoring arrangement.</p>\n<h2>What Problems Can Sine Vibration Testing Identify?</h2>\n<p>Sinusoidal vibration testing can help identify weaknesses that may not appear during normal functional testing.</p>\n<p>Potential problems include loose connectors, broken solder joints, cracked components, damaged circuit boards, fastener loosening, structural resonance, mounting failures, wire fatigue and deterioration of functional performance.</p>\n<p>Where required, testing can include functional checks before, during or after exposure to determine whether the equipment continues to meet specified operating requirements.</p>\n<p>Finding these issues during product development gives manufacturers an opportunity to improve mounting arrangements, structural design, component retention and mechanical robustness before production.</p>\n<h2>Sine Vibration vs Random Vibration Testing</h2>\n<p>IEC 60068-2-6 specifically addresses <strong>sinusoidal vibration</strong>. It should not be confused with broadband random vibration testing.</p>\n<p>Sinusoidal testing uses controlled vibration at defined frequencies and is useful for assessing response to periodic vibration and identifying frequency-dependent weaknesses.</p>\n<p>Random vibration contains energy across a range of frequencies simultaneously and may better represent certain transportation, aerospace or vehicle environments. IEC 60068-2-64 is commonly referenced for broadband random vibration.</p>\n<p>The correct test should therefore be selected according to the product specification and expected real-world environment rather than using sine and random vibration testing interchangeably.</p>\n<h2>IEC 60068-2-6 and Other Vibration Standards</h2>\n<p>Different industries can specify different vibration methods.</p>\n<p>Defence and rugged equipment may require <a href=\"https://www.itcindia.org/mil-std-810h-vibration-shock-testing/\">MIL-STD-810H Vibration and Shock Testing</a>, while railway equipment can require <a href=\"https://www.itcindia.org/iec-61373-vibration-testing/\">IEC 61373 vibration and shock testing</a>.</p>\n<p>Indian defence procurement specifications may also require environmental qualification under <a href=\"https://www.itcindia.org/jss-55555-testing/\">JSS 55555 testing</a>.</p>\n<p>These standards are not interchangeable. Test profiles, severities, mounting conditions and acceptance requirements should be determined from the applicable product or procurement specification.</p>\n<h2>IEC 60068 Environmental Qualification</h2>\n<p>Vibration is often only one part of an environmental qualification programme. Products may also encounter high and low temperatures, humidity, thermal cycling, mechanical shock, dust, water or solar exposure during their service life.</p>\n<p>ITC India’s <a href=\"https://www.itcindia.org/environmental-testing-services/\">Environmental Testing Laboratory</a> services can support manufacturers requiring combinations of vibration, climatic and other environmental tests.</p>\n<p>Planning related tests as one qualification programme helps ensure that specimen configuration and acceptance criteria remain consistent throughout evaluation.</p>\n<h2>Information Required Before Vibration Testing</h2>\n<p>Manufacturers should provide the product dimensions and weight, applicable standard and edition, required frequency range, vibration severity, number of axes, test duration, mounting information and operating condition.</p>\n<p>Where available, the product specification, customer test plan or procurement document should also be supplied.</p>\n<p>For <strong>IEC 60068-2-6 sine vibration testing in India</strong>, submit the product details and required test conditions through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is IEC 60068-2-6?</h3>\n<p>IEC 60068-2-6 specifies Test Fc, a standardized sinusoidal vibration test for evaluating components, equipment and other specimens against defined vibration severities.</p>\n<h3>What is the current edition of IEC 60068-2-6?</h3>\n<p>IEC currently lists IEC 60068-2-6:2007, Edition 7.0. The edition specified by the customer, certification body or procurement document should still be confirmed before testing.</p>\n<h3>Is IEC 60068-2-6 a random vibration test?</h3>\n<p>No. IEC 60068-2-6 covers sinusoidal vibration. Broadband random vibration is addressed separately by IEC 60068-2-64.</p>\n<h3>What products can be tested to IEC 60068-2-6?</h3>\n<p>The method can be applied to electrical and electronic equipment, components, industrial products, control equipment and other products where sinusoidal vibration resistance needs to be evaluated.</p>\n<h3>Which vibration parameters are required before testing?</h3>\n<p>Typical information includes frequency range, amplitude or acceleration, sweep rate, duration, number of axes, mounting arrangement and required functional monitoring.</p>\n<h3>Can ITC India perform related environmental tests?</h3>\n<p>ITC India provides vibration and broader environmental testing support for applicable products, including climatic, shock and other environmental evaluations according to the required standard.</p>"
 }

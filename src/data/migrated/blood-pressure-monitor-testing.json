@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 2 | 357 | 4 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "blood-pressure-monitor-testing",
   "path": "/blood-pressure-monitor-testing/",
   "source": "https://www.itcindia.org/blood-pressure-monitor-testing/",
@@ -23,7 +23,7 @@
   "description": "Blood pressure monitor testing is done as per International Standard IEC 60601-2-34. The list of tests conducted under the standard are -",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "The narrower your arteries, the higher your blood pressure. Blood pressure lower than 120/80 mm Hg is considered normal.",
         "Blood pressure that’s 130/80 mm Hg or more is considered high. If your numbers are above normal but under 130/80 mm Hg, you fall into the category of elevated blood pressure.Blood pressure is measured using a sphygmomanometer, or blood pressure monitor. It consists of an inflatable cuff that’s wrapped around your arm, roughly level with your heart, and a monitoring device that measures the cuff’s pressure. The monitor measures two pressures: systolic, and diastolic. Monitoring your blood pressure at home can: Help with early diagnosis. Self-monitoring can help your doctor diagnose high blood pressure earlier than if you have only occasional blood pressure readings in a medical office. A normal blood pressure reading is below 140/90, but if you have heart or circulatory disease, diabetes or kidney disease, your blood pressure should ideally be less than 130/80.",
@@ -31,7 +31,16 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/blood-pressure-monitor-testing/1a2b3adffa95.jpg",
+          "alt": "blood-pressure-monitor-testing"
+        },
+        {
+          "src": "/images/migrated/blood-pressure-monitor-testing/4d103abb5436.jpg",
+          "alt": "blood-pressure-monitor-testing"
+        }
+      ]
     },
     {
       "heading": "Electrical safety standard for Blood Pressure Monitors is IEC 60601-2-34",
@@ -63,22 +72,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/blood-pressure-monitor-testing/3f7c5acb8226.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/blood-pressure-monitor-testing/1a2b3adffa95.jpg",
+      "alt": "blood-pressure-monitor-testing"
     },
     {
-      "src": "/images/migrated/blood-pressure-monitor-testing/a0d09195e5ed.jpg",
-      "alt": ""
+      "src": "/images/migrated/blood-pressure-monitor-testing/4d103abb5436.jpg",
+      "alt": "blood-pressure-monitor-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/blood-pressure-monitor-testing/3f7c5acb8226.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/blood-pressure-monitor-testing/1a2b3adffa95.jpg",
+      "alt": "blood-pressure-monitor-testing"
     },
     {
-      "src": "/images/migrated/blood-pressure-monitor-testing/a0d09195e5ed.jpg",
-      "alt": ""
+      "src": "/images/migrated/blood-pressure-monitor-testing/4d103abb5436.jpg",
+      "alt": "blood-pressure-monitor-testing"
     }
   ],
   "relatedLinks": [
@@ -189,5 +198,6 @@
   "datePublished": "2021-12-14T07:14:07+00:00",
   "dateModified": "2021-12-14T07:14:09+00:00",
   "ogImage": "/wp-content/uploads/2021/12/BP-monitor-Testing.jpg",
-  "heroAlt": "Blood pressure monitor test with simulator"
+  "heroAlt": "Blood pressure monitor test with simulator",
+  "contentHtml": "<p>The narrower your arteries, the higher your blood pressure. Blood pressure lower than 120/80 mm Hg is considered normal.</p>\n<p>Blood pressure that’s 130/80 mm Hg or more is considered high. If your numbers are above normal but under 130/80 mm Hg, you fall into the category of elevated blood pressure.Blood pressure is measured using a sphygmomanometer, or blood pressure monitor. It consists of an inflatable cuff that’s wrapped around your arm, roughly level with your heart, and a monitoring device that measures the cuff’s pressure. The monitor measures two pressures: systolic, and diastolic. Monitoring your blood pressure at home can: Help with early diagnosis. Self-monitoring can help your doctor diagnose high blood pressure earlier than if you have only occasional blood pressure readings in a medical office. A normal blood pressure reading is below 140/90, but if you have heart or circulatory disease, diabetes or kidney disease, your blood pressure should ideally be less than 130/80.</p>\n<p>To get started, wait a moment, then press start. Remain still and quiet as the machine begins measuring. The cuff will inflate, then slowly deflate so that the machine can take your measurement. When the reading is complete, the monitor displays your blood pressure and pulse on the digital panel.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/blood-pressure-monitor-testing/1a2b3adffa95.jpg\" alt=\"blood-pressure-monitor-testing\" /><figcaption>blood-pressure-monitor-testing</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/blood-pressure-monitor-testing/4d103abb5436.jpg\" alt=\"blood-pressure-monitor-testing\" /><figcaption>blood-pressure-monitor-testing</figcaption></figure>\n<h2>Electrical safety standard for Blood Pressure Monitors is IEC 60601-2-34</h2>\n<p><strong>S</strong><strong>cope of IEC 60601-2-34 : </strong>This particular standard applies to BASIC SAFETY and ESSENTIAL PERFORMANCE of INVASIVE BLOOD PRESSURE MONITORING EQUIPMENT as defined in 201.3.63, herein after referred to as ME EQUIPMENT.</p>\n<p>This particular standard does not apply to catheter tubing, catheter needles, Luer locks, taps and tap tables that connect to the DOME. This particular standard does not apply to NON-INVASIVE BLOOD PRESSURE MONITORING EQUIPMENT.</p>\n<h2>List of Critical Tests of IEC 60601-2-34:</h2>\n<ol><li><strong>ME EQUIPMENT identification, marking and documents</strong></li><li><strong>Protection against electrical HAZARDS from ME EQUIPMENT</strong></li><li><strong>Protection against MECHANICAL HAZARDS of ME EQUIPMENT and ME SYSTEMS</strong></li><li><strong>Protection against unwanted and excessive radiation HAZARDS</strong></li><li><strong>Protection against excessive temperatures and other HAZARDS</strong></li><li><strong>Accuracy of controls and instruments and protection against hazardous outputs</strong></li><li><strong>HAZARDOUS SITUATIONS and fault conditions</strong></li><li><strong>Electromagnetic compatibility of ME EQUIPMENT and ME SYSTEMS</strong></li><li><strong>Electromagnetic compatibility</strong> – Requirements and tests</li></ol>"
 }

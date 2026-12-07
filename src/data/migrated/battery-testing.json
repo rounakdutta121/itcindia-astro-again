@@ -12,8 +12,8 @@
     "/images/page-sections/battery-testing-s6.webp"
   ],
   "category": "battery",
-  "action": "EXPAND",
-  "note": "7 / 27 | 1563 | – | EXPAND – P1",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "battery-testing",
   "path": "/battery-testing/",
   "source": "https://www.itcindia.org/battery-testing/",
@@ -23,7 +23,7 @@
   "description": "ITCIndia One of the Best Battery Testing Laboratory in India, offering you Battery Testing Service as per IS 1651 EN/IEC 60896-11 in Mumbai,Ahmedabad,Delhi",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC can do Electrical Safety testing against Battery for following types of products/standards:"
       ],
@@ -75,9 +75,7 @@
     },
     {
       "heading": "The following type tests are carried out in given sequence:",
-      "paragraphs": [
-        "** For the capacities not covered in this table, the cell dimensions shall not exceed the dimension of the cell next higher size covered in this table"
-      ],
+      "paragraphs": [],
       "bullets": [
         "Verification of constructional requirements (Clause 12.2) Cell lids, venting device, Electrolyte level indicator, and terminal posts, connectors, and nuts and bolts spray arrestor are verified for their constructional requirements. The cells shall meet the entire requirement according to the Clause 6 of IS 1651.",
         "Verification of marking (clause 12.3): The following information must be durably marked on outside the cell. Source of manufacturer, Ah capacity at 10- hours’ rate, Upper and lower electrolyte level for transport containers, year of manufacturer, country of origin and the standard mark. The cell shall be suitably packed to avoid any loss and damage during transit.",
@@ -246,7 +244,8 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "What is the importance of battery testing?",
@@ -259,15 +258,8 @@
       ],
       "bullets": [
         "Content and durability of marking",
-        "Material identification"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Discharge Capacity",
-      "paragraphs": [],
-      "bullets": [
+        "Material identification",
+        "Discharge Capacity",
         "Charge retention during storage",
         "Float service with daily discharge",
         "Recharge behavior",
@@ -286,19 +278,12 @@
       "heading": "Usual methods for battery testing:",
       "paragraphs": [
         "Battery testing is done to estimate the state of health, cycle life, actual capacity, state of charge of the battery or bank. There are two methods to test battery, invasive and non invasive methods. These methods detect the battery facts but do not explain reasons. Some typical methods of battery testing are written below:",
-        "Invasive methods"
+        "Invasive methods",
+        "Non- Invasive Methods"
       ],
       "bullets": [
         "Electrolyte density determination: This estimates the State of Health. Not applicable for VRLAB",
-        "Electrode Potential measurements: Degradation of Positive active mass and negative active mass are determined."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Non- Invasive Methods",
-      "paragraphs": [],
-      "bullets": [
+        "Electrode Potential measurements: Degradation of Positive active mass and negative active mass are determined.",
         "Open circuit and float voltage: State of health and State of Charge is estimated.",
         "Battery/Cell temperature monitoring: State of Health, Shorts",
         "Charge/Discharge voltage measurement: State of Health, state of charge is determined.",
@@ -306,50 +291,21 @@
         "Discharge testing: Discharge testing is one of the main test in battery testing. This is the only method which shows the real capacity of the battery or battery string ( A battery string or bank means when 2 or more batteries or cells are connected in series to get the required voltage) but it may or may not shows the state of health of the string. This testing gives the précised results but is Expensive and time consuming. Discharge testing, partial discharge testing and limited discharge testing can be carried out for battery testing. Institute of testing and certification India Pvt Ltd holds Life cycle tester which is designed to test batteries confirming to battery standards. It performs discharge capacity tests of automotive batteries. Discharge operation of the Life cycle tester is constant current with forced air cooled power transistors. LCT charging and discharging systems offers maximum charging versatility. These circuits are designed to withstand battery lead shorting and wide variations of input power.",
         "Visual Inspection: As the name reveals that this is to look for any cracks, rust, corrode or leaks visually without performing any test. It does not let us know about the capacity, state of health of the battery or state of charge of the string or a single battery.",
         "Impedance testing: Battery’s state of health can be judged by this testing not the capacity. Impedance testing is proposed to be performed quarterly. With the passage of time, the life of battery deteriorate in many ways so, this testing is very important to check the state of health of the battery. It is a test of just 35 min and not a time consuming one.",
-        "<a href=\"/secondary-battery-and-their-application/\"> </a><a href=\"/secondary-battery-and-their-application/\"> Different Types of Secondary Battery and their application </a><a href=\"/secondary-battery-and-their-application/\"> </a><a href=\"/secondary-battery-and-their-application/\"> </a>",
-        "<a href=\"/secondary-cells-and-batteries/\"> </a><a href=\"/secondary-cells-and-batteries/\"> Secondary cells and batteries </a><a href=\"/secondary-cells-and-batteries/\"> </a><a href=\"/secondary-cells-and-batteries/\"> </a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "IEC 60896 -11 Stationary Lead – Acid Batteries Part 11",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/iec-60896-22-stationary-lead-acid-batteries-part-22/\"> </a><a href=\"/iec-60896-22-stationary-lead-acid-batteries-part-22/\"> IEC 60896-22 Stationary lead-acid batteries – Part 22 </a><a href=\"/iec-60896-22-stationary-lead-acid-batteries-part-22/\"> </a><a href=\"/iec-60896-22-stationary-lead-acid-batteries-part-22/\"> </a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "FAQs",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/secondary-battery-and-their-application/\">Different Types of Secondary Battery and their application</a>",
-        "<a href=\"/secondary-cells-and-batteries/\">Secondary cells and batteries</a>",
-        "<a href=\"/valve-regulated-lead-acid-batteries-vrla/\">Valve Regulated Lead Acid Batteries (VRLA)</a>",
-        "<a href=\"/why-safety-testing-compliance-of-batteries-is-important/\">Why Safety Testing/Compliance of Batteries is Important?</a>",
-        "<a href=\"/lithium-ion-battery-testing/\">Lithium Ion Battery Testing</a>",
-        "<a href=\"/iec-60896-11/\">IEC 60896 -11 Stationary Lead – Acid Batteries Part 11</a>",
-        "<a href=\"/iec-60896-22-stationary-lead-acid-batteries-part-22/\">IEC 60896-22 Stationary lead-acid batteries – Part 22</a>",
-        "<a href=\"/stationary-lead-acid-battery/\">Stationary Lead Acid Battery</a>"
+        "Different Types of Secondary Battery and their application",
+        "Secondary cells and batteries",
+        "Valve Regulated Lead Acid Batteries (VRLA)",
+        "Why Safety Testing/Compliance of Batteries is Important?",
+        "Lithium Ion Battery Testing",
+        "IEC 60896 -11 Stationary Lead – Acid Batteries Part 11",
+        "IEC 60896-22 Stationary lead-acid batteries – Part 22",
+        "Stationary Lead Acid Battery"
       ],
       "tables": [],
       "images": []
     }
   ],
-  "images": [
-    {
-      "src": "/images/content/battery-testing-1.webp",
-      "alt": "Digital multimeter measuring the terminals of a lead-acid battery"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/content/battery-testing-1.webp",
-      "alt": "Digital multimeter measuring the terminals of a lead-acid battery"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [
     {
       "href": "/control-panel-training-program/",
@@ -460,5 +416,6 @@
   "ogImage": "/og/battery-testing.jpg",
   "ogImageWidth": 1200,
   "ogImageHeight": 630,
-  "heroAlt": "Lead-acid battery capacity test setup – Battery Testing Lab – IS 1651 & IEC 60896"
+  "heroAlt": "Lead-acid battery capacity test setup – Battery Testing Lab – IS 1651 & IEC 60896",
+  "contentHtml": "<p>ITC can do Electrical Safety testing against <strong>Battery </strong> for following types of products/standards:</p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><a title=\"battery-testing-as-per-1651-iec-60896-11\" href=\"https://electricalsafetytestinglab.wordpress.com/our-testing-services/battery-testing-as-per-1651-iec-60896-11/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>As per IS 1651</strong></a></td>\n<td><a title=\"battery-testing-as-per-1651-iec-60896-11\" href=\"https://electricalsafetytestinglab.wordpress.com/our-testing-services/battery-testing-as-per-1651-iec-60896-11/\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>As per IEC: 60896-11</strong></a></td>\n</tr>\n<tr>\n<td>a. Verification of Constructional Requirement</td>\n<td>a. Capacity test</td>\n</tr>\n<tr>\n<td>b. Marking &amp; Packing</td>\n<td>b. Charge retention Test</td>\n</tr>\n<tr>\n<td>c. Verification of Dimension</td>\n<td>c. endurance in discharge-Charge Cycle</td>\n</tr>\n<tr>\n<td>d. Ah and Watt Hr Efficiency test</td>\n<td>d. endurance in over charge</td>\n</tr>\n<tr>\n<td></td>\n<td>e. Test for suitability for floating battery operation</td>\n</tr>\n<tr>\n<td></td>\n<td>f. Short Circuit and internal resistance test</td>\n</tr>\n</tbody>\n</table></div>\n<h2>Battery testing as per IS 1651</h2>\n<p>The scope of this standard specifies the rated Ah capacities, overall dimensions, performance requirements and test of stationary Lead acid cells and batteries using tubular positive plates.</p>\n<h4>The following type tests are carried out in given sequence:</h4>\n<ol><li><strong>Verification of constructional requirements</strong> (Clause 12.2) Cell lids, venting device, Electrolyte level indicator, and terminal posts, connectors, and nuts and bolts spray arrestor are verified for their constructional requirements. The cells shall meet the entire requirement according to the Clause 6 of IS 1651.</li><li><strong>Verification of marking (clause 12.3)</strong>: The following information must be durably marked on outside the cell. Source of manufacturer, Ah capacity at 10- hours’ rate, Upper and lower electrolyte level for transport containers, year of manufacturer, country of origin and the standard mark. The cell shall be suitably packed to avoid any loss and damage during transit.</li><li><strong>Verification of Dimensions( clause 12.4)</strong>: The ampere hour capacities and dimensions of the cells shall be in accordance with the table below:</li></ol>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">\n<h4><strong>Capacity at 10 hour rate</strong></h4>\n</td>\n<td colspan=\"3\">\n<h4><strong>Maximum overall dimensions</strong></h4>\n</td>\n</tr>\n<tr>\n<td>\n<h4><strong>Length</strong></h4>\n</td>\n<td>\n<h4><strong>Width</strong></h4>\n</td>\n<td>\n<h4><strong>Height</strong></h4>\n</td>\n</tr>\n<tr>\n<td>\n<h5>(1)</h5>\n</td>\n<td>\n<h5>(2)</h5>\n</td>\n<td>\n<h5>(3)</h5>\n</td>\n<td>\n<h5>(4)</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>Ah</h5>\n</td>\n<td>\n<h5>mm</h5>\n</td>\n<td>\n<h5>mm</h5>\n</td>\n<td>\n<h5>mm</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>20</h5>\n</td>\n<td>\n<h5>105</h5>\n</td>\n<td>\n<h5>170</h5>\n</td>\n<td>\n<h5>365</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>40</h5>\n</td>\n<td>\n<h5>105</h5>\n</td>\n<td>\n<h5>170</h5>\n</td>\n<td>\n<h5>365</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>60</h5>\n</td>\n<td>\n<h5>140</h5>\n</td>\n<td>\n<h5>170</h5>\n</td>\n<td>\n<h5>365</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>80</h5>\n</td>\n<td>\n<h5>165</h5>\n</td>\n<td>\n<h5>190</h5>\n</td>\n<td>\n<h5>365</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>100</h5>\n</td>\n<td>\n<h5>190</h5>\n</td>\n<td>\n<h5>190</h5>\n</td>\n<td>\n<h5>450</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>120</h5>\n</td>\n<td>\n<h5>190</h5>\n</td>\n<td>\n<h5>190</h5>\n</td>\n<td>\n<h5>450</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>150</h5>\n</td>\n<td>\n<h5>190</h5>\n</td>\n<td>\n<h5>190</h5>\n</td>\n<td>\n<h5>550</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>200</h5>\n</td>\n<td>\n<h5>265</h5>\n</td>\n<td>\n<h5>215</h5>\n</td>\n<td>\n<h5>550</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>300</h5>\n</td>\n<td>\n<h5>320</h5>\n</td>\n<td>\n<h5>215</h5>\n</td>\n<td>\n<h5>550</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>400</h5>\n</td>\n<td>\n<h5>380</h5>\n</td>\n<td>\n<h5>215</h5>\n</td>\n<td>\n<h5>550</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>500</h5>\n</td>\n<td>\n<h5>390</h5>\n</td>\n<td>\n<h5>235</h5>\n</td>\n<td>\n<h5>550</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>600</h5>\n</td>\n<td>\n<h5>390</h5>\n</td>\n<td>\n<h5>235</h5>\n</td>\n<td>\n<h5>715</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>800</h5>\n</td>\n<td>\n<h5>515</h5>\n</td>\n<td>\n<h5>235</h5>\n</td>\n<td>\n<h5>715</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>1000</h5>\n</td>\n<td>\n<h5>515</h5>\n</td>\n<td>\n<h5>300</h5>\n</td>\n<td>\n<h5>750</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>1500</h5>\n</td>\n<td>\n<h5>450</h5>\n</td>\n<td>\n<h5>400</h5>\n</td>\n<td>\n<h5>865</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>2000</h5>\n</td>\n<td>\n<h5>500</h5>\n</td>\n<td>\n<h5>450</h5>\n</td>\n<td>\n<h5>865</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>2500</h5>\n</td>\n<td>\n<h5>650</h5>\n</td>\n<td>\n<h5>450</h5>\n</td>\n<td>\n<h5>865</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>4000</h5>\n</td>\n<td>\n<h5>900</h5>\n</td>\n<td>\n<h5>480</h5>\n</td>\n<td>\n<h5>1240</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>5000</h5>\n</td>\n<td>\n<h5>900</h5>\n</td>\n<td>\n<h5>480</h5>\n</td>\n<td>\n<h5>1240</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>6000</h5>\n</td>\n<td>\n<h5>900</h5>\n</td>\n<td>\n<h5>500</h5>\n</td>\n<td>\n<h5>1240</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>7000</h5>\n</td>\n<td>\n<h5>100</h5>\n</td>\n<td>\n<h5>500</h5>\n</td>\n<td>\n<h5>1240</h5>\n</td>\n</tr>\n<tr>\n<td>\n<h5>8000</h5>\n</td>\n<td>\n<h5>1100</h5>\n</td>\n<td>\n<h5>500</h5>\n</td>\n<td>\n<h5>1240</h5>\n</td>\n</tr>\n</tbody>\n</table></div>\n<h5>** For the capacities not covered in this table, the cell dimensions shall not exceed the dimension of the cell next higher size covered in this table</h5>\n<ol><li><strong>Test of capacity (12.5) test of voltage during discharge (clause 12.10)</strong>: Life cycle tester belongs to Institute of testing and certification pvt ltd, which is a highly accurate providing the results. The purpose is to determine the endurance of the batteries. It runs with computer software. Number of cycles (charging and discharging) as per the requirement. Throughout the test, the battery shall be maintained at an ambient temperature between 25 °c and 35°c.</li><li><strong>Ampere-hour and watt hour efficiency tests (clause 12.9): </strong>The ampere hour efficiency is calculated as the ratio of ampere hour delivered during second discharge to the ampere hour put in on the charge. The calculated efficiency shall not be less than 90 percent. Watt hour efficiency is calculated by multiplying the ampere hour efficiency by the average discharge and recharge voltage. The value of discharge and recharge are calculated from the log sheets for ampere hour efficiency test. The average voltage is calculated from the hourly readings of the discharge voltage but including the voltage immediately after start of the discharge and the last reading 1.85 V.</li></ol>\n<ol><li><strong>Test for loss of capacity on storage (clause 12.7)</strong>: this test is performed on 2 cells that had already passed the capacity test as per clause 12.5 of IS 1651. The loss of the capacity is calculated by a formula S= [(C-C´)/C]* 100 Where C is mean value of the2 results the initial capacity C´ is measured capacity after storage. And the calculated capacity shall not exceed 10 percent.</li><li><strong>Endurance test (Clause 12.8)</strong>: This test is carried on the fresh cells which have not been gone through any tests earlier. After this test again the ampere hour efficiency is calculated and it shall be not less than 90 %.</li></ol>\n<h2>What is the importance of battery testing?</h2>\n<p>Battery testing is very beneficial to all of us so, before discussion we must know the basics of this. In this contemporary epoch, batteries are very important as they are store house of power backup and are portable. They provide energy when there is no electricity supply and store power for future use. The uses of batteries cannot be counted on fingertips. They are widely used in industries, houses, vehicles, mobiles, offices, Laptops, in medical equipments and many more.</p>\n<p>First of all we must know, what battery testing is? It is the procedure to check whether a Battery (EUT equipment under test or sample) conforms to Indian or International battery standards and it give its full performance. Battery testing gives a clear picture of the 3 main parameters, capacity (means its ability to store power), internal resistance (means that ability to deliver current) and self discharge. For proper function of the battery, the level of the charges must be maintained.</p>\n<p>Batteries are very costly to buy and life of UPS batteries is marketed as 9-10 years, but averagely we have to replace the battery after 5 – 6 years of time span. So, the battery testing shows us the clear picture of the battery. The batteries are generally sold out at higher price, if gone through the safety standards and pass through all the testing formalities. Battery testing provides result of many parameters like, the life of the battery, capacity.</p>\n<p>ITC India Pvt Ltd has the facility to test Lead Acid batteries as per IS 15549, IS 5154, IEC 61427, IEC 60896-21,IEC 60896-22,IEC 60896-11. It is a NABL accredited Lab to perform Type test, Acceptance test and performance test for Lead acid batteries. As batteries are the need of an hour in this modern era so, to buy a genuine and safe product is our right. Hence battery testing is essential for our economy and safety.</p>\n<p>Life cycle tester is owned by ITC is a laboratory equipment which is intended to be used for testing battery life. It can perform discharge capacity tests of automotive batteries. ITC has the capability to perform below test on the batteries</p>\n<ol><li><strong>Content and durability of marking</strong></li><li><strong>Material identification</strong></li><li><strong>Discharge Capacity</strong></li><li><strong>Charge retention during storage</strong></li><li><strong>Float service with daily discharge</strong></li><li><strong>Recharge behavior</strong></li><li><strong>Service life at an operating temperature of 40 deg c.</strong></li><li><strong>Impact of a stress temperature of 55 deg or 60 deg</strong></li><li><strong>Abusive over discharge</strong></li><li><strong>Thermal runaway sensitivity</strong></li><li><strong>Low temperature sensitivity</strong></li><li><strong>Dimensional stability at elevated internal pressure and Temperature.</strong></li><li><strong>Stability against mechanical abuse of units during Installation.</strong></li></ol>\n<h2>Usual methods for battery testing:</h2>\n<p><strong>Battery testing</strong> is done to estimate the state of health, cycle life, actual capacity, state of charge of the battery or bank. There are two methods to test battery, invasive and non invasive methods. These methods detect the battery facts but do not explain reasons. Some typical methods of battery testing are written below:</p>\n<p><strong>Invasive methods</strong></p>\n<ol><li><strong>Electrolyte density determination:</strong> This estimates the State of Health. Not applicable for VRLAB</li><li><strong>Electrode Potential measurements:</strong> Degradation of Positive active mass and negative active mass are determined.</li></ol>\n<p><strong>Non- Invasive Methods </strong></p>\n<ol><li><strong>Open circuit and float voltage:</strong> State of health and State of Charge is estimated.</li><li><strong>Battery/Cell temperature monitoring:</strong> State of Health, Shorts</li><li><strong>Charge/Discharge voltage measurement:</strong> State of Health, state of charge is determined.</li><li><strong>DC Current discharge:</strong> Actual Battery capacity is determined .</li><li><strong>Discharge testing:</strong> Discharge testing is one of the main test in battery testing. This is the only method which shows the real capacity of the battery or battery string ( A battery string or bank means when 2 or more batteries or cells are connected in series to get the required voltage) but it may or may not shows the state of health of the string. This testing gives the précised results but is Expensive and time consuming. Discharge testing, partial discharge testing and limited discharge testing can be carried out for battery testing. Institute of testing and certification India Pvt Ltd holds Life cycle tester which is designed to test batteries confirming to battery standards. It performs discharge capacity tests of automotive batteries. Discharge operation of the Life cycle tester is constant current with forced air cooled power transistors. LCT charging and discharging systems offers maximum charging versatility. These circuits are designed to withstand battery lead shorting and wide variations of input power.</li><li><strong>Visual Inspection:</strong> As the name reveals that this is to look for any cracks, rust, corrode or leaks visually without performing any test. It does not let us know about the capacity, state of health of the battery or state of charge of the string or a single battery.</li><li><strong>Impedance testing:</strong> Battery’s state of health can be judged by this testing not the capacity. Impedance testing is proposed to be performed quarterly. With the passage of time, the life of battery deteriorate in many ways so, this testing is very important to check the state of health of the battery. It is a test of just 35 min and not a time consuming one.</li></ol>\n<h5>FAQs</h5>\n<ul><li><strong>Different Types of Secondary Battery and their application</strong></li><li><strong>Secondary cells and batteries</strong></li><li><strong>Valve Regulated Lead Acid Batteries (VRLA)</strong></li><li><strong>Why Safety Testing/Compliance of Batteries is Important?</strong></li><li><strong>Lithium Ion Battery Testing</strong></li><li><strong>IEC 60896 -11 Stationary Lead</strong> – Acid Batteries Part 11</li><li><strong>IEC 60896-22 Stationary lead-acid batteries</strong> – Part 22</li><li><strong>Stationary Lead Acid Battery</strong></li></ul>"
 }

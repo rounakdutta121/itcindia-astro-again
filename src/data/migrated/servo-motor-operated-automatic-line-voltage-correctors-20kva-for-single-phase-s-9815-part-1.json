@@ -12,8 +12,8 @@
     "/images/page-sections/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1-s6.webp"
   ],
   "category": "mechanical",
-  "action": "EXPAND",
-  "note": "154 | no meta, thin | LOW: expand or merge into the IS 8448 page",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1",
   "path": "/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/",
   "source": "https://www.itcindia.org/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/",
@@ -23,7 +23,7 @@
   "description": "The Servo-motor operated voltage stabilizers are designed with progressive mathematical and electronic circuit modulations to maintain a suitable level of steady voltage, stability, frequency and power factor.Thank you for reading this post, don't forget to subscribe! What is S 9815  standard? S 9815 Part 1 testing in testing lab  is used to assess the functionality…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "The Servo-motor operated voltage stabilizers are designed with progressive mathematical and electronic circuit modulations to maintain a suitable level of steady voltage, stability, frequency and power factor."
       ],
@@ -39,7 +39,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/034c40dde1ce.jpg",
+          "alt": "servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1"
+        }
+      ]
     },
     {
       "heading": "Advantages of standard S 9815",
@@ -53,14 +58,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/02a1f37dd257.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/034c40dde1ce.jpg",
+      "alt": "servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/02a1f37dd257.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/034c40dde1ce.jpg",
+      "alt": "servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1"
     }
   ],
   "relatedLinks": [
@@ -171,5 +176,6 @@
   "datePublished": "2022-10-22T06:19:58+00:00",
   "dateModified": "2022-10-22T06:19:59+00:00",
   "ogImage": "/wp-content/uploads/2022/10/Picture2.webp",
-  "heroAlt": "Electric motor test on a dynamometer"
+  "heroAlt": "Electric motor test on a dynamometer",
+  "contentHtml": "<p>The Servo-motor operated voltage stabilizers are designed with progressive mathematical and electronic circuit modulations to maintain a suitable level of steady voltage, stability, frequency and power factor.</p>\n<h2>What is S 9815 standard?</h2>\n<p>S 9815 Part 1 testing in testing lab is used to assess the functionality and safety of servo-motors.</p>\n<p>The main purpose of <strong>S 9815</strong> Part 1 testing is to ensure that servo-motors are able to correctly and safely operate under various load conditions. This includes assessing the servo-motor’s ability to start and stop smoothly, as well as its ability to maintain a constant speed while under load.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1/034c40dde1ce.jpg\" alt=\"servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1\" /><figcaption>servo-motor-operated-automatic-line-voltage-correctors-20kva-for-single-phase-s-9815-part-1</figcaption></figure>\n<h2>Advantages of standard S 9815</h2>\n<p>The advantages of using a servo motor operated auto transformer is that use a servo motor to automatically adjust the voltage on a circuit. They are used to correct for voltage fluctuations on the line, and to protect against power surges.</p>"
 }

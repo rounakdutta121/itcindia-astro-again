@@ -13,7 +13,7 @@
   ],
   "category": "photometry",
   "action": "ADD",
-  "note": "13 / 8 | 886 | no meta, no H2, few links | ADD – meta + links to LM-79/LM-80",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "what-is-photometry-testing",
   "path": "/what-is-photometry-testing/",
   "source": "https://www.itcindia.org/what-is-photometry-testing/",
@@ -25,18 +25,11 @@
     {
       "heading": "What is photometry testing?",
       "paragraphs": [
-        "<a href=\"/\">ITC India Pvt Ltd</a> owns the scope of Accreditation to perform the following repetitive photometric measurements for light sources (electric lamps) and luminaries in the laboratory, which are used for the purpose of illumination involving either Spherephotometry or Goniophotometry.",
+        "ITC India Pvt Ltd owns the scope of Accreditation to perform the following repetitive photometric measurements for light sources (electric lamps) and luminaries in the laboratory, which are used for the purpose of illumination involving either Spherephotometry or Goniophotometry.",
         "Lab has calibrated Integrating sphere and Goniophotometry to perform photometric testing in its Laboratory.",
         "First of all, one must know photometry before getting to know about photometry testing.",
-        "Photometry is modern science to measure the visible light in terms of its perceived brightness to human vision. The basic unit of photometry is lumen (lm). The inverse square law and cosine law are the two laws used in photometry. The inverse square law states that the intensity per unit area on the surface varies ins inversely proportional to the square of distance between the source and surface. Whereas the cosine law indicates the intensity of light on a surface of a fixed area varies with the incident angle. In fact, the intensity falls off as the cosine of the angle."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Here are some important photometry terms",
-      "paragraphs": [
+        "Photometry is modern science to measure the visible light in terms of its perceived brightness to human vision. The basic unit of photometry is lumen (lm). The inverse square law and cosine law are the two laws used in photometry. The inverse square law states that the intensity per unit area on the surface varies ins inversely proportional to the square of distance between the source and surface. Whereas the cosine law indicates the intensity of light on a surface of a fixed area varies with the incident angle. In fact, the intensity falls off as the cosine of the angle.",
+        "Here are some important photometry terms:",
         "Luminous Flux: It is a measure of the total optical output of a visible light source. Luminous flux is expressed in lumens. The measurement requires all of a source’s power to be concentrated on a detector. This can be a problem with divergent sources like LEDs, and lamps. In these cases, integrating spheres are often used.",
         "Illuminance: The illuminance of a surface is the amount of light incident upon the surface, divided by the area of the surface. It is measured in either foot candles (lumens per square foot) or lux (lumens per square meter).",
         "Luminance Exitance: It is intrinsic property of light source. It is Luminous flux divided by source’s area.",
@@ -64,56 +57,85 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "φ =Eind *A* ( 1 – ρ )/ ρ",
-        "A – Surface area of the sphere",
-        "I = E * d2 / Cos θ"
-      ]
+      "images": [
+        {
+          "src": "/images/migrated/what-is-photometry-testing/5530d2b1d799.jpg",
+          "alt": "Luminous Flux"
+        },
+        {
+          "src": "/images/migrated/what-is-photometry-testing/a6f15f7e8a63.jpg",
+          "alt": "Illuminance"
+        },
+        {
+          "src": "/images/migrated/what-is-photometry-testing/8c3b1eca4935.jpg",
+          "alt": "Luminance Exitance"
+        },
+        {
+          "src": "/images/migrated/what-is-photometry-testing/2cd4d3eb9d91.jpg",
+          "alt": "Luminance intensity"
+        },
+        {
+          "src": "/images/migrated/what-is-photometry-testing/965a07489243.jpg",
+          "alt": "Luminance energy"
+        },
+        {
+          "src": "/images/migrated/what-is-photometry-testing/9ca08ffdc4ce.jpg",
+          "alt": "Luminance"
+        }
+      ],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/what-is-photometry-testing/3348d2406005.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/what-is-photometry-testing/5530d2b1d799.jpg",
+      "alt": "Luminous Flux"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/94606cd81296.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/a6f15f7e8a63.jpg",
       "alt": "Illuminance"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/6ab49b8ca33a.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/8c3b1eca4935.jpg",
       "alt": "Luminance Exitance"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/ce8dddfbd264.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/2cd4d3eb9d91.jpg",
       "alt": "Luminance intensity"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/4eb1809b4a1f.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/965a07489243.jpg",
       "alt": "Luminance energy"
+    },
+    {
+      "src": "/images/migrated/what-is-photometry-testing/9ca08ffdc4ce.jpg",
+      "alt": "Luminance"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/what-is-photometry-testing/3348d2406005.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/what-is-photometry-testing/5530d2b1d799.jpg",
+      "alt": "Luminous Flux"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/94606cd81296.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/a6f15f7e8a63.jpg",
       "alt": "Illuminance"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/6ab49b8ca33a.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/8c3b1eca4935.jpg",
       "alt": "Luminance Exitance"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/ce8dddfbd264.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/2cd4d3eb9d91.jpg",
       "alt": "Luminance intensity"
     },
     {
-      "src": "/images/migrated/what-is-photometry-testing/4eb1809b4a1f.jpg",
+      "src": "/images/migrated/what-is-photometry-testing/965a07489243.jpg",
       "alt": "Luminance energy"
+    },
+    {
+      "src": "/images/migrated/what-is-photometry-testing/9ca08ffdc4ce.jpg",
+      "alt": "Luminance"
     }
   ],
   "relatedLinks": [
@@ -223,5 +245,6 @@
   "wpType": "page",
   "datePublished": "2016-09-06T11:20:28+00:00",
   "dateModified": "2020-12-05T07:07:50+00:00",
-  "heroAlt": "Photometric test of an LED luminaire"
+  "heroAlt": "Photometric test of an LED luminaire",
+  "contentHtml": "<h3>What is photometry testing?</h3>\n<p><a href=\"https://www.itcindia.org\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>ITC India Pvt Ltd</strong></a> owns the scope of Accreditation to perform the following repetitive photometric measurements for light sources (electric lamps) and luminaries in the laboratory, which are used for the purpose of illumination involving either Spherephotometry or Goniophotometry.</p>\n<p>Lab has calibrated Integrating sphere and Goniophotometry to perform photometric testing in its Laboratory.</p>\n<p><strong> </strong>First of all, one must know photometry before getting to know about photometry testing.</p>\n<p>Photometry is modern science to measure the visible light in terms of its perceived brightness to human vision. The basic unit of photometry is lumen (lm). The inverse square law and cosine law are the two laws used in photometry. The inverse square law states that the intensity per unit area on the surface varies ins inversely proportional to the square of distance between the source and surface. Whereas the cosine law indicates the intensity of light on a surface of a fixed area varies with the incident angle. In fact, the intensity falls off as the cosine of the angle.</p>\n<p><strong>Here are some important photometry terms:</strong></p>\n<p><strong>Luminous Flux:</strong> It is a measure of the total optical output of a visible light source. Luminous flux is expressed in lumens. The measurement requires all of a source’s power to be concentrated on a detector. This can be a problem with divergent sources like LEDs, and lamps. In these cases, integrating spheres are often used.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-photometry-testing/5530d2b1d799.jpg\" alt=\"Luminous Flux\" /><figcaption>Luminous Flux</figcaption></figure>\n<p><strong>Illuminance:</strong> The illuminance of a surface is the amount of light incident upon the surface, divided by the area of the surface. It is measured in either foot candles (lumens per square foot) or lux (lumens per square meter).</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-photometry-testing/a6f15f7e8a63.jpg\" alt=\"Illuminance\" /><figcaption>Illuminance</figcaption></figure>\n<p><strong>Luminance Exitance:</strong> It is intrinsic property of light source. It is Luminous flux divided by source’s area.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-photometry-testing/8c3b1eca4935.jpg\" alt=\"Luminance Exitance\" /><figcaption>Luminance Exitance</figcaption></figure>\n<p><strong>Luminance intensity:</strong> It is measure of flux emitted into a solid angle.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-photometry-testing/2cd4d3eb9d91.jpg\" alt=\"Luminance intensity\" /><figcaption>Luminance intensity</figcaption></figure>\n<p><strong>Luminance energy:</strong> it is the measure of rate of flow of flux. Units Lm/ sec.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-photometry-testing/965a07489243.jpg\" alt=\"Luminance energy\" /><figcaption>Luminance energy</figcaption></figure>\n<p><strong>Luminance:</strong> luminance is a measure of the flux reflected by, or emitted from, a relatively flat and uniform surface.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-photometry-testing/9ca08ffdc4ce.jpg\" alt=\"Luminance\" /><figcaption>Luminance</figcaption></figure>\n<p><strong>Photometry testing</strong>: This is a approved method which describes the procedure to be followed and precautions to be observed in performing reproducible measurements of total Luminous flux, electrical power, luminous intensity distribution and chromaticity, of solid state lighting (SSL) products for illumination purposes, under standard conditions.</p>\n<p>It covers LED based SSL products with control electronics and heat sinks incorporated , that is, those devices that require only AC mans power or a DC voltage power supply to operate. It also covers SSL products in a form of luminaries (fixtures incorporating light source) as well as integrated LED lamps.</p>\n<p>Units of photometric measurements are Lumen and Candela<sup>2</sup>.</p>\n<p>We provide standard photometric data files in IES (.ies) and EULUMDAT (.ldt) formats as per IES LM 79-08.</p>\n<p>(Integrating sphere) Spherephotometry is used for the determination of total luminous flux output of light sources and measurement of light output ratio (LOR) of luminaries. Sphere photometry works on Ulbricht’s theory, according to which the luminous flux of the light source is related to the indirect illuminance on the internal surface of the integrating sphere by</p>\n<p>φ =E<sub>ind</sub> *A* ( 1 – ρ )/ ρ</p>\n<p>Where E<sub>ind</sub> – Indirect illuminance on the internal surface of the sphere</p>\n<p>ρ – Reflectance of the internal surface of the sphere</p>\n<p>A – Surface area of the sphere</p>\n<p>The “k” = A* (1-ρ)/ ρ is called the “sphere factor” and theoretically can be determined from this relationship.</p>\n<p>For Measurement of Luminous Flux By definition, Luminous Intensity is the luminous flux per solid angle in a specified direction of radiation. If I is the luminous intensity in Candela (cd), φ the luminous flux in Lumens (lm) and ω the solid angle in Steradians (sr), then I = φ/ ω.</p>\n<p>In the zonal method, the light source is imagined to be at the center of a large sphere. The sphere is divided into horizontal zones whose upper and lower boundaries subtend angles θ2 and θ1 with the vertical axis at the center of the sphere. The zonal flux between the angle, θ1 and θ2 is given by Iθ * ZF Where Iθ – Average intensity within the zone and ZF – 2 *π* (Cos θ1 – Cos θ2) steradians In the 5 zonal method, the sphere is divided into 36 zones, while in the 10o zonal method, the sphere is divided into 18 zones. The sphere can further be divided into smaller and differential zones depending upon application.</p>\n<p>For Measurement of Luminous Intensity Goniophotometry is used for the measurement of luminous intensity of luminaries in specific directions as well as determination of total luminous flux output of light sources. It is also used for the measurement of light output ratio (LOR) of luminaries. Luminous Intensity (I) is determined from the measured illuminance value and the calculated photometric distance, as per the following formula:</p>\n<p>I = E * d2 / Cos θ</p>\n<p>Where, E – illuminance on the acceptance area</p>\n<p>d – Distance between luminaire and acceptance area</p>\n<p>θ – angle of incidence in steradians, measured relative to the normal to the acceptance area Measurement of luminous intensity is generally done in any one of the three system of planes, viz. A-α, B-β and C-γ</p>\n<p><strong>If you’re Buyers Demanding for Photometry Testing– Contact Now!</strong></p>"
 }

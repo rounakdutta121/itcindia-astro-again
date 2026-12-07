@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "386 | few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "antenna-and-convertor-testing",
   "path": "/antenna-and-convertor-testing/",
   "source": "https://www.itcindia.org/antenna-and-convertor-testing/",
@@ -30,7 +30,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/antenna-and-convertor-testing/09efb401ddb5.jpg",
+          "alt": "antenna-and-convertor-testing"
+        }
+      ]
     },
     {
       "heading": "Scope of Standard:",
@@ -52,18 +57,13 @@
         "Main Tests"
       ],
       "bullets": [
+        "Power Interface",
         "Heating under Normal Operating Condition",
         "Constructional Requirements",
-        "Protection from Electric Shock"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Earth Provision",
-      "paragraphs": [],
-      "bullets": [
+        "Protection from Electric Shock",
+        "Earth Provision",
         "Stability",
+        "Mechanical Strength",
         "Protection Against Hazards",
         "Resistance to Fire",
         "Touch Current and Protective Conductor Current",
@@ -75,14 +75,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/antenna-and-convertor-testing/059a99bd3052.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/antenna-and-convertor-testing/09efb401ddb5.jpg",
+      "alt": "antenna-and-convertor-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/antenna-and-convertor-testing/059a99bd3052.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/antenna-and-convertor-testing/09efb401ddb5.jpg",
+      "alt": "antenna-and-convertor-testing"
     }
   ],
   "relatedLinks": [
@@ -193,5 +193,6 @@
   "datePublished": "2021-12-04T08:28:43+00:00",
   "dateModified": "2021-12-04T08:28:44+00:00",
   "ogImage": "/wp-content/uploads/2021/12/antenna-and-convertor-testing-1.jpg",
-  "heroAlt": "Telecom equipment test – Antenna and Convertor Testing"
+  "heroAlt": "Telecom equipment test – Antenna and Convertor Testing",
+  "contentHtml": "<h2>ANALOG AND DIGITAL ANTENNA EQUIPMENTS AND CONVERTORS</h2>\n<p>A television antenna (TV aerial) is an antenna specifically designed for use with a television receiver (TV) to receive over-the-air broadcast television signals from a television station. Television reception is dependent upon the antenna as well as the transmitter. Terrestrial television is broadcast on frequencies from about 47 to 250 MHz in the very high frequency (VHF) band, and 470 to 960 MHz in the ultra high frequency (UHF) band in different countries. Television antennas are manufactured in two different types: “indoor” antennas, to be located on top of or next to the television set, and “outdoor” antennas, mounted on a mast on top of the owner’s house. They can also be mounted in a loft or attic, where the dry conditions and increased elevation are advantageous for reception and antenna longevity. Outdoor antennas are more expensive and difficult to install, but are necessary for adequate reception in fringe areas far from television stations. The most common types of indoor antennas are the dipole and loop antennas, and for outdoor antennas the yagi and for UHF channels the multi-bay reflective array antenna.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/antenna-and-convertor-testing/09efb401ddb5.jpg\" alt=\"antenna-and-convertor-testing\" /><figcaption>antenna-and-convertor-testing</figcaption></figure>\n<p><strong><u>Safety Standards for Antenna and Convertors (IEC 60950-1 and IS 13252 part 1)</u></strong></p>\n<h2>Scope of Standard:</h2>\n<p>Equipment, including electrical business equipment and associated equipment, with a RATED VOLTAGE not exceeding 600 V.</p>\n<p>This standard is also applicable to such information technology equipment:</p>\n<p>− designed for use as telecommunication terminal equipment and TELECOMMUNICATION NETWORK infrastructure equipment, regardless of the source of power;</p>\n<p>− designed and intended to be connected directly to, or used as infrastructure equipment in, a CABLE DISTRIBUTION SYSTEM, regardless of the source of power;</p>\n<p>− designed to use the AC MAINS SUPPLY as a communication transmission medium (see Clause 6, Note 4 and 7.1, Note 4).</p>\n<p>This standard is also applicable to components and subassemblies intended for incorporation in information technology equipment. It is not expected that such components and subassemblies comply with every aspect of the standard, provided that the complete information technology equipment, incorporating such components and subassemblies, does comply.</p>\n<h2>Critical Tests as perIEC 60950-1 and IS 13252 part 1:</h2>\n<p><strong>Main Tests</strong></p>\n<ul><li><strong>Power Interface</strong></li><li><strong>Heating under Normal Operating Condition</strong></li><li><strong>Constructional Requirements</strong></li><li><strong>Protection from Electric Shock</strong></li><li><strong>Earth Provision</strong></li><li><strong>Stability</strong></li><li><strong>Mechanical Strength</strong></li><li><strong>Protection Against Hazards</strong></li><li><strong>Resistance to Fire</strong></li><li><strong>Touch Current and Protective Conductor Current</strong></li><li><strong>Electric Strength</strong></li></ul>"
 }

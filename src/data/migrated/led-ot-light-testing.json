@@ -12,8 +12,8 @@
     "/images/page-sections/led-ot-light-testing-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "0 / 1 | 200 | thin | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "led-ot-light-testing",
   "path": "/led-ot-light-testing/",
   "source": "https://www.itcindia.org/led-ot-light-testing/",
@@ -25,11 +25,30 @@
     {
       "heading": "LED OT light Testing Laboratory",
       "paragraphs": [
-        "If you are looking for LED OT light Testing Laboratory in India, ITC India Can Help You! ITC India one of the best LED OT light Testing Service Provider in India. <a href=\"/\">ITC India Can do LED OT light Testing as per IEC 60601-1 Standard.</a>"
+        "If you are looking for LED OT light Testing Laboratory in India, ITC India Can Help You! ITC India one of the best LED OT light Testing Service Provider in India. ITC India Can do LED OT light Testing as per IEC 60601-1 Standard."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "LED Operation Theater Lights",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Applicable Standards:",
+      "paragraphs": [],
+      "bullets": [
+        "IEC 60601-1"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Essential Tests:",
@@ -39,15 +58,10 @@
         "Protection against accidental contact",
         "Leakage current and patient auxiliary current",
         "Voltage drop test",
-        "Touch current"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Insulation Resistance",
-      "paragraphs": [],
-      "bullets": [
+        "Touch current",
+        "Earth Leakage Current",
+        "Dielectric Strength Test",
+        "Insulation Resistance",
         "Humidity preconditioning treatment",
         "Single fault condition",
         "Resistance to environmental stress",
@@ -61,7 +75,48 @@
         "Drop test"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Snapshot of the LED OT light Test report issued: Total no of pages of full report is 122",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "If you’re Buyers Demanding for LED OT light Testing– Contact Now!",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "ITC India has around 5000 clients from LED OT light division from All over India.",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "If you are interested to Get",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "LED OT light Test Test Report, You can feel free to Ask for Quotation.",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -170,7 +225,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 30%).",
-  "contentHtml": "<h3>LED OT light Testing Laboratory</h3>\n<p>If you are looking for LED OT light Testing Laboratory in India, ITC India Can Help You! ITC India one of the best LED OT light Testing Service Provider in India. <span><a href=\"/\" target=\"_blank\" rel=\"noopener noreferrer\">ITC India Can do LED OT light Testing as per IEC 60601-1 Standard.</a></span></p>\n<h3>LED Operation Theater Lights</h3>\n<h3>Applicable Standards:</h3>\n<ol>\n<li>IEC 60601-1</li>\n</ol>\n<h3>Essential Tests:</h3>\n<ol>\n<li>Power input</li>\n<li>Protection against accidental contact</li>\n<li>Leakage current and patient auxiliary current</li>\n<li>Voltage drop test</li>\n<li>Touch current</li>\n<li>Earth Leakage Current</li>\n<li>Dielectric Strength Test</li>\n<li>Insulation Resistance</li>\n<li>Humidity preconditioning treatment</li>\n<li>Single fault condition</li>\n<li>Resistance to environmental stress</li>\n<li>Creepage and air clearance</li>\n<li>Pollution degree classification</li>\n<li>Protection against mechanical hazards</li>\n<li>Stability tests</li>\n<li>Protection against excessive temperature and other hazards</li>\n<li>Ingress protection tests like IP 20</li>\n<li>Push test , impact test</li>\n<li>Drop test</li>\n</ol>\n<h3><a href=\"/wp-content/uploads/2015/03/testing-report-of-led-ot-light-testing-as-per-iec-60601-1-standard.pdf\" target=\"_blank\" rel=\"noopener noreferrer\">Snapshot of the LED OT light Test report issued: Total no of pages of full report is 122</a></h3>\n<h3>If you’re Buyers Demanding for <strong>LED OT light Testing</strong>– Contact Now!</h3>\n<h3>ITC India has around 5000 clients from <strong>LED OT light</strong>&nbsp;division from All over India.</h3>\n<h3>If you are interested to Get</h3>\n<h3><a href=\"/wp-content/uploads/2015/03/testing-report-of-led-ot-light-testing-as-per-iec-60601-1-standard.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"><strong>LED OT light Test</strong>&nbsp;Test Report</a>, You can feel free to Ask for Quotation.</h3>",
+  "contentHtml": "<h3>LED OT light Testing Laboratory</h3>\n<p>If you are looking for LED OT light Testing Laboratory in India, ITC India Can Help You! ITC India one of the best LED OT light Testing Service Provider in India. <span style=\"color: #0000ff;\"><a style=\"color: #0000ff;\" href=\"https://www.itcindia.org/\" target=\"_blank\" rel=\"noopener noreferrer\">ITC India Can do LED OT light Testing as per IEC 60601-1 Standard.</a></span></p>\n<h3>LED Operation Theater Lights</h3>\n<h3>Applicable Standards:</h3>\n<ol><li><strong>IEC 60601-1</strong></li></ol>\n<h3>Essential Tests:</h3>\n<ol><li><strong>Power input</strong></li><li><strong>Protection against accidental contact</strong></li><li><strong>Leakage current and patient auxiliary current</strong></li><li><strong>Voltage drop test</strong></li><li><strong>Touch current</strong></li><li><strong>Earth Leakage Current</strong></li><li><strong>Dielectric Strength Test</strong></li><li><strong>Insulation Resistance</strong></li><li><strong>Humidity preconditioning treatment</strong></li><li><strong>Single fault condition</strong></li><li><strong>Resistance to environmental stress</strong></li><li><strong>Creepage and air clearance</strong></li><li><strong>Pollution degree classification</strong></li><li><strong>Protection against mechanical hazards</strong></li><li><strong>Stability tests</strong></li><li><strong>Protection against excessive temperature and other hazards</strong></li><li><strong>Ingress protection tests like IP 20</strong></li><li><strong>Push test , impact test</strong></li><li><strong>Drop test</strong></li></ol>\n<h3>Snapshot of the LED OT light Test report issued: Total no of pages of full report is 122</h3>\n<h3>If you’re Buyers Demanding for LED OT light Testing– Contact Now!</h3>\n<h3>ITC India has around 5000 clients from LED OT light division from All over India.</h3>\n<h3>If you are interested to Get</h3>\n<h3>LED OT light Test Test Report, You can feel free to Ask for Quotation.</h3>",
   "contentSource": "https://www.itcindia.org/led-ot-light-testing/",
   "contentImportedAt": "2026-11-29T05:46:59.415Z",
   "wpType": "page",

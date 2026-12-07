@@ -12,8 +12,8 @@
     "/images/page-sections/midmeasuring-instrument-directive-instruction-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "0 / 4 | 274 | thin, few links | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "midmeasuring-instrument-directive-instruction",
   "path": "/midmeasuring-instrument-directive-instruction/",
   "source": "https://www.itcindia.org/midmeasuring-instrument-directive-instruction/",
@@ -40,7 +40,12 @@
         "Calibration instruments"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/midmeasuring-instrument-directive-instruction/3bea0aeb9720.jpg",
+          "alt": "MID(Measuring Instrument Directive Instruction)"
+        }
+      ]
     },
     {
       "heading": "What does MID apply to?",
@@ -57,7 +62,10 @@
       "heading": "What is the purpose of MID?",
       "paragraphs": [
         "MID ensures that measuring instruments placed on the market or put into service in the EEA meet minimum requirements in terms of accuracy and reliability.",
-        "MID conformity is usually shown with EU harmonised standards or OIML documents, for example EN 50470 (electricity meters), EN 1434 (heat meters) and EN ISO 4064 (water meters), supported by laboratories accredited to ISO/IEC 17025."
+        "There are three standards for compliance with MID:",
+        "– General requirements-EN ISO 16825:2006",
+        "– Specific requirements for utility meters-EN ISO21969:2013",
+        "– Calibration laboratories-EN ISO/IEC 17025:2005"
       ],
       "bullets": [],
       "tables": [],
@@ -66,14 +74,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/midmeasuring-instrument-directive-instruction/fdf27a82f751.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/midmeasuring-instrument-directive-instruction/3bea0aeb9720.jpg",
+      "alt": "MID(Measuring Instrument Directive Instruction)"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/midmeasuring-instrument-directive-instruction/fdf27a82f751.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/midmeasuring-instrument-directive-instruction/3bea0aeb9720.jpg",
+      "alt": "MID(Measuring Instrument Directive Instruction)"
     }
   ],
   "relatedLinks": [
@@ -184,5 +192,6 @@
   "datePublished": "2022-10-13T06:32:55+00:00",
   "dateModified": "2022-11-22T11:31:45+00:00",
   "ogImage": "/wp-content/uploads/2022/10/p9.webp",
-  "heroAlt": "Measuring instrument testing – MID (Measuring Instrument Directive)"
+  "heroAlt": "Measuring instrument testing – MID (Measuring Instrument Directive)",
+  "contentHtml": "<h2>What is MID?</h2>\n<p>The Measuring Instrument Directive (MID) is a directive which sets out requirements for the design and manufacture of measuring instruments.</p>\n<p>It is applies to any instrument that is used to measure quantities such as length, mass, time, and electric current.</p>\n<p>The MID includes provisions on accuracy, traceability, calibration and conformities.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/midmeasuring-instrument-directive-instruction/3bea0aeb9720.jpg\" alt=\"MID(Measuring Instrument Directive Instruction)\" /><figcaption>Measuring Instrument</figcaption></figure>\n<p>The MID is an important directive for manufacturers of measuring instruments, as it provides a level playing field for all companies operating in the EU market.</p>\n<p>MID helps to ensure that measurements made using instruments covered by the Directive are accurate and reliable.</p>\n<p>The MID covers a wide range of products, including but not limited to:</p>\n<ul><li><strong>Electricity meters</strong></li><li><strong>Gas meters</strong></li><li><strong>Water meters</strong></li><li><strong>Heat meters</strong></li><li><strong>Calibration instruments</strong></li></ul>\n<h2>What does MID apply to?</h2>\n<p>The Measuring Instrument Directive (MID) applies to any measuring instrument that is placed on the market or put into service for the purpose of measuring any physical or electrical quantity.</p>\n<p>This includes, but is not limited to, instruments used for measuring length, area, volume, mass, time, temperature, humidity, pressure, force, voltage, current, resistance, power and energy.</p>\n<p><strong>All measuring instruments that fall under the scope of the MID must be CE marked in order to be placed on the market or put into service in the EU.</strong></p>\n<h2>What is the purpose of MID?</h2>\n<p>MID ensures that measuring instruments placed on the market or put into service in the EEA meet minimum requirements in terms of accuracy and reliability.</p>\n<p>There are three standards for compliance with MID:</p>\n<p><mark>– <strong>General requirements</strong></mark>-EN ISO 16825:2006</p>\n<p><strong><mark>– Specific requirements for utility meters</mark>-EN ISO21969:2013 </strong></p>\n<p><strong></strong><strong><mark>– Calibration laboratories</mark></strong>-EN ISO/IEC 17025:2005</p>"
 }

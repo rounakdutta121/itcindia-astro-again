@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "382 | no H2 | LOW: add H2s, FAQ, links",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "room-heater-testing",
   "path": "/room-heater-testing/",
   "source": "https://www.itcindia.org/room-heater-testing/",
@@ -26,10 +26,13 @@
       "heading": "Applicable Standards:",
       "paragraphs": [],
       "bullets": [
+        "IEC 60335-2-30",
+        "IS 302-2-30",
         "ASTM E1509"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Essential Tests:",
@@ -50,12 +53,18 @@
         "Creepage and air clearance"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Some Important Test Results are shown in tabular form",
       "paragraphs": [
-        "Table A"
+        "Table A:",
+        "Table B:",
+        "Table C:",
+        "Table D:",
+        "For your better understanding, we are going to show you the Room Heater Test report of latest LED in the following:",
+        "Room Heater Test report."
       ],
       "bullets": [],
       "tables": [
@@ -80,17 +89,17 @@
               "1930W",
               "+5% & -10%",
               "Within limit"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
             ]
           ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "Table B",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
+        },
         {
           "headers": [
             "Cl. 11.8",
@@ -139,17 +148,16 @@
               "49",
               "24",
               "30"
+            ],
+            [
+              "",
+              "",
+              "",
+              "",
+              ""
             ]
           ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "Table C",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
+        },
         {
           "headers": [
             "Clause. No.",
@@ -188,18 +196,7 @@
               "Pass Rmea:-22.6mΩ"
             ]
           ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "Table D",
-      "paragraphs": [
-        "For your better understanding, we are going to show you the Room Heater Test report of latest LED in the following:",
-        "<a href=\"/wp-content/uploads/2016/12/Room-Heater-Test-report-60335-2-30.pdf\">Room Heater Test report</a>."
-      ],
-      "bullets": [],
-      "tables": [
+        },
         {
           "headers": [
             "Cl. 29: Clearances, creepage distances and solid insulation"
@@ -232,7 +229,8 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -347,5 +345,6 @@
   "heroAlt": "Fan heater fitted with thermocouples during a temperature-rise test",
   "ogImage": "/og/room-heater-testing.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h3>Applicable Standards:</h3>\n<ol><li><strong>IEC 60335-2-30</strong></li><li><strong>IS 302-2-30</strong></li><li><strong>ASTM E1509</strong></li></ol>\n<h3>Essential Tests:</h3>\n<ol><li><strong>Protection against access to live parts</strong></li><li><strong>Power input and output at operating temperature</strong></li><li><strong>Heating</strong></li><li><strong>Temperature rise</strong></li><li><strong>Leakage current and electric strength</strong></li><li><strong>Transient overvoltage</strong></li><li><strong>Moisture resistance</strong></li><li><strong>Overload protection</strong></li><li><strong>Stability and mechanical hazards</strong></li><li><strong>Mechanical strength</strong></li><li><strong>Provision for earthing</strong></li><li><strong>Insulation resistance</strong></li><li><strong>Creepage and air clearance</strong></li></ol>\n<h3>Some Important Test Results are shown in tabular form</h3>\n<p><strong>Table A:</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>Cl. </strong><strong>10.1</strong></td>\n<td colspan=\"3\"><strong>TABLE: Power input deviation</strong></td>\n<td>&nbsp;</td>\n<td>P</td>\n</tr>\n<tr>\n<td colspan=\"2\">Input deviation of/at:</td>\n<td>P rated (W)</td>\n<td>P measured (W)</td>\n<td>Allowed Deviation</td>\n<td>Remark</td>\n</tr>\n<tr>\n<td colspan=\"2\">230V, 50Hz</td>\n<td>2000W</td>\n<td>1930W</td>\n<td>+5% &amp; -10%</td>\n<td>Within limit</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table></div>\n<p><b>Table B:</b></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>Cl. 11.8</strong></td>\n<td colspan=\"3\"><strong>TABLE: Heating</strong></td>\n<td>P</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td colspan=\"2\">Test voltages (V)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :</td>\n<td>At 1.15 * 2000W = 2300 W</td>\n<td>–</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td colspan=\"2\">Ambient (°C)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; :</td>\n<td>25°C</td>\n<td>–</td>\n</tr>\n<tr>\n<td colspan=\"2\"><strong>Thermocouple&nbsp; locations</strong></td>\n<td><strong>Temp. Measured (</strong><strong>o</strong><strong>C)</strong></td>\n<td><strong>Max. Rise Temp. (</strong><strong>o</strong><strong>C)</strong></td>\n<td><strong>Max Limit (</strong><strong>o</strong><strong>C)</strong></td>\n</tr>\n<tr>\n<td colspan=\"2\">a) Internal Wiring</td>\n<td>72</td>\n<td>47</td>\n<td>50</td>\n</tr>\n<tr>\n<td colspan=\"2\">b) External Wiring</td>\n<td>64.1</td>\n<td>39.1</td>\n<td>50</td>\n</tr>\n<tr>\n<td colspan=\"2\">c) Handle</td>\n<td>54.5</td>\n<td>29.5</td>\n<td>60</td>\n</tr>\n<tr>\n<td colspan=\"2\">d) Switch</td>\n<td>49</td>\n<td>24</td>\n<td>30</td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Table C:</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>Clause. No.</strong></td>\n<td><strong>Test </strong><strong>Conducted</strong></td>\n<td><strong>Test Conditions</strong></td>\n<td><strong>Test&nbsp; requirement</strong></td>\n<td><strong>Results</strong></td>\n</tr>\n<tr>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p><strong>&nbsp;</strong></p>\n<p>Cl. 13.2</p>\n</td>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p>Leakage Current Test</p>\n</td>\n<td>Motor operated appliance: 1.06 times of rated voltage: Between : Each pole of the supply source and the accessible metal part</td>\n<td>Shall not exceed 0.75mA</td>\n<td>Pass Imea:24µA</td>\n</tr>\n<tr>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p>Cl. 13.3</p>\n</td>\n<td>High Voltage Test</td>\n<td>Test voltage: : 1000 V Test Duration: 1 min.\n<p>&nbsp;</p>\n<p>Test Part: Between live part and screw on the body.</p>\n</td>\n<td>Shall withstand without&nbsp; breakdown</td>\n<td>Pass\n<p>&nbsp;</p>\n<p>No flashover or break down occur</p>\n</td>\n</tr>\n<tr>\n<td>Cl. 14</td>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p>Impulse Test (Transient over voltages)</p>\n</td>\n<td>Transient Overvoltage: 2920V The impulse test voltage is applied three times for each polarity with intervals of at least 1s.</td>\n<td>There shall be no flashover.</td>\n<td>Pass, No flash over occur.</td>\n</tr>\n<tr>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p><strong>&nbsp;</strong></p>\n<p>Cl. 27.5</p>\n</td>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p>Earth Contact Resistance Test</p>\n</td>\n<td>Test Current: 25A\n<p>&nbsp;</p>\n<p>Test Part: Between protective earth terminals and accessible metal Part</p>\n</td>\n<td>Calculated Earth Contact Resistance from current &amp; drop in voltage shall not exceed 0.1 Ω)</td>\n<td>Pass\n<p>&nbsp;</p>\n<p>Rmea:-22.6mΩ</p>\n</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Table D:</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"4\"><strong>Cl. 29:&nbsp; Clearances, creepage distances and solid insulation</strong></td>\n</tr>\n<tr>\n<td>&nbsp;</td>\n<td><strong>Minimum distance (mm)</strong></td>\n<td><strong>Measured distance (mm)</strong></td>\n<td><strong>Verdict</strong></td>\n</tr>\n<tr>\n<td colspan=\"4\"><strong>Clearances</strong></td>\n</tr>\n<tr>\n<td>– Basic insulation (at Rated Impulse Voltage 2500)</td>\n<td>1.5mm</td>\n<td>&gt;1.5mm</td>\n<td>P</td>\n</tr>\n<tr>\n<td colspan=\"4\"><strong>Creepage&nbsp; distances</strong></td>\n</tr>\n<tr>\n<td>– Basic Insulation (at Working voltage 250V for pollution Degree 3, Material Group IIIa/IIIb)</td>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p>4mm</p>\n</td>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p>&gt;4mm</p>\n</td>\n<td><strong>&nbsp;</strong>\n<p>&nbsp;</p>\n<p>P</p>\n</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>For your better understanding, we are going to show you the Room Heater Test report of latest LED in the following:</strong></p>\n<p><strong><a href=\"https://www.itcindia.org/wp-content/uploads/2016/12/Room-Heater-Test-report-60335-2-30.pdf\" target=\"_blank\" rel=\"noreferrer noopener\">Room Heater Test report</a></strong>.</p>"
 }

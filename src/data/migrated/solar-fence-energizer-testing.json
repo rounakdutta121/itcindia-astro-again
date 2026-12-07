@@ -12,8 +12,8 @@
     "/images/page-sections/solar-fence-energizer-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "0 / 1 | 119 | thin, few links | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "solar-fence-energizer-testing",
   "path": "/solar-fence-energizer-testing/",
   "source": "https://www.itcindia.org/solar-fence-energizer-testing/",
@@ -27,15 +27,27 @@
       "paragraphs": [
         "If you are looking for Solar Fence Energizer Testing, ITC India Can Help You! ITC India NABL Accredited Laboratory one of the best Solar Fence Energizer Testing Service Provider in India."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Standards:",
+      "paragraphs": [],
       "bullets": [
+        "IEC 60335-2-76",
         "IS 302-2-76"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Essential Test:",
-      "paragraphs": [],
+      "paragraphs": [
+        "Test Report of the tested solar fence energizer: Full report is of 40 pages."
+      ],
       "bullets": [
         "Protection against Electrical shock",
         "Electrical insulation at operating temperature",
@@ -43,31 +55,14 @@
         "Insulation resistance and electric strength (after humidity treatment)",
         "Stability and mechanical hazards",
         "Mechanical strength",
-        "Constructions"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Internal Wiring",
-      "paragraphs": [
-        "Test Report of the tested solar fence energizer: Full report is of 40 pages."
-      ],
-      "bullets": [
+        "Constructions",
+        "Internal Wiring",
         "Components",
         "Cord grip and cord guard",
-        "Terminals for external conductors Provision for earthing",
-        "Screws and connections",
+        "Terminals for external conductors Provision for earthing Screws and connections",
         "Creepage distances and clearances",
         "Resistance to heat fire and tracking"
       ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Standards:",
-      "paragraphs": [],
-      "bullets": [],
       "tables": [],
       "images": [],
       "level": 3
@@ -182,5 +177,6 @@
   "wpType": "page",
   "datePublished": "2016-11-04T10:36:58+00:00",
   "dateModified": "2020-11-24T07:13:05+00:00",
-  "heroAlt": "Electric fence energizer output test – Solar Fence Energizer Testing"
+  "heroAlt": "Electric fence energizer output test – Solar Fence Energizer Testing",
+  "contentHtml": "<h3>Solar Fence Energizer Testing</h3>\n<p>If you are looking for Solar Fence Energizer Testing, ITC India Can Help You! ITC India NABL Accredited Laboratory one of the best Solar Fence Energizer Testing Service Provider in India.</p>\n<h3>Standards:</h3>\n<ul><li><strong>IEC 60335-2-76</strong></li><li><strong>IS 302-2-76</strong></li></ul>\n<h3>Essential Test:</h3>\n<ol><li><strong>Protection against Electrical shock</strong></li><li><strong>Electrical insulation at operating temperature</strong></li><li><strong>Moist resistance</strong></li><li><strong>Insulation resistance and electric strength (after humidity treatment)</strong></li><li><strong>Stability and mechanical hazards</strong></li><li><strong>Mechanical strength</strong></li><li><strong>Constructions</strong></li><li><strong>Internal Wiring</strong></li><li><strong>Components</strong></li><li><strong>Cord grip and cord guard</strong></li><li><strong>Terminals for external conductors Provision for earthing Screws and connections</strong></li><li><strong>Creepage distances and clearances</strong></li><li><strong>Resistance to heat fire and tracking</strong></li></ol>\n<p><strong><a title=\"Solar Fence Energizer Testing Report\" href=\"https://electricalsafetytestinglab.files.wordpress.com/2016/11/test-report-of-the-tested-solar-fence-energizer-full-report-is-of-40-pages-iec-60335-1-iec-60335-2-76.pdf\" target=\"_blank\" rel=\"noopener noreferrer\" data-wplink-edit=\"true\">Test Report of the tested solar fence energizer: Full report is of 40 pages.</a></strong></p>"
 }

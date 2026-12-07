@@ -13,8 +13,8 @@
     "/images/page-sections/biodegradability-s7.webp"
   ],
   "category": "chemical",
-  "action": "EXPAND",
-  "note": "0 / 3 | 1132 | 4 img no alt | EXPAND – Biodegradability hub (Content tab)",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "biodegradability",
   "path": "/biodegradability/",
   "source": "https://www.itcindia.org/biodegradability/",
@@ -30,27 +30,25 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/biodegradability/87f84d02b123.jpg",
+          "alt": "biodegradability"
+        }
+      ]
     },
     {
       "heading": "Our Expertise:",
       "paragraphs": [
         "Our biodegradability testing services cover a wide range of materials, including but not limited to:",
-        "With years of experience, our highly trained professionals possess deep expertise in biodegradation testing methodologies. Using state-of-the-art equipment, we can manage various sample types and complex testing requirements. At ITC, we also pride ourselves on efficient testing processes designed to deliver cost-effective and timely results, enabling you to quickly make informed decisions about your product development and environmental compliance."
+        "With years of experience, our highly trained professionals possess deep expertise in biodegradation testing methodologies. Using state-of-the-art equipment, we can manage various sample types and complex testing requirements. At ITC, we also pride ourselves on efficient testing processes designed to deliver cost-effective and timely results, enabling you to quickly make informed decisions about your product development and environmental compliance.",
+        "Benefits of Biodegradability Testing with ITC India:"
       ],
       "bullets": [
         "Plastics (shopping bags, garbage bags, food packaging)",
         "Paper products",
         "Packaging materials",
-        "Contact materials for food and beverages"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Benefits of Biodegradability Testing with ITC India",
-      "paragraphs": [],
-      "bullets": [
+        "Contact materials for food and beverages",
         "Gain a Competitive Edge: Show your customers and partners that your products are sustainable, differentiating them from competitors.",
         "Increase Consumer Confidence: Prove your environmental responsibility and reassure your customers that your products are contributing to a better planet.",
         "Comply with Global Regulations: Our tests ensure that your materials meet biodegradability regulations in different markets.",
@@ -58,7 +56,8 @@
         "Boost Sales and Profit: Highlighting your product’s eco-friendliness can attract environmentally conscious consumers, expanding your customer base,increase sales and profitability by stepping into the growing demand for green solutions."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Internationally Recognized Standards We Follow:",
@@ -77,7 +76,8 @@
         "IS 17889: Provides standards for the biodegradability and compostability of materials, ensuring compliance with Indian market requirements."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Making the Right Testing Choice – A Detailed Decision Guide",
@@ -86,7 +86,13 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/biodegradability/0e723da8dfa6.jpg",
+          "alt": "biodegradability"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "1. Identifying Your Material Type:",
@@ -96,7 +102,8 @@
         "Non-Plastic & Chemical Materials: For chemicals and non-plastic materials, OECD 301B is most appropriate. This standard evaluates the ready biodegradability of chemicals in water, analyzing their CO₂ evolution and oxygen consumption."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "2. Testing Based on Degradation Environment:",
@@ -107,7 +114,8 @@
         "Aquatic Environment: For products designed to break down in water, OECD 301B is the best choice. It assesses biodegradability by measuring CO₂ output and oxygen demand over a 28-day period."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "3. Time Frame for Testing:",
@@ -117,7 +125,8 @@
         "180-Day Long-Term Test: For longer-term evaluation, EN 13432, ASTM D6400, ISO 17088, ISO 14855, and ASTM D5338 require testing over 180 days, ensuring complete degradation in industrial composting."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "5. Additional Testing Considerations:",
@@ -127,116 +136,20 @@
         "Disintegration Testing: This ensures that materials physically break down in composting environments. EN 13432, ASTM D6400, and ISO 14855 provide protocols to confirm that no visible fragments remain after degradation."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "Comparison of Biodegradability Standards",
       "paragraphs": [
-        "To further assist you in making the best choice for your biodegradability testing, here’s our comparison tables summarising the key biodegradability standards:"
+        "To further assist you in making the best choice for your biodegradability testing, here’s our comparison tables summarising the key biodegradability standards:",
+        "Comparing Core Biodegradability Standards",
+        "Biodegradability and Compostability Standards"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Comparing Core Biodegradability Standards",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Feature",
-            "ASTM D5338",
-            "ISO 17556",
-            "ISO 14855"
-          ],
-          "rows": [
-            [
-              "Scope",
-              "Aerobic biodegradation of plastics under controlled composting conditions, incorporating thermophillic temperatures",
-              "Ultimate aerobic biodegradability of plastics in soil by measuring CO₂ evolution or oxygen demand",
-              "Ultimate aerobic biodegradability of plastics under controlled composting conditions by CO₂ measurement"
-            ],
-            [
-              "Test Environment",
-              "Composting facility with municipal waste inoculum",
-              "Soil environment with natural microbial population",
-              "Controlled composting environment with specified temperature and humidity"
-            ],
-            [
-              "Test Duration",
-              "45-90 days",
-              "6 Months to 2 years",
-              "Varies, typically 180 days"
-            ],
-            [
-              "Measured Parameters",
-              "CO₂ evolution",
-              "CO₂ evolution and oxygen demand",
-              "CO₂ evolution"
-            ],
-            [
-              "Standard Applications",
-              "All plastic materials, which are intended to be composted in facilities that achieve thermophilic temperatures",
-              "Natural/synthetic polymers, copolymers or mixtures of these. Water-soluble polymers",
-              "Bioplastics/ biopolymers"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "Biodegradability and Compostability Standards",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Standard",
-            "Time Frame",
-            "Application",
-            "Biodegradation Requirement",
-            "Test Conditions",
-            "Additional Requirements"
-          ],
-          "rows": [
-            [
-              "EN 13432",
-              "90-180 days",
-              "Packaging materials (e.g. cellulose films, starch blends, polylactic acid and PBAT)",
-              "≥ 90% biodegradation",
-              "Industrial composting conditions (≥ 58°C)",
-              "Biodegradation, Disintegration, compost quality, heavy metals, ecotoxicity tests"
-            ],
-            [
-              "ASTM D6400",
-              "90-180 days",
-              "Plastics, paper products, textiles, foam",
-              "≥ 90% biodegradation",
-              "Industrial composting conditions (≥ 58°C)",
-              "Disintegration, compost quality, and no toxic residue, elemental analysis, phytotoxicity"
-            ],
-            [
-              "OECD 301B",
-              "28 days",
-              "Fuels, lubricants, oil, surfactants, personal care products, highly soluble, poorly soluble chemicals",
-              "≥ 60% biodegradation",
-              "Aquatic environment at 22 ± 2°C",
-              "Readily biodegradable in water, uses CO₂ evolution measurement"
-            ],
-            [
-              "ISO 17088",
-              "45-180 days",
-              "Compostable plastics",
-              "≥ 90% biodegradation",
-              "Industrial composting conditions (≥ 58°C)",
-              "Biodegradability, disintegration, and heavy metal content checks"
-            ]
-          ]
-        }
-      ],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Your Next Step with ITC India:",
@@ -245,37 +158,40 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Contact Us for a Free Consultation",
       "paragraphs": [
         "We invite you to reach out to our experts for a personalised consultation. Let us guide you through the biodegradability testing process and ensure your products meet the highest standards of environmental responsibility. Together, we can make a difference.",
-        "Email: info@itcindia.org"
+        "Email: info@itcindia.org",
+        "Phone: +91 9056742784"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/biodegradability/17cc88175d46.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/biodegradability/87f84d02b123.jpg",
+      "alt": "biodegradability"
     },
     {
-      "src": "/images/migrated/biodegradability/22a7d5e1a0ff.webp",
-      "alt": ""
+      "src": "/images/migrated/biodegradability/0e723da8dfa6.jpg",
+      "alt": "biodegradability"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/biodegradability/17cc88175d46.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/biodegradability/87f84d02b123.jpg",
+      "alt": "biodegradability"
     },
     {
-      "src": "/images/migrated/biodegradability/22a7d5e1a0ff.webp",
-      "alt": ""
+      "src": "/images/migrated/biodegradability/0e723da8dfa6.jpg",
+      "alt": "biodegradability"
     }
   ],
   "relatedLinks": [
@@ -382,7 +298,7 @@
   "robots": "index, follow",
   "sheetAction": "UPDATE",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
-  "contentHtml": "<p class=\"wp-block-paragraph\"><strong>\n</strong></p><strong>\n</strong>\n\n<h2 class=\"wp-block-heading\" id=\"h-ensure-sustainability-with-itc-india-s-biodegradability-testing-services\"><strong></strong><strong>Ensure Sustainability with ITC India’s Biodegradability Testing Services</strong></h2>\n\n<p class=\"wp-block-paragraph\">In a marketplace where sustainability is no longer just an option but a demand, businesses must prioritize eco-friendliness to stay competitive. At ITC(Institute of Testing and Certification), we help businesses meet these demands by offering a comprehensive suite of biodegradability testing services. By partnering with us, you ensure that your products are not only sustainable but also compliant with stringent international standards. Whether you’re dealing with plastics, packaging, or paper products, our expert team leverages cutting-edge technology to deliver accurate, timely, and credible results.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/09/image.webp\"><img decoding=\"async\" width=\"940\" height=\"704\" src=\"/wp-content/uploads/2024/09/image.webp\" alt=\"Compost, plant-based tableware, laboratory test tubes and a CO2 globe on a biodegradability testing banner\" class=\"wp-image-5870\" srcset=\"/wp-content/uploads/2024/09/image.webp 940w, /wp-content/uploads/2024/09/image-300x225.webp 300w, /wp-content/uploads/2024/09/image-768x575.webp 768w\" sizes=\"(max-width: 940px) 100vw, 940px\"></a></figure>\n\n<h3 class=\"wp-block-heading\"><strong>Our Expertise:</strong></h3>\n\n<p class=\"wp-block-paragraph\">Our biodegradability testing services cover a wide range of materials, including but not limited to:</p>\n\n<ul class=\"wp-block-list\"><li>Plastics (shopping bags, garbage bags, food packaging)</li><li>Paper products</li><li>Packaging materials</li><li>Contact materials for food and beverages</li></ul>\n\n<p class=\"wp-block-paragraph\"></p>\n\n<p class=\"wp-block-paragraph\">With years of experience, our highly trained professionals possess deep expertise in biodegradation testing methodologies. Using state-of-the-art equipment, we can manage various sample types and complex testing requirements. At ITC, we also pride ourselves on efficient testing processes designed to deliver cost-effective and timely results, enabling you to quickly make informed decisions about your product development and environmental compliance.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Benefits of Biodegradability Testing with ITC India:</strong><strong></strong></p>\n\n<ul class=\"wp-block-list\"><li><strong>Gain a Competitive Edge: </strong>Show your customers and partners that your products are sustainable, differentiating them from competitors.<strong></strong></li><li><strong>Increase Consumer Confidence:</strong> Prove your environmental responsibility and reassure your customers that your products are contributing to a better planet.<strong></strong></li><li><strong>Comply with Global Regulations: </strong>Our tests ensure that your materials meet biodegradability regulations in different markets.<strong></strong></li><li><strong>Optimize Product Development: </strong>Our results can help you refine your materials, ensuring they meet the highest biodegradation standards.<strong></strong></li><li><strong>Boost Sales and Profit:</strong> Highlighting your product’s eco-friendliness can attract environmentally conscious consumers, expanding your customer base,increase sales and profitability by stepping into the growing demand for green solutions.</li></ul>\n\n<h3 class=\"wp-block-heading\"><strong>Internationally Recognized Standards We Follow:</strong></h3>\n\n<p class=\"wp-block-paragraph\">To provide accurate and reliable testing, we adhere to globally accepted standards, including:</p>\n\n<ul class=\"wp-block-list\"><li><strong>ISO 14855: </strong>Evaluates the ultimate aerobic biodegradability of plastic materials under controlled composting conditions through the analysis of CO₂ emissions.<strong></strong></li><li><strong>EN 13432: </strong>Establishes requirements for packaging recoverable through composting and biodegradation, testing its final acceptance as packaging.<strong></strong></li><li><strong>OECD 301B: </strong>Focuses on ready biodegradability tests, determining the degradation of chemicals in aquatic environments.<strong></strong></li><li><strong>OECD 302B: </strong>Assesses the inherent biodegradability of chemicals under less stringent conditions.<strong></strong></li><li><strong>ASTM D6400: </strong>Specifies the labelling requirements for plastics designed for aerobic composting in industrial facilities<strong>.</strong><strong></strong></li><li><strong>ASTM D5338: </strong>Tests the aerobic biodegradation of plastic materialsunder controlled composting conditions, focusing on thermophilic temperatures.<strong></strong></li><li><strong>ISO 17088: </strong>Outlines specifications for plastics that are compostable and subject to organic recycling.<strong></strong></li><li><strong>ISO 17556:</strong> Determines the ultimate aerobic biodegradability of plastics in soil by measuring CO₂ evolution, ensuring compatibility with natural environments.</li><li><strong>IS 17889:</strong> Provides standards for the biodegradability and compostability of materials, ensuring compliance with Indian market requirements.</li></ul>\n\n<h3 class=\"wp-block-heading\"><strong>Making the Right Testing Choice – A Detailed Decision Guide</strong></h3>\n\n<p class=\"wp-block-paragraph\">Choosing the right biodegradability test is crucial, as it depends on the material type, the environment where the material will degrade, and regulatory demands. We understand that navigating these complex decisions can be overwhelming, which is why we provide this comprehensive decision guide to help you select the most appropriate biodegradability testing standard.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2024/09/image-1.webp\"><img decoding=\"async\" width=\"940\" height=\"704\" src=\"/wp-content/uploads/2024/09/image-1.webp\" alt=\"Biodegradability test selection guide by material type, environment and time frame, citing EN 13432 and ASTM D6400\" class=\"wp-image-5872\" srcset=\"/wp-content/uploads/2024/09/image-1.webp 940w, /wp-content/uploads/2024/09/image-1-300x225.webp 300w, /wp-content/uploads/2024/09/image-1-768x575.webp 768w\" sizes=\"(max-width: 940px) 100vw, 940px\"></a></figure>\n\n<h4 class=\"wp-block-heading\"><strong>1. Identifying Your Material Type:</strong></h4>\n\n<ul class=\"wp-block-list\"><li><strong>Packaging Materials &amp; Plastics</strong><strong>: </strong>If your material falls into this category, the right standards are EN 13432, ASTM D6400, ISO 17088, and ISO 14855. These are designed to ensure packaging and plastics degrade fully in composting environments, meeting both industrial and regulatory requirements.<strong></strong></li><li><strong>Non-Plastic &amp; Chemical Materials: </strong>For chemicals and non-plastic materials, OECD 301B is most appropriate. This standard evaluates the ready biodegradability of chemicals in water, analyzing their CO₂ evolution and oxygen consumption.<strong></strong></li></ul>\n\n<h4 class=\"wp-block-heading\"><strong>2. Testing Based on Degradation Environment:</strong></h4>\n\n<ul class=\"wp-block-list\"><li><strong>Industrial Composting Facility</strong><strong>: </strong>For products meant for industrial composting, EN 13432, ASTM D6400, ISO 17088, ASTM D5338, and ISO 14855 are applicable. These standards ensure the material breaks down completely under controlled high-temperature composting conditions.<strong></strong></li><li><strong>Natural Soil Environment: </strong>If your product is likely to degrade in soil, ISO 17556 (for plastics) and OECD 301B (for chemicals) are recommended to ensure biodegradability in a natural environment.<strong></strong></li><li><strong>Aquatic Environment:</strong> For products designed to break down in water, OECD 301B is the best choice. It assesses biodegradability by measuring CO₂ output and oxygen demand over a 28-day period.<strong></strong></li></ul>\n\n<h4 class=\"wp-block-heading\"><strong>3. Time Frame for Testing:</strong></h4>\n\n<ul class=\"wp-block-list\"><li><strong>28-Day Short-Term Test</strong><strong>: </strong>For quick results, OECD 301B offers a reliable test for chemicals in water, providing biodegradation results within 28 days.<strong></strong></li><li><strong>180-Day Long-Term Test: </strong>For longer-term evaluation, EN 13432, ASTM D6400, ISO 17088, ISO 14855, and ASTM D5338 require testing over 180 days, ensuring complete degradation in industrial composting.<strong></strong></li></ul>\n\n<h4 class=\"wp-block-heading\"><strong>5. Additional Testing Considerations:</strong></h4>\n\n<ul class=\"wp-block-list\"><li><strong>Heavy Metal and Ecotoxicity Testing</strong><strong>: </strong>To ensure that your materials do not leave harmful residues in compost, tests like EN 13432, ISO 17088, and ISO 14855 are necessary.<strong></strong></li><li><strong>Disintegration Testing: </strong>This ensures that materials physically break down in composting environments. EN 13432, ASTM D6400, and ISO 14855 provide protocols to confirm that no visible fragments remain after degradation.<strong></strong></li></ul>\n\n<h3 class=\"wp-block-heading\"><strong>Comparison of Biodegradability Standards</strong></h3>\n\n<p class=\"wp-block-paragraph\">To further assist you in making the best choice for your biodegradability testing, here’s our comparison tables summarising the key biodegradability standards:</p>\n\n<p class=\"wp-block-paragraph\"><strong>Comparing Core Biodegradability Standards</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>Feature</strong></td><td><strong>ASTM D5338</strong></td><td><strong>ISO 17556</strong></td><td><strong>ISO 14855</strong></td></tr><tr><td><strong>Scope</strong></td><td>Aerobic biodegradation of plastics under controlled composting conditions, incorporating thermophillic temperatures</td><td>Ultimate aerobic biodegradability of plastics in soil by measuring CO₂ evolution or oxygen demand</td><td>Ultimate aerobic biodegradability of plastics under controlled composting conditions by CO₂ measurement</td></tr><tr><td><strong>Test Environment</strong></td><td>Composting facility with municipal waste inoculum</td><td>Soil environment with natural microbial population</td><td>Controlled composting environment with specified temperature and humidity</td></tr><tr><td><strong>Test Duration</strong></td><td>45-90 days</td><td>6 Months to 2 years</td><td>Varies, typically 180 days</td></tr><tr><td><strong>Measured Parameters</strong></td><td>CO₂ evolution</td><td>CO₂ evolution and oxygen demand</td><td>CO₂ evolution</td></tr><tr><td><strong>Standard Applications</strong></td><td>All plastic materials, which are intended to be composted in facilities that achieve thermophilic temperatures</td><td>Natural/synthetic polymers, copolymers or mixtures of these. Water-soluble polymers</td><td>Bioplastics/ biopolymers</td></tr></tbody></table></figure>\n\n<p class=\"wp-block-paragraph\"><strong>Biodegradability and Compostability Standards</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>Standard</strong></td><td><strong>Time Frame</strong></td><td><strong>Application</strong></td><td><strong>Biodegradation Requirement</strong></td><td><strong>Test Conditions</strong></td><td><strong>Additional Requirements</strong></td></tr><tr><td><strong>EN 13432</strong></td><td>90-180 days</td><td>Packaging materials (e.g. cellulose films, starch blends, polylactic acid and PBAT)</td><td>≥ 90% biodegradation</td><td>Industrial composting conditions (≥ 58°C)</td><td>Biodegradation, Disintegration, compost quality, heavy metals, ecotoxicity tests</td></tr><tr><td><strong>ASTM D6400</strong></td><td>90-180 days</td><td>Plastics, paper products, textiles, foam</td><td>≥ 90% biodegradation</td><td>Industrial composting conditions (≥ 58°C)</td><td>Disintegration, compost quality, and no toxic residue, elemental analysis, phytotoxicity</td></tr><tr><td><strong>OECD 301B</strong></td><td>28 days</td><td>Fuels, lubricants, oil, surfactants, personal care products, highly soluble, poorly soluble chemicals</td><td>≥ 60% biodegradation</td><td>Aquatic environment at 22 ± 2°C</td><td>Readily biodegradable in water, uses CO₂ evolution measurement</td></tr><tr><td><strong>ISO 17088</strong></td><td>45-180 days</td><td>Compostable plastics</td><td>≥ 90% biodegradation</td><td>Industrial composting conditions (≥ 58°C)</td><td>Biodegradability, disintegration, and heavy metal content checks</td></tr></tbody></table></figure>\n\n<h3 class=\"wp-block-heading\"><strong>Your Next Step with ITC India:</strong></h3>\n\n<p class=\"wp-block-paragraph\">At ITC(Institute of Testing and Certification), we are committed to helping you showcase the eco-friendliness of your products through transparent, credible biodegradability testing. Our detailed decision guide ensures you select the correct tests for your materials, whether you’re aiming for compliance, product improvement, or customer confidence.</p>\n\n<h3 class=\"wp-block-heading\"><strong>Contact Us for a Free Consultation</strong></h3>\n\n<p class=\"wp-block-paragraph\">We invite you to reach out to our experts for a personalised consultation. Let us guide you through the biodegradability testing process and ensure your products meet the highest standards of environmental responsibility. Together, we can make a difference.</p>\n\n<p class=\"wp-block-paragraph\">Email: <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>\n\n<p class=\"wp-block-paragraph\">Phone: +91 9056742784</p>",
+  "contentHtml": "<h2>Ensure Sustainability with ITC India’s Biodegradability Testing Services</h2>\n<p>In a marketplace where sustainability is no longer just an option but a demand, businesses must prioritize eco-friendliness to stay competitive. At ITC(Institute of Testing and Certification), we help businesses meet these demands by offering a comprehensive suite of biodegradability testing services. By partnering with us, you ensure that your products are not only sustainable but also compliant with stringent international standards. Whether you’re dealing with plastics, packaging, or paper products, our expert team leverages cutting-edge technology to deliver accurate, timely, and credible results.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/biodegradability/87f84d02b123.jpg\" alt=\"biodegradability\" /><figcaption>biodegradability</figcaption></figure>\n<h3>Our Expertise:</h3>\n<p>Our biodegradability testing services cover a wide range of materials, including but not limited to:</p>\n<ul><li><strong>Plastics (shopping bags, garbage bags, food packaging)</strong></li><li><strong>Paper products</strong></li><li><strong>Packaging materials</strong></li><li><strong>Contact materials for food and beverages</strong></li></ul>\n<p>With years of experience, our highly trained professionals possess deep expertise in biodegradation testing methodologies. Using state-of-the-art equipment, we can manage various sample types and complex testing requirements. At ITC, we also pride ourselves on efficient testing processes designed to deliver cost-effective and timely results, enabling you to quickly make informed decisions about your product development and environmental compliance.</p>\n<p><strong>Benefits of Biodegradability Testing with ITC India:</strong><strong></strong></p>\n<ul><li><strong>Gain a Competitive Edge: </strong>Show your customers and partners that your products are sustainable, differentiating them from competitors.<strong></strong></li><li><strong>Increase Consumer Confidence:</strong> Prove your environmental responsibility and reassure your customers that your products are contributing to a better planet.<strong></strong></li><li><strong>Comply with Global Regulations: </strong>Our tests ensure that your materials meet biodegradability regulations in different markets.<strong></strong></li><li><strong>Optimize Product Development: </strong>Our results can help you refine your materials, ensuring they meet the highest biodegradation standards.<strong></strong></li><li><strong>Boost Sales and Profit:</strong> Highlighting your product’s eco-friendliness can attract environmentally conscious consumers, expanding your customer base,increase sales and profitability by stepping into the growing demand for green solutions.</li></ul>\n<h3>Internationally Recognized Standards We Follow:</h3>\n<p>To provide accurate and reliable testing, we adhere to globally accepted standards, including:</p>\n<ul><li><strong>ISO 14855: </strong>Evaluates the ultimate aerobic biodegradability of plastic materials under controlled composting conditions through the analysis of CO₂ emissions.<strong></strong></li><li><strong>EN 13432: </strong>Establishes requirements for packaging recoverable through composting and biodegradation, testing its final acceptance as packaging.<strong></strong></li><li><strong>OECD 301B: </strong>Focuses on ready biodegradability tests, determining the degradation of chemicals in aquatic environments.<strong></strong></li><li><strong>OECD 302B: </strong>Assesses the inherent biodegradability of chemicals under less stringent conditions.<strong></strong></li><li><strong>ASTM D6400: </strong>Specifies the labelling requirements for plastics designed for aerobic composting in industrial facilities<strong>.</strong><strong></strong></li><li><strong>ASTM D5338: </strong>Tests the aerobic biodegradation of plastic materialsunder controlled composting conditions, focusing on thermophilic temperatures.<strong></strong></li><li><strong>ISO 17088: </strong>Outlines specifications for plastics that are compostable and subject to organic recycling.<strong></strong></li><li><strong>ISO 17556:</strong> Determines the ultimate aerobic biodegradability of plastics in soil by measuring CO₂ evolution, ensuring compatibility with natural environments.</li><li><strong>IS 17889:</strong> Provides standards for the biodegradability and compostability of materials, ensuring compliance with Indian market requirements.</li></ul>\n<h3>Making the Right Testing Choice – A Detailed Decision Guide</h3>\n<p>Choosing the right biodegradability test is crucial, as it depends on the material type, the environment where the material will degrade, and regulatory demands. We understand that navigating these complex decisions can be overwhelming, which is why we provide this comprehensive decision guide to help you select the most appropriate biodegradability testing standard.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/biodegradability/0e723da8dfa6.jpg\" alt=\"biodegradability\" /><figcaption>biodegradability</figcaption></figure>\n<h4>1. Identifying Your Material Type:</h4>\n<ul><li><strong>Packaging Materials &amp; Plastics</strong><strong>: </strong>If your material falls into this category, the right standards are EN 13432, ASTM D6400, ISO 17088, and ISO 14855. These are designed to ensure packaging and plastics degrade fully in composting environments, meeting both industrial and regulatory requirements.<strong></strong></li><li><strong>Non-Plastic &amp; Chemical Materials: </strong>For chemicals and non-plastic materials, OECD 301B is most appropriate. This standard evaluates the ready biodegradability of chemicals in water, analyzing their CO₂ evolution and oxygen consumption.<strong></strong></li></ul>\n<h4>2. Testing Based on Degradation Environment:</h4>\n<ul><li><strong>Industrial Composting Facility</strong><strong>: </strong>For products meant for industrial composting, EN 13432, ASTM D6400, ISO 17088, ASTM D5338, and ISO 14855 are applicable. These standards ensure the material breaks down completely under controlled high-temperature composting conditions.<strong></strong></li><li><strong>Natural Soil Environment: </strong>If your product is likely to degrade in soil, ISO 17556 (for plastics) and OECD 301B (for chemicals) are recommended to ensure biodegradability in a natural environment.<strong></strong></li><li><strong>Aquatic Environment:</strong> For products designed to break down in water, OECD 301B is the best choice. It assesses biodegradability by measuring CO₂ output and oxygen demand over a 28-day period.<strong></strong></li></ul>\n<h4>3. Time Frame for Testing:</h4>\n<ul><li><strong>28-Day Short-Term Test</strong><strong>: </strong>For quick results, OECD 301B offers a reliable test for chemicals in water, providing biodegradation results within 28 days.<strong></strong></li><li><strong>180-Day Long-Term Test: </strong>For longer-term evaluation, EN 13432, ASTM D6400, ISO 17088, ISO 14855, and ASTM D5338 require testing over 180 days, ensuring complete degradation in industrial composting.<strong></strong></li></ul>\n<h4>5. Additional Testing Considerations:</h4>\n<ul><li><strong>Heavy Metal and Ecotoxicity Testing</strong><strong>: </strong>To ensure that your materials do not leave harmful residues in compost, tests like EN 13432, ISO 17088, and ISO 14855 are necessary.<strong></strong></li><li><strong>Disintegration Testing: </strong>This ensures that materials physically break down in composting environments. EN 13432, ASTM D6400, and ISO 14855 provide protocols to confirm that no visible fragments remain after degradation.<strong></strong></li></ul>\n<h3>Comparison of Biodegradability Standards</h3>\n<p>To further assist you in making the best choice for your biodegradability testing, here’s our comparison tables summarising the key biodegradability standards:</p>\n<p><strong>Comparing Core Biodegradability Standards</strong></p>\n<p><strong>Biodegradability and Compostability Standards</strong></p>\n<h3>Your Next Step with ITC India:</h3>\n<p>At ITC(Institute of Testing and Certification), we are committed to helping you showcase the eco-friendliness of your products through transparent, credible biodegradability testing. Our detailed decision guide ensures you select the correct tests for your materials, whether you’re aiming for compliance, product improvement, or customer confidence.</p>\n<h3>Contact Us for a Free Consultation</h3>\n<p>We invite you to reach out to our experts for a personalised consultation. Let us guide you through the biodegradability testing process and ensure your products meet the highest standards of environmental responsibility. Together, we can make a difference.</p>\n<p>Email: <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></p>\n<p>Phone: +91 9056742784</p>",
   "contentSource": "https://www.itcindia.org/biodegradability/",
   "contentImportedAt": "2026-11-29T05:46:54.567Z",
   "wpType": "page",

@@ -12,8 +12,8 @@
     "/images/page-sections/iso-9847-calibration-of-field-pyranometers-s6.webp"
   ],
   "category": "calibration",
-  "action": "EXPAND",
-  "note": "263 | no meta, thin | LOW: expand; link to pyranometer hub",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iso-9847-calibration-of-field-pyranometers",
   "path": "/iso-9847-calibration-of-field-pyranometers/",
   "source": "https://www.itcindia.org/iso-9847-calibration-of-field-pyranometers/",
@@ -24,16 +24,10 @@
   "sections": [
     {
       "heading": "ISO 9847 Calibration of Field Pyranometers by Comparison to a Reference Pyranometer.",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "ISO 9847 Calibration of Field Pyranometers",
       "paragraphs": [
+        "ISO 9847 Calibration of Field Pyranometers",
         "Are you looking for your pyranometer to be calibrated, ITC India Pvt Ltd has the facility to calibrate thermopile pyranometer at Lab and onsight. You are most welcome in ITC India Pvt Ltd for Pyranometer calibration. Either you can send the Pyranometer in the Lab or onsight calibration can be facilitated. Write to us at info@itcindia.org URL www.itcindi.org",
-        "The calibration method is performed by our highly trained engineers and complies with type IIc Direct beam <a href=\"/calibration-of-pyranometer/\">calibration of pyranometer</a> as per international standard ISO 9847.",
+        "The calibration method is performed by our highly trained engineers and complies with type IIc Direct beam calibration of pyranometer as per international standard ISO 9847.",
         "Indoor calibration of field pyranometer is better as compared to outdoor in the following ways.",
         "The precision of the outdoor determination of the calibration factor of a field pyranometer is particularly dependent on sky conditions and solar elevation when performing measurements at low angles. Repeatability within any 21 points or more set of values of the same test scan performed at or near solar noon under stable irradiance conditions should be less than ± 0.5 % of the calibrated value of the instrument. If this requirement cannot be met, indoor calibration should be considered",
         "To maintain performance, recalibration is usually recommended every two years, and a high-quality water-proof connector for the signal cable greatly simplifies the process."
@@ -47,18 +41,8 @@
       "images": []
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/iso-9847-calibration-of-field-pyranometers/9d290e62bc58.webp",
-      "alt": "White field pyranometer with glass dome sensor and cable, calibrated against a reference pyranometer per ISO 9847"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/iso-9847-calibration-of-field-pyranometers/9d290e62bc58.webp",
-      "alt": "White field pyranometer with glass dome sensor and cable, calibrated against a reference pyranometer per ISO 9847"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "ISO 9847 Field Pyranometer Calibration | ITC India",
   "metaDescription": "ISO 9847 calibration of field pyranometers by comparison with a reference pyranometer. Traceable calibration certificates from ITC India's NABL lab.",
@@ -69,5 +53,6 @@
   "wpType": "post",
   "datePublished": "2019-01-02T04:59:17+00:00",
   "ogImage": "/wp-content/uploads/2019/01/ISO-9847-Calibration-of-Field-Pyranometers.webp",
-  "heroAlt": "Pyranometer calibration rack – ISO 9847 Calibration of Field Pyranometers"
+  "heroAlt": "Pyranometer calibration rack – ISO 9847 Calibration of Field Pyranometers",
+  "contentHtml": "<h2>ISO 9847 Calibration of Field Pyranometers by Comparison to a Reference Pyranometer.</h2>\n<p><span style=\"color: #000000;\">ISO 9847 Calibration of Field Pyranometers</span></p>\n<p><span style=\"color: #000000;\">Are you looking for your pyranometer to be calibrated,<strong><b> ITC India Pvt Ltd</b></strong> has the facility to calibrate thermopile pyranometer at Lab and onsight. You are most welcome in ITC India Pvt Ltd for Pyranometer calibration. Either you can send the Pyranometer in the Lab or onsight calibration can be facilitated. Write to us at <strong><span style=\"color: #0000ff;\"><a style=\"color: #0000ff;\" href=\"mailto:info@itcindia.org\"><u>info@itcindia.org</u></a></span> </strong>URL <span style=\"color: #0000ff;\"><strong><a style=\"color: #0000ff;\" href=\"http://www.itcindi.org\"><u>www.itcindi.org</u></a> </strong></span></span></p>\n<p><span style=\"color: #000000;\">The calibration method is performed by our highly trained engineers and complies with type IIc Direct beam <a style=\"color: #000000;\" href=\"https://www.itcindia.org/calibration-of-pyranometer/\">calibration of pyranometer</a> as per international standard ISO 9847. </span></p>\n<p><span style=\"color: #000000;\">Indoor calibration of field pyranometer is better as compared to outdoor in the following ways.</span></p>\n<ul><li><strong>User control of test conditions</strong></li><li><strong>Results are independent of outdoor conditions</strong></li><li><strong>User convenience</strong></li></ul>\n<p><span style=\"color: #000000;\">The precision of the outdoor determination of the calibration factor of a field pyranometer is particularly dependent on sky conditions and solar elevation when performing measurements at low angles. Repeatability within any 21 points or more set of values of the same test scan performed at or near solar noon under stable irradiance conditions should be less than ± 0.5 % of the calibrated value of the instrument. If this requirement cannot be met, indoor calibration should be considered</span></p>\n<p><span style=\"color: #000000;\">To maintain performance, recalibration is usually recommended every two years, and a high-quality water-proof connector for the signal cable greatly simplifies the process.</span></p>"
 }

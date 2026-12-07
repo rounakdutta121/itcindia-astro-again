@@ -15,7 +15,7 @@
   ],
   "category": "emc",
   "action": "ADD",
-  "note": "0 / 4 | 591 | no meta, 10 img no alt | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "importance-of-emi-emc-proof-pcb-design",
   "path": "/importance-of-emi-emc-proof-pcb-design/",
   "source": "https://www.itcindia.org/importance-of-emi-emc-proof-pcb-design/",
@@ -25,11 +25,16 @@
   "description": "Course Overview: The EMI/EMC Proof PCB Designing course provides a comprehensive understanding of the principles, techniques, and best practices for designing printed circuit boards (PCBs) that are immune to electromagnetic interference (EMI) and comply with electromagnetic compatibility (EMC) standards. This course is suitable for electrical engineers, PCB designers, and anyone involved in the development of…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/ea423c31df3f.jpg",
+          "alt": "importance-of-emi-emc-proof-pcb-design"
+        }
+      ]
     },
     {
       "heading": "Course Overview:",
@@ -42,41 +47,36 @@
       "images": []
     },
     {
-      "heading": "Mr. Sreevas Vasudevan",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Specialist EMI EMC Engineering :-",
+      "heading": "Experts/Tutors Introduction",
       "paragraphs": [
-        "Innovative Professional, Twelve years functioning with reputed, Global organizations. Specialised in EMI/EMC design, analysis, simulation, and compliance. Solution provider for Medical, Commercial, Industrial, Automotive and Railway EMI EMC"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Professional Achievements",
-      "paragraphs": [
-        "Mr. Dharminder’s dedication to the field of EMC/EMI, combined with his vast knowledge and teaching skills, makes him an ideal tutor for individuals and organizations seeking to enhance their understanding and proficiency in electromagnetic compatibility and interference."
+        "Mr. Sreevas Vasudevan",
+        "Innovative Professional, Twelve years functioning with reputed, Global organizations. Specialised in EMI/EMC design, analysis, simulation, and compliance. Solution provider for Medical, Commercial, Industrial, Automotive and Railway EMI EMC",
+        "Professional Achievements:",
+        "Mr. Dharminder’s dedication to the field of EMC/EMI, combined with his vast knowledge and teaching skills, makes him an ideal tutor for individuals and organizations seeking to enhance their understanding and proficiency in electromagnetic compatibility and interference.",
+        "Course Outline:"
       ],
       "bullets": [
+        "Specialist EMI EMC Engineering :-",
         "Successfully trained over 500 students and professionals in EMC/EMI principles and techniques.",
         "Helped numerous organizations achieve EMC/EMI compliance, resulting in improved product performance and reduced market risks.",
         "Published research papers on EMC/EMI in renowned journals, contributing to the advancement of the field.",
         "Received positive feedback and appreciation from students and clients for the ability to simplify complex concepts and provide practical solutions."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/0db4aa0529d6.jpg",
+          "alt": "Mr. Sreevas VasudevanTechnical skills :- Automotive, medical and railway systems knowledge for EMC, Electronics Hardware knowledge, Hardware Design, Troubleshooting Circuits for EMC, EMC design, EMC Analysis, EMC Simulation, Compliance and market certification, Circuit Simulation, Pre-compliance to EMC, Operation of EMI Receiver, RF amplifiers, Near field probes, Spectrum analyser, Network analyser, Matlab, Ansys-HFSS"
+        },
+        {
+          "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/188e2afa98f5.jpg",
+          "alt": "Mr. Dharminder Chauhanhighly experienced EMC/EMI tutor with extensive knowledge in the field of Electromagnetic Compatibility (EMC) and Electromagnetic Interference (EMI). He has a passion for teaching and helping students and professionals understand the complex concepts related to EMC/EMI. With a proven track record of success, Mr. Dharminder has trained numerous individuals and organizations, enabling them to effectively address EMC/EMI challenges in their projects."
+        }
+      ]
     },
     {
-      "heading": "Course Outline:",
+      "heading": "Introduction",
       "paragraphs": [],
-      "keep": [
-        "Introduction"
-      ],
       "bullets": [
         "What is EMI/EMC?",
         "Consequences of EMI/EMC issues in PCBs",
@@ -88,50 +88,24 @@
         "EMI Sources and Mitigation Strategies"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Experts/Tutors Introduction",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 2
-    },
-    {
-      "heading": "Introduction",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
       "images": [],
       "level": 3
     },
     {
       "heading": "What is EMI/EMC?",
-      "paragraphs": [],
-      "bullets": [
-        "Consequences of EMI/EMC issues in PCBs"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Definition of EMI (Electromagnetic Interference) and EMC (Electromagnetic Compatibility)",
       "paragraphs": [
+        "Definition of EMI (Electromagnetic Interference) and EMC (Electromagnetic Compatibility)",
         "Consequences of EMI/EMC issues in PCBs"
       ],
       "bullets": [
         "EMI (Electromagnetic Interference): The disturbance caused by electromagnetic radiation or signals that interfere with the normal operation of electronic devices.",
-        "EMC (Electromagnetic Compatibility): The ability of electronic devices or systems to function properly in their intended electromagnetic environment without causing or being affected by excessive interference."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Signal Integrity Problems",
-      "paragraphs": [],
-      "bullets": [
-        "Cross-Talk"
+        "EMC (Electromagnetic Compatibility): The ability of electronic devices or systems to function properly in their intended electromagnetic environment without causing or being affected by excessive interference.",
+        "Performance Degradation",
+        "Signal Integrity Problems",
+        "Cross-Talk",
+        "Compliance Failures",
+        "Increased Interference Susceptibility",
+        "Higher Costs and Rework"
       ],
       "tables": [],
       "images": []
@@ -156,7 +130,12 @@
         "Proper layer stack-up for reducing EMI."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/836cae4db5e0.jpg",
+          "alt": "importance-of-emi-emc-proof-pcb-design"
+        }
+      ]
     },
     {
       "heading": "EMI Sources and Mitigation Strategies",
@@ -166,7 +145,12 @@
         "Strategies to mitigate EMI (e.g., filtering, proper grounding)"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/dfbe8c70efa5.jpg",
+          "alt": "importance-of-emi-emc-proof-pcb-design"
+        }
+      ]
     },
     {
       "heading": "Conclusion",
@@ -182,46 +166,46 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/0e17dfa12ae1.jpg",
-      "alt": "Tweezers placing a chip on a circuit board, illustrating EMI/EMC-proof PCB design"
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/ea423c31df3f.jpg",
+      "alt": "importance-of-emi-emc-proof-pcb-design"
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/89c621d399cf.webp",
-      "alt": ""
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/0db4aa0529d6.jpg",
+      "alt": "Mr. Sreevas VasudevanTechnical skills :- Automotive, medical and railway systems knowledge for EMC, Electronics Hardware knowledge, Hardware Design, Troubleshooting Circuits for EMC, EMC design, EMC Analysis, EMC Simulation, Compliance and market certification, Circuit Simulation, Pre-compliance to EMC, Operation of EMI Receiver, RF amplifiers, Near field probes, Spectrum analyser, Network analyser, Matlab, Ansys-HFSS"
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/8168620e13dc.webp",
-      "alt": ""
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/188e2afa98f5.jpg",
+      "alt": "Mr. Dharminder Chauhanhighly experienced EMC/EMI tutor with extensive knowledge in the field of Electromagnetic Compatibility (EMC) and Electromagnetic Interference (EMI). He has a passion for teaching and helping students and professionals understand the complex concepts related to EMC/EMI. With a proven track record of success, Mr. Dharminder has trained numerous individuals and organizations, enabling them to effectively address EMC/EMI challenges in their projects."
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/df644044791a.webp",
-      "alt": "Diagram of PCB shielding cans, EMI gasket, ground trace and ground plane for EMI/EMC-proof layout"
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/836cae4db5e0.jpg",
+      "alt": "importance-of-emi-emc-proof-pcb-design"
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/7b9c05b34e81.webp",
-      "alt": "Diagram of PCB ground plane layout: not recommended versus recommended GND connection"
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/dfbe8c70efa5.jpg",
+      "alt": "importance-of-emi-emc-proof-pcb-design"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/0e17dfa12ae1.jpg",
-      "alt": "Tweezers placing a chip on a circuit board, illustrating EMI/EMC-proof PCB design"
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/ea423c31df3f.jpg",
+      "alt": "importance-of-emi-emc-proof-pcb-design"
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/89c621d399cf.webp",
-      "alt": ""
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/0db4aa0529d6.jpg",
+      "alt": "Mr. Sreevas VasudevanTechnical skills :- Automotive, medical and railway systems knowledge for EMC, Electronics Hardware knowledge, Hardware Design, Troubleshooting Circuits for EMC, EMC design, EMC Analysis, EMC Simulation, Compliance and market certification, Circuit Simulation, Pre-compliance to EMC, Operation of EMI Receiver, RF amplifiers, Near field probes, Spectrum analyser, Network analyser, Matlab, Ansys-HFSS"
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/8168620e13dc.webp",
-      "alt": ""
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/188e2afa98f5.jpg",
+      "alt": "Mr. Dharminder Chauhanhighly experienced EMC/EMI tutor with extensive knowledge in the field of Electromagnetic Compatibility (EMC) and Electromagnetic Interference (EMI). He has a passion for teaching and helping students and professionals understand the complex concepts related to EMC/EMI. With a proven track record of success, Mr. Dharminder has trained numerous individuals and organizations, enabling them to effectively address EMC/EMI challenges in their projects."
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/df644044791a.webp",
-      "alt": "Diagram of PCB shielding cans, EMI gasket, ground trace and ground plane for EMI/EMC-proof layout"
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/836cae4db5e0.jpg",
+      "alt": "importance-of-emi-emc-proof-pcb-design"
     },
     {
-      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/7b9c05b34e81.webp",
-      "alt": "Diagram of PCB ground plane layout: not recommended versus recommended GND connection"
+      "src": "/images/migrated/importance-of-emi-emc-proof-pcb-design/dfbe8c70efa5.jpg",
+      "alt": "importance-of-emi-emc-proof-pcb-design"
     }
   ],
   "relatedLinks": [
@@ -332,5 +316,6 @@
   "datePublished": "2023-05-26T11:26:38+00:00",
   "dateModified": "2023-06-05T06:52:34+00:00",
   "ogImage": "/wp-content/uploads/2023/05/2-Why-Its-Important-to-Avoid-Electromagnetic-Interference-1024x379.jpg",
-  "heroAlt": "EMC test chamber at ITC India – Importance of EMI/EMC-proof PCB Design"
+  "heroAlt": "EMC test chamber at ITC India – Importance of EMI/EMC-proof PCB Design",
+  "contentHtml": "<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/importance-of-emi-emc-proof-pcb-design/ea423c31df3f.jpg\" alt=\"importance-of-emi-emc-proof-pcb-design\" /><figcaption>importance-of-emi-emc-proof-pcb-design</figcaption></figure>\n<h2>Course Overview:</h2>\n<p>The EMI/EMC Proof PCB Designing course provides a comprehensive understanding of the principles, techniques, and best practices for designing printed circuit boards (PCBs) that are immune to electromagnetic interference (EMI) and comply with electromagnetic compatibility (EMC) standards. This course is suitable for electrical engineers, PCB designers, and anyone involved in the development of electronic devices.</p>\n<p>Recognizing poor design features early in a product’s development can save a lot of time and expense later on. This course stresses the fundamental concepts and tools that board designers must be familiar with to avoid electromagnetic compatibility and signal integrity problems. Students completing the course will be able to make good decisions regarding component selection, component placement, and trace routing. In addition, students will have the knowledge and tools necessary to design effective power distribution and grounding strategies for both digital and mixed-signal boards.</p>\n<h2>Experts/Tutors Introduction</h2>\n<p><strong>Mr. Sreevas Vasudevan</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/importance-of-emi-emc-proof-pcb-design/0db4aa0529d6.jpg\" alt=\"Mr. Sreevas VasudevanTechnical skills :- Automotive, medical and railway systems knowledge for EMC, Electronics Hardware knowledge, Hardware Design, Troubleshooting Circuits for EMC, EMC design, EMC Analysis, EMC Simulation, Compliance and market certification, Circuit Simulation, Pre-compliance to EMC, Operation of EMI Receiver, RF amplifiers, Near field probes, Spectrum analyser, Network analyser, Matlab, Ansys-HFSS\" /><figcaption>Mr. Sreevas VasudevanTechnical skills :- Automotive, medical and railway systems knowledge for EMC, Electronics Hardware knowledge, Hardware Design, Troubleshooting Circuits for EMC, EMC design, EMC Analysis, EMC Simulation, Compliance and market certification, Circuit Simulation, Pre-compliance to EMC, Operation of EMI Receiver, RF amplifiers, Near field probes, Spectrum analyser, Network analyser, Matlab, Ansys-HFSS</figcaption></figure>\n<ul><li><strong>Specialist EMI EMC Engineering</strong> :-</li></ul>\n<p>Innovative Professional, <strong>Twelve years </strong>functioning with reputed, Global organizations. Specialised in EMI/EMC design, analysis, simulation, and compliance. Solution provider for Medical, Commercial, Industrial, Automotive and Railway EMI EMC</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/importance-of-emi-emc-proof-pcb-design/188e2afa98f5.jpg\" alt=\"Mr. Dharminder Chauhanhighly experienced EMC/EMI tutor with extensive knowledge in the field of Electromagnetic Compatibility (EMC) and Electromagnetic Interference (EMI). He has a passion for teaching and helping students and professionals understand the complex concepts related to EMC/EMI. With a proven track record of success, Mr. Dharminder has trained numerous individuals and organizations, enabling them to effectively address EMC/EMI challenges in their projects.\" /><figcaption>Mr. Dharminder Chauhanhighly experienced EMC/EMI tutor with extensive knowledge in the field of Electromagnetic Compatibility (EMC) and Electromagnetic Interference (EMI). He has a passion for teaching and helping students and professionals understand the complex concepts related to EMC/EMI. With a proven track record of success, Mr. Dharminder has trained numerous individuals and organizations, enabling them to effectively address EMC/EMI challenges in their projects.</figcaption></figure>\n<p><strong>Professional Achievements</strong>:</p>\n<ul><li>Successfully <strong>trained over 500 students and professionals</strong> in EMC/EMI principles and techniques.</li><li><strong>Helped numerous organizations achieve EMC/EMI compliance, resulting in improved product performance and reduced market risks.</strong></li><li>Published<strong> research papers on EMC/EMI in renowned journals</strong>, contributing to the advancement of the field.</li><li>Received positive feedback and appreciation from students and clients for the ability to simplify complex concepts and provide practical solutions.</li></ul>\n<p>Mr. Dharminder’s dedication to the field of EMC/EMI, combined with his vast knowledge and teaching skills, makes him an ideal tutor for individuals and organizations seeking to enhance their understanding and proficiency in electromagnetic compatibility and interference.</p>\n<p><strong>Course Outline:</strong></p>\n<h3>Introduction</h3>\n<ul><li><strong>What is EMI/EMC?</strong></li><li><strong>Consequences of EMI/EMC issues in PCBs</strong></li><li><strong>Impact of Layout on Product Compliance and Cost</strong></li><li><strong>Review of EMC Fundamentals</strong></li><li><strong>Regulatory Standards and Compliance</strong></li><li><strong>PCB Layout Considerations for EMI/EMC</strong></li><li><strong>EMI/EMC Design Techniques</strong></li><li><strong>EMI Sources and Mitigation Strategies</strong></li></ul>\n<h2>What is EMI/EMC?</h2>\n<p><strong>Definition of EMI (Electromagnetic Interference) and EMC (Electromagnetic Compatibility)</strong></p>\n<ul><li><strong>EMI (Electromagnetic Interference):</strong> The disturbance caused by electromagnetic radiation or signals that interfere with the normal operation of electronic devices.</li><li><br>EMC (Electromagnetic Compatibility): The ability of electronic devices or systems to function properly in their intended electromagnetic environment without causing or being affected by excessive interference.</li></ul>\n<p><strong>Consequences of EMI/EMC issues in PCBs</strong></p>\n<ul><li><strong>Performance Degradation</strong></li><li><strong>Signal Integrity Problems</strong></li><li><strong>Cross-Talk</strong></li><li><strong>Compliance Failures</strong></li><li><strong>Increased Interference Susceptibility</strong></li><li><strong>Higher Costs and Rework</strong></li></ul>\n<h2>Regulatory Standards and Compliance</h2>\n<ul><li><strong>Overview of relevant regulatory standards (e.g., FCC, CISPR, IEC)</strong></li><li><strong>Importance of compliance with standards</strong></li><li><strong>Consequences of non-compliance</strong></li></ul>\n<h2>PCB Layout Considerations for EMI/EMC</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/importance-of-emi-emc-proof-pcb-design/836cae4db5e0.jpg\" alt=\"importance-of-emi-emc-proof-pcb-design\" /><figcaption>importance-of-emi-emc-proof-pcb-design</figcaption></figure>\n<ul><li><strong>Grounding and shielding techniques.</strong></li><li><strong>Component placement and routing strategies.</strong></li><li><strong>Proper layer stack-up for reducing EMI.</strong></li></ul>\n<h2>EMI Sources and Mitigation Strategies</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/importance-of-emi-emc-proof-pcb-design/dfbe8c70efa5.jpg\" alt=\"importance-of-emi-emc-proof-pcb-design\" /><figcaption>importance-of-emi-emc-proof-pcb-design</figcaption></figure>\n<ul><li><strong>Common sources of EMI in PCBs (e.g., clocks, high-speed signals)</strong></li><li><strong>Strategies to mitigate EMI (e.g., filtering, proper grounding)</strong></li></ul>\n<h2>Conclusion</h2>\n<ul><li><strong>Recap of key points covered in the course</strong></li><li><strong>Importance of EMI/EMC awareness in PCB design</strong></li><li><strong>Additional resources and references for further learning</strong></li></ul>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "485 | no H2 | LOW: add H2s, FAQ, links",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "electrical-safety-testing-for-lighting-products",
   "path": "/electrical-safety-testing-for-lighting-products/",
   "source": "https://www.itcindia.org/electrical-safety-testing-for-lighting-products/",
@@ -30,33 +30,28 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Why to choose ITC India Pvt. Ltd.?",
-      "paragraphs": [],
+      "paragraphs": [
+        "Below is the list of quantitative tests as per general standard IEC 60598-1."
+      ],
       "bullets": [
         "Reports are issued with a NABL logo.",
         "Nominal pricing",
         "Most reliable",
         "Efficient engineers",
         "Project Completion on time",
-        "Express Facility"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Client Satisfaction",
-      "paragraphs": [
-        "Below is the list of quantitative tests as per general standard IEC 60598-1."
-      ],
-      "bullets": [
+        "Express Facility",
+        "Client Satisfaction",
         "Highly accurate equipment are owned by ITC",
         "Good housekeeping"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "List of quantitative tests",
@@ -296,7 +291,8 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 4
     }
   ],
   "images": [],
@@ -408,5 +404,6 @@
   "wpType": "page",
   "datePublished": "2016-07-18T10:14:37+00:00",
   "dateModified": "2020-11-18T11:11:06+00:00",
-  "heroAlt": "Lighting product safety test – Electrical Safety Testing for Lighting Products"
+  "heroAlt": "Lighting product safety test – Electrical Safety Testing for Lighting Products",
+  "contentHtml": "<h3>Are you looking for a company for testing lighting products?</h3>\n<p>ITC India Pvt. Ltd. is accredited laboratory as per ISO/IEC 17025:2005, serving since 2009. It is the best service provider in the field of Electrical, Electronic and Photometry testing with the certificate no. T1811, T3509 and T3510 respectively.</p>\n<p>A satisfied clientele is maintained by the lab for testing lightning products as per IEC 60598-1 (general standard) and LM 79. For detailed scope kindly look at the above said certificate at the NABL site.</p>\n<h3>Why to choose ITC India Pvt. Ltd.?</h3>\n<ul><li><strong>Reports are issued with a NABL logo.</strong></li><li><strong>Nominal pricing</strong></li><li><strong>Most reliable</strong></li><li><strong>Efficient engineers</strong></li><li><strong>Project Completion on time</strong></li><li><strong>Express Facility</strong></li><li><strong>Client Satisfaction</strong></li><li><strong>Highly accurate equipment are owned by ITC</strong></li><li><strong>Good housekeeping</strong></li></ul>\n<p>Below is the list of quantitative tests as per general standard IEC 60598-1.</p>\n<h4>List of quantitative tests</h4>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>S. No.</strong></td>\n<td><strong>Clause No. </strong></td>\n<td><strong>Title of test</strong></td>\n<td><strong>Equipment used</strong></td>\n</tr>\n<tr>\n<td><strong>1</strong></td>\n<td>3.4</td>\n<td>Test of marking</td>\n<td>Piece of cloth/water/petroleum spirit</td>\n</tr>\n<tr>\n<td><strong>2</strong></td>\n<td>4.4.4</td>\n<td>Lampholder pressure test</td>\n<td>Pressure device/torque driver</td>\n</tr>\n<tr>\n<td><strong>3</strong></td>\n<td>4.4.5</td>\n<td>Voltage across lampholder</td>\n<td>High voltage probe/osciloscope</td>\n</tr>\n<tr>\n<td><strong>4</strong></td>\n<td>4.11.6</td>\n<td>Electro mechanical contact system</td>\n<td>Voltmeter,high voltage transformer/electrical saftey analyzer</td>\n</tr>\n<tr>\n<td><strong>5</strong></td>\n<td>4.12.1</td>\n<td>Screw &amp; connections</td>\n<td>test screwdriver &amp; spanner</td>\n</tr>\n<tr>\n<td><strong>6</strong></td>\n<td>4.12.5</td>\n<td>Glands testing</td>\n<td>Test rods</td>\n</tr>\n<tr>\n<td><strong>7</strong></td>\n<td>4.13.1</td>\n<td>Mechanical strength tests</td>\n<td>Spring hammmer</td>\n</tr>\n<tr>\n<td><strong>8</strong></td>\n<td>4.14.1/4.14.2/4.14.3</td>\n<td>Adjusting device testing</td>\n<td>weighting device/glass test shelves</td>\n</tr>\n<tr>\n<td><strong>9</strong></td>\n<td>4.9.2</td>\n<td>insulating linings &amp; sleeve tests</td>\n<td>Heating cabinet/high voltage transformer/megaohmeter or electrical saftey analyzer</td>\n</tr>\n<tr>\n<td><strong>10</strong></td>\n<td>4.18.1</td>\n<td>Resistance to corrosion</td>\n<td>humidity cabinet</td>\n</tr>\n<tr>\n<td><strong>11</strong></td>\n<td>4.18.2</td>\n<td>Stress corrosion</td>\n<td>Heating cabinet/test solution</td>\n</tr>\n<tr>\n<td><strong>12</strong></td>\n<td>4.2o</td>\n<td>Rough service luminaire</td>\n<td>Vibration test equipment</td>\n</tr>\n<tr>\n<td><strong>13</strong></td>\n<td>4.22</td>\n<td>Attachment to lamp</td>\n<td>Weighing device</td>\n</tr>\n<tr>\n<td><strong>14</strong></td>\n<td>4.24</td>\n<td>Protective measures against UV radiations</td>\n<td>UV radiation test apparatus</td>\n</tr>\n<tr>\n<td><strong>15</strong></td>\n<td>4.26</td>\n<td>Short circuit protection test</td>\n<td>Test chain /weighing device</td>\n</tr>\n<tr>\n<td><strong>16</strong></td>\n<td>5.2.10.1</td>\n<td>pull and torque test on cord anchorage</td>\n<td>cord anchorage test(pull &amp; torque)</td>\n</tr>\n<tr>\n<td><strong>17</strong></td>\n<td>5.3</td>\n<td>Internal wiring dimensions</td>\n<td>Micrometer/equipment &amp; insulation thickness</td>\n</tr>\n<tr>\n<td><strong>18</strong></td>\n<td>7.2.3</td>\n<td>Earth continuity test</td>\n<td>Earthing test equipment(Electrical saftey analyzer)</td>\n</tr>\n<tr>\n<td><strong>19</strong></td>\n<td>8.2.5</td>\n<td>Protection against electric shock</td>\n<td>Standard test finger/unjoint test finger</td>\n</tr>\n<tr>\n<td><strong>20</strong></td>\n<td>8.2.7</td>\n<td>Capacitor discharge test</td>\n<td>Voltmeter /oscilloscope</td>\n</tr>\n<tr>\n<td><strong>21</strong></td>\n<td>9.2.0</td>\n<td>Solid object proof luminaire testing</td>\n<td>IP3X/IP4X(IEC 60529)</td>\n</tr>\n<tr>\n<td><strong>22</strong></td>\n<td>9.2.1/9.2.2</td>\n<td>Dust proof luminaire test</td>\n<td>Apparatus for protection against dust</td>\n</tr>\n<tr>\n<td><strong>23</strong></td>\n<td>9.2.3 to 9</td>\n<td>Water proof luminaire test</td>\n<td>Apparatus for protection against water</td>\n</tr>\n<tr>\n<td><strong>24</strong></td>\n<td>9.3.1</td>\n<td>Humidity test</td>\n<td>Humidity cabinet</td>\n</tr>\n<tr>\n<td><strong>25</strong></td>\n<td>10.2.1</td>\n<td>Insulation resistance test</td>\n<td>electrical saftey analyzer</td>\n</tr>\n<tr>\n<td><strong>26</strong></td>\n<td>10.2.2</td>\n<td>Electrical strength test</td>\n<td>electrical saftey analyzer</td>\n</tr>\n<tr>\n<td><strong>27</strong></td>\n<td>10.3.1</td>\n<td>Leakage current testing</td>\n<td>Leakage current tester</td>\n</tr>\n<tr>\n<td><strong>28</strong></td>\n<td>11.2.1</td>\n<td>Creepage and clearance distances</td>\n<td>Vernier calliper</td>\n</tr>\n<tr>\n<td><strong>29</strong></td>\n<td>12.3.1</td>\n<td>Endurance test</td>\n<td>Thermal cabinet(35°C)</td>\n</tr>\n<tr>\n<td><strong>30</strong></td>\n<td>12.4.1</td>\n<td>Thermal test</td>\n<td>Draught proof enclouser/thermometer</td>\n</tr>\n<tr>\n<td><strong>31</strong></td>\n<td>12.5</td>\n<td>Abnormal operation</td>\n<td>Test circuit for metal hallide</td>\n</tr>\n<tr>\n<td><strong>32</strong></td>\n<td>13.2.1</td>\n<td>Resistance to heat test</td>\n<td>Heating cabinet/ball pressure test apparatus</td>\n</tr>\n<tr>\n<td><strong>32</strong></td>\n<td>13.3.1</td>\n<td>Resistance to flame test</td>\n<td>Needle flame testing</td>\n</tr>\n<tr>\n<td><strong>34</strong></td>\n<td>13.3.2</td>\n<td>Resistance to ignition testing</td>\n<td>Glow wire test apparatus</td>\n</tr>\n<tr>\n<td><strong>35</strong></td>\n<td>13.4.1</td>\n<td>Resistance to tracking test</td>\n<td>Proof tracking test device</td>\n</tr>\n<tr>\n<td><strong>36</strong></td>\n<td>14</td>\n<td>Screw terminal</td>\n<td>Torque driver/micrometer</td>\n</tr>\n<tr>\n<td><strong>37</strong></td>\n<td>15</td>\n<td>Screwless terminal</td>\n<td>Pull device/veriable current source/voltmeter</td>\n</tr>\n</tbody>\n</table></div>"
 }

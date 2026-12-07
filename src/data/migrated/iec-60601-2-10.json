@@ -21,7 +21,7 @@
   ],
   "category": "medical",
   "action": "ADD",
-  "note": "818 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60601-2-10",
   "path": "/iec-60601-2-10/",
   "source": "https://www.itcindia.org/iec-60601-2-10/",
@@ -31,20 +31,25 @@
   "description": "IEC 60601-2-10 testing for TENS, EMS, nerve and muscle stimulators in India. Assess electrical safety, output, EMC and essential performance with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Nerve and muscle stimulators apply controlled electrical energy to the body for therapeutic or physical-medicine applications. Because electrical output is intentionally delivered through electrodes connected to the patient, manufacturers must evaluate electrical safety, output characteristics and essential performance before market entry.",
-        "ITC India provides IEC 60601-2-10 testing support for nerve and muscle stimulators, including transcutaneous electrical nerve stimulators (TENS) and electrical muscle stimulators (EMS). IEC 60601-2-10 is a particular standard within the wider <a href=\"/iec-60601-testing/\">IEC 60601 medical electrical equipment testing</a> framework."
+        "ITC India provides IEC 60601-2-10 testing support for nerve and muscle stimulators, including transcutaneous electrical nerve stimulators (TENS) and electrical muscle stimulators (EMS). IEC 60601-2-10 is a particular standard within the wider IEC 60601 medical electrical equipment testing framework."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-2-10/48169814a62b.jpg",
+          "alt": "iec-60601-2-10"
+        }
+      ]
     },
     {
       "heading": "What Is IEC 60601-2-10?",
       "paragraphs": [
         "IEC 60601-2-10 specifies particular requirements for the basic safety and essential performance of nerve and muscle stimulators used in physical medicine. The current consolidated publication is IEC 60601-2-10:2012 + AMD1:2016 + AMD2:2023, Edition 2.2.",
-        "The standard is applied together with the relevant general requirements of IEC 60601-1. Manufacturers should therefore consider IEC 60601-2-10 alongside <a href=\"/iec-60601-1-testing/\">IEC 60601-1 testing for medical electrical equipment</a> rather than treating them as separate compliance routes."
+        "The standard is applied together with the relevant general requirements of IEC 60601-1. Manufacturers should therefore consider IEC 60601-2-10 alongside IEC 60601-1 testing for medical electrical equipment rather than treating them as separate compliance routes."
       ],
       "bullets": [],
       "tables": [],
@@ -85,7 +90,7 @@
       "heading": "IEC 60601-1 Electrical Safety Requirements",
       "paragraphs": [
         "IEC 60601-2-10 does not replace the general medical electrical equipment standard. IEC 60601-1 requirements remain relevant to the overall safety assessment.",
-        "General evaluation may include protection against electric shock, insulation systems, leakage currents, protective earthing where applicable, dielectric strength, mechanical hazards, excessive temperatures and documentation. Manufacturers seeking broader support can also review ITC India’s <a href=\"/electrical-safety-testing-for-medical-device/\">electrical safety testing for medical devices</a>."
+        "General evaluation may include protection against electric shock, insulation systems, leakage currents, protective earthing where applicable, dielectric strength, mechanical hazards, excessive temperatures and documentation. Manufacturers seeking broader support can also review ITC India’s electrical safety testing for medical devices."
       ],
       "bullets": [],
       "tables": [],
@@ -95,7 +100,7 @@
       "heading": "EMC Testing for Nerve and Muscle Stimulators",
       "paragraphs": [
         "Electrical stimulators contain electronic circuitry that can both generate and be affected by electromagnetic disturbances. Depending on the product and target market, electromagnetic compatibility should therefore be addressed as part of the compliance program.",
-        "ITC India provides <a href=\"/iec-60601-1-2-emc-testing/\">IEC 60601-1-2 EMC testing for medical electrical equipment</a> to evaluate relevant emissions and immunity requirements.",
+        "ITC India provides IEC 60601-1-2 EMC testing for medical electrical equipment to evaluate relevant emissions and immunity requirements.",
         "Coordinating EMC testing with IEC 60601-1 and IEC 60601-2-10 can help identify design problems before final regulatory or certification submissions."
       ],
       "bullets": [],
@@ -105,8 +110,8 @@
     {
       "heading": "Software and Usability Considerations",
       "paragraphs": [
-        "Modern TENS and EMS products may use embedded software to control stimulation modes, timing, output levels or user settings. Where software contributes to safety, manufacturers may also need to consider <a href=\"/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software requirements</a>.",
-        "User-interface design is equally important when users select stimulation parameters. ITC India also supports <a href=\"/usability-testing-of-medical-devices-iec-62366/\">IEC 62366 usability testing for medical devices</a> where usability engineering is relevant to the product."
+        "Modern TENS and EMS products may use embedded software to control stimulation modes, timing, output levels or user settings. Where software contributes to safety, manufacturers may also need to consider IEC 62304 medical device software requirements.",
+        "User-interface design is equally important when users select stimulation parameters. ITC India also supports IEC 62366 usability testing for medical devices where usability engineering is relevant to the product."
       ],
       "bullets": [],
       "tables": [],
@@ -134,10 +139,17 @@
     {
       "heading": "IEC 60601-2-10 Testing Support from ITC India",
       "paragraphs": [
-        "ITC India supports manufacturers and product-development teams with <a href=\"/iec-60601-testing/\">electro-medical equipment testing</a> against relevant IEC safety and EMC requirements.",
+        "ITC India supports manufacturers and product-development teams with electro-medical equipment testing against relevant IEC safety and EMC requirements.",
         "A coordinated approach can combine IEC 60601-2-10 particular requirements with IEC 60601-1 general safety requirements and IEC 60601-1-2 EMC evaluation.",
-        "To discuss testing for a TENS device, EMS device or other nerve and muscle stimulator, submit the product specifications through the <a href=\"/inquiry/\">ITC India testing and certification inquiry</a>."
+        "To discuss testing for a TENS device, EMS device or other nerve and muscle stimulator, submit the product specifications through the ITC India testing and certification inquiry."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -149,7 +161,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does IEC 60601-2-10 cover TENS and EMS devices?",
@@ -158,7 +171,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current version of IEC 60601-2-10?",
@@ -167,7 +181,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IEC 60601-1 also required?",
@@ -176,7 +191,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is EMC testing needed for electrical stimulators?",
@@ -185,19 +201,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60601-2-10/238a14f05c15.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60601-2-10/48169814a62b.jpg",
+      "alt": "iec-60601-2-10"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60601-2-10/238a14f05c15.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60601-2-10/48169814a62b.jpg",
+      "alt": "iec-60601-2-10"
     }
   ],
   "relatedLinks": [
@@ -308,5 +325,6 @@
   "datePublished": "2026-02-14T11:08:53+00:00",
   "dateModified": "2026-10-13T10:46:10+00:00",
   "ogImage": "/wp-content/uploads/2026/10/IEC-60601-2-10-TENS-EMS-Testing-1024x576.webp",
-  "heroAlt": "Electrical stimulator output test – IEC 60601-2-10 Testing Lab for TENS & EMS | ITC India"
+  "heroAlt": "Electrical stimulator output test – IEC 60601-2-10 Testing Lab for TENS & EMS | ITC India",
+  "contentHtml": "<p>Nerve and muscle stimulators apply controlled electrical energy to the body for therapeutic or physical-medicine applications. Because electrical output is intentionally delivered through electrodes connected to the patient, manufacturers must evaluate electrical safety, output characteristics and essential performance before market entry.</p>\n<p>ITC India provides <strong>IEC 60601-2-10 testing</strong> support for nerve and muscle stimulators, including transcutaneous electrical nerve stimulators (TENS) and electrical muscle stimulators (EMS). IEC 60601-2-10 is a particular standard within the wider <a href=\"https://www.itcindia.org/iec-60601-testing/\">IEC 60601 medical electrical equipment testing</a> framework.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-10/48169814a62b.jpg\" alt=\"iec-60601-2-10\" /><figcaption>iec-60601-2-10</figcaption></figure>\n<h2>What Is IEC 60601-2-10?</h2>\n<p>IEC 60601-2-10 specifies particular requirements for the basic safety and essential performance of nerve and muscle stimulators used in physical medicine. The current consolidated publication is <strong>IEC 60601-2-10:2012 + AMD1:2016 + AMD2:2023, Edition 2.2</strong>.</p>\n<p>The standard is applied together with the relevant general requirements of IEC 60601-1. Manufacturers should therefore consider IEC 60601-2-10 alongside <a href=\"https://www.itcindia.org/iec-60601-1-testing/\">IEC 60601-1 testing for medical electrical equipment</a> rather than treating them as separate compliance routes.</p>\n<h2>What Equipment Is Covered?</h2>\n<p>The standard applies to nerve and muscle stimulators intended for physical-medicine applications. Typical products include <strong>TENS devices</strong> used for transcutaneous electrical nerve stimulation and <strong>EMS devices</strong> designed to stimulate muscles through applied electrical impulses.</p>\n<p>Applicability depends on the intended medical purpose, product design, applied parts, output characteristics and operating modes. Before testing begins, the manufacturer should clearly define intended use, stimulation functions and accessories supplied with the equipment.</p>\n<h2>Key IEC 60601-2-10 Testing Areas</h2>\n<p>A test program is established according to the device configuration and applicable clauses. Evaluation may include:</p>\n<ul><li><strong>Protection against accessible live parts</strong></li><li><strong>Leakage current and patient auxiliary current</strong></li><li><strong>Dielectric strength and insulation</strong></li><li><strong>Separation of patient connections from mains-related circuits</strong></li><li><strong>Creepage distances and clearances</strong></li><li><strong>Output characteristics and protection against excessive output</strong></li><li><strong>Mechanical strength</strong></li><li><strong>Temperature rise of relevant parts</strong></li><li><strong>Marking, labelling and instructions for use</strong></li><li><strong>Safety under normal and relevant single-fault conditions</strong></li></ul>\n<p>Because the device intentionally applies electrical signals to the patient, output circuits and patient connections are especially important. Test planning should consider electrode configurations, selectable output settings, waveform characteristics and intended accessories.</p>\n<h2>IEC 60601-1 Electrical Safety Requirements</h2>\n<p>IEC 60601-2-10 does not replace the general medical electrical equipment standard. IEC 60601-1 requirements remain relevant to the overall safety assessment.</p>\n<p>General evaluation may include protection against electric shock, insulation systems, leakage currents, protective earthing where applicable, dielectric strength, mechanical hazards, excessive temperatures and documentation. Manufacturers seeking broader support can also review ITC India’s <a href=\"https://www.itcindia.org/electrical-safety-testing-for-medical-device/\">electrical safety testing for medical devices</a>.</p>\n<h2>EMC Testing for Nerve and Muscle Stimulators</h2>\n<p>Electrical stimulators contain electronic circuitry that can both generate and be affected by electromagnetic disturbances. Depending on the product and target market, electromagnetic compatibility should therefore be addressed as part of the compliance program.</p>\n<p>ITC India provides <a href=\"https://www.itcindia.org/iec-60601-1-2-emc-testing/\">IEC 60601-1-2 EMC testing for medical electrical equipment</a> to evaluate relevant emissions and immunity requirements.</p>\n<p>Coordinating EMC testing with IEC 60601-1 and IEC 60601-2-10 can help identify design problems before final regulatory or certification submissions.</p>\n<h2>Software and Usability Considerations</h2>\n<p>Modern TENS and EMS products may use embedded software to control stimulation modes, timing, output levels or user settings. Where software contributes to safety, manufacturers may also need to consider <a href=\"https://www.itcindia.org/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software requirements</a>.</p>\n<p>User-interface design is equally important when users select stimulation parameters. ITC India also supports <a href=\"https://www.itcindia.org/usability-testing-of-medical-devices-iec-62366/\">IEC 62366 usability testing for medical devices</a> where usability engineering is relevant to the product.</p>\n<h2>Preparing Your Stimulator for Testing</h2>\n<p>Manufacturers should prepare the product and supporting technical documentation before laboratory evaluation. Useful information normally includes:</p>\n<ul><li><strong>Product specifications and intended use</strong></li><li><strong>Electrical ratings and circuit diagrams</strong></li><li><strong>Critical component information</strong></li><li><strong>Output waveform and stimulation specifications</strong></li><li><strong>Electrode and accessory details</strong></li><li><strong>Risk-management documentation</strong></li><li><strong>Software information, where applicable</strong></li><li><strong>User manual, labels and warnings</strong></li></ul>\n<p>Complete documentation helps define the applicable test configuration and reduces avoidable delays during evaluation.</p>\n<h2>IEC 60601-2-10 Testing Support from ITC India</h2>\n<p>ITC India supports manufacturers and product-development teams with <a href=\"https://www.itcindia.org/electro-medical-equipments-testing/\">electro-medical equipment testing</a> against relevant IEC safety and EMC requirements.</p>\n<p>A coordinated approach can combine IEC 60601-2-10 particular requirements with IEC 60601-1 general safety requirements and IEC 60601-1-2 EMC evaluation.</p>\n<p>To discuss testing for a TENS device, EMS device or other nerve and muscle stimulator, submit the product specifications through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing and certification inquiry</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is IEC 60601-2-10?</h3>\n<p>IEC 60601-2-10 covers basic safety and essential performance requirements for nerve and muscle stimulators used in physical medicine.</p>\n<h3>Does IEC 60601-2-10 cover TENS and EMS devices?</h3>\n<p>Yes. The standard includes transcutaneous electrical nerve stimulators (TENS) and electrical muscle stimulators (EMS) within its scope.</p>\n<h3>What is the current version of IEC 60601-2-10?</h3>\n<p>The current consolidated publication is <strong>IEC 60601-2-10:2012 + AMD1:2016 + AMD2:2023, Edition 2.2</strong>.</p>\n<h3>Is IEC 60601-1 also required?</h3>\n<p>IEC 60601-2-10 is used together with applicable IEC 60601-1 general requirements, so both should be considered when establishing the test plan.</p>\n<h3>Is EMC testing needed for electrical stimulators?</h3>\n<p>Depending on applicable market and regulatory requirements, medical electrical stimulators may also require IEC 60601-1-2 testing for electromagnetic emissions and immunity.</p>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "467 | 2 H1s | KEEP – one H1",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "electronic-push-button-telephone-testing",
   "path": "/electronic-push-button-telephone-testing/",
   "source": "https://www.itcindia.org/electronic-push-button-telephone-testing/",
@@ -22,20 +22,6 @@
   "h1": "Electronic Push Button Telephone Testing",
   "description": "IEC 60950-1:2013 is applicable for telephone testing or push button telephone testing. Major tests under this standard are:",
   "sections": [
-    {
-      "heading": "Electronic Push Button Telephone Electrical Safety Testing as Per IEC 60950-1:2013",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Major Tests as per Standard IEC 60950-1:2013",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
     {
       "heading": "Scope of Standard",
       "paragraphs": [
@@ -61,19 +47,15 @@
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/electronic-push-button-telephone-testing/ac6a044dc9cf.jpg",
+          "alt": "Electronic Push Button Telephone"
+        }
+      ]
     },
     {
-      "heading": "Earth Provision",
-      "paragraphs": [],
-      "bullets": [
-        "Stability."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Protection Against Hazards",
+      "heading": "Major Tests as per Standard IEC 60950-1:2013",
       "paragraphs": [
         "Power Interface: AC power distribution systems are classified as TN-C, TN-C-S, TN-S, TT or lT and in input Current Test the input current of the equipment shall not exceed the RATED CURRENT by more than 10% under normal load.",
         "Protection From Electric:- This test is used to reduce Electric hazards to operator (User) and Service Person (Technical Person).",
@@ -89,6 +71,13 @@
         "All above under Normal Load, temperatures do not exceed safe values"
       ],
       "bullets": [
+        "Power Interface,",
+        "Protection From Electric",
+        "Shock And Energy Hazards,",
+        "Earth Provision",
+        "Stability.",
+        "Mechanical Strength",
+        "Protection Against Hazards",
         "Resistance to Fire.",
         "Touch Current and Protective Conductor Current.",
         "Electric Strength.",
@@ -102,22 +91,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/electronic-push-button-telephone-testing/ed7d60840053.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/electronic-push-button-telephone-testing/275417a8e084.webp",
-      "alt": ""
+      "src": "/images/migrated/electronic-push-button-telephone-testing/ac6a044dc9cf.jpg",
+      "alt": "Electronic Push Button Telephone"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/electronic-push-button-telephone-testing/ed7d60840053.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/electronic-push-button-telephone-testing/275417a8e084.webp",
-      "alt": ""
+      "src": "/images/migrated/electronic-push-button-telephone-testing/ac6a044dc9cf.jpg",
+      "alt": "Electronic Push Button Telephone"
     }
   ],
   "relatedLinks": [
@@ -230,5 +211,6 @@
   "ogImage": "/og/electronic-push-button-telephone-testing.jpg",
   "heroAlt": "Push-button telephone with test leads on an electronics bench",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h2>Scope of Standard</h2>\n<p>This standard is applicable to mains-powered or battery-powered information technology Equipment, including electrical business equipment and associated equipment, with a rated Voltage not exceeding 600 V.</p>\n<h2>Exclusions of This Standard</h2>\n<ol><li><strong>Power supply systems which are not integral parts such as motor-generator sets, battery backup systems and distribution transform.</strong></li><li><strong>Building installation wiring.</strong></li><li><strong>Devices requiring no electric power.</strong></li></ol>\n<h2>Equipment under Test (EUT):</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electronic-push-button-telephone-testing/ac6a044dc9cf.jpg\" alt=\"Electronic Push Button Telephone\" /><figcaption>Electronic Push Button Telephone</figcaption></figure>\n<h2>Major Tests as per Standard IEC 60950-1:2013</h2>\n<ol><li><strong>Power Interface,</strong></li><li><strong>Protection From Electric</strong></li><li><strong>Shock And Energy Hazards,</strong></li><li><strong>Earth Provision</strong></li><li><strong>Stability.</strong></li><li><strong>Mechanical Strength</strong></li><li><strong>Protection Against Hazards</strong></li><li><strong>Resistance to Fire.</strong></li><li><strong>Touch Current and Protective Conductor Current.</strong></li><li><strong>Electric Strength.</strong></li><li><strong>Protection of Overheating.</strong></li></ol>\n<p><strong>Power Interface</strong>: AC power distribution systems are classified as TN-C, TN-C-S, TN-S, TT or lT and in input Current Test the input current of the equipment shall not exceed the RATED CURRENT by more than 10% under normal load.</p>\n<p><strong>Protection From Electric:-</strong> This test is used to reduce Electric hazards to operator (User) and Service Person (Technical Person).</p>\n<p><strong>Shock And Energy Hazards:-</strong> This test is used to reduce Electric Shock and Energy hazards to operator (User) and Service Person (Technical Person).</p>\n<p><strong>Earth Provision:-</strong> Accessible conductive parts that might assume a hazardous voltage in the event of a single fault this test performed to check proper Earthing of the equipment.</p>\n<p><strong>Stability:-</strong> A unit having a mass of 7 kg or more shall not fall over when tilted to an angle of 10″ from its normal upright position. Doors, drawers, etc., are closed during this test.</p>\n<p><strong>Mechanical Strength:-</strong> Mechanical Strength test performed to find out the Mechanical Strength of EUT Some Tests are performed for Mechanical Strength of The EUT Like drop test, steady state force test etc.</p>\n<p><strong>Protection Against Hazards:-</strong> This test performs for reduce hazards for OPERATOR, OPERATOR ACCESS AREAS, SERVICE PERSON.</p>\n<p><strong>Resistance to Fire:-</strong> Some tests are performed in order of Resistance to Fire i.e. Glow wire, Needle flame test, CTIT (Comparative tracking index).</p>\n<p><strong>Touch Current and Protective Conductor Current:-</strong> Measurements of current through networks simulating the impedance of the human body are referred to as measurements of touch current. Equipment shall be so designed and constructed that neither touch current nor protective conductor current is likely to create an electric shock hazard.</p>\n<p><strong>Electric Strength:- </strong>Electric strength is a measure of the electrical strength . Dielectric strength is defined as the maximum voltage required to produce a dielectric breakdown/flashover through the material.</p>\n<p><strong>Protection of Overheating:- </strong>This test performs on following:</p>\n<ul><li>components, parts, insulation and plastic materials from exceeding temperatures that may degrade electrical, mechanical, or other properties during normal use over the expected life of the equipment.</li><li><strong>touchable parts from exceeding certain temperatures</strong></li></ul>\n<p>All above under Normal Load, temperatures do not exceed safe values</p>"
 }

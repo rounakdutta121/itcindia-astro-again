@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "653 | long title, no H2 | LOW: add H2s, meta, FAQ",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "testing-of-micro-wave-ovens",
   "path": "/testing-of-micro-wave-ovens/",
   "source": "https://www.itcindia.org/testing-of-micro-wave-ovens/",
@@ -29,7 +29,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Hazards in a Microwave Oven",
@@ -44,7 +45,13 @@
         "Variations: Some microwaves have a “grill” feature that heats a plate or rack to high temperature to sear the outside of food. Some have dual microwave and convection oven functionality, leaving microwave-only appliances to be described as “solo” microwaves."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/testing-of-micro-wave-ovens/cb7886f17ca1.jpg",
+          "alt": "Testing of Microwave oven per IEC 60335-2-25 and IS 302 part 2 sec 25"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "Main Tests for Microwave Oven",
@@ -52,25 +59,11 @@
         "Main tests under Microwave Oven Testing are as follows:"
       ],
       "bullets": [
-        "Power Input and Current"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Heating or Temperature Rise Test",
-      "paragraphs": [],
-      "bullets": [
+        "Power Input and Current",
+        "Heating or Temperature Rise Test",
         "Leakage current and Electric Strength",
-        "Moisture Resistance"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Mechanical Strength",
-      "paragraphs": [],
-      "bullets": [
+        "Moisture Resistance",
+        "Mechanical Strength",
         "Protection against access to live parts",
         "Transient over-voltages.",
         "Overload Protection of Transformers",
@@ -78,19 +71,20 @@
         "Stability and Mechanical Hazards"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/testing-of-micro-wave-ovens/6a9f0fee10b2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/testing-of-micro-wave-ovens/cb7886f17ca1.jpg",
+      "alt": "Testing of Microwave oven per IEC 60335-2-25 and IS 302 part 2 sec 25"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/testing-of-micro-wave-ovens/6a9f0fee10b2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/testing-of-micro-wave-ovens/cb7886f17ca1.jpg",
+      "alt": "Testing of Microwave oven per IEC 60335-2-25 and IS 302 part 2 sec 25"
     }
   ],
   "relatedLinks": [
@@ -201,5 +195,6 @@
   "datePublished": "2020-11-25T08:27:47+00:00",
   "dateModified": "2020-12-22T05:44:49+00:00",
   "ogImage": "/wp-content/uploads/2020/04/Testing-of-Microwave-oven-per-IEC-60335-2-25-and-IS-302-part-2-sec-25.jpg",
-  "heroAlt": "Microwave oven leakage test – Microwave Oven Testing"
+  "heroAlt": "Microwave oven leakage test – Microwave Oven Testing",
+  "contentHtml": "<h3>Testing of Microwave Ovens as per IEC 60335-2-25 and IS 302 Part 2 Sec 25</h3>\n<p><strong>Microwave oven</strong> (commonly referred to as a <strong>microwave</strong>) is an electric oven that heats and cooks food by exposing it to electromagnetic radiation in the microwave frequency range. This induces polar molecules in the food to rotate and produce thermal energy in a process known as dielectric heating. Microwave ovens heat foods quickly and efficiently because excitation is fairly uniform in the outer 25–38 mm (1–1.5 inches) of a homogeneous, high water content food item.</p>\n<h3>Hazards in a Microwave Oven</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/testing-of-micro-wave-ovens/cb7886f17ca1.jpg\" alt=\"Testing of Microwave oven per IEC 60335-2-25 and IS 302 part 2 sec 25\" /><figcaption>Testing of Microwave oven per IEC 60335-2-25 and IS 302 part 2 sec 25</figcaption></figure>\n<ul><li><strong>Temperature Hazard: </strong>Water and other homogeneous liquids can super-heat when heated in a microwave oven in a container with a smooth surface. That is, the liquid reaches a temperature slightly above its normal boiling point without bubbles of vapor forming inside the liquid. The boiling process can start explosively when the liquid is disturbed, such as when the user takes hold of the container to remove it from the oven or while adding solid ingredients such as powdered creamer or sugar. This can result in spontaneous boiling (nucleation) which may be violent enough to eject the boiling liquid from the container and cause severe scalding.</li><li><strong>Metal Object:</strong>Any metal or conductive object placed into the microwave will act as an antenna to some degree, resulting in an electric current. This causes the object to act as a heating element. This effect varies with the object’s shape and composition, and is sometimes utilized for cooking.</li><li><strong>Direct Microwave Exposure:</strong> Direct microwave exposure is not generally possible, as microwaves emitted by the source in a microwave oven are confined in the oven by the material out of which the oven is constructed. Furthermore, ovens are equipped with redundant safety interlocks, which remove power from the magnetron if the door is opened. This safety mechanism is required by United States federal regulations.<a href=\"https://en.wikipedia.org/wiki/Microwave_oven#cite_note-60\"> </a>Tests have shown confinement of the microwaves in commercially available ovens to be so nearly universal as to make routine testing unnecessary.</li><li><strong>Chemical Exposure: </strong>Some magnetrons have ceramic insulators with beryllium oxide (beryllia) added. The beryllium in such oxides is a serious chemical hazard if crushed then inhaled or ingested. In addition, beryllia is listed as a confirmed human carcinogen by the IARC therefore, broken ceramic insulators or magnetrons should not be handled. This is a danger if the microwave oven becomes physically damaged, if the insulator cracks, or when the magnetron is opened and handled, yet not during normal use. The use of unmarked plastics for microwave cooking raises the issue of plasticizers leaching into the food, or the plastics chemically reacting to microwave energy, with by-products leaching into the food, suggesting that even plastic containers marked “microwavable” may still leach plastic by-products into the food</li><li><strong>Uneven Heating: </strong>Microwave ovens are frequently used for reheating leftover food, and bacterial contamination may not be repressed if the safe temperature is not reached, resulting in food borne illness, as with all inadequate reheating methods. While microwaves can destroy bacteria as well as conventional ovens, they do not cook as evenly, leading to an increased risk that parts of the food will not reach recommended temperatures</li><li><strong>Interference: </strong>Microwave ovens, although shielded for safety purposes, still emit low levels of microwave radiation. This is not harmful to humans, but can sometimes cause interference to Wi-Fi and Bluetooth and other devices that communicate on the 2.45 GHz wavebands; particularly at close range</li><li><strong>Variations: </strong>Some microwaves have a “grill” feature that heats a plate or rack to high temperature to sear the outside of food. Some have dual microwave and convection oven functionality, leaving microwave-only appliances to be described as “solo” microwaves.</li></ul>\n<h3>Main Tests for Microwave Oven</h3>\n<p><strong><u>Main tests under Microwave Oven Testing are as follows</u></strong>:</p>\n<ul><li><strong>Power Input and Current</strong></li><li><strong>Heating or Temperature Rise Test</strong></li><li><strong>Leakage current and Electric Strength</strong></li><li><strong>Moisture Resistance</strong></li><li><strong>Mechanical Strength</strong></li><li><strong>Protection against access to live parts</strong></li><li><strong>Transient over-voltages.</strong></li><li><strong>Overload Protection of Transformers</strong></li><li><strong>Endurance Test</strong></li><li><strong>Stability and Mechanical Hazards</strong></li></ul>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "battery",
   "action": "KEEP",
-  "note": "0 / 1 | 569 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "stationary-lead-acid-battery",
   "path": "/stationary-lead-acid-battery/",
   "source": "https://www.itcindia.org/stationary-lead-acid-battery/",
@@ -22,13 +22,6 @@
   "h1": "Stationary Lead Acid Battery",
   "description": "Stationary Lead Acid Battery, IEC 60896-22 is applicable to :- All stationary Lead-acid cells, Monobloc batteries of the valve regulated type",
   "sections": [
-    {
-      "heading": "Overview",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
     {
       "heading": "IEC 60896-22 is applicable to :-",
       "paragraphs": [
@@ -41,7 +34,8 @@
         "In a static location: not generally moved from place to place."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "These kinds of batteries can be used in",
@@ -55,7 +49,8 @@
         "Emergency power or similar applications"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does not applicable :",
@@ -210,53 +205,22 @@
           ]
         }
       ],
-      "images": []
-    },
-    {
-      "heading": "Safe operation characteristics",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
-      "heading": "Performance characteristics",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
-      "heading": "Durability Characteristics",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
       "images": [],
       "level": 3
     },
     {
       "heading": "Why ITC?",
-      "paragraphs": [],
+      "paragraphs": [
+        "ITC is a photometric calibration lab which owns a number of reference detectors which are traceable to International standard systems of units. We have a team of trained technical experts. We offer calibration services at affordable costs."
+      ],
       "bullets": [],
       "tables": [],
       "images": [],
       "level": 3
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/stationary-lead-acid-battery/a92a1ef00693.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/stationary-lead-acid-battery/a92a1ef00693.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "Stationary Lead Acid Battery Testing | ITC India",
   "metaDescription": "Stationary lead-acid battery testing to IEC 60896-21/22 for VRLA cells and monobloc batteries. Capacity and safety tests at ITC India's NABL lab.",
@@ -270,5 +234,6 @@
   "ogImage": "/wp-content/uploads/2018/01/Stationary-Lead-Acid-Battery.webp",
   "ogImageWidth": 455,
   "ogImageHeight": 178,
-  "heroAlt": "Lead-acid battery capacity test setup – Stationary Lead Acid Battery"
+  "heroAlt": "Lead-acid battery capacity test setup – Stationary Lead Acid Battery",
+  "contentHtml": "<h3>IEC 60896-22 is applicable to :-</h3>\n<ol><li><strong>All stationary Lead-acid cells</strong></li><li><strong>Monobloc batteries of the valve regulated type</strong></li></ol>\n<ul><li><strong>For Float charge application: They can be permanently connected to a load and d.c. power supply.</strong></li><li><strong>In a static location: not generally moved from place to place.</strong></li></ul>\n<p><strong>They are incorporated into stationary equipment or installed in battery room.</strong></p>\n<h3>These kinds of batteries can be used in</h3>\n<ul><li><strong>Telecom</strong></li><li><strong>UPS</strong></li><li><strong>Utility switch</strong></li><li><strong>Emergency power or similar applications</strong></li></ul>\n<p><strong>Objective of IEC 60896-22 :- It specify the methods of tests for all types and construction of valve regulated stationary Lead acid batteries and monobloc batteries.</strong></p>\n<h3>Does not applicable :</h3>\n<ul><li><strong>lead-acid cells and monobloc batteries used for vehicle engine starting applications</strong></li><li><strong>solar photovoltaic energy systems</strong></li><li><strong>general purpose applications</strong></li></ul>\n<p><strong>There is a list of tests performed on the batteries for safe operation characteristics, durability Characterstics &amp; performance Characteristics.</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"3\">\n<h3><strong>Safe operation characteristics</strong></h3>\n<p><strong>&nbsp;</strong></p></td>\n</tr>\n<tr>\n<td><strong>Test Clause</strong></td>\n<td><strong>Measure</strong></td>\n<td><strong>Purpose</strong></td>\n</tr>\n<tr>\n<td><strong>6.1</strong></td>\n<td><strong>Gas emission</strong></td>\n<td><strong>To determine the emitted gas volume</strong></td>\n</tr>\n<tr>\n<td><strong>6.2</strong></td>\n<td><strong>High Current Tolerance</strong></td>\n<td><strong>To verify the adequacy of current conduction</strong><strong>cross- sections</strong></td>\n</tr>\n<tr>\n<td><strong>6.3</strong></td>\n<td><strong>Short circuit current &amp; d.c internal resistance</strong></td>\n<td><strong>To provide data for the sizing of fuses in the</strong><strong>exterior circuit</strong></td>\n</tr>\n<tr>\n<td><strong>6.4</strong></td>\n<td><strong>Protection against internal ignition from external spark sources</strong></td>\n<td><strong>To evaluate the adequacy of protective features</strong></td>\n</tr>\n<tr>\n<td><strong>6.5</strong></td>\n<td><strong>Protection against ground short propensity</strong></td>\n<td><strong>To evaluate the adequacy of design features</strong></td>\n</tr>\n<tr>\n<td><strong>6.6</strong></td>\n<td><strong>Content and durability of required markings</strong></td>\n<td><strong>To evaluate the quality of the markings and the</strong><strong>content of the information</strong></td>\n</tr>\n<tr>\n<td><strong>6.7</strong></td>\n<td><strong>Material identification</strong></td>\n<td><strong>To ensure the presence of material identification</strong><strong>markings</strong></td>\n</tr>\n<tr>\n<td><strong>6.8</strong></td>\n<td><strong>Valve operation</strong></td>\n<td><strong>To ensure the correct opening of safety valves</strong></td>\n</tr>\n<tr>\n<td><strong>6.9</strong></td>\n<td><strong>Flammability rating of materials</strong></td>\n<td><strong>To verify the fire hazard class of battery materials</strong></td>\n</tr>\n<tr>\n<td><strong>6.10</strong></td>\n<td><strong>Intercell connector performance</strong></td>\n<td><strong>To verify the maximum surface temperatures of</strong><strong>the connectors during high rate discharges</strong></td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"3\">\n<h3><strong>Performance characteristics</strong></h3>\n</td>\n</tr>\n<tr>\n<td><strong>Test Clause </strong></td>\n<td><strong>Measure</strong></td>\n<td><strong>purpose</strong></td>\n</tr>\n<tr>\n<td><strong>6.11</strong></td>\n<td><strong>Discharge capacity</strong></td>\n<td><strong>To verify the available capacities at selected</strong><strong>discharge rates or discharge durations.</strong></td>\n</tr>\n<tr>\n<td><strong>6.12</strong></td>\n<td><strong>Charge retention during storage</strong></td>\n<td><strong>To provide storage duration data</strong></td>\n</tr>\n<tr>\n<td><strong>6.13</strong></td>\n<td><strong>Float service with daily discharges</strong></td>\n<td><strong>To determine cyclic performance under float charge conditions</strong></td>\n</tr>\n<tr>\n<td><strong>6.14</strong></td>\n<td><strong>Recharge behavior</strong></td>\n<td><strong>To determine the recovery of capacity or</strong><strong>autonomy time after a power outage</strong></td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"3\">\n<h3><strong>Durability Characteristics</strong></h3>\n</td>\n</tr>\n<tr>\n<td><strong>Test Clause </strong></td>\n<td><strong>Measure</strong></td>\n<td><strong>purpose</strong></td>\n</tr>\n<tr>\n<td><strong>6.15</strong></td>\n<td><strong>Service life at an operating temperature of</strong><strong>40 °C</strong></td>\n<td><strong>To determine the operational life at elevated temperatures</strong></td>\n</tr>\n<tr>\n<td><strong>6.16</strong></td>\n<td><strong>Impact of a stress temperature of 55 °C or</strong><strong>60 °C</strong></td>\n<td><strong>To determine the influence of high stress</strong><strong>temperatures on cell or monobloc battery life</strong></td>\n</tr>\n<tr>\n<td><strong>6.17</strong></td>\n<td><strong>Abusive over-discharge</strong></td>\n<td><strong>To determine the expected behaviour when excessive capacity is discharged</strong></td>\n</tr>\n<tr>\n<td><strong>6.18</strong></td>\n<td><strong>Thermal runaway sensitivity</strong></td>\n<td><strong>To determine the expected times to establish a condition of escalating current and temperature</strong></td>\n</tr>\n<tr>\n<td><strong>6.19</strong></td>\n<td><strong>Low temperature sensitivity</strong></td>\n<td><strong>To determine the sensitivity toward damage induced by electrolyte freezing</strong></td>\n</tr>\n<tr>\n<td><strong>6.20</strong></td>\n<td><strong>Dimensional stability at elevated internal</strong><strong>pressure and temperature</strong></td>\n<td><strong>To determine the propensity of the cell or</strong><strong>monobloc battery to be deformed by internal</strong><p></p>\n<p><strong>pressure and at elevated temperature</strong></p></td>\n</tr>\n<tr>\n<td><strong>6.21</strong></td>\n<td><strong>Stability against mechanical abuse of units</strong><strong>during installation</strong></td>\n<td><strong>To determine the propensity of the cell or</strong><strong>monobloc battery to fracture or leak when</strong><p></p>\n<p><strong>dropped.</strong></p></td>\n</tr>\n</tbody>\n</table></div>\n<h3>Why ITC?</h3>\n<p><strong>ITC is a photometric calibration lab which owns a number of reference detectors which are traceable to International standard systems of units. We have a team of trained technical experts. We offer calibration services at affordable costs.</strong></p>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "medical",
   "action": "ADD",
-  "note": "409 | no meta, no H2 | LOW: add meta, H2s",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "protection-against-patient-entrapment-in-non-moving-parts",
   "path": "/protection-against-patient-entrapment-in-non-moving-parts/",
   "source": "https://www.itcindia.org/protection-against-patient-entrapment-in-non-moving-parts/",
@@ -23,23 +23,18 @@
   "description": "Protection against patient entrapment in non moving partsThank you for reading this post, don't forget to subscribe! IEC 60601-2-52   Types of injuries caused due to entrapment in Medical beds … To save the patient from injuries that may be caused due entrapment in non moving parts of medical bed, international standards are being made.…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
-        "Protection against patient entrapment in non moving parts"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "IEC 60601-2-52",
-      "paragraphs": [
+        "Protection against patient entrapment in non moving parts",
+        "IEC 60601-2-52",
         "Types of injuries caused due to entrapment in Medical beds …",
         "To save the patient from injuries that may be caused due entrapment in non moving parts of medical bed, international standards are being made. Testing is mandatory for all hospital medical beds both for children and adults as per IEC 60601-2-52 and BS EN 50637.",
-        "Compliance testing is done in ITC India Pvt Ltd as per IEC 60601 for all medical equipment. For any testing requirement please mail info@itcindia.org or visit <a href=\"/\">www.itcindia.org.</a>",
+        "Compliance testing is done in ITC India Pvt Ltd as per IEC 60601 for all medical equipment. For any testing requirement please mail info@itcindia.org or visit www.itcindia.org.",
         "The dimensions and weight of the cone TOOL and cylinder TOOL are derived from the following observations"
       ],
       "bullets": [
+        "Selection of SIDE RAILS Compliance is checked before and after application of the SIDE RAIL strength and latch reliability tests.",
+        "Selection of mattress: Compliance is checked with the MATTRESS SUPPORT PLATFORM in the flat position unless otherwise noted as indicated in Table 201.101. The test shall be performed with the SIDE RAIL in all raised and locked positions. Compliance is checked by the following tests and inspection of the RISK MANAGEMENT FILE.",
         "Mass of head for ADULTS has to be considered both in the 60 and 40 diameter TOOLS in order to include persons with an atypical anatomy and older CHILDREN. A 4 year old, 95th percentile child’s head is 3.2 kg. Weight of TOOLS 3.3 kg has been chosen for safety reasons.",
         "Area of Tool representing neck diameter (40 mm): The neck diameter of 5th percentile child 0 – 3 months is 46 mm. We have to consider compression of tissue. The 5th percentile 12 year old child’s diameter is 72 mm; the mean is 88 mm. But the 5th percentile 18 year old is only 61 mm.",
         "Area of TOOL representing chest breadth (300 mm): The chest breadth of 12 years, 95th percentile: 265 mm; Maximum head diameter (chin to back of head) 12 years, 95th percentile: 256 mm;",
@@ -49,36 +44,24 @@
         "For slipping out of bed feet first: Chest depth 0 – 3 months 5th percentile 80 mm, 3rd percentile girl 0-2 months from Netherlands 61 mm"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "201.9.1 Mechanical HAZARDS of ME EQUIPMENTS",
-      "paragraphs": [],
-      "bullets": [
-        "Selection of SIDE RAILS Compliance is checked before and after application of the SIDE RAIL strength and latch reliability tests.",
-        "Selection of mattress: Compliance is checked with the MATTRESS SUPPORT PLATFORM in the flat position unless otherwise noted as indicated in Table 201.101. The test shall be performed with the SIDE RAIL in all raised and locked positions. Compliance is checked by the following tests and inspection of the RISK MANAGEMENT FILE."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Entrapment test tool Sub Clauses – 201.5.101",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/protection-against-patient-entrapment-in-non-moving-parts/e4fde23a5aae.jpg",
+          "alt": "IEC 60601-2-52 testing"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/protection-against-patient-entrapment-in-non-moving-parts/fbbde96cf447.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/protection-against-patient-entrapment-in-non-moving-parts/e4fde23a5aae.jpg",
+      "alt": "IEC 60601-2-52 testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/protection-against-patient-entrapment-in-non-moving-parts/fbbde96cf447.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/protection-against-patient-entrapment-in-non-moving-parts/e4fde23a5aae.jpg",
+      "alt": "IEC 60601-2-52 testing"
     }
   ],
   "relatedLinks": [],
@@ -92,5 +75,6 @@
   "datePublished": "2019-01-23T06:53:54+00:00",
   "dateModified": "2019-05-24T08:48:17+00:00",
   "ogImage": "/wp-content/uploads/2019/01/IEC-60601-2-52-testing.webp",
-  "heroAlt": "Medical device electrical safety test – Protection Against Patient Entrapment in Non Moving Parts"
+  "heroAlt": "Medical device electrical safety test – Protection Against Patient Entrapment in Non Moving Parts",
+  "contentHtml": "<p><strong>Protection against patient entrapment in non moving parts</strong></p>\n<p><strong>IEC 60601-2-52</strong></p>\n<p><strong>Types of injuries caused due to entrapment in Medical beds …</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/protection-against-patient-entrapment-in-non-moving-parts/e4fde23a5aae.jpg\" alt=\"IEC 60601-2-52 testing\" /><figcaption>IEC 60601-2-52 testing</figcaption></figure>\n<p>To save the patient from injuries that may be caused due entrapment in non moving parts of medical bed, international standards are being made. Testing is mandatory for all hospital medical beds both for children and adults as per IEC 60601-2-52 and BS EN 50637.</p>\n<p>Compliance testing is done in ITC India Pvt Ltd as per IEC 60601 for all medical equipment. For any testing requirement please mail <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a> or visit <a href=\"https://www.itcindia.org\">www.itcindia.org.</a></p>\n<h5>201.9.1 Mechanical HAZARDS of ME EQUIPMENTS</h5>\n<ol><li><strong>Selection of SIDE RAILS Compliance is checked before and after application of the SIDE RAIL strength and latch reliability tests.</strong></li><li><strong>Selection of mattress:</strong> Compliance is checked with the MATTRESS SUPPORT PLATFORM in the flat position unless otherwise noted as indicated in Table 201.101. The test shall be performed with the SIDE RAIL in all raised and locked positions. Compliance is checked by the following tests and inspection of the RISK MANAGEMENT FILE.</li></ol>\n<h5>Entrapment test tool Sub Clauses – 201.5.101</h5>\n<p>The dimensions and weight of the <strong>cone TOOL</strong> and <strong>cylinder TOOL </strong>are derived from the following observations</p>\n<ol><li>Mass of head for ADULTS has to be considered both in the 60 and 40 diameter TOOLS in order to include persons with an atypical anatomy and older CHILDREN. A 4 year old, 95th percentile child’s head is 3.2 kg. Weight of TOOLS 3.3 kg has been chosen for safety reasons.</li><li><strong>Area of Tool representing neck diameter (40 mm):</strong> The neck diameter of 5th percentile child 0 – 3 months is 46 mm. We have to consider compression of tissue. The 5th percentile 12 year old child’s diameter is 72 mm; the mean is 88 mm. But the 5th percentile 18 year old is only 61 mm.</li><li><strong>Area of TOOL representing chest breadth (300 mm):</strong> The chest breadth of 12 years, 95th percentile: 265 mm; Maximum head diameter (chin to back of head) 12 years, 95th percentile: 256 mm;</li><li><strong>Area of TOOL representing head breadth (60 mm):</strong></li><li><strong>Jaw breadth 0-3 months, 5th percentile 57 mm;</strong></li><li><strong>Face breadth, frontal (brow ridges) 2 years, 5th percentile 73 mm; 12 years old 79 mm.</strong></li><li><strong>For slipping out of bed feet first:</strong> Chest depth 0 – 3 months 5th percentile 80 mm, 3rd percentile girl 0-2 months from Netherlands 61 mm</li></ol>"
 }

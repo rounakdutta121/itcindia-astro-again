@@ -12,8 +12,8 @@
     "/images/page-sections/shipping-and-transportation-of-module-package-units-s6.webp"
   ],
   "category": "mechanical",
-  "action": "EXPAND",
-  "note": "180 | thin, in both sitemaps | LOW: expand; list once in sitemap",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "shipping-and-transportation-of-module-package-units",
   "path": "/shipping-and-transportation-of-module-package-units/",
   "source": "https://www.itcindia.org/shipping-and-transportation-of-module-package-units/",
@@ -29,7 +29,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/shipping-and-transportation-of-module-package-units/a67b727ed164.jpg",
+          "alt": "shipping-and-transportation-of-module-package-units"
+        }
+      ]
     },
     {
       "heading": "What this standard includes:",
@@ -61,14 +66,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/shipping-and-transportation-of-module-package-units/04159015ecff.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/shipping-and-transportation-of-module-package-units/a67b727ed164.jpg",
+      "alt": "shipping-and-transportation-of-module-package-units"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/shipping-and-transportation-of-module-package-units/04159015ecff.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/shipping-and-transportation-of-module-package-units/a67b727ed164.jpg",
+      "alt": "shipping-and-transportation-of-module-package-units"
     }
   ],
   "relatedLinks": [
@@ -181,5 +186,6 @@
   "ogImage": "/og/shipping-and-transportation-of-module-package-units.jpg",
   "heroAlt": "Unmarked cartons stacked on a pallet for transport testing",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h2>IEC 62759-1: Shipping and Transportation of Module Package Units</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/shipping-and-transportation-of-module-package-units/a67b727ed164.jpg\" alt=\"shipping-and-transportation-of-module-package-units\" /><figcaption>shipping-and-transportation-of-module-package-units</figcaption></figure>\n<p>The transportation and shipping of module package units (MPUs) can be challenging due to the sensitive nature of these components. In order to reduce the risk of damage during transport, the testing lab conducts testing as per the standardized practices for MPU transportation and shipping based on IEC 62759-1: Summarized Standards and Guidelines for Transportation and Shipping of Module Package Units.</p>\n<h2>What this standard includes:</h2>\n<p>The standard IEC 62759 describes ways for the simulation of transportation of package units of modules and combined subsequent environmental impacts.</p>\n<h2>How testing is performed?</h2>\n<p>This standard is designed so that its test sequence in testing lab can co-ordinate with those of IEC 61215 or IEC 61646, so that a single set of selected samples may be used to perform both the transportation simulation and performance evaluation of a module design.</p>\n<h2>Where this standard is applied?</h2>\n<p>This standard applies to photovoltaic modules, but may also be used as a basis for testing of CPV modules and assemblies.</p>\n<h2></h2>"
 }

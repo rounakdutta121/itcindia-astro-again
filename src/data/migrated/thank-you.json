@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "60 | thin | NOINDEX (keep live)",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "thank-you",
   "path": "/thank-you/",
   "source": "https://www.itcindia.org/thank-you/",
@@ -23,7 +23,7 @@
   "description": "Institute Of Testing & Certification India Pvt. Ltd You have successfully subscribed to the newsletter. You’ll receive a confirmation email in few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.Thank you for reading this…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "You have successfully subscribed to the newsletter. You’ll receive a confirmation email in few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder."
       ],
@@ -141,5 +141,6 @@
   "wpType": "page",
   "datePublished": "2015-04-10T06:37:51+00:00",
   "dateModified": "2020-11-25T08:55:07+00:00",
-  "heroAlt": "Sample submission desk at ITC India laboratory – Thank You"
+  "heroAlt": "Sample submission desk at ITC India laboratory – Thank You",
+  "contentHtml": "<p>You have successfully subscribed to the newsletter. You’ll receive a confirmation email in few minutes. Please follow the link in it to confirm your subscription. If the email takes more than 15 minutes to appear in your mailbox, please check your spam folder.</p>"
 }

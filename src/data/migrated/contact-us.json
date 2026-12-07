@@ -16,11 +16,13 @@
   "wpType": "page",
   "datePublished": "2015-03-18T10:56:01+00:00",
   "dateModified": "2020-11-18T07:17:31+00:00",
-  "contentHtml": "<p>Talk to our test engineers about your product. Share the product name, the standard (if known) and the target market, and we'll reply with the scope, timeline and a quotation.</p>\n<h2>ITC India Pvt Ltd</h2>\n<p>Plot No. 146, JLPL Industrial Area, Sector 82, Mohali, Punjab 160062, India</p>\n<ul>\n<li>Phone and WhatsApp: <a href=\"tel:+919316473033\">+91 93164 73033</a></li>\n<li>Email: <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></li>\n</ul>\n<h2>Send a testing inquiry</h2>\n<p>For a quotation, send us your product details on the <a href=\"/inquiry/\">testing inquiry page</a>, or email them with the datasheet to <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>.</p>\n<h2>Other help</h2>\n<ul>\n<li><a href=\"/customer-support/\">Customer support</a>: test report copies, sample status, invoices and changes to an ongoing job</li>\n<li><a href=\"/jobs/\">Careers at ITC India</a></li>\n</ul>",
+  "contentHtml": "<ul></ul>",
   "contentSource": "SEO handover doc (main page texts) via scripts/write-main-pages.mjs",
   "heroAlt": "Laboratory front desk with a telephone and a blank visitor card",
   "heroPortrait": "/images/page-heroes/contact-us.webp",
   "ogImage": "/og/contact-us.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "scrapedImages": [],
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org"
 }

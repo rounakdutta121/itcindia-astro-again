@@ -12,8 +12,8 @@
     "/images/page-sections/luminance-radiance-illuminance-and-irradiance-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "0 / 2 | 113 | long title, thin, 2 img no alt | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "luminance-radiance-illuminance-and-irradiance",
   "path": "/luminance-radiance-illuminance-and-irradiance/",
   "source": "https://www.itcindia.org/luminance-radiance-illuminance-and-irradiance/",
@@ -23,25 +23,41 @@
   "description": "Difference Between Luminance, radiance , illuminance and irradiance, ITC India is a leading testing hub for Light testing as per BIS / IEC standards.",
   "sections": [
     {
-      "heading": "Overview",
-      "paragraphs": [
-        "These terms are generally very confusing …. we have explained these terms in a tabular form as are easier to understand.Thank you for reading this post, don't forget to subscribe! ITC India is a leading testing hub for Light testing as per BIS / IEC standards. With highly accurate equipment, engineers and infrastructure made possible to get all the approvals. We have many types of spectroradiometer with different Optical probes to measure the above-said parameters. We have the facility to provide the test report with in 24 hours , So pick up your mobile and connect with us or write the enquiries on info@itcindia@itcindi.org URL: www.itcindia.org"
-      ],
+      "heading": "",
+      "paragraphs": [],
       "bullets": [],
-      "tables": [],
-      "images": []
+      "tables": [
+        {
+          "headers": [
+            "These terms are generally very confusing …. we have explained these terms in a tabular form as are easier to understand.Thank you for reading this post, don't forget to subscribe! ITC India is a leading testing hub for Light testing as per BIS / IEC standards. With highly accurate equipment, engineers and infrastructure made possible to get all the approvals. We have many types of spectroradiometer with different Optical probes to measure the above-said parameters. We have the facility to provide the test report with in 24 hours , So pick up your mobile and connect with us or write the enquiries on info@itcindia@itcindi.org URL: www.itcindia.org"
+          ],
+          "rows": [
+            [
+              "",
+              "",
+              ""
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/migrated/luminance-radiance-illuminance-and-irradiance/af1df7fc1fe4.jpg",
+          "alt": "luminance-radiance-illuminance-and-irradiance"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/luminance-radiance-illuminance-and-irradiance/3403fbb17c5f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/luminance-radiance-illuminance-and-irradiance/af1df7fc1fe4.jpg",
+      "alt": "luminance-radiance-illuminance-and-irradiance"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/luminance-radiance-illuminance-and-irradiance/3403fbb17c5f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/luminance-radiance-illuminance-and-irradiance/af1df7fc1fe4.jpg",
+      "alt": "luminance-radiance-illuminance-and-irradiance"
     }
   ],
   "relatedLinks": [],
@@ -55,5 +71,6 @@
   "datePublished": "2019-02-16T05:00:29+00:00",
   "dateModified": "2019-05-24T08:48:39+00:00",
   "ogImage": "/wp-content/uploads/2019/02/Difference-Between-Luminance-radiance-illuminance-and-irradiance.webp",
-  "heroAlt": "Photometric test of an LED luminaire – Difference Between Luminance, radiance , illuminance and irradiance"
+  "heroAlt": "Photometric test of an LED luminaire – Difference Between Luminance, radiance , illuminance and irradiance",
+  "contentHtml": "<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"5\"><span>These terms are generally very confusing …. we have explained these terms in a tabular form as are easier to understand.</span><p></p>Thank you for reading this post, don't forget to subscribe!\n<p><span>ITC India is a leading testing hub for Light testing as per BIS / IEC standards. With highly accurate </span>equipment<span>, </span>engineers and<span> infrastructure made possible to get all the approvals. We have many types of spectroradiometer with different Optical probes to measure the </span>above-said<span> parameters. We have the facility to provide the test report with in 24 </span>hours ,<span> So pick up your mobile and connect with us or write the enquiries on <a href=\"mailto:info@itcindia@itcindi.org\">info@itcindia@itcindi.org</a>&nbsp;URL: <a href=\"https://www.itcindia.org\">www.itcindia.org</a></span></p></td>\n</tr>\n<tr>\n<td rowspan=\"2\"></td>\n<td colspan=\"2\"></td>\n<td colspan=\"2\"></td>\n</tr>\n</tbody>\n</table></div>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/luminance-radiance-illuminance-and-irradiance/af1df7fc1fe4.jpg\" alt=\"luminance-radiance-illuminance-and-irradiance\" /><figcaption>luminance-radiance-illuminance-and-irradiance</figcaption></figure>"
 }

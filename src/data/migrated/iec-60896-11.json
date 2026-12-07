@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "401 | no meta, no H2 | LOW: add meta, H2s",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60896-11",
   "path": "/iec-60896-11/",
   "source": "https://www.itcindia.org/iec-60896-11/",
@@ -23,7 +23,31 @@
   "description": "IEC 60896 -11 STATIONARY LEAD – ACID BATTERIES PART 11 : VENTED TYPES GENERAL REQUIREMENTS AND METHODS OF TESTS Thank you for reading this post, don't forget to subscribe! Itc India Pvt Ltd is a testing and certification company which is well known for its excellent track record for the best customer satisfaction. We have…Read More+",
   "sections": [
     {
-      "heading": "PART 11 : VENTED TYPES: GENERAL REQUIREMENTS AND METHODS OF TESTS",
+      "heading": "IEC 60896 -11",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "STATIONARY LEAD – ACID BATTERIES",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "PART 11 : VENTED TYPES",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "GENERAL REQUIREMENTS AND METHODS OF TESTS",
       "paragraphs": [
         "Itc India Pvt Ltd is a testing and certification company which is well known for its excellent track record for the best customer satisfaction. We have never compromised on the quality and the services that we provide to our customer. We believe in keeping the customers happy and providing those services at a very competent price. We have an excellent staffs who will guide you with their best ideas by keeping in constant touch with your company and informing about the market trends.",
         "These vented lead acid batteries are also known as flooded or sealable or wet cell batteries. These batteries have terminals- negative terminal and positive terminal on their top or sides along with vent caps on their tops.",
@@ -70,51 +94,25 @@
           ]
         }
       ],
-      "images": []
-    },
-    {
-      "heading": "Vented Lead Acid Batteries: –",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 5
-    },
-    {
-      "heading": "Scope: –",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 5
-    },
-    {
-      "heading": "IEC 60896 -11",
-      "level": 3,
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "STATIONARY LEAD – ACID BATTERIES",
-      "level": 3,
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60896-11/46a889ff80be.jpg",
+          "alt": "IEC 60896 -11"
+        }
+      ],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60896-11/51c78c356994.webp",
-      "alt": "Stationary lead-acid battery cells in transparent cases, tested to IEC 60896-11"
+      "src": "/images/migrated/iec-60896-11/46a889ff80be.jpg",
+      "alt": "IEC 60896 -11"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60896-11/51c78c356994.webp",
-      "alt": "Stationary lead-acid battery cells in transparent cases, tested to IEC 60896-11"
+      "src": "/images/migrated/iec-60896-11/46a889ff80be.jpg",
+      "alt": "IEC 60896 -11"
     }
   ],
   "relatedLinks": [],
@@ -130,5 +128,6 @@
   "ogImage": "/og/iec-60896-11.jpg",
   "heroAlt": "Vented stationary lead-acid cells wired for a capacity test",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h3>IEC 60896 -11</h3>\n<h3>STATIONARY LEAD – ACID BATTERIES</h3>\n<h3>PART 11 : VENTED TYPES</h3>\n<h3>GENERAL REQUIREMENTS AND METHODS OF TESTS</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60896-11/46a889ff80be.jpg\" alt=\"IEC 60896 -11\" /><figcaption>IEC 60896 -11</figcaption></figure>\n<p>Itc India Pvt Ltd is a testing and certification company which is well known for its excellent track record for the best customer satisfaction. We have never compromised on the quality and the services that we provide to our customer. We believe in keeping the customers happy and providing those services at a very competent price. We have an excellent staffs who will guide you with their best ideas by keeping in constant touch with your company and informing about the market trends.</p>\n<h5>Vented Lead Acid Batteries: –</h5>\n<p>These vented lead acid batteries are also known as flooded or sealable or wet cell batteries. These batteries have terminals- negative terminal and positive terminal on their top or sides along with vent caps on their tops.</p>\n<h5>Scope: –</h5>\n<p>This segment of IEC standard is related to lead- acid cells and batteries those are particularly workable in fixed locations, which means that these batteries cannot be moved from one place to another. These batteries are permanently connected to the load and the d.c. power supply.</p>\n<p>The designing of the cells and batteries shall be in such a way that they are able to withstand all the mechanical stresses during hauling, packing, handling etc.</p>\n<p><strong>Many other tests that comes under this standard are:-</strong></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td>\n<p><strong>Cl. No.</strong></p>\n</td>\n<td>\n<p><strong>Test Name</strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>14</p>\n</td>\n<td>\n<p>Capacity (240 h, 120h , 48h, 10 h, 8 h, 3 h, 1 h, 0,5 h)</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>15</p>\n</td>\n<td>\n<p>Suitability for floating battery operation</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>16</p>\n</td>\n<td>\n<p>Endurance in cycles</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>17</p>\n</td>\n<td>\n<p>Endurance in overcharge</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>18</p>\n</td>\n<td>\n<p>Charge retention</p>\n</td>\n</tr>\n<tr>\n<td>19</td>\n<td>\n<p>Short-circuit current and internal resistance</p>\n</td>\n</tr>\n</tbody>\n</table></div>\n<p>Tests like <strong>endurance test</strong> are typically done so as ensure that the stationary cells and batteries are able to hold on against the load and be able to endure it for a long period of time. So, basically in endurance test charging and discharging cycles are done on the battery</p>\n<p><strong>Capacity test</strong> is done to ensure whatsoever is claimed by the manufacturer is available or not.</p>\n<p>The other test like <strong>charge retention test</strong> helps us to see the strength of the charge present in battery if we put it in idle condition.</p>\n<p>Some of the measuring instruments that are used while performing the other tests are voltmeter, ammeter, thermometer, hydrometers etc.</p>"
 }

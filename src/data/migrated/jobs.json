@@ -14,7 +14,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "787 | no meta | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "jobs",
   "path": "/jobs/",
   "source": "https://www.itcindia.org/jobs/",
@@ -46,43 +46,99 @@
       "images": []
     },
     {
-      "heading": "Finance & Accounts",
+      "heading": "Engineering & Technical",
       "paragraphs": [],
       "bullets": [
-        "Administration"
+        "Electronics Engineers",
+        "Electrical Engineers",
+        "Mechanical Engineers",
+        "Testing Engineers",
+        "Calibration Engineers",
+        "Certification Engineers",
+        "Laboratory Engineers",
+        "Quality Assurance Engineers"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "Customer Support",
+      "heading": "Research & Compliance",
+      "paragraphs": [],
+      "bullets": [
+        "Product Testing Specialists",
+        "Regulatory Compliance Executives",
+        "Technical Documentation Engineers",
+        "Standards & Certification Professionals"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Sales & Marketing",
+      "paragraphs": [],
+      "bullets": [
+        "Business Development Executives",
+        "Sales Executives",
+        "Sales & Marketing Executives",
+        "Digital Marketing Executives",
+        "SEO Executives",
+        "Marketing Coordinators",
+        "Lead Generation Executives",
+        "Client Relationship Executives",
+        "Business Development Managers"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Corporate Functions",
       "paragraphs": [
         "At ITC India Pvt. Ltd., we are committed to developing the next generation of engineers and professionals through our 6-Month Industrial Training & Internship Program. Designed for Diploma, B.Tech, B.E., M.Tech, B.Sc., M.Sc., MBA, BBA, and other eligible students and fresh graduates, the program combines classroom knowledge with practical industrial experience.",
-        "Unlike conventional internships, our trainees actively participate in live projects and day-to-day laboratory operations under the guidance of experienced engineers and technical experts. This hands-on approach enables participants to understand industry practices, testing methodologies, quality systems, and regulatory compliance while working in a professional environment."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Business Development & Client Communication",
-      "paragraphs": [
+        "Unlike conventional internships, our trainees actively participate in live projects and day-to-day laboratory operations under the guidance of experienced engineers and technical experts. This hands-on approach enables participants to understand industry practices, testing methodologies, quality systems, and regulatory compliance while working in a professional environment.",
+        "Interns receive practical exposure to:",
         "Throughout the six-month program, interns develop technical knowledge, analytical thinking, communication skills, teamwork, and problem-solving abilities, making them industry-ready professionals."
       ],
       "bullets": [
+        "Human Resources",
+        "Finance & Accounts",
+        "Administration",
+        "Customer Support",
+        "Electrical Safety Testing",
+        "EMC & EMI Testing",
+        "Photometric Testing (LM-79)",
+        "Ingress Protection (IP) Testing",
+        "Battery Testing",
+        "Mechanical & Environmental Testing",
+        "UV Light Testing",
+        "Calibration & Laboratory Quality Systems",
+        "BIS, IEC, IS, ISO, and International Standards",
+        "Technical Documentation & Test Reporting",
+        "Business Development & Client Communication",
         "Digital Marketing & Lead Generation (for marketing interns)"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "Mode: Full-Time, On-Site",
+      "heading": "Program Details",
       "paragraphs": [
         "Our workplace is built on collaboration, innovation, and continuous improvement. Employees and interns work in a modern laboratory environment equipped with advanced testing facilities while learning from experienced professionals. We encourage curiosity, reward performance, and provide opportunities for continuous professional development.",
         "Whether you’re testing next-generation products, helping clients achieve regulatory compliance, or driving business growth through sales and marketing, you’ll be part of a team committed to quality and excellence.",
-        "Our recruitment process is simple, transparent, and designed to identify passionate individuals who are eager to learn and grow."
+        "Our recruitment process is simple, transparent, and designed to identify passionate individuals who are eager to learn and grow.",
+        "We welcome individuals who are:",
+        "Whether you’re looking for a full-time career or a 6-Month Industrial Training & Internship, ITC India Pvt. Ltd. offers the opportunity to gain valuable industry experience, work with advanced technologies, and build a successful future.",
+        "Become part of an organization trusted for quality, innovation, and technical excellence.",
+        "Apply Today",
+        "Email: trg@itcindia.org",
+        "📍 ITC India Pvt. Ltd. Sector 82, Mohali, Punjab, India"
       ],
       "bullets": [
+        "Duration: 6 Months",
+        "Mode: Full-Time, On-Site",
         "Location: ITC India Pvt. Ltd., Sector 82, Mohali, Punjab",
         "Mentorship: Learn directly from experienced engineers and industry professionals",
         "Live Projects: Gain practical exposure through real industrial assignments",
@@ -91,18 +147,7 @@
         "HR reviews your profile based on the role requirements.",
         "Shortlisted candidates attend HR and technical interviews.",
         "Selected candidates receive an offer letter.",
-        "Begin your journey with a structured onboarding and training program."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "We welcome individuals who are",
-      "paragraphs": [
-        "Whether you’re looking for a full-time career or a 6-Month Industrial Training & Internship, ITC India Pvt. Ltd. offers the opportunity to gain valuable industry experience, work with advanced technologies, and build a successful future.",
-        "Become part of an organization trusted for quality, innovation, and technical excellence."
-      ],
-      "bullets": [
+        "Begin your journey with a structured onboarding and training program.",
         "Passionate about learning and innovation",
         "Technically skilled and eager to grow",
         "Strong communicators and team players",
@@ -111,17 +156,8 @@
         "Ready to contribute in a dynamic and fast-paced environment"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Apply Today",
-      "paragraphs": [
-        "📧 Email: trg@itcindia.org",
-        "📍 ITC India Pvt. Ltd. Sector 82, Mohali, Punjab, India"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -234,6 +270,6 @@
   "datePublished": "2026-10-10T06:28:53+00:00",
   "dateModified": "2026-10-10T06:34:17+00:00",
   "heroAlt": "Engineers in a technical training session at ITC India – Careers at ITC India",
-  "contentHtml": "\n<h2 class=\"wp-block-heading\"><a></a> <strong>Build Your Future with a Leader in Testing, Compliance &amp; Innovation</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">At <strong>ITC India Pvt. Ltd.</strong>, we don&#8217;t just offer jobs—we build careers. As a <strong>NABL-accredited Testing &amp; Calibration Laboratory</strong> headquartered in <strong>Sector 82, Mohali, Punjab</strong>, we are committed to delivering world-class testing, calibration, certification, and compliance solutions for industries across India and global markets. Recognized by the <strong>Bureau of Indian Standards (BIS)</strong> and trusted by leading manufacturers, importers, and innovators, we provide an exciting environment where talented individuals can learn, innovate, and grow.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Whether you are an experienced professional, a recent graduate, or a student looking for industrial training, ITC India Pvt. Ltd. offers opportunities to work with advanced technologies, experienced mentors, and real-world projects that make a meaningful impact.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><a></a> <strong>Why Join ITC India Pvt. Ltd.?</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Joining ITC India means becoming part of a team that values <strong>technical excellence, innovation, integrity, and continuous learning</strong>. Our employees work with state-of-the-art laboratory infrastructure and internationally recognized testing standards while collaborating with experienced engineers, quality professionals, and business leaders.</p>\n\n\n\n<p class=\"wp-block-paragraph\">From Electrical Safety, EMC &amp; EMI, Photometric, Battery, Environmental, UV, Solar, and IP Testing to Certification, Calibration, Business Development, and Quality Assurance, every department contributes to delivering reliable solutions that meet global regulatory requirements.</p>\n\n\n\n<p class=\"wp-block-paragraph\">At ITC India, you&#8217;ll gain practical experience, develop technical expertise, enhance your professional skills, and build a rewarding long-term career in a collaborative and growth-oriented environment.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><a></a> <strong>Career Opportunities</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We regularly hire talented professionals across multiple departments, including:</p>\n\n\n\n<h3 class=\"wp-block-heading\"><a></a> <strong>Engineering &amp; Technical</strong></h3>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Electronics Engineers</li>\n\n\n\n<li>Electrical Engineers</li>\n\n\n\n<li>Mechanical Engineers</li>\n\n\n\n<li>Testing Engineers</li>\n\n\n\n<li>Calibration Engineers</li>\n\n\n\n<li>Certification Engineers</li>\n\n\n\n<li>Laboratory Engineers</li>\n\n\n\n<li>Quality Assurance Engineers</li>\n</ul>\n\n\n\n<h3 class=\"wp-block-heading\"><a></a> <strong>Research &amp; Compliance</strong></h3>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Product Testing Specialists</li>\n\n\n\n<li>Regulatory Compliance Executives</li>\n\n\n\n<li>Technical Documentation Engineers</li>\n\n\n\n<li>Standards &amp; Certification Professionals</li>\n</ul>\n\n\n\n<h3 class=\"wp-block-heading\"><a></a> <strong>Sales &amp; Marketing</strong></h3>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Business Development Executives</li>\n\n\n\n<li>Sales Executives</li>\n\n\n\n<li>Sales &amp; Marketing Executives</li>\n\n\n\n<li>Digital Marketing Executives</li>\n\n\n\n<li>SEO Executives</li>\n\n\n\n<li>Marketing Coordinators</li>\n\n\n\n<li>Lead Generation Executives</li>\n\n\n\n<li>Client Relationship Executives</li>\n\n\n\n<li>Business Development Managers</li>\n</ul>\n\n\n\n<h3 class=\"wp-block-heading\"><a></a> <strong>Corporate Functions</strong></h3>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Human Resources</li>\n\n\n\n<li>Finance &amp; Accounts</li>\n\n\n\n<li>Administration</li>\n\n\n\n<li>Customer Support</li>\n</ul>\n\n\n\n<h2 class=\"wp-block-heading\"><a></a> <strong>6-Month Industrial Training &amp; Internship Program</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">At ITC India Pvt. Ltd., we are committed to developing the next generation of engineers and professionals through our <strong>6-Month Industrial Training &amp; Internship Program</strong>. Designed for <strong>Diploma, B.Tech, B.E., M.Tech, B.Sc., M.Sc., MBA, BBA</strong>, and other eligible students and fresh graduates, the program combines classroom knowledge with practical industrial experience.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Unlike conventional internships, our trainees actively participate in live projects and day-to-day laboratory operations under the guidance of experienced engineers and technical experts. This hands-on approach enables participants to understand industry practices, testing methodologies, quality systems, and regulatory compliance while working in a professional environment.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Interns receive practical exposure to:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Electrical Safety Testing</li>\n\n\n\n<li>EMC &amp; EMI Testing</li>\n\n\n\n<li>Photometric Testing (LM-79)</li>\n\n\n\n<li>Ingress Protection (IP) Testing</li>\n\n\n\n<li>Battery Testing</li>\n\n\n\n<li>Mechanical &amp; Environmental Testing</li>\n\n\n\n<li>UV Light Testing</li>\n\n\n\n<li>Calibration &amp; Laboratory Quality Systems</li>\n\n\n\n<li>BIS, IEC, IS, ISO, and International Standards</li>\n\n\n\n<li>Technical Documentation &amp; Test Reporting</li>\n\n\n\n<li>Business Development &amp; Client Communication</li>\n\n\n\n<li>Digital Marketing &amp; Lead Generation (for marketing interns)</li>\n</ul>\n\n\n\n<p class=\"wp-block-paragraph\">Throughout the six-month program, interns develop technical knowledge, analytical thinking, communication skills, teamwork, and problem-solving abilities, making them industry-ready professionals.</p>\n\n\n\n<h3 class=\"wp-block-heading\"><a></a> <strong>Program Details</strong></h3>\n\n\n\n<ul class=\"wp-block-list\">\n<li><strong>Duration:</strong> 6 Months</li>\n\n\n\n<li><strong>Mode:</strong> Full-Time, On-Site</li>\n\n\n\n<li><strong>Location:</strong> ITC India Pvt. Ltd., Sector 82, Mohali, Punjab</li>\n\n\n\n<li><strong>Mentorship:</strong> Learn directly from experienced engineers and industry professionals</li>\n\n\n\n<li><strong>Live Projects:</strong> Gain practical exposure through real industrial assignments</li>\n\n\n\n<li><strong>Certification:</strong> Industrial Training &amp; Internship Completion Certificate upon successful completion</li>\n</ul>\n\n\n\n<h2 class=\"wp-block-heading\"><a></a> <strong>Life at ITC India</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Our workplace is built on collaboration, innovation, and continuous improvement. Employees and interns work in a modern laboratory environment equipped with advanced testing facilities while learning from experienced professionals. We encourage curiosity, reward performance, and provide opportunities for continuous professional development.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Whether you&#8217;re testing next-generation products, helping clients achieve regulatory compliance, or driving business growth through sales and marketing, you&#8217;ll be part of a team committed to quality and excellence.</p>\n\n\n\n<h2 class=\"wp-block-heading\"><a></a> <strong>Our Hiring Process</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Our recruitment process is simple, transparent, and designed to identify passionate individuals who are eager to learn and grow.</p>\n\n\n\n<ol class=\"wp-block-list\">\n<li>Submit your application and updated resume.</li>\n\n\n\n<li>HR reviews your profile based on the role requirements.</li>\n\n\n\n<li>Shortlisted candidates attend HR and technical interviews.</li>\n\n\n\n<li>Selected candidates receive an offer letter.</li>\n\n\n\n<li>Begin your journey with a structured onboarding and training program.</li>\n</ol>\n\n\n\n<h2 class=\"wp-block-heading\"><a></a> <strong>Who We&#8217;re Looking For</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">We welcome individuals who are:</p>\n\n\n\n<ul class=\"wp-block-list\">\n<li>Passionate about learning and innovation</li>\n\n\n\n<li>Technically skilled and eager to grow</li>\n\n\n\n<li>Strong communicators and team players</li>\n\n\n\n<li>Customer-focused and solution-oriented</li>\n\n\n\n<li>Professional, responsible, and committed to quality</li>\n\n\n\n<li>Ready to contribute in a dynamic and fast-paced environment</li>\n</ul>\n\n\n\n<h2 class=\"wp-block-heading\"><a></a> <strong>Join Our Team</strong></h2>\n\n\n\n<p class=\"wp-block-paragraph\">Whether you&#8217;re looking for a full-time career or a <strong>6-Month Industrial Training &amp; Internship</strong>, ITC India Pvt. Ltd. offers the opportunity to gain valuable industry experience, work with advanced technologies, and build a successful future.</p>\n\n\n\n<p class=\"wp-block-paragraph\">Become part of an organization trusted for quality, innovation, and technical excellence.</p>\n\n\n\n<p class=\"wp-block-paragraph\"><strong>Apply Today</strong></p>\n\n\n\n<p class=\"wp-block-paragraph\">📧 <strong>Email:</strong> trg@itcindia.org</p>\n\n\n\n<p class=\"wp-block-paragraph\">📍 <strong>ITC India Pvt. Ltd.<br /></strong>Sector 82, Mohali, Punjab, India</p>\n",
+  "contentHtml": "<h2>Build Your Future with a Leader in Testing, Compliance & Innovation</h2>\n<p>At <strong>ITC India Pvt. Ltd.</strong>, we don’t just offer jobs—we build careers. As a <strong>NABL-accredited Testing &amp; Calibration Laboratory</strong> headquartered in <strong>Sector 82, Mohali, Punjab</strong>, we are committed to delivering world-class testing, calibration, certification, and compliance solutions for industries across India and global markets. Recognized by the <strong>Bureau of Indian Standards (BIS)</strong> and trusted by leading manufacturers, importers, and innovators, we provide an exciting environment where talented individuals can learn, innovate, and grow.</p>\n<p>Whether you are an experienced professional, a recent graduate, or a student looking for industrial training, ITC India Pvt. Ltd. offers opportunities to work with advanced technologies, experienced mentors, and real-world projects that make a meaningful impact.</p>\n<h2>Why Join ITC India Pvt. Ltd.?</h2>\n<p>Joining ITC India means becoming part of a team that values <strong>technical excellence, innovation, integrity, and continuous learning</strong>. Our employees work with state-of-the-art laboratory infrastructure and internationally recognized testing standards while collaborating with experienced engineers, quality professionals, and business leaders.</p>\n<p>From Electrical Safety, EMC &amp; EMI, Photometric, Battery, Environmental, UV, Solar, and IP Testing to Certification, Calibration, Business Development, and Quality Assurance, every department contributes to delivering reliable solutions that meet global regulatory requirements.</p>\n<p>At ITC India, you’ll gain practical experience, develop technical expertise, enhance your professional skills, and build a rewarding long-term career in a collaborative and growth-oriented environment.</p>\n<p>We regularly hire talented professionals across multiple departments, including:</p>\n<h3>Engineering & Technical</h3>\n<ul><li><strong>Electronics Engineers</strong></li><li><strong>Electrical Engineers</strong></li><li><strong>Mechanical Engineers</strong></li><li><strong>Testing Engineers</strong></li><li><strong>Calibration Engineers</strong></li><li><strong>Certification Engineers</strong></li><li><strong>Laboratory Engineers</strong></li><li><strong>Quality Assurance Engineers</strong></li></ul>\n<h3>Research & Compliance</h3>\n<ul><li><strong>Product Testing Specialists</strong></li><li><strong>Regulatory Compliance Executives</strong></li><li><strong>Technical Documentation Engineers</strong></li><li><strong>Standards & Certification Professionals</strong></li></ul>\n<h3>Sales & Marketing</h3>\n<ul><li><strong>Business Development Executives</strong></li><li><strong>Sales Executives</strong></li><li><strong>Sales & Marketing Executives</strong></li><li><strong>Digital Marketing Executives</strong></li><li><strong>SEO Executives</strong></li><li><strong>Marketing Coordinators</strong></li><li><strong>Lead Generation Executives</strong></li><li><strong>Client Relationship Executives</strong></li><li><strong>Business Development Managers</strong></li></ul>\n<h3>Corporate Functions</h3>\n<ul><li><strong>Human Resources</strong></li><li><strong>Finance & Accounts</strong></li><li><strong>Administration</strong></li><li><strong>Customer Support</strong></li></ul>\n<p>At ITC India Pvt. Ltd., we are committed to developing the next generation of engineers and professionals through our <strong>6-Month Industrial Training &amp; Internship Program</strong>. Designed for <strong>Diploma, B.Tech, B.E., M.Tech, B.Sc., M.Sc., MBA, BBA</strong>, and other eligible students and fresh graduates, the program combines classroom knowledge with practical industrial experience.</p>\n<p>Unlike conventional internships, our trainees actively participate in live projects and day-to-day laboratory operations under the guidance of experienced engineers and technical experts. This hands-on approach enables participants to understand industry practices, testing methodologies, quality systems, and regulatory compliance while working in a professional environment.</p>\n<p>Interns receive practical exposure to:</p>\n<ul><li><strong>Electrical Safety Testing</strong></li><li><strong>EMC & EMI Testing</strong></li><li><strong>Photometric Testing (LM-79)</strong></li><li><strong>Ingress Protection (IP) Testing</strong></li><li><strong>Battery Testing</strong></li><li><strong>Mechanical & Environmental Testing</strong></li><li><strong>UV Light Testing</strong></li><li><strong>Calibration & Laboratory Quality Systems</strong></li><li><strong>BIS, IEC, IS, ISO, and International Standards</strong></li><li><strong>Technical Documentation & Test Reporting</strong></li><li><strong>Business Development & Client Communication</strong></li><li><strong>Digital Marketing & Lead Generation (for marketing interns)</strong></li></ul>\n<p>Throughout the six-month program, interns develop technical knowledge, analytical thinking, communication skills, teamwork, and problem-solving abilities, making them industry-ready professionals.</p>\n<h3>Program Details</h3>\n<ul><li><strong>Duration:</strong> 6 Months</li><li><strong>Mode:</strong> Full-Time, On-Site</li><li><strong>Location:</strong> ITC India Pvt. Ltd., Sector 82, Mohali, Punjab</li><li><strong>Mentorship:</strong> Learn directly from experienced engineers and industry professionals</li><li><strong>Live Projects:</strong> Gain practical exposure through real industrial assignments</li><li><strong>Certification:</strong> Industrial Training &amp; Internship Completion Certificate upon successful completion</li></ul>\n<p>Our workplace is built on collaboration, innovation, and continuous improvement. Employees and interns work in a modern laboratory environment equipped with advanced testing facilities while learning from experienced professionals. We encourage curiosity, reward performance, and provide opportunities for continuous professional development.</p>\n<p>Whether you’re testing next-generation products, helping clients achieve regulatory compliance, or driving business growth through sales and marketing, you’ll be part of a team committed to quality and excellence.</p>\n<p>Our recruitment process is simple, transparent, and designed to identify passionate individuals who are eager to learn and grow.</p>\n<ol><li><strong>Submit your application and updated resume.</strong></li><li><strong>HR reviews your profile based on the role requirements.</strong></li><li><strong>Shortlisted candidates attend HR and technical interviews.</strong></li><li><strong>Selected candidates receive an offer letter.</strong></li><li><strong>Begin your journey with a structured onboarding and training program.</strong></li></ol>\n<p>We welcome individuals who are:</p>\n<ul><li><strong>Passionate about learning and innovation</strong></li><li><strong>Technically skilled and eager to grow</strong></li><li><strong>Strong communicators and team players</strong></li><li><strong>Customer-focused and solution-oriented</strong></li><li><strong>Professional, responsible, and committed to quality</strong></li><li><strong>Ready to contribute in a dynamic and fast-paced environment</strong></li></ul>\n<p>Whether you’re looking for a full-time career or a <strong>6-Month Industrial Training &amp; Internship</strong>, ITC India Pvt. Ltd. offers the opportunity to gain valuable industry experience, work with advanced technologies, and build a successful future.</p>\n<p>Become part of an organization trusted for quality, innovation, and technical excellence.</p>\n<p><strong>Apply Today</strong></p>\n<p><strong>Email:</strong> trg@itcindia.org</p>\n<p>📍 <strong>ITC India Pvt. Ltd. </strong>Sector 82, Mohali, Punjab, India</p>",
   "contentSource": "https://www.itcindia.org/jobs/"
 }

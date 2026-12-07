@@ -13,7 +13,7 @@
   ],
   "category": "battery",
   "action": "KEEP",
-  "note": "537 | 6 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "sodium-ion-cell-battery-testing",
   "path": "/sodium-ion-cell-battery-testing/",
   "source": "https://www.itcindia.org/sodium-ion-cell-battery-testing/",
@@ -23,7 +23,7 @@
   "description": "Sodium ion cell/battery testing is an incredibly important process that ensures the safety and reliability of sodium-ion batteries.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "The sodium ion cell! This innovative technology is quickly gaining popularity as it offers longer-lasting, more efficient, and eco-friendly energy options. But how do these cells perform in real-world testing scenarios? In this blog post, we’ll delve into the exciting world of Sodium ion cell/battery testing and explore what makes them stand out from traditional lithium-ion batteries."
       ],
@@ -40,14 +40,21 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/sodium-ion-cell-battery-testing/8e19648a294c.jpg",
+          "alt": "Sodium ion cell/battery testing"
+        }
+      ]
     },
     {
       "heading": "How are sodium ion cell/batteries tested?",
       "paragraphs": [
         "Typically, researchers test sodium ion cell/batteries using three methods: charge/discharge, open-circuit voltage, and impedance. Charge/discharge testing determines the battery’s capacity and energy density. The battery is first charged to 100% capacity and then discharged at a constant current until it reaches 0%.",
-        "To calculate the battery’s efficiency, one divides the discharge time by the charge time. Open-circuit voltage testing measures the resting voltage of the battery when it is not being used.",
-        "One can use open-circuit voltage testing to estimate the health of the battery and its potential capacity. One can use impedance testing to measure the resistance of the battery’s electrodes and identify any degradation in the electrodes or issues with electrolyte balance."
+        "To calculate the battery’s efficiency, one divides the discharge time by the charge time.",
+        "Open-circuit voltage testing measures the resting voltage of the battery when it is not being used.",
+        "One can use open-circuit voltage testing to estimate the health of the battery and its potential capacity.",
+        "One can use impedance testing to measure the resistance of the battery’s electrodes and identify any degradation in the electrodes or issues with electrolyte balance."
       ],
       "bullets": [],
       "tables": [],
@@ -56,11 +63,20 @@
     {
       "heading": "What are the benefits of sodium ion cell/batteries?",
       "paragraphs": [
-        "Sodium ion batteries are a type of rechargeable battery that uses sodium ions to store energy. These batteries have several advantages over other types of batteries, including: 1. Higher energy density – Sodium ion batteries can store more energy than lead-acid or nickel-cadmium batteries, making them ideal for use in electric vehicles and other applications where high energy density is required. 2. Lower cost – Sodium ion batteries are less expensive to produce than lithium-ion batteries, making them a more affordable option for consumers. 3. Safer – Sodium ion batteries are less likely to catch fire or explode than lithium-ion batteries, making them a safer option for use in devices and appliances. 4. Environmentally friendly – Sodium ion batteries can be recycled, and their production does not generate hazardous waste like some other types of batteries."
+        "Sodium ion batteries are a type of rechargeable battery that uses sodium ions to store energy. These batteries have several advantages over other types of batteries, including:",
+        "1. Higher energy density – Sodium ion batteries can store more energy than lead-acid or nickel-cadmium batteries, making them ideal for use in electric vehicles and other applications where high energy density is required.",
+        "2. Lower cost – Sodium ion batteries are less expensive to produce than lithium-ion batteries, making them a more affordable option for consumers.",
+        "3. Safer – Sodium ion batteries are less likely to catch fire or explode than lithium-ion batteries, making them a safer option for use in devices and appliances.",
+        "4. Environmentally friendly – Sodium ion batteries can be recycled, and their production does not generate hazardous waste like some other types of batteries."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/sodium-ion-cell-battery-testing/8fb213095020.jpg",
+          "alt": "sodium-ion-cell-battery-testing"
+        }
+      ]
     },
     {
       "heading": "Are there any disadvantages to sodium ion cell/batteries?",
@@ -70,7 +86,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/sodium-ion-cell-battery-testing/dabcaff9c170.jpg",
+          "alt": "sodium-ion-cell-battery-testing"
+        }
+      ]
     },
     {
       "heading": "Conclusion",
@@ -85,38 +106,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/519983492b9d.jpg",
-      "alt": "Green rechargeable battery with recycling symbol among silver cells, showing benefits of sodium-ion batteries"
+      "src": "/images/migrated/sodium-ion-cell-battery-testing/8e19648a294c.jpg",
+      "alt": "Sodium ion cell/battery testing"
     },
     {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/cc86ff1cdb41.webp",
-      "alt": "Rows of cylindrical sodium-ion cells on a battery production line"
+      "src": "/images/migrated/sodium-ion-cell-battery-testing/8fb213095020.jpg",
+      "alt": "sodium-ion-cell-battery-testing"
     },
     {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/86e4ddb1b03e.webp",
-      "alt": "Row of cylindrical cells with a green recyclable battery, representing sodium-ion cell and battery testing"
-    },
-    {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/b9d0326a3a6b.webp",
-      "alt": "Large green-wrapped cylindrical battery cell with terminal end and insulating cap"
+      "src": "/images/migrated/sodium-ion-cell-battery-testing/dabcaff9c170.jpg",
+      "alt": "sodium-ion-cell-battery-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/519983492b9d.jpg",
-      "alt": "Green rechargeable battery with recycling symbol among silver cells, showing benefits of sodium-ion batteries"
+      "src": "/images/migrated/sodium-ion-cell-battery-testing/8e19648a294c.jpg",
+      "alt": "Sodium ion cell/battery testing"
     },
     {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/cc86ff1cdb41.webp",
-      "alt": "Rows of cylindrical sodium-ion cells on a battery production line"
+      "src": "/images/migrated/sodium-ion-cell-battery-testing/8fb213095020.jpg",
+      "alt": "sodium-ion-cell-battery-testing"
     },
     {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/86e4ddb1b03e.webp",
-      "alt": "Row of cylindrical cells with a green recyclable battery, representing sodium-ion cell and battery testing"
-    },
-    {
-      "src": "/images/migrated/sodium-ion-cell-battery-testing/b9d0326a3a6b.webp",
-      "alt": "Large green-wrapped cylindrical battery cell with terminal end and insulating cap"
+      "src": "/images/migrated/sodium-ion-cell-battery-testing/dabcaff9c170.jpg",
+      "alt": "sodium-ion-cell-battery-testing"
     }
   ],
   "relatedLinks": [
@@ -227,5 +240,6 @@
   "datePublished": "2023-03-31T09:03:30+00:00",
   "dateModified": "2023-03-31T09:03:31+00:00",
   "ogImage": "/wp-content/uploads/2023/03/3d-recycle-batteries-1024x805.jpg",
-  "heroAlt": "Sodium-ion cells on a battery cycler – Sodium-ion Cell/Battery Testing"
+  "heroAlt": "Sodium-ion cells on a battery cycler – Sodium-ion Cell/Battery Testing",
+  "contentHtml": "<p>The sodium ion cell! This innovative technology is quickly gaining popularity as it offers longer-lasting, more efficient, and eco-friendly energy options. But how do these cells perform in real-world testing scenarios? In this blog post, we’ll delve into the exciting world of Sodium ion cell/battery testing and explore what makes them stand out from traditional lithium-ion batteries.</p>\n<h2>What is a sodium ion cell/battery?</h2>\n<p>An electrolyte made of sodium ions is used by a sodium ion cell or battery to store and release electricity.</p>\n<p>This type of battery has many advantages over traditional lead-acid batteries, including a longer life span, higher energy density, and lower cost.</p>\n<p>However, sodium ion batteries are not without their challenges; for example, they can be more difficult to recycle than lead-acid batteries.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/sodium-ion-cell-battery-testing/8e19648a294c.jpg\" alt=\"Sodium ion cell/battery testing\" /><figcaption>Sodium ion cell/battery testing</figcaption></figure>\n<h2>How are sodium ion cell/batteries tested?</h2>\n<p>Typically, researchers test sodium ion cell/batteries using three methods: charge/discharge, open-circuit voltage, and impedance. <strong>Charge/discharge testing </strong>determines the battery’s capacity and energy density. The battery is first charged to 100% capacity and then discharged at a constant current until it reaches 0%.</p>\n<p>To calculate the battery’s efficiency, one divides the discharge time by the charge time.</p>\n<p><strong>Open-circuit voltage testing</strong> measures the resting voltage of the battery when it is not being used.</p>\n<p>One can use open-circuit voltage testing to estimate the health of the battery and its potential capacity.</p>\n<p>One can use <strong>impedance testing</strong> to measure the resistance of the battery’s electrodes and identify any degradation in the electrodes or issues with electrolyte balance.</p>\n<h2>What are the benefits of sodium ion cell/batteries?</h2>\n<p>Sodium ion batteries are a type of rechargeable battery that uses sodium ions to store energy. These batteries have several advantages over other types of batteries, including:</p>\n<p><strong>1. Higher energy density</strong> – Sodium ion batteries can store more energy than lead-acid or nickel-cadmium batteries, making them ideal for use in electric vehicles and other applications where high energy density is required.</p>\n<p><strong>2. Lower cost</strong> – Sodium ion batteries are less expensive to produce than lithium-ion batteries, making them a more affordable option for consumers.</p>\n<p><strong>3. Safer </strong>– Sodium ion batteries are less likely to catch fire or explode than lithium-ion batteries, making them a safer option for use in devices and appliances.</p>\n<p><strong>4. Environmentally friendly</strong> – Sodium ion batteries can be recycled, and their production does not generate hazardous waste like some other types of batteries.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/sodium-ion-cell-battery-testing/8fb213095020.jpg\" alt=\"sodium-ion-cell-battery-testing\" /><figcaption>sodium-ion-cell-battery-testing</figcaption></figure>\n<h2>Are there any disadvantages to sodium ion cell/batteries?</h2>\n<p>Sodium ion cell/battery testing have a number of advantages over other types of batteries, but there are also some disadvantages that should be considered. One disadvantage is that sodium ion batteries tend to be more expensive than other types of batteries.</p>\n<p>Another disadvantage is that they can be more difficult to find in stores. Finally, some people may prefer the look and feel of other types of batteries.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/sodium-ion-cell-battery-testing/dabcaff9c170.jpg\" alt=\"sodium-ion-cell-battery-testing\" /><figcaption>sodium-ion-cell-battery-testing</figcaption></figure>\n<h2>Conclusion</h2>\n<p>Sodium ion cell/battery testing is an incredibly important process that ensures the safety and reliability of sodium-ion batteries. While there are many tests available, it is important to select ones that accurately measure the performance of your battery.</p>\n<p>By selecting appropriate tests and conducting them regularly, you can ensure that your battery will be reliable and safe for use in a variety of applications.</p>"
 }

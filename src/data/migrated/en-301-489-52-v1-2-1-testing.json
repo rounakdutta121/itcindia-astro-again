@@ -21,7 +21,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "997 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "en-301-489-52-v1-2-1-testing",
   "path": "/en-301-489-52-v1-2-1-testing/",
   "source": "https://www.itcindia.org/en-301-489-52-v1-2-1-testing/",
@@ -31,40 +31,37 @@
   "description": "EN 301 489-52 EMC testing in India for GSM, LTE, 4G and 5G cellular equipment. Test emissions, immunity and performance with ITC India testing support.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Cellular communication equipment must operate reliably in electromagnetic environments without producing unacceptable interference or suffering performance degradation when exposed to electromagnetic disturbances.",
         "ITC India provides EN 301 489-52 EMC testing in India for manufacturers and developers of applicable cellular communication user equipment. The standard defines specific EMC test conditions, performance assessment methods and performance criteria for cellular User Equipment (UE) and associated ancillary equipment.",
         "The current ETSI publication is EN 301 489-52 V1.3.1, published in November 2024. Earlier projects and technical documentation may still reference V1.2.1, so manufacturers should confirm the required version for their target market before formal compliance testing begins.",
-        "EN 301 489-52 is used together with the common radio-equipment EMC requirements covered by <a href=\"/en-301-489-1-testing/\">EN 301 489-1 EMC testing</a>."
+        "EN 301 489-52 is used together with the common radio-equipment EMC requirements covered by EN 301 489-1 EMC testing."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/en-301-489-52-v1-2-1-testing/28803a067a61.jpg",
+          "alt": "en-301-489-52-v1-2-1-testing"
+        }
+      ]
     },
     {
       "heading": "What Equipment Does EN 301 489-52 Cover?",
       "paragraphs": [
         "EN 301 489-52 applies to Cellular Communication User Equipment and associated ancillary equipment.",
-        "Depending on technology and product configuration, relevant equipment can include:"
+        "Depending on technology and product configuration, relevant equipment can include:",
+        "The latest standard includes requirements relevant to multiple generations of cellular communication, including 5G NR FR1 and FR2 configurations.",
+        "It is important to distinguish user equipment from cellular base-station equipment. Base stations, repeaters and related infrastructure are addressed by other parts of the EN 301 489 series rather than Part 52."
       ],
       "bullets": [
         "GSM cellular user equipment",
         "3G/UTRA devices",
         "4G LTE/E-UTRA equipment",
         "5G New Radio (NR) user equipment",
-        "Cellular routers and gateways"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Customer Premises Equipment (CPE)",
-      "paragraphs": [
-        "The latest standard includes requirements relevant to multiple generations of cellular communication, including 5G NR FR1 and FR2 configurations.",
-        "It is important to distinguish user equipment from cellular base-station equipment. Base stations, repeaters and related infrastructure are addressed by other parts of the EN 301 489 series rather than Part 52."
-      ],
-      "bullets": [
+        "Cellular routers and gateways",
+        "Customer Premises Equipment (CPE)",
         "Set-top boxes containing cellular technologies",
         "IoT equipment with cellular communication",
         "Industrial cellular terminals",
@@ -79,7 +76,7 @@
         "EN 301 489-52 is a product-specific part of the broader ETSI EN 301 489 EMC series.",
         "EN 301 489-1 contains common EMC requirements applicable to radio equipment and associated ancillary equipment. Part 52 adds specific test conditions and performance criteria for cellular user equipment.",
         "Manufacturers should therefore evaluate both documents when establishing the applicable test programme.",
-        "For a wider range of emission and immunity services, ITC India also provides comprehensive <a href=\"/emc-emi-testing/\">EMC Testing Services</a>."
+        "For a wider range of emission and immunity services, ITC India also provides comprehensive EMC Testing Services."
       ],
       "bullets": [],
       "tables": [],
@@ -90,7 +87,7 @@
       "paragraphs": [
         "The exact evaluation depends on equipment construction, available ports, power supply, operating mode and cellular technology. Applicable EMC assessments can include emission and immunity testing such as:",
         "The applicable methods and test levels are determined through EN 301 489-1 together with the specific requirements of EN 301 489-52.",
-        "Manufacturers requiring broader emission and susceptibility evaluation can also review ITC India’s <a href=\"/emc-emi-testing/\">EMI/EMC Testing Laboratory</a> capabilities."
+        "Manufacturers requiring broader emission and susceptibility evaluation can also review ITC India’s EMI/EMC Testing Laboratory capabilities."
       ],
       "bullets": [
         "Radiated electromagnetic emissions",
@@ -124,7 +121,7 @@
         "EN 301 489-52 is a Harmonised European Standard developed in relation to EMC requirements for radio equipment under Directive 2014/53/EU, the Radio Equipment Directive (RED).",
         "Testing against the appropriate harmonised standards can form part of the technical evidence used by manufacturers when demonstrating conformity with applicable RED requirements.",
         "However, manufacturers should confirm the currently cited harmonised version, applicable restrictions and all other relevant RED requirements before placing equipment on the European market. EMC compliance alone does not demonstrate complete compliance with every Radio Equipment Directive requirement.",
-        "For products incorporating GNSS functionality, additional EMC requirements may also be relevant. ITC India provides <a href=\"/en-301-489-19-testing/\">EN 301 489-19 EMC testing for GNSS receivers</a> for applicable equipment."
+        "For products incorporating GNSS functionality, additional EMC requirements may also be relevant. ITC India provides EN 301 489-19 EMC testing for GNSS receivers for applicable equipment."
       ],
       "bullets": [],
       "tables": [],
@@ -146,8 +143,15 @@
       "paragraphs": [
         "ITC India supports manufacturers with EMC evaluation of radio, wireless and electronic equipment against applicable EN, ETSI, IEC and CISPR standards.",
         "Early EMC testing can help identify problems involving PCB layout, shielding, grounding, filtering, cable routing and power-supply design before final compliance evaluation.",
-        "For EN 301 489-52 cellular, LTE or 5G EMC testing in India, submit your equipment specifications, supported radio technologies and required standard version through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>."
+        "For EN 301 489-52 cellular, LTE or 5G EMC testing in India, submit your equipment specifications, supported radio technologies and required standard version through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -159,7 +163,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the latest version of EN 301 489-52?",
@@ -168,7 +173,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does EN 301 489-52 cover 5G equipment?",
@@ -177,7 +183,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is EN 301 489-1 also required?",
@@ -186,7 +193,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does EN 301 489-52 cover cellular base stations?",
@@ -195,7 +203,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can ITC India perform EMC testing for LTE and 5G devices?",
@@ -204,19 +213,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/en-301-489-52-v1-2-1-testing/f5532f764256.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/en-301-489-52-v1-2-1-testing/28803a067a61.jpg",
+      "alt": "en-301-489-52-v1-2-1-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/en-301-489-52-v1-2-1-testing/f5532f764256.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/en-301-489-52-v1-2-1-testing/28803a067a61.jpg",
+      "alt": "en-301-489-52-v1-2-1-testing"
     }
   ],
   "relatedLinks": [
@@ -327,5 +337,6 @@
   "datePublished": "2026-02-19T07:25:57+00:00",
   "dateModified": "2026-10-13T11:16:58+00:00",
   "ogImage": "/wp-content/uploads/2026/10/EN-301-489-52-EMC-Testing-Lab-1024x576.webp",
-  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – EN 301 489-52 EMC Testing for Cellular & 5G User Equipment"
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – EN 301 489-52 EMC Testing for Cellular & 5G User Equipment",
+  "contentHtml": "<p>Cellular communication equipment must operate reliably in electromagnetic environments without producing unacceptable interference or suffering performance degradation when exposed to electromagnetic disturbances.</p>\n<p>ITC India provides <strong>EN 301 489-52 EMC testing in India</strong> for manufacturers and developers of applicable cellular communication user equipment. The standard defines specific EMC test conditions, performance assessment methods and performance criteria for cellular User Equipment (UE) and associated ancillary equipment.</p>\n<p>The current ETSI publication is <strong>EN 301 489-52 V1.3.1</strong>, published in November 2024. Earlier projects and technical documentation may still reference V1.2.1, so manufacturers should confirm the required version for their target market before formal compliance testing begins.</p>\n<p>EN 301 489-52 is used together with the common radio-equipment EMC requirements covered by <a href=\"https://www.itcindia.org/en-301-489-1-testing/\">EN 301 489-1 EMC testing</a>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-301-489-52-v1-2-1-testing/28803a067a61.jpg\" alt=\"en-301-489-52-v1-2-1-testing\" /><figcaption>en-301-489-52-v1-2-1-testing</figcaption></figure>\n<h2>What Equipment Does EN 301 489-52 Cover?</h2>\n<p>EN 301 489-52 applies to Cellular Communication User Equipment and associated ancillary equipment.</p>\n<p>Depending on technology and product configuration, relevant equipment can include:</p>\n<ul><li><strong>GSM cellular user equipment</strong></li><li><strong>3G/UTRA devices</strong></li><li><strong>4G LTE/E-UTRA equipment</strong></li><li><strong>5G New Radio (NR) user equipment</strong></li><li><strong>Cellular routers and gateways</strong></li><li><strong>Customer Premises Equipment (CPE)</strong></li><li><strong>Set-top boxes containing cellular technologies</strong></li><li><strong>IoT equipment with cellular communication</strong></li><li><strong>Industrial cellular terminals</strong></li><li><strong>Cellular modems and communication devices</strong></li></ul>\n<p>The latest standard includes requirements relevant to multiple generations of cellular communication, including 5G NR FR1 and FR2 configurations.</p>\n<p>It is important to distinguish user equipment from cellular base-station equipment. Base stations, repeaters and related infrastructure are addressed by other parts of the EN 301 489 series rather than Part 52.</p>\n<h2>EN 301 489-52 and EN 301 489-1</h2>\n<p>EN 301 489-52 is a product-specific part of the broader ETSI EN 301 489 EMC series.</p>\n<p>EN 301 489-1 contains common EMC requirements applicable to radio equipment and associated ancillary equipment. Part 52 adds specific test conditions and performance criteria for cellular user equipment.</p>\n<p>Manufacturers should therefore evaluate both documents when establishing the applicable test programme.</p>\n<p>For a wider range of emission and immunity services, ITC India also provides comprehensive <a href=\"https://www.itcindia.org/emc-testing/\">EMC Testing Services</a>.</p>\n<h2>EMC Tests for Cellular User Equipment</h2>\n<p>The exact evaluation depends on equipment construction, available ports, power supply, operating mode and cellular technology. Applicable EMC assessments can include emission and immunity testing such as:</p>\n<ul><li><strong>Radiated electromagnetic emissions</strong></li><li><strong>Conducted emissions where applicable</strong></li><li><strong>Electrostatic discharge immunity</strong></li><li><strong>Radiated RF electromagnetic-field immunity</strong></li><li><strong>Conducted RF immunity</strong></li><li><strong>Electrical fast transient/burst testing</strong></li><li><strong>Surge immunity</strong></li><li><strong>Voltage dips and interruptions</strong></li><li><strong>Other applicable port-specific EMC evaluations</strong></li></ul>\n<p>The applicable methods and test levels are determined through EN 301 489-1 together with the specific requirements of EN 301 489-52.</p>\n<p>Manufacturers requiring broader emission and susceptibility evaluation can also review ITC India’s <a href=\"https://www.itcindia.org/emc-emi-testing/\">EMI/EMC Testing Laboratory</a> capabilities.</p>\n<h2>Performance Monitoring During EMC Testing</h2>\n<p>EMC testing of cellular equipment is not limited to determining whether the equipment switches off or suffers visible damage.</p>\n<p>The communication performance of the Equipment Under Test may need to be monitored while electromagnetic disturbances are applied. Depending on the technology and applicable test, performance criteria can consider whether communication functions remain within specified limits during and after exposure.</p>\n<p>The current EN 301 489-52 version contains dedicated arrangements and performance criteria for GSM, UTRA, E-UTRA and NR equipment.</p>\n<p>Manufacturers should therefore provide the necessary support equipment, software, communication configurations and operating modes needed to establish and monitor the required radio link during testing.</p>\n<h2>EN 301 489-52 and the Radio Equipment Directive</h2>\n<p>EN 301 489-52 is a Harmonised European Standard developed in relation to EMC requirements for radio equipment under <strong>Directive 2014/53/EU, the Radio Equipment Directive (RED)</strong>.</p>\n<p>Testing against the appropriate harmonised standards can form part of the technical evidence used by manufacturers when demonstrating conformity with applicable RED requirements.</p>\n<p>However, manufacturers should confirm the currently cited harmonised version, applicable restrictions and all other relevant RED requirements before placing equipment on the European market. EMC compliance alone does not demonstrate complete compliance with every Radio Equipment Directive requirement.</p>\n<p>For products incorporating GNSS functionality, additional EMC requirements may also be relevant. ITC India provides <a href=\"https://www.itcindia.org/en-301-489-19-testing/\">EN 301 489-19 EMC testing for GNSS receivers</a> for applicable equipment.</p>\n<h2>Preparing Cellular Equipment for EMC Testing</h2>\n<p>Manufacturers should provide a representative production configuration and sufficient technical information before testing.</p>\n<p>Useful information includes the cellular technologies supported, frequency bands, antenna configuration, operating modes, AC/DC power details, communication ports, cables, accessories, software or firmware version and required standard version.</p>\n<p>Where a cellular radio forms part of a larger multi-radio product, other product-specific EMC standards may also need to be considered.</p>\n<h2>EN 301 489-52 Testing with ITC India</h2>\n<p>ITC India supports manufacturers with EMC evaluation of radio, wireless and electronic equipment against applicable EN, ETSI, IEC and CISPR standards.</p>\n<p>Early EMC testing can help identify problems involving PCB layout, shielding, grounding, filtering, cable routing and power-supply design before final compliance evaluation.</p>\n<p>For <strong>EN 301 489-52 cellular, LTE or 5G EMC testing in India</strong>, submit your equipment specifications, supported radio technologies and required standard version through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is EN 301 489-52?</h3>\n<p>EN 301 489-52 specifies EMC test conditions, performance assessment and performance criteria for cellular communication user equipment and associated ancillary equipment.</p>\n<h3>What is the latest version of EN 301 489-52?</h3>\n<p>ETSI published EN 301 489-52 V1.3.1 in November 2024. Earlier documentation may reference V1.2.1, so the required edition should be confirmed before testing.</p>\n<h3>Does EN 301 489-52 cover 5G equipment?</h3>\n<p>Yes. The current version includes requirements for 5G New Radio equipment, including applicable NR FR1 and FR2 configurations.</p>\n<h3>Is EN 301 489-1 also required?</h3>\n<p>EN 301 489-52 is used together with EN 301 489-1, which provides the common EMC requirements for radio equipment.</p>\n<h3>Does EN 301 489-52 cover cellular base stations?</h3>\n<p>Part 52 focuses on Cellular Communication User Equipment. Cellular base stations, repeaters and related equipment are addressed separately within the EN 301 489 series.</p>\n<h3>Can ITC India perform EMC testing for LTE and 5G devices?</h3>\n<p>ITC India supports EMC testing of applicable cellular and radio equipment against relevant ETSI, EN, IEC and CISPR requirements. The exact test scope depends on the technology, ports, configuration and required standard version.</p>"
 }

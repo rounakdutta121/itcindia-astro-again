@@ -22,7 +22,7 @@
   ],
   "category": "mechanical",
   "action": "ADD",
-  "note": "965 | 2 img no alt | KEEP – hub, add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "packaging",
   "path": "/packaging/",
   "source": "https://www.itcindia.org/packaging/",
@@ -32,7 +32,7 @@
   "description": "Packaging testing laboratory in India for transport and shipping packages. Test vibration, drop, toppling and environmental performance with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Packaging protects products from mechanical and environmental stresses during handling, storage and transportation. An inadequate package can result in damaged products, broken components, deformation, leakage or excessive movement inside the package before the shipment reaches its destination.",
         "ITC India provides packaging testing services in India for manufacturers, exporters, product developers and packaging suppliers who need to evaluate complete packages under simulated transport and handling conditions. Testing can help determine whether packaging provides adequate protection against vibration, impact, toppling, climatic stresses and other conditions expected during the distribution cycle.",
@@ -40,7 +40,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/packaging/1de54102c967.jpg",
+          "alt": "packaging"
+        }
+      ]
     },
     {
       "heading": "What Is Packaging Testing?",
@@ -68,8 +73,8 @@
       "heading": "Vibration Testing of Shipping Packages",
       "paragraphs": [
         "Packages transported by road, rail, air or sea can experience continuous vibration. Repeated vibration can cause abrasion, loosen fasteners, damage internal cushioning and allow the packaged product to move within its container.",
-        "ITC India provides <a href=\"/vibration-testing/\">ASTM D999 vibration testing of shipping containers</a> for applicable packages requiring vibration evaluation.",
-        "Manufacturers with more complex product-level vibration requirements can also use ITC India’s <a href=\"/vibration-testing/\">Vibration Testing Laboratory</a> services.",
+        "ITC India provides ASTM D999 vibration testing of shipping containers for applicable packages requiring vibration evaluation.",
+        "Manufacturers with more complex product-level vibration requirements can also use ITC India’s Vibration Testing Laboratory services.",
         "Testing should reproduce the required package configuration, product loading and orientation as closely as practical so that weaknesses in the real packaging system can be identified."
       ],
       "bullets": [],
@@ -80,7 +85,7 @@
       "heading": "Toppling and Handling Tests",
       "paragraphs": [
         "Large, tall or unstable packages can be exposed to overturning or toppling during manual handling, warehouse movement and transport operations.",
-        "ITC India provides <a href=\"/iso-8768-complete-filled-transport-packages-toppling-test/\">ISO 8768 testing for complete, filled transport packages</a> where toppling resistance needs to be evaluated.",
+        "ITC India provides ISO 8768 testing for complete, filled transport packages where toppling resistance needs to be evaluated.",
         "Such testing can help determine whether impact caused by package instability results in product damage, enclosure deformation, broken internal supports or loss of package integrity.",
         "Drop, shock and rough-handling tests may also be appropriate depending on package size, mass and expected distribution environment."
       ],
@@ -92,7 +97,7 @@
       "heading": "ISTA Package Testing",
       "paragraphs": [
         "ISTA procedures are widely used to evaluate packaged-product performance during distribution.",
-        "ITC India provides testing against applicable <a href=\"/ista-1a-1b-1c-1d-testing/\">ISTA 1A, 1B, 1C and 1D procedures</a> as well as <a href=\"/ista-2a-2b-2c/\">ISTA 2A, 2B and 2C testing</a>.",
+        "ITC India provides testing against applicable ISTA 1A, 1B, 1C and 1D procedures as well as ISTA 2A, 2B and 2C testing.",
         "The correct ISTA procedure depends on factors such as packaged-product weight, configuration and the level of distribution simulation required.",
         "Manufacturers should provide the exact requested ISTA procedure or customer packaging specification before testing so that conditioning, vibration, impact and other required sequences can be planned correctly."
       ],
@@ -105,7 +110,7 @@
       "paragraphs": [
         "Packages can experience significant temperature and humidity changes during warehousing and transportation. These conditions may affect corrugated materials, adhesives, cushioning, plastics and the packaged product itself.",
         "Where required, package testing can therefore be combined with conditioning under controlled environmental conditions.",
-        "ITC India’s <a href=\"/environmental-testing-services/\">Environmental Testing Laboratory</a> supports applicable temperature, humidity, vibration, shock and other environmental evaluations that may form part of a wider transport or product-qualification programme.",
+        "ITC India’s Environmental Testing Laboratory supports applicable temperature, humidity, vibration, shock and other environmental evaluations that may form part of a wider transport or product-qualification programme.",
         "Environmental conditioning before mechanical testing can provide a more representative assessment when package materials are sensitive to temperature or moisture."
       ],
       "bullets": [],
@@ -116,7 +121,7 @@
       "heading": "Packaging Testing for Lithium Batteries",
       "paragraphs": [
         "Lithium batteries are subject to specific transport requirements, and their packaging requirements differ from ordinary consumer or industrial shipments.",
-        "ITC India provides dedicated <a href=\"/testing-of-packing-for-transportations-lithium-ion-batteries/\">packaging testing for transportation of lithium-ion batteries</a> for applicable battery shipments.",
+        "ITC India provides dedicated packaging testing for transportation of lithium-ion batteries for applicable battery shipments.",
         "Battery manufacturers should identify the battery type, configuration, weight and intended mode of transport before determining the required testing and packaging documentation.",
         "Where battery qualification itself is required, additional transport-safety requirements may apply separately from package-performance testing."
       ],
@@ -139,8 +144,15 @@
       "paragraphs": [
         "To establish an appropriate packaging test plan, manufacturers should provide the package dimensions and weight, product weight, packaging material and construction, intended transportation method, applicable test standard and required test sequence.",
         "The package submitted for testing should represent the actual shipping configuration wherever possible.",
-        "For packaging testing in India, submit your package specifications, required standard and transport conditions through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>."
+        "For packaging testing in India, submit your package specifications, required standard and transport conditions through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -152,7 +164,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What types of packaging tests are available?",
@@ -161,7 +174,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is ASTM D999 packaging testing?",
@@ -170,7 +184,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does ITC India provide ISTA packaging testing?",
@@ -179,7 +194,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can complete filled packages be tested?",
@@ -188,7 +204,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What information is needed for a packaging test quotation?",
@@ -197,19 +214,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/packaging/ae74f6dffded.webp",
-      "alt": "ITC India packaging testing banner showing shipping cartons on a test rig with vibration, drop and ISTA test icons"
+      "src": "/images/migrated/packaging/1de54102c967.jpg",
+      "alt": "packaging"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/packaging/ae74f6dffded.webp",
-      "alt": "ITC India packaging testing banner showing shipping cartons on a test rig with vibration, drop and ISTA test icons"
+      "src": "/images/migrated/packaging/1de54102c967.jpg",
+      "alt": "packaging"
     }
   ],
   "relatedLinks": [
@@ -322,5 +340,6 @@
   "ogImage": "/og/packaging.jpg",
   "heroAlt": "Cartons strapped to a vibration table for packaging tests",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Packaging protects products from mechanical and environmental stresses during handling, storage and transportation. An inadequate package can result in damaged products, broken components, deformation, leakage or excessive movement inside the package before the shipment reaches its destination.</p>\n<p>ITC India provides <strong>packaging testing services in India</strong> for manufacturers, exporters, product developers and packaging suppliers who need to evaluate complete packages under simulated transport and handling conditions. Testing can help determine whether packaging provides adequate protection against vibration, impact, toppling, climatic stresses and other conditions expected during the distribution cycle.</p>\n<p>The correct test programme depends on the packaged product, package dimensions and weight, transportation mode, distribution route and applicable customer or industry specification.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/packaging/1de54102c967.jpg\" alt=\"packaging\" /><figcaption>packaging</figcaption></figure>\n<h2>What Is Packaging Testing?</h2>\n<p>Packaging testing evaluates the ability of a package and its contents to withstand conditions that may occur during transportation, warehousing and handling.</p>\n<p>Testing may be carried out on a complete filled transport package so that the performance of the outer packaging, cushioning, internal supports, closures and product can be evaluated as a system.</p>\n<p>Depending on the application, a packaging test programme may include:</p>\n<ul><li><strong>Vibration testing</strong></li><li><strong>Drop and impact testing</strong></li><li><strong>Toppling testing</strong></li><li><strong>Repetitive shock or bounce testing</strong></li><li><strong>Compression-related evaluation</strong></li><li><strong>Temperature and humidity conditioning</strong></li><li><strong>Package integrity inspection</strong></li><li><strong>Functional inspection of the packaged product</strong></li><li><strong>Pre- and post-test visual examination</strong></li></ul>\n<p>The required tests should be selected according to the package specification rather than applying the same sequence to every shipment.</p>\n<h2>Vibration Testing of Shipping Packages</h2>\n<p>Packages transported by road, rail, air or sea can experience continuous vibration. Repeated vibration can cause abrasion, loosen fasteners, damage internal cushioning and allow the packaged product to move within its container.</p>\n<p>ITC India provides <a href=\"https://www.itcindia.org/astm-d999-vibration-testing-of-shipping-containers/\">ASTM D999 vibration testing of shipping containers</a> for applicable packages requiring vibration evaluation.</p>\n<p>Manufacturers with more complex product-level vibration requirements can also use ITC India’s <a href=\"https://www.itcindia.org/vibration-testing/\">Vibration Testing Laboratory</a> services.</p>\n<p>Testing should reproduce the required package configuration, product loading and orientation as closely as practical so that weaknesses in the real packaging system can be identified.</p>\n<h2>Toppling and Handling Tests</h2>\n<p>Large, tall or unstable packages can be exposed to overturning or toppling during manual handling, warehouse movement and transport operations.</p>\n<p>ITC India provides <a href=\"https://www.itcindia.org/iso-8768-complete-filled-transport-packages-toppling-test/\">ISO 8768 testing for complete, filled transport packages</a> where toppling resistance needs to be evaluated.</p>\n<p>Such testing can help determine whether impact caused by package instability results in product damage, enclosure deformation, broken internal supports or loss of package integrity.</p>\n<p>Drop, shock and rough-handling tests may also be appropriate depending on package size, mass and expected distribution environment.</p>\n<h2>ISTA Package Testing</h2>\n<p>ISTA procedures are widely used to evaluate packaged-product performance during distribution.</p>\n<p>ITC India provides testing against applicable <a href=\"https://www.itcindia.org/ista-1a-1b-1c-1d-testing/\">ISTA 1A, 1B, 1C and 1D procedures</a> as well as <a href=\"https://www.itcindia.org/ista-2a-2b-2c/\">ISTA 2A, 2B and 2C testing</a>.</p>\n<p>The correct ISTA procedure depends on factors such as packaged-product weight, configuration and the level of distribution simulation required.</p>\n<p>Manufacturers should provide the exact requested ISTA procedure or customer packaging specification before testing so that conditioning, vibration, impact and other required sequences can be planned correctly.</p>\n<h2>Environmental Conditioning of Packages</h2>\n<p>Packages can experience significant temperature and humidity changes during warehousing and transportation. These conditions may affect corrugated materials, adhesives, cushioning, plastics and the packaged product itself.</p>\n<p>Where required, package testing can therefore be combined with conditioning under controlled environmental conditions.</p>\n<p>ITC India’s <a href=\"https://www.itcindia.org/environmental-testing-services/\">Environmental Testing Laboratory</a> supports applicable temperature, humidity, vibration, shock and other environmental evaluations that may form part of a wider transport or product-qualification programme.</p>\n<p>Environmental conditioning before mechanical testing can provide a more representative assessment when package materials are sensitive to temperature or moisture.</p>\n<h2>Packaging Testing for Lithium Batteries</h2>\n<p>Lithium batteries are subject to specific transport requirements, and their packaging requirements differ from ordinary consumer or industrial shipments.</p>\n<p>ITC India provides dedicated <a href=\"https://www.itcindia.org/testing-of-packing-for-transportations-lithium-ion-batteries/\">packaging testing for transportation of lithium-ion batteries</a> for applicable battery shipments.</p>\n<p>Battery manufacturers should identify the battery type, configuration, weight and intended mode of transport before determining the required testing and packaging documentation.</p>\n<p>Where battery qualification itself is required, additional transport-safety requirements may apply separately from package-performance testing.</p>\n<h2>Why Packaging Testing Is Important</h2>\n<p>Laboratory testing can reveal packaging weaknesses before products enter large-scale distribution. Problems such as excessive internal movement, inadequate cushioning, weak closures, unstable package geometry and insufficient resistance to vibration may otherwise become visible only after field damage occurs.</p>\n<p>Testing during package development allows manufacturers to improve protective materials and packaging configuration while balancing product protection, package size and material use.</p>\n<h2>Information Required Before Testing</h2>\n<p>To establish an appropriate packaging test plan, manufacturers should provide the package dimensions and weight, product weight, packaging material and construction, intended transportation method, applicable test standard and required test sequence.</p>\n<p>The package submitted for testing should represent the actual shipping configuration wherever possible.</p>\n<p>For <strong>packaging testing in India</strong>, submit your package specifications, required standard and transport conditions through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is packaging testing?</h3>\n<p>Packaging testing evaluates whether a package and its contents can withstand mechanical and environmental stresses encountered during handling, storage and transportation.</p>\n<h3>What types of packaging tests are available?</h3>\n<p>Depending on the required standard, testing can include vibration, drop, shock, toppling, environmental conditioning and other transport-simulation evaluations.</p>\n<h3>What is ASTM D999 packaging testing?</h3>\n<p>ASTM D999 covers vibration testing methods for shipping containers and is used to evaluate how packaged products respond to repetitive vibration.</p>\n<h3>Does ITC India provide ISTA packaging testing?</h3>\n<p>ITC India provides testing against applicable ISTA procedures, including dedicated services for ISTA 1A/1B/1C/1D and ISTA 2A/2B/2C requirements.</p>\n<h3>Can complete filled packages be tested?</h3>\n<p>Yes. Many transport packaging standards evaluate the complete package with the actual or representative product and internal packaging components installed.</p>\n<h3>What information is needed for a packaging test quotation?</h3>\n<p>Provide package dimensions and weight, packaged-product weight, packaging construction, required standard or procedure, transportation conditions and the number of samples available for testing.</p>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "440 | no meta, long title | LOW: add meta, shorten title",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3",
   "path": "/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/",
   "source": "https://www.itcindia.org/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/",
@@ -23,7 +23,7 @@
   "description": "The Indian Standard 16333 IS: Mobile Phone Handsets Part 3, Specific Requirements is addressing how to design and deploy multilingual mobile phone handsets in India.Thank you for reading this post, don't forget to subscribe!  The specific requirements for language support on mobile phone handsets shall be as follows: a) The handset shall have a language…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "The Indian Standard 16333 IS: Mobile Phone Handsets Part 3, Specific Requirements is addressing how to design and deploy multilingual mobile phone handsets in India."
       ],
@@ -45,11 +45,17 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/925be8fc77a9.jpg",
+          "alt": "mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3"
+        }
+      ]
     },
     {
-      "heading": "a) Devanagari Script – IS 16333 (Part 3)",
+      "heading": "The specific requirements for the display of Indian languages on mobile phone handsets are as follows:",
       "paragraphs": [
+        "a) Devanagari Script – IS 16333 (Part 3)",
         "The Devanagari script shall be used for the display of Hindi language text on mobile phone handsets.",
         "b) Bengali Script- IS 16333 (Part 3)",
         "The Bengali script shall be used for the display of Bengali language text on mobile phone handsets.",
@@ -70,41 +76,32 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "b) Bengali Script- IS 16333 (Part 3)",
-        "c) Oriya Script- IS 16333 (Part 3)",
-        "d) Gujarati Script- IS 16333 (Part 3)",
-        "e) Kannada Script- IS 16333 (Part 3)"
+      "images": [
+        {
+          "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/0024ea2af367.jpg",
+          "alt": "mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3"
+        }
       ]
-    },
-    {
-      "heading": "The specific requirements for the display of Indian languages on mobile phone handsets are as follows:",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 2
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/e3fcfa97f2f8.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/925be8fc77a9.jpg",
+      "alt": "mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3"
     },
     {
-      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/00489c7fbaaa.webp",
-      "alt": ""
+      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/0024ea2af367.jpg",
+      "alt": "mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/e3fcfa97f2f8.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/925be8fc77a9.jpg",
+      "alt": "mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3"
     },
     {
-      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/00489c7fbaaa.webp",
-      "alt": ""
+      "src": "/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/0024ea2af367.jpg",
+      "alt": "mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3"
     }
   ],
   "relatedLinks": [
@@ -215,5 +212,6 @@
   "datePublished": "2022-10-26T06:15:23+00:00",
   "dateModified": "2022-10-26T06:15:24+00:00",
   "ogImage": "/wp-content/uploads/2022/10/Picture3.webp",
-  "heroAlt": "Electronics and IoT device testing"
+  "heroAlt": "Electronics and IoT device testing",
+  "contentHtml": "<p>The Indian Standard 16333 IS: Mobile Phone Handsets Part 3, Specific Requirements is addressing how to design and deploy multilingual mobile phone handsets in India.</p>\n<h2>The specific requirements for language support on mobile phone handsets shall be as follows:</h2>\n<p>a) The handset shall have a language selection option in the settings menu.</p>\n<p>b) The handset shall support Unicode UTF-8 encoding.</p>\n<p>c) The handset shall display Indian language characters correctly.</p>\n<p>d) The handset shall allow input of Indian language characters using the virtual keyboard or any other input method supported by the handset.</p>\n<p>e) The handset shall support SMS in Indian languages.</p>\n<p>f) The handset shall support MMS in Indian languages.</p>\n<p>g) The handset shall support email in Indian languages.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/925be8fc77a9.jpg\" alt=\"mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3\" /><figcaption>mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3</figcaption></figure>\n<p>The mobile phone handset must support the display of at least three Indian languages, namely, Hindi, Bengali and Oriya, in addition to English.</p>\n<h2>The specific requirements for the display of Indian languages on mobile phone handsets are as follows:</h2>\n<p><strong>a) Devanagari Script – IS 16333 (Part 3)</strong></p>\n<p>The Devanagari script shall be used for the display of Hindi language text on mobile phone handsets.</p>\n<p><strong>b) Bengali Script- IS 16333 (Part 3)</strong></p>\n<p>The Bengali script shall be used for the display of Bengali language text on mobile phone handsets.</p>\n<p><strong>c) Oriya Script- IS 16333 (Part 3)</strong></p>\n<p>The Oriya script shall be used for the display of Oriya language text on mobile phone handsets.</p>\n<p><strong>d) Gujarati Script- IS 16333 (Part 3)</strong></p>\n<p>The Gujarati script may be used for the display of Gujarati language text on mobile phone handsets.</p>\n<p><strong>e) Kannada Script- IS 16333 (Part 3)</strong></p>\n<p>The Kannada script may be used for the display of Kannada language text on mobile phone handsets</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3/0024ea2af367.jpg\" alt=\"mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3\" /><figcaption>mobile-phone-handsets-part-3-indian-language-support-for-mobile-phone-handsets-specific-requirements-is-16333-part-3</figcaption></figure>\n<p><strong>Lots of people in India want to use their own language with the touchscreen device</strong></p>\n<p>1. There is a huge demand for mobile phone handsets that support Indian languages.</p>\n<p>2. People want to be able to use their own language when they are interacting with their mobile phone handset.</p>\n<p>3. The touchscreen interface makes it difficult to use Indian languages.</p>\n<p>4. There are a number of different scripts used in India, making it even more difficult to develop a handset that can support all of them.</p>\n<p>5. Despite the challenges, there are a number of companies working on developing mobile phone handsets that support Indian languages.</p>\n<p>6. Hopefully, in the near future, there will be more options available for people who want to use their own language with their mobile phone handset.</p>\n<p>This standard test the Indian Language Support for Mobile Phone Handsets to check the reliabilty and accuracy of the headset.</p>"
 }

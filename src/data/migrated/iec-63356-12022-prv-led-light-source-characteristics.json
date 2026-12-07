@@ -12,8 +12,8 @@
     "/images/page-sections/iec-63356-12022-prv-led-light-source-characteristics-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "95 | no meta, thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-63356-12022-prv-led-light-source-characteristics",
   "path": "/iec-63356-12022-prv-led-light-source-characteristics/",
   "source": "https://www.itcindia.org/iec-63356-12022-prv-led-light-source-characteristics/",
@@ -23,7 +23,7 @@
   "description": "IEC 63356 standard testing specifies LED lamps data sheets and LED modules with parameters per data sheet for LED light source that takes  interchangeability between products from different LED light source characteristics.Thank you for reading this post, don't forget to subscribe! The testing  is done in testing lab and it covers Design parameters and values…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "IEC 63356 standard testing specifies LED lamps data sheets and LED modules with parameters per data sheet for LED light source that takes interchangeability between products from different LED light source characteristics.",
         "The testing is done in testing lab and it covers Design parameters and values in standard IEC 63356-1:2022 PRV-LED light source characteristics – Part 1: Data sheets",
@@ -31,19 +31,36 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/a9f68a6962b9.jpg",
+          "alt": "IEC 63356 standard testing"
+        },
+        {
+          "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/fd968974e22d.jpg",
+          "alt": "Design parameters and value"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/0044c2ca13cd.webp",
-      "alt": ""
+      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/a9f68a6962b9.jpg",
+      "alt": "IEC 63356 standard testing"
+    },
+    {
+      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/fd968974e22d.jpg",
+      "alt": "Design parameters and value"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/0044c2ca13cd.webp",
-      "alt": ""
+      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/a9f68a6962b9.jpg",
+      "alt": "IEC 63356 standard testing"
+    },
+    {
+      "src": "/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/fd968974e22d.jpg",
+      "alt": "Design parameters and value"
     }
   ],
   "relatedLinks": [
@@ -154,5 +171,6 @@
   "datePublished": "2022-10-27T06:34:19+00:00",
   "dateModified": "2022-10-27T06:34:20+00:00",
   "ogImage": "/wp-content/uploads/2022/10/Picture7.webp",
-  "heroAlt": "Photometric test of an LED luminaire – IEC 63356-1:2022 PRV-LED light source characteristics"
+  "heroAlt": "Photometric test of an LED luminaire – IEC 63356-1:2022 PRV-LED light source characteristics",
+  "contentHtml": "<p><strong> </strong>IEC 63356 standard testing specifies LED lamps data sheets and LED modules with parameters per data sheet for LED light source that takes interchangeability between products from different LED light source characteristics.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/a9f68a6962b9.jpg\" alt=\"IEC 63356 standard testing\" /><figcaption>IEC 63356 standard testing</figcaption></figure>\n<p>The testing is done in testing lab and it covers Design parameters and values in standard IEC 63356-1:2022 PRV-LED light source characteristics – Part 1: Data sheets</p>\n<p>Also it includes testing of IEC 63356-2:2022 PRV- LED light source characteristics – Part 2: Design parameters and value</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-63356-12022-prv-led-light-source-characteristics/fd968974e22d.jpg\" alt=\"Design parameters and value\" /><figcaption>Design parameters and value</figcaption></figure>"
 }

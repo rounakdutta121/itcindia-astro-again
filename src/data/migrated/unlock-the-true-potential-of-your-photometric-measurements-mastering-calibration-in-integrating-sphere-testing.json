@@ -12,8 +12,8 @@
     "/images/page-sections/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphe-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "275 | long title, thin | LOW: shorten title, expand",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing",
   "path": "/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
   "source": "https://www.itcindia.org/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/",
@@ -23,38 +23,20 @@
   "description": "Calibrate your photometric equipment (Integrating Sphere) to pass ALL third party inspections with confidence. We offer a wide range of calibration services to meet your specific needs",
   "sections": [
     {
-      "heading": "Why Calibration Matters:",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
-      "heading": "Who Should Attend:-",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
-      "heading": "Duration of course: 4 Hours",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 2
-    },
-    {
-      "heading": "Are Your Photometric Measurements Falling Short of Precision?",
+      "heading": "",
       "paragraphs": [
+        "Are Your Photometric Measurements Falling Short of Precision?",
         "Are you tired of in-accurate lighting measurements that leave you guessing about product performance? It’s time to address the pain point of inconsistent data and take control of your lighting testing process!",
         "Do you face customer audits of third party inspections ? Boost your confidence by adoption of world class calibration procedures for your measuring instruments."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/7a853bd539b0.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        }
+      ]
     },
     {
       "heading": "Welcome to Our Training Course on the Importance of Calibration in Integrating Sphere Testing",
@@ -63,14 +45,50 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a87c3a42e6e8.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        }
+      ],
+      "level": 4
     },
     {
-      "heading": "Optimize Product Performance",
+      "heading": "",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/9bf28747b899.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "Why Calibration Matters:",
+      "paragraphs": [],
+      "bullets": [
+        "Eliminate Measurement Guesswork",
+        "Meet Regulatory Requirements",
+        "Optimize Product Performance"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/c153bc31082e.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        }
+      ]
     },
     {
       "heading": "What will you learn?",
@@ -85,11 +103,19 @@
         "And much more."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/5870bc8d7872.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        }
+      ]
     },
     {
       "heading": "Calibration Keys Benefits :-",
-      "paragraphs": [],
+      "paragraphs": [
+        "Expert Instructors:-",
+        "Our seasoned instructors bring years of experience to the table. You’ll learn from the best in the industry, gaining actionable knowledge you can use immediately."
+      ],
       "bullets": [
         "Accurate test result.",
         "Increase Knowledge.",
@@ -100,13 +126,34 @@
         "Compliance as per Standards."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/03dc096a7db1.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        },
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a96aa05bdfd4.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        }
+      ]
     },
     {
-      "heading": "Expert Instructors:-",
-      "paragraphs": [
-        "Our seasoned instructors bring years of experience to the table. You’ll learn from the best in the industry, gaining actionable knowledge you can use immediately."
+      "heading": "Who Should Attend:-",
+      "paragraphs": [],
+      "bullets": [
+        "Lighting Engineers",
+        "Quality Assurance Specialists",
+        "Product Developers",
+        "Regulatory Compliance Professionals",
+        "Anyone Seeking Accurate Photometric Measurements"
       ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Duration of course: 4 Hours",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -123,63 +170,87 @@
     {
       "heading": "Enroll now and unlock the true potential of your photometric measurements.",
       "paragraphs": [
-        "For more Information contact us :-"
+        "For more Information contact us :-",
+        "PH. :- 7006085277",
+        "Email: Trg@itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/bb42e649db53.jpg",
+          "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+        }
+      ],
+      "level": 4
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/608365a33e06.jpg",
-      "alt": "Technician inside the open halves of a large integrating sphere used for photometric measurements"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/7a853bd539b0.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/d254e1330672.jpeg",
-      "alt": ""
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a87c3a42e6e8.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/8e46de9b21ee.jpg",
-      "alt": ""
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/9bf28747b899.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a523445c1e6d.jpg",
-      "alt": "Open integrating sphere beside an instrument rack in a photometry lab"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/c153bc31082e.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/e246f7016854.jpg",
-      "alt": "Mind map of training scope: calibration importance, integrating sphere theory, standard lamps and traceability"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/5870bc8d7872.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/2d3c2a4ea643.jpg",
-      "alt": "Group of trainees with laptops and tablet discussing photometric measurement calibration"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/03dc096a7db1.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+    },
+    {
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a96aa05bdfd4.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+    },
+    {
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/bb42e649db53.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/608365a33e06.jpg",
-      "alt": "Technician inside the open halves of a large integrating sphere used for photometric measurements"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/7a853bd539b0.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/d254e1330672.jpeg",
-      "alt": ""
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a87c3a42e6e8.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/8e46de9b21ee.jpg",
-      "alt": ""
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/9bf28747b899.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a523445c1e6d.jpg",
-      "alt": "Open integrating sphere beside an instrument rack in a photometry lab"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/c153bc31082e.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/e246f7016854.jpg",
-      "alt": "Mind map of training scope: calibration importance, integrating sphere theory, standard lamps and traceability"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/5870bc8d7872.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     },
     {
-      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/2d3c2a4ea643.jpg",
-      "alt": "Group of trainees with laptops and tablet discussing photometric measurement calibration"
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/03dc096a7db1.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+    },
+    {
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a96aa05bdfd4.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
+    },
+    {
+      "src": "/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/bb42e649db53.jpg",
+      "alt": "unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing"
     }
   ],
   "relatedLinks": [
@@ -290,5 +361,6 @@
   "datePublished": "2023-09-12T11:52:20+00:00",
   "dateModified": "2023-09-29T07:06:31+00:00",
   "ogImage": "/wp-content/uploads/2023/09/lightnet-company-2.jpg",
-  "heroAlt": "Standard lamp calibration with an integrating sphere"
+  "heroAlt": "Standard lamp calibration with an integrating sphere",
+  "contentHtml": "<p><strong>Are Your Photometric Measurements Falling Short of Precision?</strong></p>\n<p>Are you tired of in-accurate lighting measurements that leave you guessing about product performance? It’s time to address the pain point of inconsistent data and take control of your lighting testing process!</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/7a853bd539b0.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<p><strong>Do you face customer audits of third party inspections ? Boost your confidence by adoption of world class calibration procedures for your measuring instruments.</strong></p>\n<h4>Welcome to Our Training Course on the Importance of Calibration in Integrating Sphere Testing</h4>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a87c3a42e6e8.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<p>In today’s fast-paced lighting industry, precise measurements are not just a luxury; they’re a necessity. Whether you’re designing cutting-edge LED products or striving to meet regulatory standards, calibration in integrating sphere testing is the key to success.</p>\n<h3></h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/9bf28747b899.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<h3>Why Calibration Matters:</h3>\n<ul><li><strong>Eliminate Measurement Guesswork</strong></li><li><strong>Meet Regulatory Requirements</strong></li><li><strong>Optimize Product Performance</strong></li></ul>\n<h2></h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/c153bc31082e.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<h2>What will you learn?</h2>\n<ul><li><strong>Importance of Calibration.</strong></li><li><strong>Method of Calibration.</strong></li><li><strong>Increase your knowledge regarding integrating sphere.</strong></li><li><strong>Precautions.</strong></li><li><strong>And much more.</strong></li></ul>\n<p><em>With our practical and hands-on approach, you will gain the skills and knowledge. </em></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/5870bc8d7872.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<h2>Calibration Keys Benefits :-</h2>\n<ul><li><strong>Accurate test result.</strong></li><li><strong>Increase Knowledge.</strong></li><li><strong>Learn from industry experts.</strong></li><li><strong>Excellence Product Quality.</strong></li><li><strong>Satisfaction of yours &amp; your customers.</strong></li><li><strong>Minimize Errors.</strong></li><li><strong>Compliance as per Standards.</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/03dc096a7db1.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<p><strong>Expert Instructors:-</strong></p>\n<p>Our seasoned instructors bring years of experience to the table. You’ll learn from the best in the industry, gaining actionable knowledge you can use immediately.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/a96aa05bdfd4.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<h3>Who Should Attend:-</h3>\n<ul><li><strong>Lighting Engineers</strong></li><li><strong>Quality Assurance Specialists</strong></li><li><strong>Product Developers</strong></li><li><strong>Regulatory Compliance Professionals</strong></li><li><strong>Anyone Seeking Accurate Photometric Measurements</strong></li></ul>\n<h2>Duration of course: 4 Hours</h2>\n<h2>Join Us Today!</h2>\n<p><strong>Ready to shine a light on precision? Reserve your spot today and transform your approach to integrating sphere testing!</strong></p>\n<h4>Enroll now and unlock the true potential of your photometric measurements.</h4>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing/bb42e649db53.jpg\" alt=\"unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing\" /><figcaption>unlock-the-true-potential-of-your-photometric-measurements-mastering-calibration-in-integrating-sphere-testing</figcaption></figure>\n<p><strong>For more Information</strong> <strong>contact us :-</strong></p>\n<p><strong>PH</strong>. :- 7006085277</p>\n<p><strong>Email:</strong> Trg@itcindia.org</p>"
 }

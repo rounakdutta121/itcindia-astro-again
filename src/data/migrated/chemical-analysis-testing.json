@@ -13,7 +13,7 @@
   ],
   "category": "emc",
   "action": "ADD",
-  "note": "9 / 7 | 691 | – | KEEP – add link to /chemical-testing-and-analysis/",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "chemical-analysis-testing",
   "path": "/chemical-analysis-testing/",
   "source": "https://www.itcindia.org/chemical-analysis-testing/",
@@ -23,14 +23,19 @@
   "description": "Chemical analysis testing has become increasingly important in our modern world. Not only is it used to identify unknown compounds as well as to monitor the safety of products and processes.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Chemical analysis testing has become increasingly important in our modern world. Chemists use it not only to identify unknown compounds but also to measure the quality of both raw and finished materials and to monitor the safety of products and processes.",
         "In this blog post, we will explore what chemical analysis testing is, why it is so vital for businesses, and how it can be used to obtain desired results. We will also look at some of the popular methods and techniques used in modern chemical analysis and how they can be employed for various research applications."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/chemical-analysis-testing/6fa4834a869f.jpg",
+          "alt": "Chemical analysis testing"
+        }
+      ]
     },
     {
       "heading": "What is chemical analysis testing?",
@@ -50,7 +55,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/chemical-analysis-testing/3504bb831241.jpg",
+          "alt": "Chemical analysis testing"
+        }
+      ]
     },
     {
       "heading": "Pros and cons of chemical analysis testing",
@@ -66,11 +76,19 @@
     {
       "heading": "How to choose the right chemical analysis test for you",
       "paragraphs": [
-        "There are a few things to consider when choosing the right chemical analysis testing for you. The first is the type of sample you have. Is it a liquid, solid, or gas? The second is the type of analysis you need. Are you looking for trace elements, major constituents, or both? And finally, what is your budget? If someone has a liquid sample, their best option is likely to be inductively coupled plasma-mass spectrometry (ICP-MS). This type of test can give you very precise results for both trace and major elements. It is also relatively quick and inexpensive. If you have a solid sample, your best option will probably be x-ray fluorescence (XRF). This type of test is less precise than ICP-MS but it can still give you good results for both trace and major elements. It is also relatively quick and inexpensive. If you have a gas sample, your best option will likely be gas chromatography/mass spectrometry (GC/MS). This type of test can give you very precise results for both trace and major constituents. However, it is more expensive and time consuming than ICP-MS or XRF."
+        "There are a few things to consider when choosing the right chemical analysis testing for you. The first is the type of sample you have. Is it a liquid, solid, or gas? The second is the type of analysis you need. Are you looking for trace elements, major constituents, or both? And finally, what is your budget?",
+        "If someone has a liquid sample, their best option is likely to be inductively coupled plasma-mass spectrometry (ICP-MS). This type of test can give you very precise results for both trace and major elements. It is also relatively quick and inexpensive.",
+        "If you have a solid sample, your best option will probably be x-ray fluorescence (XRF). This type of test is less precise than ICP-MS but it can still give you good results for both trace and major elements. It is also relatively quick and inexpensive.",
+        "If you have a gas sample, your best option will likely be gas chromatography/mass spectrometry (GC/MS). This type of test can give you very precise results for both trace and major constituents. However, it is more expensive and time consuming than ICP-MS or XRF."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/chemical-analysis-testing/76ef2641b183.jpg",
+          "alt": "Chemical analysis testing"
+        }
+      ]
     },
     {
       "heading": "Chemical analysis recipes",
@@ -99,30 +117,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/chemical-analysis-testing/8008f68b8577.jpg",
-      "alt": "Analyst in safety glasses running an instrument with spectral data on screen for chemical analysis testing"
+      "src": "/images/migrated/chemical-analysis-testing/6fa4834a869f.jpg",
+      "alt": "Chemical analysis testing"
     },
     {
-      "src": "/images/migrated/chemical-analysis-testing/e1360ede57b2.webp",
-      "alt": "Glass vessels of yellow and blue-green solutions in a laboratory apparatus"
+      "src": "/images/migrated/chemical-analysis-testing/3504bb831241.jpg",
+      "alt": "Chemical analysis testing"
     },
     {
-      "src": "/images/migrated/chemical-analysis-testing/ab87de540a76.webp",
-      "alt": "Gloved hands holding a test tube sample for chemical analysis"
+      "src": "/images/migrated/chemical-analysis-testing/76ef2641b183.jpg",
+      "alt": "Chemical analysis testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/chemical-analysis-testing/8008f68b8577.jpg",
-      "alt": "Analyst in safety glasses running an instrument with spectral data on screen for chemical analysis testing"
+      "src": "/images/migrated/chemical-analysis-testing/6fa4834a869f.jpg",
+      "alt": "Chemical analysis testing"
     },
     {
-      "src": "/images/migrated/chemical-analysis-testing/e1360ede57b2.webp",
-      "alt": "Glass vessels of yellow and blue-green solutions in a laboratory apparatus"
+      "src": "/images/migrated/chemical-analysis-testing/3504bb831241.jpg",
+      "alt": "Chemical analysis testing"
     },
     {
-      "src": "/images/migrated/chemical-analysis-testing/ab87de540a76.webp",
-      "alt": "Gloved hands holding a test tube sample for chemical analysis"
+      "src": "/images/migrated/chemical-analysis-testing/76ef2641b183.jpg",
+      "alt": "Chemical analysis testing"
     }
   ],
   "relatedLinks": [
@@ -235,5 +253,6 @@
   "ogImage": "/og/chemical-analysis-testing.jpg",
   "heroAlt": "Autosampler vials beside a benchtop analyser for chemical analysis",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Chemical analysis testing has become increasingly important in our modern world. Chemists use it not only to identify unknown compounds but also to measure the quality of both raw and finished materials and to monitor the safety of products and processes.</p>\n<p>In this blog post, we will explore what chemical analysis testing is, why it is so vital for businesses, and how it can be used to obtain desired results. We will also look at some of the popular methods and techniques used in modern chemical analysis and how they can be employed for various research applications.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/chemical-analysis-testing/6fa4834a869f.jpg\" alt=\"Chemical analysis testing\" /><figcaption>Chemical analysis testing</figcaption></figure>\n<h2>What is chemical analysis testing?</h2>\n<p>It refers to the process of analyzing a sample to determine its chemical composition.</p>\n<p>A variety of methods, including spectroscopy, chromatography, and mass spectrometry, can do this.</p>\n<h2>The different types of chemical analysis tests</h2>\n<p>Chemists can perform many different types of chemical analysis tests on a sample.</p>\n<p>Probably, chemists use titration as the most common type of test to determine the concentration of a solution. Other common tests include spectroscopy, chromatography, and calorimetry.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/chemical-analysis-testing/3504bb831241.jpg\" alt=\"Chemical analysis testing\" /><figcaption>Chemical analysis testing</figcaption></figure>\n<h2>Pros and cons of chemical analysis testing</h2>\n<p>There are both pros and cons to chemical analysis testing. On the plus side, chemical analysis can provide accurate information about a substance’s composition. This can be extremely helpful in quality control and research settings.</p>\n<p>Additionally, modern analytical techniques are often very sensitive and can detect trace levels of contaminants or impurities. On the downside, chemical analysis can be expensive and time-consuming, especially if multiple tests need to be run.</p>\n<p>Furthermore, environmental factors such as humidity or temperature can affect the results, and some substances can pose difficulties during analysis.</p>\n<h2>How to choose the right chemical analysis test for you</h2>\n<p>There are a few things to consider when choosing the right chemical analysis testing for you. The first is the type of sample you have. Is it a liquid, solid, or gas? The second is the type of analysis you need. Are you looking for trace elements, major constituents, or both? And finally, what is your budget?</p>\n<p>If someone has a liquid sample, their best option is likely to be inductively coupled plasma-mass spectrometry (ICP-MS). This type of test can give you very precise results for both trace and major elements. It is also relatively quick and inexpensive.</p>\n<p>If you have a solid sample, your best option will probably be x-ray fluorescence (XRF). This type of test is less precise than ICP-MS but it can still give you good results for both trace and major elements. It is also relatively quick and inexpensive.</p>\n<p>If you have a gas sample, your best option will likely be gas chromatography/mass spectrometry (GC/MS). This type of test can give you very precise results for both trace and major constituents. However, it is more expensive and time consuming than ICP-MS or XRF.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/chemical-analysis-testing/76ef2641b183.jpg\" alt=\"Chemical analysis testing\" /><figcaption>Chemical analysis testing</figcaption></figure>\n<h2>Chemical analysis recipes</h2>\n<p>It’s recipes are used to determine the composition of a substance.</p>\n<p>The most common type of chemical analysis testing is titration, which is used to determine the concentration of a given substance in a sample.</p>\n<p>Titration involves adding a known volume of a solution (titrant) to a sample until the desired reaction occurs. Scientists refer to the point at which the reaction occurs as the endpoint. Other common types of chemical analyses include spectroscopy, chromatography, and calorimetry. Scientists use spectroscopy to identify the presence and concentration of specific atoms or molecules in a sample.</p>\n<p>Chromatography is used to separate different components in a sample so that they can be analyzed individually.</p>\n<p>Chemists use calorimetry to measure the heat released or absorbed during a chemical reaction.</p>\n<h2>Conclusion</h2>\n<p>Chemical analysis testing is important for many industries, including the food and beverage industry. It ensures that products are safe and of a high quality before they reach consumers.</p>\n<p>By using these tests, companies can save money by avoiding costly recalls due to issues with their products. Chemical analysis testing is also essential for medical research and developing new treatments for diseases.</p>\n<p>Overall, it plays an important role in maintaining consumer safety standards as well as furthering scientific progress.</p>"
 }

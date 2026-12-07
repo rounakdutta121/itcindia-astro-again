@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "REWRITE",
-  "note": "9 / 9 | 202 | thin, 2 img no alt, few links | REWRITE – P11 (full text in Content tab)",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "testing-of-uv-light-bulbs",
   "path": "/testing-of-uv-light-bulbs/",
   "source": "https://www.itcindia.org/testing-of-uv-light-bulbs/",
@@ -22,23 +22,6 @@
   "h1": "UV Testing: Testing of UV Light Bulbs",
   "description": "ITC India ia a testing lab that conduct UV Testing for UV lights and UV light bulbs. The tests conducted under UV light testing are...",
   "sections": [
-    {
-      "heading": "UV testing of lamps, UV-C bulbs and UV devices",
-      "paragraphs": [
-        "ITC India tests UV light bulbs, UV-C disinfection lamps and UV devices at our laboratory in Mohali, Punjab. A UV test shows whether a lamp gives the UV output it claims, whether it is safe for people nearby, and whether it is electrically safe."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Testing lab for calibration of UV bulb",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
     {
       "heading": "What is UV?",
       "paragraphs": [
@@ -49,7 +32,8 @@
         "Benefits: Trigger Vitamin D, Treatment of some skin disease such as psoriasis."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Why UV Light Bulbs?",
@@ -61,176 +45,64 @@
         "They can prevent asthma and allergies."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "Equipment required",
-      "paragraphs": [],
+      "heading": "UV Testing",
+      "paragraphs": [
+        "Equipment required:",
+        "Testing steps",
+        "Result of the testing:"
+      ],
       "bullets": [
         "Suitable radiometer appropriate for 254 nm UV",
-        "A true Power analyzer"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Test Chamber",
-      "paragraphs": [
-        "Testing steps"
-      ],
-      "bullets": [
+        "A true Power analyzer",
+        "Test Chamber",
         "A lab requires 25UV bulb samples for testing.",
         "Bulbs are marked clearly from 1 to 25.",
         "Randomly 12 bulbs are selected for testing.",
         "Before testing, these 12 bulbs are operated for 100 hrs at full power.",
         "The testing is done using a lamp testing chamber as per the protocol.",
         "All the testing is done in care of Experts and data is recorded (Temperature of the test chamber and the distance of radiometer to the lamp center).",
-        "All the testing is done by calibrated instruments (calibration valid for 1 year only)."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Result of the testing",
-      "paragraphs": [],
-      "bullets": [
+        "All the testing is done by calibrated instruments (calibration valid for 1 year only).",
         "Relevant Lamp testing Data",
         "Average UVC efficiency"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/testing-of-uv-light-bulbs/d9717bf6fd90.jpg",
+          "alt": "testing-of-uv-light-bulbs"
+        }
+      ],
+      "level": 3
     },
     {
-      "heading": "ITC india provides the following service",
-      "paragraphs": [],
+      "heading": "Testing lab for calibration of UV bulb",
+      "paragraphs": [
+        "ITC india provides the following service:"
+      ],
       "bullets": [
         "Calibration of UV bulbs",
         "Calibration of UV intensity meters",
         "Validation of UV chambers"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What a UV lamp test measures",
-      "paragraphs": [
-        "Depending on the product and standard, UV testing can include:"
-      ],
-      "bullets": [
-        "UV irradiance at set distances, measured with a calibrated UV meter",
-        "Spectral output and peak wavelength (for example 254 nm for UV-C germicidal lamps)",
-        "UV output after burn-in and over the lamp life",
-        "Photobiological safety risk group (IEC 62471)",
-        "Electrical safety of the lamp, ballast or fixture"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "UV-A, UV-B and UV-C",
-      "paragraphs": [
-        "Ultraviolet light is split into three bands. UV disinfection lamps use UV-C."
-      ],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Band",
-            "Wavelength",
-            "Typical uses"
-          ],
-          "rows": [
-            [
-              "UV-A",
-              "315 to 400 nm",
-              "Curing, black lights, insect traps"
-            ],
-            [
-              "UV-B",
-              "280 to 315 nm",
-              "Phototherapy, plant growth"
-            ],
-            [
-              "UV-C",
-              "100 to 280 nm",
-              "Germicidal disinfection of air, water and surfaces"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "How to check whether a UV light is working",
-      "paragraphs": [
-        "A visible blue or violet glow does not prove that a lamp gives UV, and UV-C cannot be seen at all. The reliable way is to measure the UV irradiance with a calibrated UV meter at a set distance and compare it with the rated value. UV-C lamps lose output with use, so older lamps should be checked regularly.",
-        "For a test report, the measurement is done in a laboratory with a calibrated meter. See <a href=\"/measuring-uv-intensity/\">measuring UV intensity</a> and <a href=\"/calibrating-a-uv-intensity-meter/\">UV intensity meter calibration</a>."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Related testing services",
-      "paragraphs": [
-        "Other tests we offer for lamps and UV products:"
-      ],
-      "bullets": [
-        "<a href=\"/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/\">Photobiological safety, IEC 62471</a>",
-        "<a href=\"/photometry-testing/\">Photometry testing lab</a>",
-        "<a href=\"/electrical-safety-testing-for-lighting-products/\">Electrical safety testing for lighting products</a>",
-        "<a href=\"/spectroradiometer-wavelength-calibration-services/\">Spectroradiometer wavelength calibration</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What is UV testing?",
-      "paragraphs": [
-        "UV testing measures the ultraviolet output of a lamp or device and checks that it is safe. For UV lamps it usually means UV irradiance and spectrum measurement, a photobiological safety assessment to IEC 62471 and electrical safety testing."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "How do you test a UV light bulb?",
-      "paragraphs": [
-        "The bulb is run until its output is stable, then the UV irradiance is measured with a calibrated UV meter or spectroradiometer at set distances. The results are compared with the rated output and the safety limits."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Is UV-C light safe for people?",
-      "paragraphs": [
-        "Direct exposure to UV-C can harm the eyes and skin, which is why UV-C devices need guards, interlocks or warnings. IEC 62471 testing gives the lamp a photobiological risk group so the right warnings can be used."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What do I need to send for UV lamp testing?",
-      "paragraphs": [
-        "Send the lamp or device type, its rated UV output and wavelength, the electrical rating and the target market. We confirm the tests, samples, cost and timeline."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/testing-of-uv-light-bulbs/6e3d26a10fb3.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/testing-of-uv-light-bulbs/d9717bf6fd90.jpg",
+      "alt": "testing-of-uv-light-bulbs"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/testing-of-uv-light-bulbs/6e3d26a10fb3.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/testing-of-uv-light-bulbs/d9717bf6fd90.jpg",
+      "alt": "testing-of-uv-light-bulbs"
     }
   ],
   "relatedLinks": [
@@ -342,5 +214,6 @@
   "dateModified": "2020-11-25T09:11:33+00:00",
   "ogImage": "/wp-content/uploads/2020/08/UV-Spectrogram-1-1024x498.webp",
   "heroAlt": "UV lamp irradiance measurement – UV Testing: Testing of UV Light Bulbs",
-  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept.",
+  "contentHtml": "<h3>What is UV?</h3>\n<p>Ultra Violet radiations emitted by a light source such as sun.</p>\n<ul><li><strong>Harmful effect on human:</strong> skin Cancer or sunburns, damage eyes, weaken immune system.</li><li><strong>Benefits:</strong> Trigger Vitamin D, Treatment of some skin disease such as psoriasis.</li></ul>\n<h3>Why UV Light Bulbs?</h3>\n<ol><li><strong>Improves indoor air quality.</strong></li><li><strong>Used in Hospitals to sanitize equipment.</strong></li><li><strong>Increased energy savings.</strong></li><li><strong>They can prevent asthma and allergies.</strong></li></ol>\n<h3>UV Testing</h3>\n<p><strong>Equipment required:</strong></p>\n<ol><li><strong>Suitable radiometer appropriate for 254 nm UV</strong></li><li><strong>A true Power analyzer</strong></li><li><strong>Test Chamber</strong></li></ol>\n<p><strong>Testing steps</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/testing-of-uv-light-bulbs/d9717bf6fd90.jpg\" alt=\"testing-of-uv-light-bulbs\" /><figcaption>testing-of-uv-light-bulbs</figcaption></figure>\n<ol><li><strong>A lab requires 25UV bulb samples for testing.</strong></li><li><strong>Bulbs are marked clearly from 1 to 25.</strong></li><li><strong>Randomly 12 bulbs are selected for testing.</strong></li><li><strong>Before testing, these 12 bulbs are operated for 100 hrs at full power.</strong></li><li><strong>The testing is done using a lamp testing chamber as per the protocol.</strong></li><li>All the testing is done in care of Experts and data is recorded (Temperature of the test chamber and the distance of radiometer to the lamp center).</li><li><strong>All the testing is done by calibrated instruments (calibration valid for 1 year only).</strong></li></ol>\n<p><strong>Result of the testing:</strong></p>\n<ol><li><strong>Relevant Lamp testing Data</strong></li><li><strong>Average UVC efficiency</strong></li></ol>\n<h3>Testing lab for calibration of UV bulb</h3>\n<p>ITC india provides the following service:</p>\n<ol><li><strong>Calibration of UV bulbs</strong></li><li><strong>Calibration of UV intensity meters</strong></li><li><strong>Validation of UV chambers</strong></li></ol>"
 }

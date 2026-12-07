@@ -12,8 +12,8 @@
     "/images/page-sections/ip-67-waterproof-testing-s6.webp"
   ],
   "category": "ip",
-  "action": "EXPAND",
-  "note": "4 / 26 | 822 | – | EXPAND – P6 + CTR title",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "ip-67-waterproof-testing",
   "path": "/ip-67-waterproof-testing/",
   "source": "https://www.itcindia.org/ip-67-waterproof-testing/",
@@ -23,7 +23,7 @@
   "description": "IP 67 waterproof testing is a process of testing how well a product can withstand being submerged in water. This is important for products that will be used in or around water.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "IP 67 waterproof testing is a process of testing how well a product can withstand being submerged in water. This is important for products that will be used in or around water, such as phones, cameras, and laptops. The IP67 standard specifies that a product must be able to withstand being submerged in up to 1 meter of water for 30 minutes.",
         "That means that if you drop your phone in the pool, it should still work when you fish it out! To test for IP67 waterproofing, manufacturers put their products through a series of tests.",
@@ -31,12 +31,18 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/ip-67-waterproof-testing/ad4b0e83694c.jpg",
+          "alt": "IP 67 waterproof testing"
+        }
+      ]
     },
     {
       "heading": "What is IP 67 waterproof testing?",
       "paragraphs": [
-        "When it comes to waterproofing, IP 67 waterproof testing is the highest rating a product can receive. This means that the product is completely dust proof and can withstand being submerged in up to 1 meter of water for 30 minutes. IP67 waterproof testing is a process that ensures a product can withstand these conditions. The test involves submerging the product in water and then exposing it to a dust chamber. It is given the IP67 rating when the product passes both tests."
+        "When it comes to waterproofing, IP 67 waterproof testing is the highest rating a product can receive. This means that the product is completely dust proof and can withstand being submerged in up to 1 meter of water for 30 minutes.",
+        "IP67 waterproof testing is a process that ensures a product can withstand these conditions. The test involves submerging the product in water and then exposing it to a dust chamber. It is given the IP67 rating when the product passes both tests."
       ],
       "bullets": [],
       "tables": [],
@@ -45,15 +51,21 @@
     {
       "heading": "Why is it important?",
       "paragraphs": [
-        "It is estimated that 60% of Americans own at least one smart device, and that number is only growing. With the increase in popularity of smart devices, there has also been an increase in the number of waterproof cases and accessories available on the market. While many people believe that their smart device is safe from water damage as long as it is in a waterproof case, this is not always the case. Even when a phone or tablet is in a waterproof case, there is still the potential for water damage to occur if the case is not properly sealed. This is where IP 67 waterproof testing comes in. IP waterproof testing, also known as Ingress Protection testing, is a way to test how well a product protects against water and dust ingress.",
-        "This type of testing is important for companies who manufacture waterproof cases and accessories as well as for consumers who want to make sure their investment is protected. IP waterproof testing uses a numeric system to rate the level of protection a product offers against water and dust ingress. The two numbers represent different levels of protection; the first number represents protection against solid objects, while the second number represents protection against liquids. For example:- A product with an IP rating of 67 would offer better protection against dust and water than a product with an IP rating of 65. The higher the number, the better the protection. When choosing a waterproof case or accessory for your smart device, be sure to check the IP rating to",
-        "waterproof accessory"
+        "It is estimated that 60% of Americans own at least one smart device, and that number is only growing. With the increase in popularity of smart devices, there has also been an increase in the number of waterproof cases and accessories available on the market.",
+        "While many people believe that their smart device is safe from water damage as long as it is in a waterproof case, this is not always the case. Even when a phone or tablet is in a waterproof case, there is still the potential for water damage to occur if the case is not properly sealed.",
+        "This is where IP 67 waterproof testing comes in. IP waterproof testing, also known as Ingress Protection testing, is a way to test how well a product protects against water and dust ingress.",
+        "This type of testing is important for companies who manufacture waterproof cases and accessories as well as for consumers who want to make sure their investment is protected.",
+        "IP waterproof testing uses a numeric system to rate the level of protection a product offers against water and dust ingress. The two numbers represent different levels of protection; the first number represents protection against solid objects, while the second number represents protection against liquids.",
+        "For example:- A product with an IP rating of 67 would offer better protection against dust and water than a product with an IP rating of 65. The higher the number, the better the protection.",
+        "When choosing a waterproof case or accessory for your smart device, be sure to check the IP rating to"
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "waterproof accessory"
+      "images": [
+        {
+          "src": "/images/migrated/ip-67-waterproof-testing/e2ebbfa79dce.jpg",
+          "alt": "IP 67 waterproof testing"
+        }
       ]
     },
     {
@@ -69,11 +81,21 @@
     {
       "heading": "What are the benefits?",
       "paragraphs": [
-        "Waterproofing your IP device is vital to its longevity and performance. Here are some benefits of waterproofing your device: -1) It protects your device from water damage, which can lead to rusting, short circuits, and other problems. -2) It keeps your device clean and free of dirt, dust, and other contaminants that could clog up its internals. -3) It helps to prevent corrosion, which can weaken the structure of your device over time. -4) It makes your device more resistant to temperature changes and weather conditions, helping it to last longer overall."
+        "Waterproofing your IP device is vital to its longevity and performance. Here are some benefits of waterproofing your device:"
       ],
-      "bullets": [],
+      "bullets": [
+        "1) It protects your device from water damage, which can lead to rusting, short circuits, and other problems.",
+        "2) It keeps your device clean and free of dirt, dust, and other contaminants that could clog up its internals.",
+        "3) It helps to prevent corrosion, which can weaken the structure of your device over time.",
+        "4) It makes your device more resistant to temperature changes and weather conditions, helping it to last longer overall."
+      ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/ip-67-waterproof-testing/c97b0dd624ff.jpg",
+          "alt": "black backpack on brown and white rock"
+        }
+      ]
     },
     {
       "heading": "Are there any risks?",
@@ -97,37 +119,29 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/ip-67-waterproof-testing/834ff35efac2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/ip-67-waterproof-testing/12819e63e5e9.webp",
+      "src": "/images/migrated/ip-67-waterproof-testing/ad4b0e83694c.jpg",
       "alt": "IP 67 waterproof testing"
     },
     {
-      "src": "/images/migrated/ip-67-waterproof-testing/39c394e18aec.webp",
+      "src": "/images/migrated/ip-67-waterproof-testing/e2ebbfa79dce.jpg",
       "alt": "IP 67 waterproof testing"
     },
     {
-      "src": "/images/migrated/ip-67-waterproof-testing/bf69854fccc2.webp",
+      "src": "/images/migrated/ip-67-waterproof-testing/c97b0dd624ff.jpg",
       "alt": "black backpack on brown and white rock"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/ip-67-waterproof-testing/834ff35efac2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/ip-67-waterproof-testing/12819e63e5e9.webp",
+      "src": "/images/migrated/ip-67-waterproof-testing/ad4b0e83694c.jpg",
       "alt": "IP 67 waterproof testing"
     },
     {
-      "src": "/images/migrated/ip-67-waterproof-testing/39c394e18aec.webp",
+      "src": "/images/migrated/ip-67-waterproof-testing/e2ebbfa79dce.jpg",
       "alt": "IP 67 waterproof testing"
     },
     {
-      "src": "/images/migrated/ip-67-waterproof-testing/bf69854fccc2.webp",
+      "src": "/images/migrated/ip-67-waterproof-testing/c97b0dd624ff.jpg",
       "alt": "black backpack on brown and white rock"
     }
   ],
@@ -241,5 +255,6 @@
   "ogImage": "/og/ip-67-waterproof-testing.jpg",
   "heroAlt": "IP67 immersion test – IP 67 Waterproof Testing",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>IP 67 waterproof testing is a process of testing how well a product can withstand being submerged in water. This is important for products that will be used in or around water, such as phones, cameras, and laptops. The IP67 standard specifies that a product must be able to withstand being submerged in up to 1 meter of water for 30 minutes.</p>\n<p>That means that if you drop your phone in the pool, it should still work when you fish it out! To test for IP67 waterproofing, manufacturers put their products through a series of tests.</p>\n<p>These tests involve submerging the product in water and then checking for leaks, air bubbles, and other signs of damage. If you’re interested in learning more about IP67 waterproof testing, read on for an overview of the process and what it means for your devices.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ip-67-waterproof-testing/ad4b0e83694c.jpg\" alt=\"IP 67 waterproof testing\" /><figcaption>IP 67 waterproof testing</figcaption></figure>\n<h2>What is IP 67 waterproof testing?</h2>\n<p>When it comes to<a href=\"https://www.trentonsystems.com/blog/ip67-rating\"> waterproofing</a>, IP 67 waterproof testing is the highest rating a product can receive. This means that the product is completely dust proof and can withstand being submerged in up to 1 meter of water for 30 minutes.</p>\n<p>IP67 waterproof testing is a process that ensures a product can withstand these conditions. The test involves submerging the product in water and then exposing it to a dust chamber. It is given the IP67 rating when the product passes both tests.</p>\n<h2>Why is it important?</h2>\n<p>It is estimated that 60% of Americans own at least one smart device, and that number is only growing. With the increase in popularity of smart devices, there has also been an increase in the number of waterproof cases and accessories available on the market.</p>\n<p>While many people believe that their smart device is safe from water damage as long as it is in a waterproof case, this is not always the case. Even when a phone or tablet is in a waterproof case, there is still the potential for water damage to occur if the case is not properly sealed.</p>\n<p>This is where IP 67 waterproof testing comes in. IP waterproof testing, also known as Ingress Protection testing, is a way to test how well a product protects against water and dust ingress.</p>\n<p>This type of testing is important for companies who manufacture waterproof cases and accessories as well as for consumers who want to make sure their investment is protected.</p>\n<p>IP waterproof testing uses a numeric system to rate the level of protection a product offers against water and dust ingress. The two numbers represent different levels of protection; the first number represents protection against solid objects, while the second number represents protection against liquids.</p>\n<p>For example:- A product with an IP rating of 67 would offer better protection against dust and water than a product with an IP rating of 65. The higher the number, the better the protection.</p>\n<p>When choosing a waterproof case or accessory for your smart device, be sure to check the IP rating to</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ip-67-waterproof-testing/e2ebbfa79dce.jpg\" alt=\"IP 67 waterproof testing\" /><figcaption>waterproof accessory</figcaption></figure>\n<h2>How is it done?</h2>\n<p>When it comes to IP waterproof testing, there are a few different ways that it can be done. The most common method is by using a watertight and airtight enclosure that the item to be tested is placed inside of.</p>\n<p>This enclosure is then filled with water and pressurized in order to simulate the conditions that the item would be under while in use. Another common method is known as the drip test, which simulates rainfall by dripping water onto the item at a specific rate for a set amount of time.</p>\n<h2>What are the benefits?</h2>\n<p>Waterproofing your IP device is vital to its longevity and performance. Here are some benefits of waterproofing your device:</p>\n<ul><li><strong>1) It protects your device from water damage, which can lead to rusting, short circuits, and other problems.</strong></li><li><strong>2) It keeps your device clean and free of dirt, dust, and other contaminants that could clog up its internals.</strong></li><li><strong>3) It helps to prevent corrosion, which can weaken the structure of your device over time.</strong></li><li><strong>4) It makes your device more resistant to temperature changes and weather conditions, helping it to last longer overall.</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ip-67-waterproof-testing/c97b0dd624ff.jpg\" alt=\"black backpack on brown and white rock\" /><figcaption>IP 67 waterproof testing</figcaption></figure>\n<h2>Are there any risks?</h2>\n<p>When it comes to IP waterproof testing, there are always risks involved. The most common risk is damage to the item being tested. Waterproofing can often times be a delicate process, and if not done correctly, can result in serious damage to the item.</p>\n<p>Another risk is that of personal injury. Waterproofing chemicals can be very dangerous if they come into contact with skin or eyes. Always be sure to follow all safety precautions when handling these chemicals.</p>\n<h2>Conclusion</h2>\n<p>Overall, IP 67 waterproof testing is a great way to ensure that your product can withstand the elements. By performing this type of testing, you can give your customers the peace of mind knowing that their purchase is protected against water damage.</p>"
 }

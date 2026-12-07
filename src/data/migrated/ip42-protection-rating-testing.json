@@ -23,7 +23,7 @@
   ],
   "category": "electrical",
   "action": "CTR",
-  "note": "1064 | – | CTR FIX – new title/meta in Content tab",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "ip42-protection-rating-testing",
   "path": "/ip42-protection-rating-testing/",
   "source": "https://www.itcindia.org/ip42-protection-rating-testing/",
@@ -33,15 +33,20 @@
   "description": "IP42 protection rating testing under IEC 60529 for electrical and medical equipment. Get IP42 enclosure testing services and compliance support from ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "IP42 testing evaluates the protection provided by an electrical or electronic enclosure against solid foreign objects and vertically falling water drops when the enclosure is tilted. ITC India provides ingress protection testing for manufacturers and product developers requiring evaluation according to IEC 60529 and applicable product standards.",
         "The IP code helps define how effectively an enclosure protects internal components and users from external environmental influences. In an IP42 rating, the first characteristic numeral “4” represents protection against solid foreign objects of 1 mm diameter and larger, while the second numeral “2” represents protection against vertically falling water drops when the enclosure is tilted by up to 15°.",
-        "For manufacturers requiring other ingress protection classifications, ITC India provides a wider range of services through its <a href=\"/ip-testing-laboratory-india/\">IP Testing Laboratory in India</a>."
+        "For manufacturers requiring other ingress protection classifications, ITC India provides a wider range of services through its IP Testing Laboratory in India."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/ip42-protection-rating-testing/258170f72426.jpg",
+          "alt": "ip42-protection-rating-testing"
+        }
+      ]
     },
     {
       "heading": "What Does an IP42 Rating Mean?",
@@ -50,7 +55,7 @@
         "The first digit, 4, indicates that the enclosure provides protection against solid foreign objects with a diameter of 1 mm or greater. IEC 60529 uses an appropriate test probe to evaluate whether such objects can penetrate the enclosure and reach protected or hazardous parts.",
         "The second digit, 2, relates to protection against vertically falling water drops when the enclosure is tilted at angles of up to 15° from its normal vertical position.",
         "IP42 therefore provides a defined level of protection against relatively small solid objects and limited dripping water exposure. It should not be interpreted as a dust-tight or waterproof rating.",
-        "For a detailed overview of different IP classifications and test equipment, manufacturers can refer to ITC India’s <a href=\"/ip-testing-procedure/\">IP Testing Procedure under IEC 60529</a>."
+        "For a detailed overview of different IP classifications and test equipment, manufacturers can refer to ITC India’s IP Testing Procedure under IEC 60529."
       ],
       "bullets": [],
       "tables": [],
@@ -74,7 +79,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "How Is the IPX2 Water Test Performed?",
@@ -93,8 +99,8 @@
       "paragraphs": [
         "No. An IP42-rated enclosure should not be described as waterproof.",
         "IPX2 only evaluates protection against vertically falling water drops under specified tilted conditions. It does not demonstrate resistance to splashing water, water jets or immersion.",
-        "Equipment requiring greater water protection may need a higher IP classification. For example, <a href=\"/ip55-protection-rating-testing/\">IP55 protection rating testing</a> evaluates protection against water jets in addition to its solid-particle requirement, while <a href=\"/ip56-protection-rating-testing/\">IP56 protection rating testing</a> addresses more powerful water-jet exposure.",
-        "Products intended for temporary immersion may instead require <a href=\"/ip-67-waterproof-testing/\">IP67 waterproof testing</a>."
+        "Equipment requiring greater water protection may need a higher IP classification. For example, IP55 protection rating testing evaluates protection against water jets in addition to its solid-particle requirement, while IP56 protection rating testing addresses more powerful water-jet exposure.",
+        "Products intended for temporary immersion may instead require IP67 waterproof testing."
       ],
       "bullets": [],
       "tables": [],
@@ -116,7 +122,7 @@
       "paragraphs": [
         "Ingress of foreign objects or moisture can affect insulation, electrical connections, moving parts and sensitive electronic components. Testing helps manufacturers determine whether the enclosure provides the level of protection intended by the design.",
         "IP42 testing can also identify potential weaknesses around joints, openings, covers, cable entries and enclosure interfaces before the product enters production, certification or customer approval.",
-        "For products exposed to more severe environmental conditions, ingress protection may also form part of a broader environmental qualification programme. ITC India provides additional <a href=\"/environmental-testing-services/\">environmental testing services</a> where other environmental stresses must also be evaluated."
+        "For products exposed to more severe environmental conditions, ingress protection may also form part of a broader environmental qualification programme. ITC India provides additional environmental testing services where other environmental stresses must also be evaluated."
       ],
       "bullets": [],
       "tables": [],
@@ -127,8 +133,15 @@
       "paragraphs": [
         "Before testing, manufacturers should provide the product name and model, enclosure dimensions, required IP classification, applicable standard, normal mounting arrangement and relevant technical documentation.",
         "Information about openings, cable glands, removable covers and operating conditions can also help determine the correct specimen configuration.",
-        "To discuss your IP42 testing requirement and submit product details for review, use the <a href=\"/inquiry/\">ITC India testing inquiry</a> page."
+        "To discuss your IP42 testing requirement and submit product details for review, use the ITC India testing inquiry page."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -140,7 +153,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IP42 dustproof?",
@@ -149,7 +163,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IP42 waterproof?",
@@ -158,7 +173,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is tested for IP4X?",
@@ -167,7 +183,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the IPX2 water test?",
@@ -176,7 +193,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which standard defines IP42 testing?",
@@ -185,7 +203,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "How can I request IP42 testing from ITC India?",
@@ -194,19 +213,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/ip42-protection-rating-testing/7cd2d7f571d3.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/ip42-protection-rating-testing/258170f72426.jpg",
+      "alt": "ip42-protection-rating-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/ip42-protection-rating-testing/7cd2d7f571d3.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/ip42-protection-rating-testing/258170f72426.jpg",
+      "alt": "ip42-protection-rating-testing"
     }
   ],
   "relatedLinks": [
@@ -319,5 +339,6 @@
   "ogImage": "/og/ip42-protection-rating-testing.jpg",
   "heroAlt": "Enclosure under a drip rig for an IP42 water test",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>IP42 testing evaluates the protection provided by an electrical or electronic enclosure against solid foreign objects and vertically falling water drops when the enclosure is tilted. ITC India provides ingress protection testing for manufacturers and product developers requiring evaluation according to IEC 60529 and applicable product standards.</p>\n<p>The IP code helps define how effectively an enclosure protects internal components and users from external environmental influences. In an <strong>IP42 rating</strong>, the first characteristic numeral “4” represents protection against solid foreign objects of 1 mm diameter and larger, while the second numeral “2” represents protection against vertically falling water drops when the enclosure is tilted by up to 15°.</p>\n<p>For manufacturers requiring other ingress protection classifications, ITC India provides a wider range of services through its <a href=\"https://www.itcindia.org/ip-testing-laboratory-india/\">IP Testing Laboratory in India</a>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ip42-protection-rating-testing/258170f72426.jpg\" alt=\"ip42-protection-rating-testing\" /><figcaption>ip42-protection-rating-testing</figcaption></figure>\n<h2>What Does an IP42 Rating Mean?</h2>\n<p>An IP42 rating contains two separate protection classifications.</p>\n<p>The <strong>first digit, 4</strong>, indicates that the enclosure provides protection against solid foreign objects with a diameter of 1 mm or greater. IEC 60529 uses an appropriate test probe to evaluate whether such objects can penetrate the enclosure and reach protected or hazardous parts.</p>\n<p>The <strong>second digit, 2</strong>, relates to protection against vertically falling water drops when the enclosure is tilted at angles of up to 15° from its normal vertical position.</p>\n<p>IP42 therefore provides a defined level of protection against relatively small solid objects and limited dripping water exposure. It should not be interpreted as a dust-tight or waterproof rating.</p>\n<p>For a detailed overview of different IP classifications and test equipment, manufacturers can refer to ITC India’s <a href=\"https://www.itcindia.org/ip-testing-procedure/\">IP Testing Procedure under IEC 60529</a>.</p>\n<h2>How Is IP42 Testing Performed?</h2>\n<p>IP42 testing generally consists of two individual assessments: the IP4X solid-object test and the IPX2 water-ingress test.</p>\n<h3>IP4X Solid Object Protection Test</h3>\n<p>For the first characteristic numeral “4”, the enclosure is evaluated using a <strong>1 mm diameter test wire or probe</strong> under the conditions specified by IEC 60529.</p>\n<p>The test determines whether the probe can penetrate openings in a way that would compromise the required protection. Particular attention may be given to ventilation openings, enclosure joints, covers, gaps, cable entries and other accessible areas.</p>\n<p>IP4X should not be confused with IP5X or IP6X. Ratings beginning with 5 or 6 address dust protection, whereas IP4X is specifically concerned with protection against solid foreign objects of 1 mm diameter and greater.</p>\n<h2>How Is the IPX2 Water Test Performed?</h2>\n<p>For the second characteristic numeral “2”, the enclosure is exposed to vertically falling water drops while being tilted by up to <strong>15° on either side of the vertical</strong>.</p>\n<p>According to the IEC 60529 test conditions used by ITC India, IPX2 testing uses a drip box with a water precipitation rate of approximately <strong>3 mm per minute</strong>, with the specified exposure duration applied according to the standard.</p>\n<p>The enclosure is positioned and tilted as required so that relevant sides are exposed to dripping water. Following the test, the specimen is examined to determine whether water ingress has caused harmful effects or compromised the intended safety or performance of the equipment.</p>\n<p>The exact mounting position, sample configuration and acceptance requirements may also depend on the product-specific standard.</p>\n<h2>Is IP42 Waterproof?</h2>\n<p>No. An IP42-rated enclosure should <strong>not be described as waterproof</strong>.</p>\n<p>IPX2 only evaluates protection against vertically falling water drops under specified tilted conditions. It does not demonstrate resistance to splashing water, water jets or immersion.</p>\n<p>Equipment requiring greater water protection may need a higher IP classification. For example, <a href=\"https://www.itcindia.org/ip55-protection-rating-testing/\">IP55 protection rating testing</a> evaluates protection against water jets in addition to its solid-particle requirement, while <a href=\"https://www.itcindia.org/ip56-protection-rating-testing/\">IP56 protection rating testing</a> addresses more powerful water-jet exposure.</p>\n<p>Products intended for temporary immersion may instead require <a href=\"https://www.itcindia.org/ip-67-waterproof-testing/\">IP67 waterproof testing</a>.</p>\n<h2>Products That May Require IP42 Testing</h2>\n<p>IP42 may be relevant to electrical and electronic products primarily intended for indoor or protected environments where limited exposure to dripping water and small solid objects is possible.</p>\n<p>Depending on the applicable product standard, examples can include electrical appliances, laboratory equipment, control equipment, electronic enclosures, lighting products, electrical panels, monitoring devices and other enclosed electrical equipment.</p>\n<p>Manufacturers should select the required IP rating according to the actual environmental conditions, product construction and applicable safety standard rather than simply choosing a higher IP number.</p>\n<h2>Why Is IP42 Testing Important?</h2>\n<p>Ingress of foreign objects or moisture can affect insulation, electrical connections, moving parts and sensitive electronic components. Testing helps manufacturers determine whether the enclosure provides the level of protection intended by the design.</p>\n<p>IP42 testing can also identify potential weaknesses around joints, openings, covers, cable entries and enclosure interfaces before the product enters production, certification or customer approval.</p>\n<p>For products exposed to more severe environmental conditions, ingress protection may also form part of a broader environmental qualification programme. ITC India provides additional <a href=\"https://www.itcindia.org/environmental-testing-services/\">environmental testing services</a> where other environmental stresses must also be evaluated.</p>\n<h2>Information Required for IP42 Testing</h2>\n<p>Before testing, manufacturers should provide the product name and model, enclosure dimensions, required IP classification, applicable standard, normal mounting arrangement and relevant technical documentation.</p>\n<p>Information about openings, cable glands, removable covers and operating conditions can also help determine the correct specimen configuration.</p>\n<p>To discuss your IP42 testing requirement and submit product details for review, use the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry</a> page.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What does IP42 mean?</h3>\n<p>IP42 means the enclosure provides protection against solid foreign objects of 1 mm diameter and greater and against vertically falling water drops when tilted by up to 15°.</p>\n<h3>Is IP42 dustproof?</h3>\n<p>No. IP42 is not a dust-tight rating. Dust-protection classifications are associated with IP5X and IP6X requirements.</p>\n<h3>Is IP42 waterproof?</h3>\n<p>No. IP42 provides limited protection against dripping water under IPX2 conditions. It does not cover water jets or immersion.</p>\n<h3>What is tested for IP4X?</h3>\n<p>A 1 mm test wire or probe is used to evaluate whether solid foreign objects can gain unacceptable access through enclosure openings.</p>\n<h3>What is the IPX2 water test?</h3>\n<p>The enclosure is exposed to vertically falling water drops while tilted up to 15° from the vertical according to the specified IEC 60529 test conditions.</p>\n<h3>Which standard defines IP42 testing?</h3>\n<p>IEC 60529 defines the IP code system and test requirements for degrees of protection provided by enclosures.</p>\n<h3>How can I request IP42 testing from ITC India?</h3>\n<p>Provide the product specification, required IP rating, enclosure dimensions, applicable standard and mounting details through ITC India’s testing inquiry so the appropriate test programme can be reviewed.</p>"
 }

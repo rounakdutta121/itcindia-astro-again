@@ -14,7 +14,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 2 | 857 | long title, 14 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79",
   "path": "/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/",
   "source": "https://www.itcindia.org/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/",
@@ -30,22 +30,22 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/22b975a5d7e7.jpg",
+          "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
+        }
+      ]
     },
     {
       "heading": "WHY WE NEED IT & WHAT IT COVERS?",
       "paragraphs": [
         "LM-79 is important to lighting designers, specifiers and manufacturers. It provides a standard method of testing LED lamps and fixtures so that the data from different brands and models can be directly and objectively compared.",
-        "LM-79 is concerned with measuring two groups of LED lamp & luminaire characteristics:"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Electrical Measurements",
-      "paragraphs": [
-        "The electrical data that should be recorded in any LM-79 compliant test will include:"
+        "LM-79 is concerned with measuring two groups of LED lamp & luminaire characteristics:",
+        "Electrical Measurements",
+        "The electrical data that should be recorded in any LM-79 compliant test will include:",
+        "Optical Measurements:",
+        "The optical data gathered during a photometric test compliant with LM-79 will typically include the following:"
       ],
       "bullets": [
         "voltage",
@@ -53,17 +53,7 @@
         "power",
         "Power factor",
         "Total harmonic current distortion",
-        "Frequency"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Optical Measurements",
-      "paragraphs": [
-        "The optical data gathered during a photometric test compliant with LM-79 will typically include the following:"
-      ],
-      "bullets": [
+        "Frequency",
         "Total luminous flux (lumens, lm)",
         "Luminous efficacy (lumens/watt, lm/W)",
         "Luminous intensity (candelas, cd)",
@@ -72,7 +62,12 @@
         "Colour rendering index (rendering average, Ra)"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/5200c9cc4247.jpg",
+          "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
+        }
+      ]
     },
     {
       "heading": "Is LM-79 for Light Fittings or Discrete LEDs?",
@@ -83,7 +78,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/4d74a8aa0f6b.jpg",
+          "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
+        }
+      ]
     },
     {
       "heading": "How is an LM-79 Photometric Test Conducted?",
@@ -91,18 +91,21 @@
         "Before the test can begin the device under test (DUT) should be connected to a suitable, stable, power supply in a draught-free environment. The ambient temperature should be 25º and the fitting should be powered up and its own temperature allowed to stabilize. This will typically take from 30 minutes to 2 hours.",
         "LM-79 gives detailed instructions for how the equipment to be used should be set-up, calibrated and used. In brief, LM-79 describes two main types of equipment that may be used:"
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Integrating Spheres",
-      "paragraphs": [],
       "bullets": [
+        "Integrating Spheres",
         "Goniophotometers"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/9f8d112122d7.jpg",
+          "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
+        },
+        {
+          "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/843e79c6bc8c.jpg",
+          "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
+        }
+      ]
     },
     {
       "heading": "What is an Integrating Sphere?",
@@ -111,7 +114,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/a0ec53e8860c.jpg",
+          "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
+        }
+      ]
     },
     {
       "heading": "What is a Goniophotometer?",
@@ -121,97 +129,91 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/f08d09b5cf14.jpg",
+          "alt": "Type – C Goniophotometer"
+        }
+      ]
     },
     {
-      "heading": "NABL Accredited Lab",
-      "paragraphs": [],
-      "bullets": [
-        "Attractive testing fees"
+      "heading": "Why ITC India Pvt. Ltd.?",
+      "paragraphs": [
+        "Website: www.itcindia.org",
+        "Email: info@itcindia.org, care@itcindia.org",
+        "Contact No:- 9872445146"
       ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Expert Staff",
-      "paragraphs": [],
       "bullets": [
+        "NABL Accredited Lab",
+        "Attractive testing fees",
+        "Expert Staff",
         "Timely completion of projects",
         "Express testing facility available",
-        "Satisfied clients"
+        "Satisfied clients",
+        "Accurate Equipments"
       ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Accurate Equipments",
-      "paragraphs": [
-        "Website: <a href=\"/\">www.itcindia.org</a>",
-        "Email: info@itcindia.org, care@itcindia.org"
-      ],
-      "bullets": [],
       "tables": [],
       "images": []
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/bc497633c775.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/22b975a5d7e7.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/0f0c5a3c5d9d.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/5200c9cc4247.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/2ab5fbb3acf7.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/4d74a8aa0f6b.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/04074fcc6288.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/9f8d112122d7.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/aac055697616.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/843e79c6bc8c.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/85071c6d81b0.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/a0ec53e8860c.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/89383c9d6ffb.jpg",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/f08d09b5cf14.jpg",
+      "alt": "Type – C Goniophotometer"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/bc497633c775.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/22b975a5d7e7.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/0f0c5a3c5d9d.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/5200c9cc4247.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/2ab5fbb3acf7.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/4d74a8aa0f6b.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/04074fcc6288.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/9f8d112122d7.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/aac055697616.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/843e79c6bc8c.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/85071c6d81b0.webp",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/a0ec53e8860c.jpg",
+      "alt": "optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79"
     },
     {
-      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/89383c9d6ffb.jpg",
-      "alt": ""
+      "src": "/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/f08d09b5cf14.jpg",
+      "alt": "Type – C Goniophotometer"
     }
   ],
   "relatedLinks": [
@@ -318,7 +320,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
-  "contentHtml": "\n\n<h2 class=\"wp-block-heading\" id=\"h-what-is-lm-79\">What is LM-79?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">LM-79 is a standard that defines how the performance of an LED lamp or fixture should be measured. A test according to LM-79 is carried out at a point in time and at a single temperature. Therefore, it gives no indication as to how the performance of the device under test (DUT) might change over time or how it might be affected by different ambient temperatures.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/Optical-And-Electrical-Measurements-of-Solid-State-Lighting-products.webp\"></a></figure></div>\n\n<h2 class=\"wp-block-heading\" id=\"h-why-we-need-it-what-it-covers\">WHY WE NEED IT &amp; WHAT IT COVERS?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">LM-79 is important to lighting designers, specifiers and manufacturers. It provides a standard method of testing LED lamps and fixtures so that the data from different brands and models can be directly and objectively compared.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">LM-79 is concerned with measuring two groups of LED lamp &amp; luminaire characteristics:</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Electrical Measurements</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The electrical data that should be recorded in any LM-79 compliant test will include:</p>\n\n<ul class=\"wp-block-list\"><li>voltage</li><li>current</li><li>power</li><li>Power factor</li><li>Total harmonic current distortion</li><li>Frequency</li></ul>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Optical </strong><strong>Measurements</strong><strong>:</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The optical data gathered during a photometric test compliant with LM-79 will typically include the following:</p>\n\n<ul class=\"wp-block-list\"><li>Total luminous flux (lumens, lm)</li><li>Luminous efficacy (lumens/watt, lm/W)</li><li>Luminous intensity&nbsp; (candelas, cd)</li><li>Chromaticity coordinates</li><li>Correlated colour temperature (kelvin, K)</li><li>Colour rendering index (rendering average, Ra)</li></ul>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-full\"><a href=\"/wp-content/uploads/2021/12/LM-79-testing.webp\"><img decoding=\"async\" width=\"259\" height=\"194\" src=\"/wp-content/uploads/2021/12/LM-79-testing.webp\" alt=\"\" class=\"wp-image-2227\"></a></figure></div>\n\n<h2 class=\"wp-block-heading\" id=\"h-is-lm-79-for-light-fittings-or-discrete-leds\">Is LM-79 for Light Fittings or Discrete LEDs?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">LM-79 only relates to complete LED lamps or LED luminaires.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Because LED lamps and luminaires will always have a driver and associated hardware (diffusers, reflectors, a body housing, a heatsink etc) the electrical measurements are of the supply entering the fitting (not entering the LEDs). We therefore sometimes speak of “circuit watts” meaning the power consumption of the entire fitting including the driver, not just of the LEDs.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Similarly, the optical measurements relate to the output from the fitting, after the light has passed through any diffuser, reflector or other optical device. We sometimes therefore speak of “luminaire lumens” to mean the lumen output of the luminaire as opposed to “LED lumens” which would be the output of the LEDs before taking into account the effect of any lens or diffuser.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/testing-of-lighting-products.webp\"><img decoding=\"async\" width=\"1024\" height=\"286\" src=\"/wp-content/uploads/2021/12/testing-of-lighting-products-1024x286.webp\" alt=\"LED filament bulb, LED floodlight and LED downlight, examples of solid-state lighting tested under LM-79\" class=\"wp-image-2228\" srcset=\"/wp-content/uploads/2021/12/testing-of-lighting-products-1024x286.webp 1024w, /wp-content/uploads/2021/12/testing-of-lighting-products-300x84.webp 300w, /wp-content/uploads/2021/12/testing-of-lighting-products-768x214.webp 768w, /wp-content/uploads/2021/12/testing-of-lighting-products.webp 1200w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></a></figure></div>\n\n<h2 class=\"wp-block-heading\" id=\"h-how-is-an-lm-79-photometric-test-conducted\">How is an LM-79 Photometric Test Conducted?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Before the test can begin the device under test (DUT) should be connected to a suitable, stable, power supply in a draught-free environment. The ambient temperature should be 25º and the fitting should be powered up and its own temperature allowed to stabilize. This will typically take from 30 minutes to 2 hours.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">LM-79 gives detailed instructions for how the equipment to be used should be set-up, calibrated and used. In brief, LM-79 describes two main types of equipment that may be used:</p>\n\n<ul class=\"wp-block-list\"><li><strong>Integrating Spheres</strong></li></ul>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/integrating-sphere.webp\"><img decoding=\"async\" width=\"300\" height=\"168\" src=\"/wp-content/uploads/2021/12/integrating-sphere.webp\" alt=\"\" class=\"wp-image-2229\"></a></figure></div>\n\n<ul class=\"wp-block-list\"><li><strong>Goniophotometers</strong><strong></strong></li></ul>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/goniophotometer.webp\"><img decoding=\"async\" width=\"300\" height=\"168\" src=\"/wp-content/uploads/2021/12/goniophotometer.webp\" alt=\"\" class=\"wp-image-2230\"></a></figure></div>\n\n<h2 class=\"wp-block-heading\" id=\"h-what-is-an-integrating-sphere\">What is an Integrating Sphere?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">An integrating sphere is an instrument that measures the total luminous flux (lumen output) of an LED lamp or fixture. Most integrating spheres also measure a number of other optical characteristics of a lamp or luminaire, including the spectral power distribution – how the light radiation being emitted is distributed over the visible spectrum.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/integrating-sphere-2.webp\"><img decoding=\"async\" width=\"580\" height=\"532\" src=\"/wp-content/uploads/2021/12/integrating-sphere-2.webp\" alt=\"\" class=\"wp-image-2231\" srcset=\"/wp-content/uploads/2021/12/integrating-sphere-2.webp 580w, /wp-content/uploads/2021/12/integrating-sphere-2-300x275.webp 300w\" sizes=\"(max-width: 580px) 100vw, 580px\"></a></figure></div>\n\n<h2 class=\"wp-block-heading\" id=\"h-what-is-a-goniophotometer\">What is a Goniophotometer?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">A goniophotometer measures the distribution of the light emitted by a lamp or light fitting. From that data they will also calculate the total luminous flux (the total light output) and some, depending on the sensors they use, can also measure the spectral composition of the light and how that varies at different positions around the device under test (DUT).</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large is-resized\"><a href=\"/wp-content/uploads/2021/12/goniophotometer-2.jpg\"><img decoding=\"async\" src=\"/wp-content/uploads/2021/12/goniophotometer-2.jpg\" alt=\"\" class=\"wp-image-2232\" width=\"320\" height=\"180\" srcset=\"/wp-content/uploads/2021/12/goniophotometer-2.jpg 320w, /wp-content/uploads/2021/12/goniophotometer-2-300x169.jpg 300w\" sizes=\"(max-width: 320px) 100vw, 320px\"></a><figcaption>Type – C Goniophotometer</figcaption></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Goniophotometers vary substantially in their design, size and shape, from small desktop models to machines measuring 15-20m across. To ensure accuracy and consistency, LM-79 only permits the use of type C goniophotometers. In these, the DUT is held in one position and sensors rotate around it on different axes measuring the intensity of the light it is emitting every few degrees of rotation. In other types of goniophotometers (types A and B) one or more of the sensors will be stationary and the DUT will move in relation to them. This can give rise to inaccuracies because the movement of air round an LED light fitting will induce a cooling effect which in turn affects the performance of the LEDs. With type C goniophotometers this effect is minimised because the DUT is held stationery and only the sensors move.Goniophotometers vary substantially in their design, size and shape, from small desktop models to machines measuring 15-20m across. To ensure accuracy and consistency, LM-79 only permits the use of type C goniophotometers. In these, the DUT is held in one position and sensors rotate around it on different axes measuring the intensity of the light it is emitting every few degrees of rotation. In other types of goniophotometers (types A and B) one or more of the sensors will be stationary and the DUT will move in relation to them. This can give rise to inaccuracies because the movement of air round an LED light fitting will induce a cooling effect which in turn affects the performance of the LEDs. With type C goniophotometers this effect is minimised because the DUT is held stationery and only the sensors move.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-why-itc-india-pvt-ltd\">Why ITC India Pvt. Ltd.? </h2>\n\n<ul class=\"wp-block-list\"><li>NABL Accredited Lab</li><li>Attractive testing fees</li><li>Expert Staff</li><li>Timely completion of projects</li><li>Express testing facility available</li><li>Satisfied clients</li><li>Accurate Equipments</li></ul>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Website: </strong><a href=\"/\">www.itcindia.org</a></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Email: </strong>info@itcindia.org, care@itcindia.org</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Contact No</strong>:- 9872445146</p>",
+  "contentHtml": "<ul></ul>\n<h2>What is LM-79?</h2>\n<p>LM-79 is a standard that defines how the performance of an LED lamp or fixture should be measured. A test according to LM-79 is carried out at a point in time and at a single temperature. Therefore, it gives no indication as to how the performance of the device under test (DUT) might change over time or how it might be affected by different ambient temperatures.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/22b975a5d7e7.jpg\" alt=\"optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79\" /><figcaption>optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79</figcaption></figure>\n<h2>WHY WE NEED IT & WHAT IT COVERS?</h2>\n<p>LM-79 is important to lighting designers, specifiers and manufacturers. It provides a standard method of testing LED lamps and fixtures so that the data from different brands and models can be directly and objectively compared.</p>\n<p>LM-79 is concerned with measuring two groups of LED lamp &amp; luminaire characteristics:</p>\n<p><strong>Electrical Measurements</strong></p>\n<p>The electrical data that should be recorded in any LM-79 compliant test will include:</p>\n<ul><li><strong>voltage</strong></li><li><strong>current</strong></li><li><strong>power</strong></li><li><strong>Power factor</strong></li><li><strong>Total harmonic current distortion</strong></li><li><strong>Frequency</strong></li></ul>\n<p><strong>Optical </strong><strong>Measurements</strong><strong>:</strong></p>\n<p>The optical data gathered during a photometric test compliant with LM-79 will typically include the following:</p>\n<ul><li><strong>Total luminous flux (lumens, lm)</strong></li><li><strong>Luminous efficacy (lumens/watt, lm/W)</strong></li><li><strong>Luminous intensity (candelas, cd)</strong></li><li><strong>Chromaticity coordinates</strong></li><li><strong>Correlated colour temperature (kelvin, K)</strong></li><li><strong>Colour rendering index (rendering average, Ra)</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/5200c9cc4247.jpg\" alt=\"optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79\" /><figcaption>optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79</figcaption></figure>\n<h2>Is LM-79 for Light Fittings or Discrete LEDs?</h2>\n<p>LM-79 only relates to complete LED lamps or LED luminaires.</p>\n<p>Because LED lamps and luminaires will always have a driver and associated hardware (diffusers, reflectors, a body housing, a heatsink etc) the electrical measurements are of the supply entering the fitting (not entering the LEDs). We therefore sometimes speak of “circuit watts” meaning the power consumption of the entire fitting including the driver, not just of the LEDs.</p>\n<p>Similarly, the optical measurements relate to the output from the fitting, after the light has passed through any diffuser, reflector or other optical device. We sometimes therefore speak of “luminaire lumens” to mean the lumen output of the luminaire as opposed to “LED lumens” which would be the output of the LEDs before taking into account the effect of any lens or diffuser.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/4d74a8aa0f6b.jpg\" alt=\"optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79\" /><figcaption>optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79</figcaption></figure>\n<h2>How is an LM-79 Photometric Test Conducted?</h2>\n<p>Before the test can begin the device under test (DUT) should be connected to a suitable, stable, power supply in a draught-free environment. The ambient temperature should be 25º and the fitting should be powered up and its own temperature allowed to stabilize. This will typically take from 30 minutes to 2 hours.</p>\n<p>LM-79 gives detailed instructions for how the equipment to be used should be set-up, calibrated and used. In brief, LM-79 describes two main types of equipment that may be used:</p>\n<ul><li><strong>Integrating Spheres</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/9f8d112122d7.jpg\" alt=\"optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79\" /><figcaption>optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79</figcaption></figure>\n<ul><li><strong>Goniophotometers</strong><strong></strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/843e79c6bc8c.jpg\" alt=\"optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79\" /><figcaption>optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79</figcaption></figure>\n<h2>What is an Integrating Sphere?</h2>\n<p>An integrating sphere is an instrument that measures the total luminous flux (lumen output) of an LED lamp or fixture. Most integrating spheres also measure a number of other optical characteristics of a lamp or luminaire, including the spectral power distribution – how the light radiation being emitted is distributed over the visible spectrum.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/a0ec53e8860c.jpg\" alt=\"optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79\" /><figcaption>optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79</figcaption></figure>\n<h2>What is a Goniophotometer?</h2>\n<p>A goniophotometer measures the distribution of the light emitted by a lamp or light fitting. From that data they will also calculate the total luminous flux (the total light output) and some, depending on the sensors they use, can also measure the spectral composition of the light and how that varies at different positions around the device under test (DUT).</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/f08d09b5cf14.jpg\" alt=\"Type – C Goniophotometer\" /><figcaption>Type – C Goniophotometer</figcaption></figure>\n<p>Goniophotometers vary substantially in their design, size and shape, from small desktop models to machines measuring 15-20m across. To ensure accuracy and consistency, LM-79 only permits the use of type C goniophotometers. In these, the DUT is held in one position and sensors rotate around it on different axes measuring the intensity of the light it is emitting every few degrees of rotation. In other types of goniophotometers (types A and B) one or more of the sensors will be stationary and the DUT will move in relation to them. This can give rise to inaccuracies because the movement of air round an LED light fitting will induce a cooling effect which in turn affects the performance of the LEDs. With type C goniophotometers this effect is minimised because the DUT is held stationery and only the sensors move.Goniophotometers vary substantially in their design, size and shape, from small desktop models to machines measuring 15-20m across. To ensure accuracy and consistency, LM-79 only permits the use of type C goniophotometers. In these, the DUT is held in one position and sensors rotate around it on different axes measuring the intensity of the light it is emitting every few degrees of rotation. In other types of goniophotometers (types A and B) one or more of the sensors will be stationary and the DUT will move in relation to them. This can give rise to inaccuracies because the movement of air round an LED light fitting will induce a cooling effect which in turn affects the performance of the LEDs. With type C goniophotometers this effect is minimised because the DUT is held stationery and only the sensors move.</p>\n<h2>Why ITC India Pvt. Ltd.?</h2>\n<ul><li><strong>NABL Accredited Lab</strong></li><li><strong>Attractive testing fees</strong></li><li><strong>Expert Staff</strong></li><li><strong>Timely completion of projects</strong></li><li><strong>Express testing facility available</strong></li><li><strong>Satisfied clients</strong></li><li><strong>Accurate Equipments</strong></li></ul>\n<p><strong>Website: </strong><a href=\"https://www.itcindia.org\">www.itcindia.org</a></p>\n<p><strong>Email: </strong>info@itcindia.org, care@itcindia.org</p>\n<p><strong>Contact No</strong>:- 9872445146</p>",
   "contentSource": "https://www.itcindia.org/optical-and-electrical-measurements-of-solid-state-lighting-as-per-lm79/",
   "contentImportedAt": "2026-11-29T05:46:59.960Z",
   "wpType": "page",

@@ -14,7 +14,7 @@
   ],
   "category": "emc",
   "action": "ADD",
-  "note": "0 / 10 | 317 | no meta, no H2, 2 img no alt | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "emi-emc-for-medical-devices",
   "path": "/emi-emc-for-medical-devices/",
   "source": "https://www.itcindia.org/emi-emc-for-medical-devices/",
@@ -26,11 +26,12 @@
     {
       "heading": "Get your Medical product EMI/EMC",
       "paragraphs": [
-        "📞 Call Us: +91 9316473033 | ✉️ Email: info@itcindia.org"
+        "Call Us: +91 9316473033 | ✉️ Email: info@itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Reliable EMI/EMC Testing for Medical Products",
@@ -40,56 +41,121 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/emi-emc-for-medical-devices/50855725ce8c.jpg",
+          "alt": "emi-emc-for-medical-devices"
+        }
+      ],
+      "level": 4
     },
     {
-      "heading": "Pre-Compliance Evaluation & Debugging",
+      "heading": "✅ Our EMI/EMC Testing Capabilities",
       "paragraphs": [
         "All testing is conducted in our state-of-the-art anechoic chambers equipped with the latest equipment, operated by NABL-accredited engineers."
       ],
-      "bullets": [],
+      "bullets": [
+        "Conducted & Radiated Emissions Testing",
+        "Radiated Immunity Testing",
+        "Electrostatic Discharge (ESD) Testing",
+        "Magnetic Field Immunity",
+        "Surge & Electrical Fast Transients (EFT)",
+        "Harmonics & Flicker Testing",
+        "Pre-Compliance Evaluation & Debugging"
+      ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "On-Site Testing & Remote Consultation Available",
+      "heading": "💼 Industries We Serve",
+      "paragraphs": [],
+      "bullets": [
+        "Diagnostic Equipment",
+        "Imaging Systems (MRI, CT, Ultrasound)",
+        "Patient Monitoring Devices",
+        "Wearable Medical Technology",
+        "Life-Support Systems",
+        "Hospital Automation Products"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Why Choose ITC India Pvt Ltd?",
       "paragraphs": [
         "We serve companies across India and Southeast Asia, supporting both startups and multinational OEMs."
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "IEC 60601-1-2 (Medical Electrical Equipment EMC)",
-      "paragraphs": [],
       "bullets": [
-        "EN 55011 / CISPR 11"
+        "ISO/IEC 17025 Accredited Lab",
+        "15+ Years of Industry Experience",
+        "Fast Turnaround & Detailed Reporting",
+        "Expert Assistance with Certification & Regulatory Submissions",
+        "On-Site Testing & Remote Consultation Available"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "📞 Get in Touch Today!",
+      "heading": "📊 Compliance Standards We Support",
+      "paragraphs": [
+        "🔗 Download EMC Testing Checklist for Medical Devices (PDF)"
+      ],
+      "bullets": [
+        "IEC 60601-1-2 (Medical Electrical Equipment EMC)",
+        "EN 55011 / CISPR 11",
+        "FCC CFR Title 47",
+        "ISO 13485 & CE Marking EMC Requirements",
+        "IEC 61000-4 Series"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Get in Touch Today!",
       "paragraphs": [
         "We offer free initial consultations to discuss your device and help you understand the scope of EMC/EMI compliance testing.",
-        "📞 Call Us: +91 9316473033 📧 Email: info@itcindia.org 📍 Visit Us: <a href=\"/\">www.itcindia.org</a>"
+        "Call Us: +91 9316473033 Email: info@itcindia.org 📍 Visit Us: www.itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "🔗 Helpful Links",
+      "paragraphs": [
+        "Internal Links:",
+        "External Resources:"
+      ],
+      "bullets": [
+        "About Us",
+        "Other Testing Services",
+        "Certifications & Accreditations",
+        "Client Success Stories",
+        "Contact Us",
+        "International Electrotechnical Commission – IEC",
+        "Medical Device Regulations – CDSCO India",
+        "FDA – EMC Guidance for Medical Devices"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/emi-emc-for-medical-devices/684f85c7cb59.webp",
-      "alt": "EMI/EMC for Medical Devices"
+      "src": "/images/migrated/emi-emc-for-medical-devices/50855725ce8c.jpg",
+      "alt": "emi-emc-for-medical-devices"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/emi-emc-for-medical-devices/684f85c7cb59.webp",
-      "alt": "EMI/EMC for Medical Devices"
+      "src": "/images/migrated/emi-emc-for-medical-devices/50855725ce8c.jpg",
+      "alt": "emi-emc-for-medical-devices"
     }
   ],
   "relatedLinks": [],
@@ -99,7 +165,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 60%).",
-  "contentHtml": "<h3 class=\"wp-block-heading\" id=\"h-get-your-medical-product-emi-emc\">Get your Medical product EMI/EMC </h3>\n\n<p class=\"wp-block-paragraph\"><strong></strong><br>📞 <strong>Call Us:</strong> +91 9316473033 | ✉️ <strong>Email:</strong> <a>info@itcindia.org</a></p>\n\n<hr class=\"wp-block-separator\">\n\n<h4 class=\"wp-block-heading\" id=\"h-reliable-emi-emc-testing-for-medical-products\"><strong>Reliable EMI/EMC Testing for Medical Products</strong></h4>\n\n<p class=\"wp-block-paragraph\">At <strong>ITC India Pvt Ltd</strong>, we specialize in <strong>EMI (Electromagnetic Interference)</strong> and <strong>EMC (Electromagnetic Compatibility)</strong> testing, offering <strong>world-class services</strong> tailored for <strong>medical equipment manufacturers</strong>. With increasing regulations and technological complexity in the healthcare sector, ensuring <strong>electromagnetic safety and compliance</strong> is not just mandatory—it’s critical.</p>\n\n<p class=\"wp-block-paragraph\">Whether you’re launching a new medical device or entering new global markets, we help you meet <strong>international standards</strong> such as <strong>IEC 60601</strong>, <strong>CISPR 11</strong>, <strong>FCC Part 18</strong>, and <strong>ISO 14971</strong>.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp.webp\"><img decoding=\"async\" width=\"1024\" height=\"1024\" src=\"/wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp-1024x1024.webp\" alt=\"\" class=\"wp-image-6555\" srcset=\"/wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp.webp 1024w, /wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp-300x300.webp 300w, /wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp-150x150.webp 150w, /wp-content/uploads/2025/05/ITC_EMC_Testing_Crisp-768x768.webp 768w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></a></figure>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-our-emi-emc-testing-capabilities\">✅ <strong>Our EMI/EMC Testing Capabilities</strong></h3>\n\n<ul class=\"wp-block-list\"><li><strong>Conducted &amp; Radiated Emissions Testing</strong></li><li><strong>Radiated Immunity Testing</strong></li><li><strong>Electrostatic Discharge (ESD) Testing</strong></li><li><strong>Magnetic Field Immunity</strong></li><li><strong>Surge &amp; Electrical Fast Transients (EFT)</strong></li><li><strong>Harmonics &amp; Flicker Testing</strong></li><li><strong>Pre-Compliance Evaluation &amp; Debugging</strong></li></ul>\n\n<p class=\"wp-block-paragraph\">All testing is conducted in our <strong>state-of-the-art anechoic chambers</strong> equipped with the latest equipment, operated by <strong>NABL-accredited engineers</strong>.</p>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-industries-we-serve\">💼 <strong>Industries We Serve</strong></h3>\n\n<ul class=\"wp-block-list\"><li>Diagnostic Equipment</li><li>Imaging Systems (MRI, CT, Ultrasound)</li><li>Patient Monitoring Devices</li><li>Wearable Medical Technology</li><li>Life-Support Systems</li><li>Hospital Automation Products</li></ul>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-why-choose-itc-india-pvt-ltd\">🌐 <strong>Why Choose ITC India Pvt Ltd?</strong></h3>\n\n<ul class=\"wp-block-list\"><li><strong>ISO/IEC 17025 Accredited Lab</strong></li><li>15+ Years of Industry Experience</li><li>Fast Turnaround &amp; Detailed Reporting</li><li>Expert Assistance with Certification &amp; Regulatory Submissions</li><li>On-Site Testing &amp; Remote Consultation Available</li></ul>\n\n<p class=\"wp-block-paragraph\">We serve companies across <strong>India and Southeast Asia</strong>, supporting both <strong>startups and multinational OEMs</strong>.</p>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-compliance-standards-we-support\">📊 <strong>Compliance Standards We Support</strong></h3>\n\n<ul class=\"wp-block-list\"><li><strong>IEC 60601-1-2</strong> (Medical Electrical Equipment EMC)</li><li><strong>EN 55011 / CISPR 11</strong></li><li><strong>FCC CFR Title 47</strong></li><li><strong>ISO 13485 &amp; CE Marking EMC Requirements</strong></li><li><strong>IEC 61000-4 Series</strong></li></ul>\n\n<p class=\"wp-block-paragraph\">🔗 <a class=\"\" href=\"#\">Download EMC Testing Checklist for Medical Devices (PDF)</a></p>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-get-in-touch-today\">📞 <strong>Get in Touch Today!</strong></h3>\n\n<p class=\"wp-block-paragraph\">We offer <strong>free initial consultations</strong> to discuss your device and help you understand the scope of EMC/EMI compliance testing.</p>\n\n<p class=\"wp-block-paragraph\">📞 Call Us: <strong>+91 9316473033</strong><br>📧 Email: <a>info@itcindia.org</a><br>📍 Visit Us: <a class=\"\" href=\"/\">www.itcindia.org</a></p>\n\n<hr class=\"wp-block-separator\">\n\n<h3 class=\"wp-block-heading\" id=\"h-helpful-links\">🔗 Helpful Links</h3>\n\n<p class=\"wp-block-paragraph\"><strong>Internal Links:</strong></p>\n\n<ul class=\"wp-block-list\"><li><a class=\"\" href=\"#\">About Us</a></li><li><a class=\"\" href=\"#\">Other Testing Services</a></li><li><a class=\"\" href=\"#\">Certifications &amp; Accreditations</a></li><li><a class=\"\" href=\"#\">Client Success Stories</a></li><li><a class=\"\" href=\"#\">Contact Us</a></li></ul>\n\n<p class=\"wp-block-paragraph\"><strong>External Resources:</strong></p>\n\n<ul class=\"wp-block-list\"><li><a class=\"\" href=\"https://www.iec.ch/\">International Electrotechnical Commission – IEC</a></li><li><a class=\"\" href=\"https://cdsco.gov.in/\">Medical Device Regulations – CDSCO India</a></li><li><a class=\"\" href=\"https://www.fda.gov/\">FDA – EMC Guidance for Medical Devices</a></li></ul>",
+  "contentHtml": "<h3>Get your Medical product EMI/EMC</h3>\n<p><strong></strong> <strong>Call Us:</strong> +91 9316473033 | ✉️ <strong>Email:</strong> <a>info@itcindia.org</a></p>\n<h4>Reliable EMI/EMC Testing for Medical Products</h4>\n<p>At <strong>ITC India Pvt Ltd</strong>, we specialize in <strong>EMI (Electromagnetic Interference)</strong> and <strong>EMC (Electromagnetic Compatibility)</strong> testing, offering <strong>world-class services</strong> tailored for <strong>medical equipment manufacturers</strong>. With increasing regulations and technological complexity in the healthcare sector, ensuring <strong>electromagnetic safety and compliance</strong> is not just mandatory—it’s critical.</p>\n<p>Whether you’re launching a new medical device or entering new global markets, we help you meet <strong>international standards</strong> such as <strong>IEC 60601</strong>, <strong>CISPR 11</strong>, <strong>FCC Part 18</strong>, and <strong>ISO 14971</strong>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/emi-emc-for-medical-devices/50855725ce8c.jpg\" alt=\"emi-emc-for-medical-devices\" /><figcaption>emi-emc-for-medical-devices</figcaption></figure>\n<h3>✅ Our EMI/EMC Testing Capabilities</h3>\n<ul><li><strong>Conducted &amp; Radiated Emissions Testing</strong></li><li><strong>Radiated Immunity Testing</strong></li><li><strong>Electrostatic Discharge (ESD) Testing</strong></li><li><strong>Magnetic Field Immunity</strong></li><li><strong>Surge &amp; Electrical Fast Transients (EFT)</strong></li><li><strong>Harmonics &amp; Flicker Testing</strong></li><li><strong>Pre-Compliance Evaluation &amp; Debugging</strong></li></ul>\n<p>All testing is conducted in our <strong>state-of-the-art anechoic chambers</strong> equipped with the latest equipment, operated by <strong>NABL-accredited engineers</strong>.</p>\n<h3>💼 Industries We Serve</h3>\n<ul><li><strong>Diagnostic Equipment</strong></li><li><strong>Imaging Systems (MRI, CT, Ultrasound)</strong></li><li><strong>Patient Monitoring Devices</strong></li><li><strong>Wearable Medical Technology</strong></li><li><strong>Life-Support Systems</strong></li><li><strong>Hospital Automation Products</strong></li></ul>\n<h3>Why Choose ITC India Pvt Ltd?</h3>\n<ul><li><strong>ISO/IEC 17025 Accredited Lab</strong></li><li><strong>15+ Years of Industry Experience</strong></li><li><strong>Fast Turnaround & Detailed Reporting</strong></li><li><strong>Expert Assistance with Certification & Regulatory Submissions</strong></li><li><strong>On-Site Testing & Remote Consultation Available</strong></li></ul>\n<p>We serve companies across <strong>India and Southeast Asia</strong>, supporting both <strong>startups and multinational OEMs</strong>.</p>\n<h3>📊 Compliance Standards We Support</h3>\n<ul><li><strong>IEC 60601-1-2</strong> (Medical Electrical Equipment EMC)</li><li><strong>EN 55011 / CISPR 11</strong></li><li><strong>FCC CFR Title 47</strong></li><li><strong>ISO 13485 &amp; CE Marking EMC Requirements</strong></li><li><strong>IEC 61000-4 Series</strong></li></ul>\n<p>🔗 <a class=\"\" href=\"#\">Download EMC Testing Checklist for Medical Devices (PDF)</a></p>\n<h3>Get in Touch Today!</h3>\n<p>We offer <strong>free initial consultations</strong> to discuss your device and help you understand the scope of EMC/EMI compliance testing.</p>\n<p>Call Us: <strong>+91 9316473033</strong> Email: <a>info@itcindia.org</a> 📍 Visit Us: <a class=\"\" href=\"https://www.itcindia.org\">www.itcindia.org</a></p>\n<h3>🔗 Helpful Links</h3>\n<p><strong>Internal Links:</strong></p>\n<ul><li><strong>About Us</strong></li><li><strong>Other Testing Services</strong></li><li><strong>Certifications & Accreditations</strong></li><li><strong>Client Success Stories</strong></li><li><strong>Contact Us</strong></li></ul>\n<p><strong>External Resources:</strong></p>\n<ul><li><strong>International Electrotechnical Commission</strong> – IEC</li><li><strong>Medical Device Regulations</strong> – CDSCO India</li><li><strong>FDA</strong> – EMC Guidance for Medical Devices</li></ul>",
   "contentSource": "https://www.itcindia.org/emi-emc-for-medical-devices/",
   "contentImportedAt": "2026-11-29T05:46:52.799Z",
   "wpType": "post",

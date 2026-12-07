@@ -21,7 +21,7 @@
   ],
   "category": "emc",
   "action": "KEEP",
-  "note": "2 / 15 | 778 | long title, 12 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018",
   "path": "/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/",
   "source": "https://www.itcindia.org/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/",
@@ -82,7 +82,9 @@
         "Advertising signs",
         "Decorative lighting;",
         "Emergency signs",
-        "UV and IR radiation"
+        "UV and IR radiation",
+        "Lighting Equipment",
+        "Rope Light"
       ],
       "tables": [],
       "images": []
@@ -91,94 +93,7 @@
       "heading": "Name of Test under IEC 61547:2020 (Immunity)",
       "paragraphs": [],
       "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "S No.",
-            "Port",
-            "Test",
-            "Standard"
-          ],
-          "rows": [
-            [
-              "1.",
-              "Enclosure",
-              "Electrostatic Discharge",
-              "IEC 61000-4-2:2008"
-            ],
-            [
-              "2.",
-              "Enclosure",
-              "Radio Frequency Electromagnetic Fields",
-              "IEC 61000-4-3:2020"
-            ],
-            [
-              "3.",
-              "Enclosure",
-              "Power Frequency Magnetic Fields",
-              "IEC 61000-4-8:2009"
-            ],
-            [
-              "4.",
-              "Signal/control and load",
-              "Electric Fast Transients",
-              "IEC 61000-4-4:2012"
-            ],
-            [
-              "5.",
-              "AC power",
-              "Electric Fast Transients",
-              "IEC 61000-4-4:2012"
-            ],
-            [
-              "6.",
-              "DC power",
-              "Electric Fast Transients",
-              "IEC 61000-4-4:2012"
-            ]
-          ]
-        },
-        {
-          "headers": [
-            "7.",
-            "Signal/control and load",
-            "Immunity to Conducted Disturbances",
-            "IEC 61000-4-6:2013"
-          ],
-          "rows": [
-            [
-              "8.",
-              "AC power",
-              "Immunity to Conducted Disturbances",
-              "IEC 61000-4-6:2013"
-            ],
-            [
-              "9.",
-              "DC power",
-              "Immunity to Conducted Disturbances",
-              "IEC 61000-4-6:2013"
-            ],
-            [
-              "10.",
-              "AC power",
-              "Surge Immunity",
-              "IEC 61000-4-5:2017"
-            ],
-            [
-              "11.",
-              "AC power",
-              "Voltage Dips",
-              "IEC 61000-4-11:2020"
-            ],
-            [
-              "12.",
-              "AC power",
-              "Voltage Short Interruptions",
-              "IEC 61000-4-11:2020"
-            ]
-          ]
-        }
-      ],
+      "tables": [],
       "images": []
     },
     {
@@ -206,9 +121,12 @@
       "images": []
     },
     {
-      "heading": "RF Cable",
+      "heading": "Major Equipment Used for Conducted Emissions Testing",
       "paragraphs": [],
       "bullets": [
+        "Line Impedance Stabilization Network (LISN)",
+        "EMI Test Receiver",
+        "RF Cable",
         "Attenuator"
       ],
       "tables": [],
@@ -219,18 +137,25 @@
       "paragraphs": [
         "Electric power supply interface",
         "The limits and measurement method for the assessment of conducted disturbance voltages at the AC or DC electric power supply interface terminals for the frequency range 9 kHz to 30 MHz are given in Table 1.",
-        "Equipment under test configuration"
+        "Equipment under test configuration",
+        "Typical Test Setup"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Typical Test Setup",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/8f929037b1a8.jpg",
+          "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
+        },
+        {
+          "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/6f7f0515e271.jpg",
+          "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
+        },
+        {
+          "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/46a33306a026.jpg",
+          "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
+        }
+      ]
     },
     {
       "heading": "What is Radiated Emissions Testing?",
@@ -242,11 +167,22 @@
       "images": []
     },
     {
-      "heading": "Open Area Test Site (OATS)",
+      "heading": "Types of Radiated Emissions Test Sites",
       "paragraphs": [],
       "bullets": [
+        "Open Area Test Site (OATS)",
         "Semi An echoic Chamber",
         "Fully An echoic Chamber"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Major Equipment Used for Radiated Emissions Testing",
+      "paragraphs": [],
+      "bullets": [
+        "Loop Antenna",
+        "Spectrum Analyser"
       ],
       "tables": [],
       "images": []
@@ -262,59 +198,72 @@
         "Enclosure port"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/90b83efaaa3e.jpg",
+          "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
+        },
+        {
+          "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/e3c9f1ac5824.jpg",
+          "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
+        },
+        {
+          "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/082655811df7.jpg",
+          "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/ceb45f7752e2.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/8f929037b1a8.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/4ca08178be1e.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/6f7f0515e271.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/28bf9d6426a9.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/46a33306a026.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/0f28630b94c2.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/90b83efaaa3e.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/ccf8f564c5db.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/e3c9f1ac5824.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/1935db8b5a53.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/082655811df7.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/ceb45f7752e2.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/8f929037b1a8.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/4ca08178be1e.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/6f7f0515e271.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/28bf9d6426a9.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/46a33306a026.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/0f28630b94c2.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/90b83efaaa3e.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/ccf8f564c5db.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/e3c9f1ac5824.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     },
     {
-      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/1935db8b5a53.webp",
-      "alt": ""
+      "src": "/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/082655811df7.jpg",
+      "alt": "lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018"
     }
   ],
   "relatedLinks": [
@@ -421,7 +370,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 60%).",
-  "contentHtml": "<h2 class=\"wp-block-heading\" id=\"h-iec-61547-2020\">IEC 61547:2020 </h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Equipment for general lighting purposes EMC immunity requirements.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-cispr-15-2018\">CISPR 15:2018</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Limits and methods of measurement of radio disturbance characteristics of electrical lighting and similar equipment</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">applies to the emission (radiated and conducted) of radio frequency disturbances from</p>\n\n<ul class=\"wp-block-list\"><li>lighting equipment</li><li>the lighting part of multi-function equipment where this lighting part is a primary function</li><li>UV and IR radiation equipment for residential and non-industrial applications</li><li>advertising signs</li><li>decorative lighting</li><li>emergency signs</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-what-is-emc-emi\">What is EMC/EMI ?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">EMI/EMC testing is a critical step in bringing a new product to market. Electromagnetic compatibility is the ability of electrical equipment and systems to function acceptably in their electromagnetic environment, similarly Emissions testing – measures the amount of electromagnetic noise generated by the device during normal operation. The purpose of these tests is to ensure that any emission from the device are below the relevant limits defined for that type of device.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-what-is-the-need-of-emc-emi-testing\">What is the need of EMC/EMI Testing ?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The purpose of this EMC/EMI Testing is to Evaluate/Ensure that your product is capable to perform well without loosing its intended function in the presence of Electromagnetic Energy &amp; It doesn’t emit a large amount of electromagnetic inference.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-major-product-covered-under-iec-61547-2020-cispr-15-2018\">Major Product covered under IEC 61547:2020 &amp; CISPR 15:2018</h2>\n\n<ul class=\"wp-block-list\"><li>Entertainment lighting.</li><li>Advertising signs</li><li>Decorative lighting;</li><li>Emergency signs</li><li>UV and IR radiation</li><li>Lighting Equipment</li><li>Rope Light</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-name-of-test-under-iec-61547-2020-immunity\">Name of Test under IEC 61547:2020 (Immunity)</h2>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>S No.</strong></td><td><strong>Port</strong></td><td><strong>Test</strong></td><td><strong>Standard</strong></td></tr><tr><td>1.</td><td>Enclosure</td><td>Electrostatic Discharge</td><td>IEC 61000-4-2:2008</td></tr><tr><td>2.</td><td>Enclosure</td><td>Radio Frequency Electromagnetic Fields</td><td>IEC 61000-4-3:2020</td></tr><tr><td>3.</td><td>Enclosure</td><td>Power Frequency Magnetic Fields</td><td>IEC 61000-4-8:2009</td></tr><tr><td>4.</td><td>Signal/control and load</td><td>Electric Fast Transients</td><td>IEC 61000-4-4:2012</td></tr><tr><td>5.</td><td>AC power</td><td>Electric Fast Transients</td><td>IEC 61000-4-4:2012</td></tr><tr><td>6.</td><td>DC power</td><td>Electric Fast Transients</td><td>IEC 61000-4-4:2012</td></tr></tbody></table></figure>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td>7.</td><td>Signal/control and load</td><td>Immunity to Conducted Disturbances</td><td>IEC 61000-4-6:2013</td></tr><tr><td>8.</td><td>AC power</td><td>Immunity to Conducted Disturbances</td><td>IEC 61000-4-6:2013</td></tr><tr><td>9.</td><td>DC power</td><td>Immunity to Conducted Disturbances</td><td>IEC 61000-4-6:2013</td></tr><tr><td>10.</td><td>AC power</td><td>Surge Immunity</td><td>IEC 61000-4-5:2017</td></tr><tr><td>11.</td><td>AC power</td><td>Voltage Dips</td><td>IEC 61000-4-11:2020</td></tr><tr><td>12.</td><td>AC power</td><td>Voltage Short Interruptions</td><td>IEC 61000-4-11:2020</td></tr></tbody></table></figure>\n\n<h2 class=\"wp-block-heading\" id=\"h-evaluation-of-test-results-pass-fail-criteria\">Evaluation of Test Results/Pass/Fail Criteria</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">To evaluate whether the product passes or fails in EMC immunity test, we need to monitor the equipment during and after each test and watch for any changes to the behavior or operation. The performance of the product usually falls into categories A,B,C and D.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The following four categories of performance criteria apply:-</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Performance Criteria A:- </strong>That means the product performs normally and within specifications that specify, usually in the product manual, during and after the test. So essentially nothing bad happened to the product during or after the test.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Performance Criteria B:- </strong>The product may have had a temporary loss of function or degradation of performance which ceases after the applied disturbance ceases. So after the test finishes, the equipment under test recovers its normal performance without operator intervention. That just means that the operator didn’t have to do anything to get it back into a mode that it was in before the test started.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Performance Criteria C:- </strong>Is the same as B, but you’re allowed operator intervention as well.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">So maybe you have to power the device back on. Maybe the EMC phenomena reset the device and you need to power it back on manually.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Performance Criteria D:- </strong>Is that there’s a loss of function or degradation of performance which is not recoverable, owing to damage to hardware of software or loss of data. So basically in some way the test has trashed the product. It might have fried some components or caused corruption of some data.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-what-is-conducted-emissions-testing\">What is Conducted Emissions Testing?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The device creates electromagnetic energy and a certain portion of it will be conducted onto the power supply cord. In order to restrict the amount of interference your device can couple back onto a power supply, test labs measure these emissions (usually from 9 kHz – 30 MHz), and verify that they comply with specified limits. This helps to ensure that the local power supply remains relatively ‘clean’ and nearby devices won’t be affected by your device.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-major-equipment-used-for-conducted-emissions-testing\">Major Equipment Used for Conducted Emissions Testing</h2>\n\n<ul class=\"wp-block-list\"><li>Line Impedance Stabilization Network (LISN)</li><li>EMI Test Receiver</li><li>RF Cable</li><li>Attenuator</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-limits-and-methods-for-the-assessment-of-wired-network-ports\">Limits and Methods for the Assessment of Wired Network Ports</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Electric power supply interface</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">The limits and measurement method for the assessment of conducted disturbance voltages at the AC or DC electric power supply interface terminals for the frequency range 9 kHz to 30 MHz are given in Table 1.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/table-1.webp\"><img decoding=\"async\" width=\"539\" height=\"259\" src=\"/wp-content/uploads/2021/12/table-1.webp\" alt=\"\" class=\"wp-image-2204\" srcset=\"/wp-content/uploads/2021/12/table-1.webp 539w, /wp-content/uploads/2021/12/table-1-300x144.webp 300w\" sizes=\"(max-width: 539px) 100vw, 539px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\" id=\"h-equipment-under-test-configuration\"><strong>Equipment under test configuration</strong></p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/EUT-configuration.webp\"><img decoding=\"async\" width=\"453\" height=\"291\" src=\"/wp-content/uploads/2021/12/EUT-configuration.webp\" alt=\"\" class=\"wp-image-2205\" srcset=\"/wp-content/uploads/2021/12/EUT-configuration.webp 453w, /wp-content/uploads/2021/12/EUT-configuration-300x193.webp 300w\" sizes=\"(max-width: 453px) 100vw, 453px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Typical Test Setup</strong></p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/12/test-setup-1.webp\"><img decoding=\"async\" width=\"457\" height=\"316\" src=\"/wp-content/uploads/2021/12/test-setup-1.webp\" alt=\"\" class=\"wp-image-2206\" srcset=\"/wp-content/uploads/2021/12/test-setup-1.webp 457w, /wp-content/uploads/2021/12/test-setup-1-300x207.webp 300w\" sizes=\"(max-width: 457px) 100vw, 457px\"></a></figure>\n\n<h2 class=\"wp-block-heading\" id=\"h-what-is-radiated-emissions-testing\">What is Radiated Emissions Testing?</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Radiated emissions testing involves measuring the electromagnetic field strength of the emissions that are unintentionally generated by the product into the air.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-types-of-radiated-emissions-test-sites\">Types of Radiated Emissions Test Sites</h2>\n\n<ul class=\"wp-block-list\"><li>Open Area Test Site (OATS)</li><li>Semi An echoic Chamber</li><li>Fully An echoic Chamber</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-major-equipment-used-for-radiated-emissions-testing\">Major Equipment Used for Radiated Emissions Testing</h2>\n\n<ul class=\"wp-block-list\"><li>Loop Antenna</li><li>Spectrum Analyser</li></ul>\n\n<h2 class=\"wp-block-heading\" id=\"h-limits-and-methods-for-the-assessment-of-the-enclosure-port\">Limits and Methods for the Assessment of the Enclosure Port</h2>\n\n<ul class=\"wp-block-list\"><li>Enclosure port</li></ul>\n\n<p class=\"has-normal-font-size wp-block-paragraph\" id=\"h-radiated-field-disturbance-limits-in-the-frequency-range-of-9-khz-to-30-mhz\"><strong>Radiated-field disturbance limits in the frequency range of 9 kHz to 30 MHz.</strong></p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/table-8.webp\"><img decoding=\"async\" width=\"735\" height=\"304\" src=\"/wp-content/uploads/2021/12/table-8.webp\" alt=\"\" class=\"wp-image-2207\" srcset=\"/wp-content/uploads/2021/12/table-8.webp 735w, /wp-content/uploads/2021/12/table-8-300x124.webp 300w\" sizes=\"(max-width: 735px) 100vw, 735px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Radiated-field disturbance limits in the frequency range 30 MHz to 1 GHz</strong>.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/table-9.webp\"><img decoding=\"async\" width=\"734\" height=\"313\" src=\"/wp-content/uploads/2021/12/table-9.webp\" alt=\"\" class=\"wp-image-2208\" srcset=\"/wp-content/uploads/2021/12/table-9.webp 734w, /wp-content/uploads/2021/12/table-9-300x128.webp 300w\" sizes=\"(max-width: 734px) 100vw, 734px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\" id=\"h-equipment-under-test-configuration-1\"><strong>Equipment under test configuration.</strong></p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/EUT-configuration-2.webp\"><img decoding=\"async\" width=\"403\" height=\"424\" src=\"/wp-content/uploads/2021/12/EUT-configuration-2.webp\" alt=\"\" class=\"wp-image-2209\" srcset=\"/wp-content/uploads/2021/12/EUT-configuration-2.webp 403w, /wp-content/uploads/2021/12/EUT-configuration-2-285x300.webp 285w\" sizes=\"(max-width: 403px) 100vw, 403px\"></a></figure></div>",
+  "contentHtml": "<h2>IEC 61547:2020</h2>\n<p>Equipment for general lighting purposes EMC immunity requirements.</p>\n<h2>CISPR 15:2018</h2>\n<p>Limits and methods of measurement of radio disturbance characteristics of electrical lighting and similar equipment</p>\n<p>applies to the emission (radiated and conducted) of radio frequency disturbances from</p>\n<ul><li><strong>lighting equipment</strong></li><li><strong>the lighting part of multi-function equipment where this lighting part is a primary function</strong></li><li><strong>UV and IR radiation equipment for residential and non-industrial applications</strong></li><li><strong>advertising signs</strong></li><li><strong>decorative lighting</strong></li><li><strong>emergency signs</strong></li></ul>\n<h2>What is EMC/EMI ?</h2>\n<p>EMI/EMC testing is a critical step in bringing a new product to market. Electromagnetic compatibility is the ability of electrical equipment and systems to function acceptably in their electromagnetic environment, similarly Emissions testing – measures the amount of electromagnetic noise generated by the device during normal operation. The purpose of these tests is to ensure that any emission from the device are below the relevant limits defined for that type of device.</p>\n<h2>What is the need of EMC/EMI Testing ?</h2>\n<p>The purpose of this EMC/EMI Testing is to Evaluate/Ensure that your product is capable to perform well without loosing its intended function in the presence of Electromagnetic Energy &amp; It doesn’t emit a large amount of electromagnetic inference.</p>\n<h2>Major Product covered under IEC 61547:2020 & CISPR 15:2018</h2>\n<ul><li><strong>Entertainment lighting.</strong></li><li><strong>Advertising signs</strong></li><li><strong>Decorative lighting;</strong></li><li><strong>Emergency signs</strong></li><li><strong>UV and IR radiation</strong></li><li><strong>Lighting Equipment</strong></li><li><strong>Rope Light</strong></li></ul>\n<h2>Name of Test under IEC 61547:2020 (Immunity)</h2>\n<h2>Evaluation of Test Results/Pass/Fail Criteria</h2>\n<p>To evaluate whether the product passes or fails in EMC immunity test, we need to monitor the equipment during and after each test and watch for any changes to the behavior or operation. The performance of the product usually falls into categories A,B,C and D.</p>\n<p>The following four categories of performance criteria apply:-</p>\n<p><strong>Performance Criteria A:- </strong>That means the product performs normally and within specifications that specify, usually in the product manual, during and after the test. So essentially nothing bad happened to the product during or after the test.</p>\n<p><strong>Performance Criteria B:- </strong>The product may have had a temporary loss of function or degradation of performance which ceases after the applied disturbance ceases. So after the test finishes, the equipment under test recovers its normal performance without operator intervention. That just means that the operator didn’t have to do anything to get it back into a mode that it was in before the test started.</p>\n<p><strong>Performance Criteria C:- </strong>Is the same as B, but you’re allowed operator intervention as well.</p>\n<p>So maybe you have to power the device back on. Maybe the EMC phenomena reset the device and you need to power it back on manually.</p>\n<p><strong>Performance Criteria D:- </strong>Is that there’s a loss of function or degradation of performance which is not recoverable, owing to damage to hardware of software or loss of data. So basically in some way the test has trashed the product. It might have fried some components or caused corruption of some data.</p>\n<h2>What is Conducted Emissions Testing?</h2>\n<p>The device creates electromagnetic energy and a certain portion of it will be conducted onto the power supply cord. In order to restrict the amount of interference your device can couple back onto a power supply, test labs measure these emissions (usually from 9 kHz – 30 MHz), and verify that they comply with specified limits. This helps to ensure that the local power supply remains relatively ‘clean’ and nearby devices won’t be affected by your device.</p>\n<h2>Major Equipment Used for Conducted Emissions Testing</h2>\n<ul><li><strong>Line Impedance Stabilization Network (LISN)</strong></li><li><strong>EMI Test Receiver</strong></li><li><strong>RF Cable</strong></li><li><strong>Attenuator</strong></li></ul>\n<h2>Limits and Methods for the Assessment of Wired Network Ports</h2>\n<p><strong>Electric power supply interface</strong></p>\n<p>The limits and measurement method for the assessment of conducted disturbance voltages at the AC or DC electric power supply interface terminals for the frequency range 9 kHz to 30 MHz are given in Table 1.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/8f929037b1a8.jpg\" alt=\"lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018\" /><figcaption>lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018</figcaption></figure>\n<p><strong>Equipment under test configuration</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/6f7f0515e271.jpg\" alt=\"lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018\" /><figcaption>lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018</figcaption></figure>\n<p><strong>Typical Test Setup</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/46a33306a026.jpg\" alt=\"lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018\" /><figcaption>lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018</figcaption></figure>\n<h2>What is Radiated Emissions Testing?</h2>\n<p>Radiated emissions testing involves measuring the electromagnetic field strength of the emissions that are unintentionally generated by the product into the air.</p>\n<h2>Types of Radiated Emissions Test Sites</h2>\n<ul><li><strong>Open Area Test Site (OATS)</strong></li><li><strong>Semi An echoic Chamber</strong></li><li><strong>Fully An echoic Chamber</strong></li></ul>\n<h2>Major Equipment Used for Radiated Emissions Testing</h2>\n<ul><li><strong>Loop Antenna</strong></li><li><strong>Spectrum Analyser</strong></li></ul>\n<h2>Limits and Methods for the Assessment of the Enclosure Port</h2>\n<ul><li><strong>Enclosure port</strong></li></ul>\n<p><strong>Radiated-field disturbance limits in the frequency range of 9 kHz to 30 MHz.</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/90b83efaaa3e.jpg\" alt=\"lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018\" /><figcaption>lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018</figcaption></figure>\n<p><strong>Radiated-field disturbance limits in the frequency range 30 MHz to 1 GHz</strong>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/e3c9f1ac5824.jpg\" alt=\"lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018\" /><figcaption>lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018</figcaption></figure>\n<p><strong>Equipment under test configuration.</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/082655811df7.jpg\" alt=\"lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018\" /><figcaption>lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018</figcaption></figure>",
   "contentSource": "https://www.itcindia.org/lighting-equipment-emc-emi-testing-as-per-iec-615472020-cispr-152018/",
   "contentImportedAt": "2026-11-29T05:46:53.369Z",
   "wpType": "page",

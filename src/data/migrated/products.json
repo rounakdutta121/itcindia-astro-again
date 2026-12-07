@@ -3,8 +3,242 @@
   "slug": "products",
   "ok": true,
   "source": "https://www.itcindia.org/products/",
-  "sections": [],
-  "images": [],
+  "sections": [
+    {
+      "heading": "Our Key Product Categories Include:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/4b80106f8a6f.jpg",
+          "alt": "Machinery Equipment Testing"
+        }
+      ]
+    },
+    {
+      "heading": "1. Machinery Equipment",
+      "paragraphs": [
+        "Metalworking machinery, Food machinery, Plastic and rubber machinery, printing paper and board machinery, Wood machinery, Textile machines, laundry machines, footwear machinery, Construction and building material machinery."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/6f02cdce7c0b.jpg",
+          "alt": "Lighting & Entertainment Equipment testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "2. Lighting & Entertainment Equipment",
+      "paragraphs": [
+        "Fixed general purpose luminaries, Luminaries for road and street lighting, Aquarium luminaries, Lighting chains, Emergency lighting."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/9e5c072eb66b.jpg",
+          "alt": "Electro Medical Equipments testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "3. Electro Medical Equipment",
+      "paragraphs": [
+        "Exercise Equipment, Hospital Furniture, OT Lamps & Tables, Infusion Pumps, Auto-Claves, Nerve Stimulator."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/fcf2eabf61ec.jpg",
+          "alt": "Laboratory & Testing Equipment"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "4. Laboratory & Testing Equipment",
+      "paragraphs": [
+        "Equipment which by electrical means tests, measures, indicates or records one or more electrical or non-electrical quantities, also non-measuring equipment such as signal generators, measurement standards, power supplies, transducers, transmitters, etc."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/61efbc259c4b.jpg",
+          "alt": "Information Technology Equipment"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "5. Information Technology Equipment",
+      "paragraphs": [
+        "Automated teller (cash dispensing) machines (ATM), personal computers, printers, scanners, visual display units, cash registers, calculators, copying machines, motor-operated files, photo printing equipment, key telephone systems, modems, telephone sets (wired and wireless)."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/86486225151b.jpg",
+          "alt": "Ballasts Testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "6. Ballasts",
+      "paragraphs": [
+        "Electronic and magnetic Ballasts."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "7. Consumer, Household, and Commercial Appliance Equipment",
+      "paragraphs": [
+        "Motor operated kitchen appliances, Electric irons, Floor treatment machines, Warming plates, Refrigerators, appliances for heating liquids, Appliances for skin and hair care, Ice makers, Hair dryers, Vacuum cleaners, Heating appliances, Air conditioning devices, Washing machines, Pumps, Insect killers, Ironer’s ,Stoves, Humidifiers etc."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/26f9e3eeffc0.jpg",
+          "alt": "Consumer, Household, and Commercial Appliance Equipment Testing"
+        },
+        {
+          "src": "/images/migrated/products/5b1db407e8fc.jpg",
+          "alt": "Photovoltatc (PV) Modules Testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "8. Crystalline Silicon Terrestrial Photovoltaic (PV) modules-design Qualification and Type Approval",
+      "paragraphs": [
+        "Photovoltaic modules, Sun cubes, etc."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/c0b1ecec725c.jpg",
+          "alt": "Electrostatic discharge immunity test (EMC)"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "9. Electrostatic Discharge Immunity Test (EMC)",
+      "paragraphs": [
+        "Industrial Scientific, Medical equipment, Residential, commercial and Light-industrial environments, Household appliances, UPS, Laboratory equipment, Information Technology Equipment."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/9f3d35de0ef5.jpg",
+          "alt": "Cable Glands testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "10. Cable Glands",
+      "paragraphs": [
+        "Armored Cable Glands."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/b1d5e41503e5.jpg",
+          "alt": "Batteries testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "11. Secondary Cells & Batteries for Photovoltaic Energy Systems",
+      "paragraphs": [
+        "Secondary Cells, Batteries."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/products/107f56e408b6.jpg",
+          "alt": "Environmental (Climatic), Ingress Protection (IP), Impact Protection (IK) testing"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "12. Environmental (Climatic), Ingress Protection (IP), Impact Protection (IK)",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/products/4b80106f8a6f.jpg",
+      "alt": "Machinery Equipment Testing"
+    },
+    {
+      "src": "/images/migrated/products/6f02cdce7c0b.jpg",
+      "alt": "Lighting & Entertainment Equipment testing"
+    },
+    {
+      "src": "/images/migrated/products/9e5c072eb66b.jpg",
+      "alt": "Electro Medical Equipments testing"
+    },
+    {
+      "src": "/images/migrated/products/fcf2eabf61ec.jpg",
+      "alt": "Laboratory & Testing Equipment"
+    },
+    {
+      "src": "/images/migrated/products/61efbc259c4b.jpg",
+      "alt": "Information Technology Equipment"
+    },
+    {
+      "src": "/images/migrated/products/86486225151b.jpg",
+      "alt": "Ballasts Testing"
+    },
+    {
+      "src": "/images/migrated/products/26f9e3eeffc0.jpg",
+      "alt": "Consumer, Household, and Commercial Appliance Equipment Testing"
+    },
+    {
+      "src": "/images/migrated/products/5b1db407e8fc.jpg",
+      "alt": "Photovoltatc (PV) Modules Testing"
+    },
+    {
+      "src": "/images/migrated/products/c0b1ecec725c.jpg",
+      "alt": "Electrostatic discharge immunity test (EMC)"
+    },
+    {
+      "src": "/images/migrated/products/9f3d35de0ef5.jpg",
+      "alt": "Cable Glands testing"
+    },
+    {
+      "src": "/images/migrated/products/b1d5e41503e5.jpg",
+      "alt": "Batteries testing"
+    },
+    {
+      "src": "/images/migrated/products/107f56e408b6.jpg",
+      "alt": "Environmental (Climatic), Ingress Protection (IP), Impact Protection (IK) testing"
+    }
+  ],
   "hero": "/images/page-heroes/products.webp",
   "seoTitle": "Products We Test | ITC India",
   "metaDescription": "Products ITC India tests: household appliances, lighting, medical devices, IT and AV equipment, batteries, cables, enclosures, solar and machinery.",
@@ -17,10 +251,61 @@
   "datePublished": "2015-03-18T10:55:24+00:00",
   "dateModified": "2020-11-24T06:44:53+00:00",
   "ogImage": "/og/products.jpg",
-  "contentHtml": "<p>ITC India tests a wide range of electrical, electronic, medical and industrial products at our NABL-accredited lab in Mohali. Find your product family below to see the standards and tests that apply.</p>\n<h2>Product families we test</h2>\n<ul>\n<li><a href=\"/household/\">Household and kitchen appliances</a></li>\n<li><a href=\"/electrical-safety-testing-for-lighting-products/\">Lighting and LED products</a></li>\n<li><a href=\"/iec-60601-testing/\">Medical electrical equipment</a></li>\n<li><a href=\"/electronic-testing/\">IT, AV and telecom equipment</a></li>\n<li><a href=\"/battery-testing/\">Batteries</a></li>\n<li>Cables, glands, conduits and cable trays: <a href=\"/cable-gland-testing/\">cable gland testing</a> and <a href=\"/cable-tray-testing-laboratory/\">cable tray testing</a></li>\n<li><a href=\"/ip-testing-laboratory-india/\">Enclosures and IP-rated products</a></li>\n<li><a href=\"/photovoltatc-pv-modules-testing/\">Solar PV modules, inverters and cables</a></li>\n<li><a href=\"/machinery-equipment-testing-2/\">Machinery, motors and robots</a></li>\n<li><a href=\"/iec-61010-testing-lab/\">Laboratory and measuring equipment</a></li>\n<li>Defence and railway equipment: <a href=\"/vibration-testing/\">vibration testing</a> and <a href=\"/iec-60571-testing-services-india/\">IEC 60571 railway electronics testing</a></li>\n<li><a href=\"/calibration-services/\">Calibration of instruments</a></li>\n<li><a href=\"/packaging/\">Packaging</a></li>\n<li><a href=\"/face-mask-testing-lab/\">PPE (masks, gloves, gowns)</a></li>\n</ul>\n<p>Can't find your product? See <a href=\"/services/\">all testing services A–Z</a>, or call <a href=\"tel:+919316473033\">+91 93164 73033</a> and we will confirm the right standard.</p>",
+  "contentHtml": "<h2>Our Key Product Categories Include:</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/4b80106f8a6f.jpg\" alt=\"Machinery Equipment Testing\" /><figcaption>(IEC 60204)</figcaption></figure>\n<h3>1. Machinery Equipment</h3>\n<p>Metalworking machinery, Food machinery, Plastic and rubber machinery, printing paper and board machinery, Wood machinery, Textile machines, laundry machines, footwear machinery, Construction and building material machinery.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/6f02cdce7c0b.jpg\" alt=\"Lighting & Entertainment Equipment testing\" /><figcaption>(IEC 60598, LM 79, LM 80 & IEC 62384)</figcaption></figure>\n<h3>2. Lighting & Entertainment Equipment</h3>\n<p>Fixed general purpose luminaries, Luminaries for road and street lighting, Aquarium luminaries, Lighting chains, Emergency lighting.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/9e5c072eb66b.jpg\" alt=\"Electro Medical Equipments testing\" /><figcaption>(IEC 60601)</figcaption></figure>\n<h3>3. Electro Medical Equipment</h3>\n<p>Exercise Equipment, Hospital Furniture, OT Lamps &amp; Tables, Infusion Pumps, Auto-Claves, Nerve Stimulator.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/fcf2eabf61ec.jpg\" alt=\"Laboratory & Testing Equipment\" /><figcaption>(IEC 61010-1)</figcaption></figure>\n<h3>4. Laboratory & Testing Equipment</h3>\n<p>Equipment which by electrical means tests, measures, indicates or records one or more electrical or non-electrical quantities, also non-measuring equipment such as signal generators, measurement standards, power supplies, transducers, transmitters, etc.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/61efbc259c4b.jpg\" alt=\"Information Technology Equipment\" /><figcaption>(IEC 60950-1)</figcaption></figure>\n<h3>5. Information Technology Equipment</h3>\n<p>Automated teller (cash dispensing) machines (ATM), personal computers, printers, scanners, visual display units, cash registers, calculators, copying machines, motor-operated files, photo printing equipment, key telephone systems, modems, telephone sets (wired and wireless).</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/86486225151b.jpg\" alt=\"Ballasts Testing\" /><figcaption>(IEC 61347)</figcaption></figure>\n<h3>6. Ballasts</h3>\n<p>Electronic and magnetic Ballasts.</p>\n<h3>7. Consumer, Household, and Commercial Appliance Equipment</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/26f9e3eeffc0.jpg\" alt=\"Consumer, Household, and Commercial Appliance Equipment Testing\" /><figcaption>(IEC 60335-1&IS 302-1)</figcaption></figure>\n<p>Motor operated kitchen appliances, Electric irons, Floor treatment machines, Warming plates, Refrigerators, appliances for heating liquids, Appliances for skin and hair care, Ice makers, Hair dryers, Vacuum cleaners, Heating appliances, Air conditioning devices, Washing machines, Pumps, Insect killers, Ironer’s ,Stoves, Humidifiers etc.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/5b1db407e8fc.jpg\" alt=\"Photovoltatc (PV) Modules Testing\" /><figcaption>(IEC 61215 & IEC 62108)</figcaption></figure>\n<h3>8. Crystalline Silicon Terrestrial Photovoltaic (PV) modules-design Qualification and Type Approval</h3>\n<p>Photovoltaic modules, Sun cubes, etc.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/c0b1ecec725c.jpg\" alt=\"Electrostatic discharge immunity test (EMC)\" /><figcaption>(IEC 61000-4-2, IEC 61000-4-4, IEC 61000-4-5, IE61000-4-11, IEC 61000-4-29, IEC 60601-1-2 & IEC 62040-2)</figcaption></figure>\n<h3>9. Electrostatic Discharge Immunity Test (EMC)</h3>\n<p>Industrial Scientific, Medical equipment, Residential, commercial and Light-industrial environments, Household appliances, UPS, Laboratory equipment, Information Technology Equipment.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/9f3d35de0ef5.jpg\" alt=\"Cable Glands testing\" /><figcaption>(BS EN 6121 & EN 50262) & IEC/EN 62444)</figcaption></figure>\n<h3>10. Cable Glands</h3>\n<p>Armored Cable Glands.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/b1d5e41503e5.jpg\" alt=\"Batteries testing\" /><figcaption>(IEC 61427, IEC 61427 & IEC 60896-21 & IEC 60896-22 & IEC 60896-11)</figcaption></figure>\n<h3>11. Secondary Cells & Batteries for Photovoltaic Energy Systems</h3>\n<p>Secondary Cells, Batteries.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/products/107f56e408b6.jpg\" alt=\"Environmental (Climatic), Ingress Protection (IP), Impact Protection (IK) testing\" /><figcaption>(IEC 60068, IEC 60529, IEC 62262 & IEC 62208)</figcaption></figure>\n<h3>12. Environmental (Climatic), Ingress Protection (IP), Impact Protection (IK)</h3>",
   "contentSource": "SEO handover doc (main page texts) via scripts/write-main-pages.mjs",
   "heroAlt": "Kettle, enclosure and lamp on a product receiving bench",
   "heroPortrait": "/images/page-heroes/products.webp",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/products/4b80106f8a6f.jpg",
+      "alt": "Machinery Equipment Testing"
+    },
+    {
+      "src": "/images/migrated/products/6f02cdce7c0b.jpg",
+      "alt": "Lighting & Entertainment Equipment testing"
+    },
+    {
+      "src": "/images/migrated/products/9e5c072eb66b.jpg",
+      "alt": "Electro Medical Equipments testing"
+    },
+    {
+      "src": "/images/migrated/products/fcf2eabf61ec.jpg",
+      "alt": "Laboratory & Testing Equipment"
+    },
+    {
+      "src": "/images/migrated/products/61efbc259c4b.jpg",
+      "alt": "Information Technology Equipment"
+    },
+    {
+      "src": "/images/migrated/products/86486225151b.jpg",
+      "alt": "Ballasts Testing"
+    },
+    {
+      "src": "/images/migrated/products/26f9e3eeffc0.jpg",
+      "alt": "Consumer, Household, and Commercial Appliance Equipment Testing"
+    },
+    {
+      "src": "/images/migrated/products/5b1db407e8fc.jpg",
+      "alt": "Photovoltatc (PV) Modules Testing"
+    },
+    {
+      "src": "/images/migrated/products/c0b1ecec725c.jpg",
+      "alt": "Electrostatic discharge immunity test (EMC)"
+    },
+    {
+      "src": "/images/migrated/products/9f3d35de0ef5.jpg",
+      "alt": "Cable Glands testing"
+    },
+    {
+      "src": "/images/migrated/products/b1d5e41503e5.jpg",
+      "alt": "Batteries testing"
+    },
+    {
+      "src": "/images/migrated/products/107f56e408b6.jpg",
+      "alt": "Environmental (Climatic), Ingress Protection (IP), Impact Protection (IK) testing"
+    }
+  ],
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org"
 }

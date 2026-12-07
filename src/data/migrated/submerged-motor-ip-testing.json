@@ -14,7 +14,7 @@
   ],
   "category": "ip",
   "action": "KEEP",
-  "note": "690 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "submerged-motor-ip-testing",
   "path": "/submerged-motor-ip-testing/",
   "source": "https://www.itcindia.org/submerged-motor-ip-testing/",
@@ -24,20 +24,26 @@
   "description": "Submerged motor IP testing is a critical factor in ensuring that your motor and its components can withstand extreme environmental conditions.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Submerged motor IP testing is a critical factor in ensuring that your motor and its components can withstand extreme environmental conditions. It’s essential for companies who want to make sure their products are safe, reliable and long-lasting.",
         "But what exactly is Submerged Motor IP Testing? This blog post will explore the importance of submerged motor IP testing, as well as outline some of the procedures involved in the process. Additionally, we’ll discuss some practical tips to help you prepare for your next submerging test. Read on to learn more about this important practice!"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/submerged-motor-ip-testing/3b55fd3ae675.jpg",
+          "alt": "Submerged Motor IP Testing"
+        }
+      ]
     },
     {
       "heading": "What is an IP test?",
       "paragraphs": [
         "An IP test, also called an Ingress Protection test, is a standard that tests the level of protection that a device has against solids and liquids.",
-        "The IP code consists of the letters “IP” followed by two digits. The first digit indicates the level of protection against solid objects, and the second digit indicates the level of protection against liquids. For example, a device with an IP code of IP67 is protected against dust particles and can be immersed in water up to 1 meter deep for 30 minutes without being damaged."
+        "The IP code consists of the letters “IP” followed by two digits. The first digit indicates the level of protection against solid objects, and the second digit indicates the level of protection against liquids.",
+        "For example, a device with an IP code of IP67 is protected against dust particles and can be immersed in water up to 1 meter deep for 30 minutes without being damaged."
       ],
       "bullets": [],
       "tables": [],
@@ -60,12 +66,21 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/submerged-motor-ip-testing/d844b622f934.jpg",
+          "alt": "Submerged Motor IP Testing"
+        }
+      ]
     },
     {
       "heading": "What are the steps of an IP test?",
       "paragraphs": [
-        "1. The first step of an IP test is to ensure that the motor is properly installed in the equipment. 2. Next, the tester will check the voltage and amperage of the motor to make sure it is within the specified range. 3. After that, the tester will fill a container with water and submerge the equipment containing the motor. 4. Once the equipment is fully submerged, the tester will observe for any leaks coming from the motor or other parts of the equipment. 5. Finally, once all observations have been made, the tester will record all findings and submit a report to the customer."
+        "1. The first step of an IP test is to ensure that the motor is properly installed in the equipment.",
+        "2. Next, the tester will check the voltage and amperage of the motor to make sure it is within the specified range.",
+        "3. After that, the tester will fill a container with water and submerge the equipment containing the motor.",
+        "4. Once the equipment is fully submerged, the tester will observe for any leaks coming from the motor or other parts of the equipment.",
+        "5. Finally, once all observations have been made, the tester will record all findings and submit a report to the customer."
       ],
       "bullets": [],
       "tables": [],
@@ -78,7 +93,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/submerged-motor-ip-testing/f9992c331641.jpg",
+          "alt": "2 hp Submersible Motor Pump, Power: 1.5 kW at Rs 10000/piece in Kolkata |  ID: 18919090291"
+        }
+      ]
     },
     {
       "heading": "How can you improve your IP test results?",
@@ -105,22 +125,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/submerged-motor-ip-testing/19a776b6ea49.webp",
-      "alt": "Motor assembly in a clear housing submerged in a water tank during submerged motor IP testing"
+      "src": "/images/migrated/submerged-motor-ip-testing/3b55fd3ae675.jpg",
+      "alt": "Submerged Motor IP Testing"
     },
     {
-      "src": "/images/migrated/submerged-motor-ip-testing/c3428006c6be.webp",
-      "alt": "Motor with impeller partly submerged in water to check sealing against water ingress"
+      "src": "/images/migrated/submerged-motor-ip-testing/d844b622f934.jpg",
+      "alt": "Submerged Motor IP Testing"
+    },
+    {
+      "src": "/images/migrated/submerged-motor-ip-testing/f9992c331641.jpg",
+      "alt": "2 hp Submersible Motor Pump, Power: 1.5 kW at Rs 10000/piece in Kolkata |  ID: 18919090291"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/submerged-motor-ip-testing/19a776b6ea49.webp",
-      "alt": "Motor assembly in a clear housing submerged in a water tank during submerged motor IP testing"
+      "src": "/images/migrated/submerged-motor-ip-testing/3b55fd3ae675.jpg",
+      "alt": "Submerged Motor IP Testing"
     },
     {
-      "src": "/images/migrated/submerged-motor-ip-testing/c3428006c6be.webp",
-      "alt": "Motor with impeller partly submerged in water to check sealing against water ingress"
+      "src": "/images/migrated/submerged-motor-ip-testing/d844b622f934.jpg",
+      "alt": "Submerged Motor IP Testing"
+    },
+    {
+      "src": "/images/migrated/submerged-motor-ip-testing/f9992c331641.jpg",
+      "alt": "2 hp Submersible Motor Pump, Power: 1.5 kW at Rs 10000/piece in Kolkata |  ID: 18919090291"
     }
   ],
   "relatedLinks": [
@@ -230,5 +258,6 @@
   "wpType": "page",
   "datePublished": "2023-01-18T10:53:37+00:00",
   "dateModified": "2023-01-18T10:53:38+00:00",
-  "heroAlt": "IP68 water immersion test – Submerged Motor IP Testing"
+  "heroAlt": "IP68 water immersion test – Submerged Motor IP Testing",
+  "contentHtml": "<p>Submerged motor IP testing is a critical factor in ensuring that your motor and its components can withstand extreme environmental conditions. It’s essential for companies who want to make sure their products are safe, reliable and long-lasting.</p>\n<p>But what exactly is Submerged Motor IP Testing? This blog post will explore the importance of submerged motor IP testing, as well as outline some of the procedures involved in the process. Additionally, we’ll discuss some practical tips to help you prepare for your next submerging test. Read on to learn more about this important practice!</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/submerged-motor-ip-testing/3b55fd3ae675.jpg\" alt=\"Submerged Motor IP Testing\" /><figcaption>Submerged Motor IP Testing</figcaption></figure>\n<h2>What is an IP test?</h2>\n<p>An IP test, also called an Ingress Protection test, is a standard that tests the level of protection that a device has against solids and liquids.</p>\n<p>The IP code consists of the letters “IP” followed by two digits. The first digit indicates the level of protection against solid objects, and the second digit indicates the level of protection against liquids.</p>\n<p>For example, a device with an IP code of IP67 is protected against dust particles and can be immersed in water up to 1 meter deep for 30 minutes without being damaged.</p>\n<h2>Why is it important to test motors?</h2>\n<p>There are many reasons why it is important to test motors. One reason is that motors can be very expensive, and you want to make sure that they are going to work properly before you use them.</p>\n<p>Another reason is that if a motor does not work properly, it could cause serious damage to your equipment. Additionally, testing motors can help ensure that they will last for a long time and provide reliable service.</p>\n<h2>How often should you test your motor?</h2>\n<p>There is no definitive answer to this question as it depends on a number of factors, including the type of motor, its intended use, and the environment in which it will be used. However, it is generally recommended that motors be tested at least once a year to ensure they are in good working order.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/submerged-motor-ip-testing/d844b622f934.jpg\" alt=\"Submerged Motor IP Testing\" /><figcaption>Submerged Motor IP Testing</figcaption></figure>\n<h2>What are the steps of an IP test?</h2>\n<p>1. The first step of an IP test is to ensure that the motor is properly installed in the equipment.</p>\n<p>2. Next, the tester will check the voltage and amperage of the motor to make sure it is within the specified range.</p>\n<p>3. After that, the tester will fill a container with water and submerge the equipment containing the motor.</p>\n<p>4. Once the equipment is fully submerged, the tester will observe for any leaks coming from the motor or other parts of the equipment.</p>\n<p>5. Finally, once all observations have been made, the tester will record all findings and submit a report to the customer.</p>\n<h2>What are the benefits of testing your motor?</h2>\n<p>There are many benefits to testing your motor. By doing so, you can ensure that your <a href=\"https://www.pumpsandsystems.com/differences-between-submersible-immersible-motors\">motor</a> is running correctly and efficiently. Additionally, testing can help identify any potential issues with your motor before they cause problems. By regularly testing your motor, you can help extend its lifespan and keep it running smoothly.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/submerged-motor-ip-testing/f9992c331641.jpg\" alt=\"2 hp Submersible Motor Pump, Power: 1.5 kW at Rs 10000/piece in Kolkata |  ID: 18919090291\" /><figcaption>Submerged Motor</figcaption></figure>\n<h2>How can you improve your IP test results?</h2>\n<p>If you want to improve your IP test results, there are a few things you can do:</p>\n<p><strong>First</strong>, make sure you have a good understanding of the testing process and what factors can affect the outcome.</p>\n<p><strong>Second</strong>, be sure to follow all protocols and procedures during the testing process.</p>\n<p><strong>Third</strong>, use high-quality equipment that is well-maintained and in good working order. Finally, take care of any potential sources of contamination in the test environment.</p>\n<h2>Conclusion</h2>\n<p>Submerged motor IP testing is an important part of the maintenance and repair of any submersible motor. It helps to ensure that a motor is functioning properly, and can often detect any potential problems before they become serious issues.</p>\n<p>Knowing what kind of testing needs to be performed for each type of submerged motor will help you avoid costly repairs in the future. Taking the time to carry out these tests on a regular basis can save you money, time, and headaches down the road.</p>"
 }

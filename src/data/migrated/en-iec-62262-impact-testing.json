@@ -13,7 +13,7 @@
   ],
   "category": "mechanical",
   "action": "ADD",
-  "note": "366 | – | LOW: add FAQ, links",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "en-iec-62262-impact-testing",
   "path": "/en-iec-62262-impact-testing/",
   "source": "https://www.itcindia.org/en-iec-62262-impact-testing/",
@@ -33,64 +33,78 @@
       "images": []
     },
     {
-      "heading": "CCTV Cameras",
+      "heading": "Product on which IK is applicable :",
       "paragraphs": [],
       "bullets": [
+        "Electrical Enclosures",
+        "Empty Enclosures",
+        "CCTV Cameras",
         "LED street, Roadway and other lighting products",
         "Light Fixtures and many other products"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "IEC 60068-1",
+      "heading": "Reference standards :",
       "paragraphs": [],
       "bullets": [
+        "IEC 60068-1",
         "60068-2-75"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Relevant product standards",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "We can execute impact testing describe above to any product standard. For Example:",
       "paragraphs": [],
       "bullets": [
         "IEC/BS/EN 61429: Low voltage switch-gear and control assemblies",
-        "IEC/BS/EN 62271: High Voltage switch-gear and control-gear."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "IEC/ BS/EN 60598-1 Luminaries",
-      "paragraphs": [],
-      "bullets": [
+        "IEC/BS/EN 62271: High Voltage switch-gear and control-gear.",
+        "IEC/BS/EN 50130-5 Alarm System (Environment Test Method)",
+        "IEC/ BS/EN 60598-1 Luminaries",
         "IEC 62696: Luminaries (Application of IK code as per IEC/EN 62262)",
         "IEC /BS/ EN 62676-1-1 Video surveillance system for use in security applications.",
         "IEC /BS/EN 62208 Empty Enclosure for Low voltage switch-gear and control-gear assemblies."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
+    },
+    {
+      "heading": "Benefits of IK testing",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "It caters the evidence of the suitability of the enclosure for its intended environment.",
       "paragraphs": [
-        "For more details please ITC India Pvt Ltd . Email info@itcindia.org or visit <a href=\"/\">www.itcindia.org</a>"
+        "For more details please ITC India Pvt Ltd . Email info@itcindia.org or visit www.itcindia.org"
       ],
       "bullets": [
         "More durability",
         "High in demand",
-        "Beneficial for the end user",
-        "Spring Hammer",
-        "Pendulum Hammer",
-        "Free Fall"
+        "Beneficial for the end user"
       ],
       "tables": [
         {
           "headers": [
             "IK Code",
             "Impact Energy in joules",
-            ""
+            "<img fetchpriority=\"high\" decoding=\"async\" class=\"size-full wp-image-1138\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing.webp\" alt=\"Impact Testing\" width=\"260\" height=\"337\" srcset=\"https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing.webp 260w, https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing-231x300.webp 231w\" sizes=\"(max-width: 260px) 100vw, 260px\" />"
           ],
           "rows": [
             [
@@ -218,47 +232,28 @@
               "🗹"
             ]
           ]
+        },
+        {
+          "headers": [
+            "Spring Hammer",
+            "Pendulum Hammer",
+            "Free Fall"
+          ],
+          "rows": [
+            [
+              "<img decoding=\"async\" class=\"size-full wp-image-1142\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Spring-Hammer-1.webp\" alt=\"Spring Hammer\" width=\"175\" height=\"116\" />",
+              "<img decoding=\"async\" class=\"size-full wp-image-1143\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Pendulum-Hammer-1.webp\" alt=\"Pendulum Hammer\" width=\"175\" height=\"142\" />",
+              "<img decoding=\"async\" class=\"size-full wp-image-1144\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall.webp\" alt=\"Free Fall\" width=\"175\" height=\"175\" srcset=\"https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall.webp 175w, https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall-150x150.webp 150w, https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall-100x100.webp 100w\" sizes=\"(max-width: 175px) 100vw, 175px\" />"
+            ]
+          ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 4
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/8768423a74ca.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/190234f2954f.webp",
-      "alt": "Spring Hammer"
-    },
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/11e5ef57fede.webp",
-      "alt": "Pendulum Hammer"
-    },
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/b9e7f01fc6f5.webp",
-      "alt": "Free Fall"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/8768423a74ca.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/190234f2954f.webp",
-      "alt": "Spring Hammer"
-    },
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/11e5ef57fede.webp",
-      "alt": "Pendulum Hammer"
-    },
-    {
-      "src": "/images/migrated/en-iec-62262-impact-testing/b9e7f01fc6f5.webp",
-      "alt": "Free Fall"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "IEC 62262 IK Impact Testing | ITC India",
   "metaDescription": "EN/IEC 62262 IK code testing: degrees of protection of enclosures against external mechanical impacts (IK00–IK10). Impact testing in India. Get a quote today.",
@@ -266,7 +261,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 60%).",
-  "contentHtml": "<h2><span><b>EN/ IEC 62262 Impact Testing </b></span></h2>\n<p><span><b>Degrees of Protection Provided by Enclosures for Electrical Equipment Against External Mechanical Impacts (IK Code)</b></span></p>\n<p><span>The IEC/EN 62262 standard defines an IK code which gives the equipment capacity to resist to mechanical impacts, on all the electrical enclosure surfaces.</span></p>\n<h3><span><b>Product on which IK is applicable :</b></span></h3>\n<ol>\n<li><span>Electrical Enclosures </span></li>\n<li><span>Empty Enclosures</span></li>\n<li><span>CCTV Cameras</span></li>\n<li><span>LED street, Roadway and other lighting products </span></li>\n<li><span>Light Fixtures and many other products </span></li>\n</ol>\n<h3><span><b>Reference standards :</b></span></h3>\n<ol>\n<li><span>IEC 60068-1</span></li>\n<li><span>60068-2-75</span></li>\n</ol>\n<h3><span><b>Relevant product standards </b></span></h3>\n<h4><span>We can execute impact testing describe above to any product standard. For Example:</span></h4>\n<ol>\n<li><span>IEC/BS/EN 61429: Low voltage switch-gear and control assemblies</span></li>\n<li><span>IEC/BS/EN 62271: High Voltage switch-gear and control-gear.</span></li>\n<li><span>IEC/BS/EN 50130-5 Alarm System (Environment Test Method)</span></li>\n<li><span>IEC/ BS/EN &nbsp;60598-1 Luminaries </span></li>\n<li><span>IEC 62696: Luminaries (Application of IK code as per &nbsp;IEC/EN 62262)</span></li>\n<li><span>IEC /BS/ EN 62676-1-1 Video surveillance system for use in security applications.</span></li>\n<li><span>IEC /BS/EN 62208 Empty Enclosure for Low voltage switch-gear and control-gear assemblies. </span></li>\n</ol>\n<h3><span><b>Benefits of IK testing</b></span></h3>\n<h4><span>It caters the evidence of the suitability of the enclosure for its intended environment.</span></h4>\n<ol>\n<li><span>More durability</span></li>\n<li><span>High in demand </span></li>\n<li><span>Beneficial for the end user </span></li>\n</ol>\n<table>\n<tbody>\n<tr>\n<td><span><b>IK Code</b></span></td>\n<td><span><b>Impact Energy in joules</b></span></td>\n<td rowspan=\"11\"><span>&nbsp;</span><img decoding=\"async\" class=\"size-full wp-image-1138\" src=\"/wp-content/uploads/2019/06/Impact-Testing.webp\" alt=\"Impact Testing\" width=\"260\" height=\"337\" srcset=\"/wp-content/uploads/2019/06/Impact-Testing.webp 260w, /wp-content/uploads/2019/06/Impact-Testing-231x300.webp 231w\" sizes=\"(max-width: 260px) 100vw, 260px\"></td>\n</tr>\n<tr>\n<td><span>IK 01</span></td>\n<td><span>0.14 J</span></td>\n</tr>\n<tr>\n<td><span>IK 02</span></td>\n<td><span>0.2 J</span></td>\n</tr>\n<tr>\n<td><span>IK 03</span></td>\n<td><span>0.35 J</span></td>\n</tr>\n<tr>\n<td><span>IK 04</span></td>\n<td><span>0.5 J</span></td>\n</tr>\n<tr>\n<td><span>IK 05</span></td>\n<td><span>0.7 J</span></td>\n</tr>\n<tr>\n<td><span>IK 06</span></td>\n<td><span>1 J</span></td>\n</tr>\n<tr>\n<td><span>IK 07</span></td>\n<td><span>2 J</span></td>\n</tr>\n<tr>\n<td><span>IK 08</span></td>\n<td><span>5 J</span></td>\n</tr>\n<tr>\n<td><span>IK 09</span></td>\n<td><span>10 J</span></td>\n</tr>\n<tr>\n<td><span>IK 10</span></td>\n<td><span>20 J</span></td>\n</tr>\n</tbody>\n</table>\n<table>\n<tbody>\n<tr>\n<td><span><b>IK Code </b></span></td>\n<td><span>IK 00</span></td>\n<td><span>IK 01 to IK 05</span></td>\n<td><span>IK 06</span></td>\n<td><span>IK 07</span></td>\n<td><span>IK 08</span></td>\n<td><span>IK 09</span></td>\n<td><span>IK 10</span></td>\n</tr>\n<tr>\n<td><span><b>Impact Energy</b></span></td>\n<td><span>–</span></td>\n<td><span>Less than 1 J</span></td>\n<td><span>1 J</span></td>\n<td><span>2 J</span></td>\n<td><span>5 J</span></td>\n<td><span>10 J</span></td>\n<td><span>20 J</span></td>\n</tr>\n<tr>\n<td><span><b>R mm (Radius striking element) &nbsp;</b></span></td>\n<td><span>–</span></td>\n<td><span>10</span></td>\n<td><span>10</span></td>\n<td><span>25</span></td>\n<td><span>25</span></td>\n<td><span>50</span></td>\n<td><span>50</span></td>\n</tr>\n<tr>\n<td><span><b>Material</b></span></td>\n<td><span>–</span></td>\n<td><span>Polyamide</span></td>\n<td><span>Polyamide</span></td>\n<td><span>Steel</span></td>\n<td><span>Steel</span></td>\n<td><span>Steel</span></td>\n<td><span>Steel</span></td>\n</tr>\n<tr>\n<td><span><b>Mass in Kgs </b></span></td>\n<td><span>–</span></td>\n<td><span>0.2</span></td>\n<td><span>0.5</span></td>\n<td><span>0.5</span></td>\n<td><span>1.7</span></td>\n<td><span>5</span></td>\n<td><span>5</span></td>\n</tr>\n<tr>\n<td><span><b>Pendulum Hammer</b></span></td>\n<td><span>–</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n</tr>\n<tr>\n<td><span><b>Spring hammer</b></span></td>\n<td><span>–</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗷</span></td>\n<td><span>🗷</span></td>\n<td><span>🗷</span></td>\n</tr>\n<tr>\n<td><span><b>Free Fall </b></span></td>\n<td><span>–</span></td>\n<td><span>🗷</span></td>\n<td><span>🗷</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n</tr>\n</tbody>\n</table>\n<table>\n<tbody>\n<tr>\n<td><strong>Spring Hammer </strong></td>\n<td><strong>Pendulum Hammer</strong></td>\n<td><strong>Free Fall </strong></td>\n</tr>\n<tr>\n<td><img decoding=\"async\" class=\"size-full wp-image-1142\" src=\"/wp-content/uploads/2019/06/Spring-Hammer-1.webp\" alt=\"Spring Hammer\" width=\"175\" height=\"116\"></td>\n<td><img decoding=\"async\" class=\"size-full wp-image-1143\" src=\"/wp-content/uploads/2019/06/Pendulum-Hammer-1.webp\" alt=\"Pendulum Hammer\" width=\"175\" height=\"142\"></td>\n<td><img decoding=\"async\" class=\"size-full wp-image-1144\" src=\"/wp-content/uploads/2019/06/Free-Fall.webp\" alt=\"Free Fall\" width=\"175\" height=\"175\" srcset=\"/wp-content/uploads/2019/06/Free-Fall.webp 175w, /wp-content/uploads/2019/06/Free-Fall-150x150.webp 150w, /wp-content/uploads/2019/06/Free-Fall-100x100.webp 100w\" sizes=\"(max-width: 175px) 100vw, 175px\"></td>\n</tr>\n</tbody>\n</table>\n<p><span><span>For more details please</span><b> ITC India Pvt Ltd </b></span><span><span>. Email</span> </span><a href=\"mailto:info@itcindia.org\"><span>info@itcindia.org</span></a><span><span> or visit</span> </span><a href=\"/\"><span>www.itcindia.org</span></a></p>",
+  "contentHtml": "<h2>EN/ IEC 62262 Impact Testing</h2>\n<p><span style=\"color: #000000;\"><b>Degrees of Protection Provided by Enclosures for Electrical Equipment Against External Mechanical Impacts (IK Code)</b></span></p>\n<p><span style=\"font-weight: 400; color: #000000;\">The IEC/EN 62262 standard defines an IK code which gives the equipment capacity to resist to mechanical impacts, on all the electrical enclosure surfaces.</span></p>\n<h3>Product on which IK is applicable :</h3>\n<ol><li><strong>Electrical Enclosures</strong></li><li><strong>Empty Enclosures</strong></li><li><strong>CCTV Cameras</strong></li><li><strong>LED street, Roadway and other lighting products</strong></li><li><strong>Light Fixtures and many other products</strong></li></ol>\n<h3>Reference standards :</h3>\n<ol><li><strong>IEC 60068-1</strong></li><li><strong>60068-2-75</strong></li></ol>\n<h3>Relevant product standards</h3>\n<h4>We can execute impact testing describe above to any product standard. For Example:</h4>\n<ol><li><strong>IEC/BS/EN 61429:</strong> Low voltage switch-gear and control assemblies</li><li><strong>IEC/BS/EN 62271:</strong> High Voltage switch-gear and control-gear.</li><li><strong>IEC/BS/EN 50130-5 Alarm System (Environment Test Method)</strong></li><li><strong>IEC/ BS/EN 60598-1 Luminaries</strong></li><li><strong>IEC 62696:</strong> Luminaries (Application of IK code as per IEC/EN 62262)</li><li><strong>IEC /BS/ EN 62676-1-1 Video surveillance system for use in security applications.</strong></li><li><strong>IEC /BS/EN 62208 Empty Enclosure for Low voltage switch-gear and control-gear assemblies.</strong></li></ol>\n<h3>Benefits of IK testing</h3>\n<h4>It caters the evidence of the suitability of the enclosure for its intended environment.</h4>\n<ol><li><strong>More durability</strong></li><li><strong>High in demand</strong></li><li><strong>Beneficial for the end user</strong></li></ol>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><span><b>IK Code</b></span></td>\n<td><span><b>Impact Energy in joules</b></span></td>\n<td rowspan=\"11\"><span>&nbsp;</span><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNjAiIGhlaWdodD0iMzM3IiB2aWV3Qm94PSIwIDAgMjYwIDMzNyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" fetchpriority=\"high\" decoding=\"async\" class=\"size-full wp-image-1138\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing.webp\" alt=\"Impact Testing\" data-srcset=\"https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing.webp 260w, https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing-231x300.webp 231w\" data-sizes=\"(max-width: 260px) 100vw, 260px\"><noscript><img fetchpriority=\"high\" decoding=\"async\" class=\"size-full wp-image-1138\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing.webp\" alt=\"Impact Testing\" width=\"260\" height=\"337\" srcset=\"https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing.webp 260w, https://www.itcindia.org/wp-content/uploads/2019/06/Impact-Testing-231x300.webp 231w\" sizes=\"(max-width: 260px) 100vw, 260px\" /></noscript></td>\n</tr>\n<tr>\n<td><span>IK 01</span></td>\n<td><span>0.14 J</span></td>\n</tr>\n<tr>\n<td><span>IK 02</span></td>\n<td><span>0.2 J</span></td>\n</tr>\n<tr>\n<td><span>IK 03</span></td>\n<td><span>0.35 J</span></td>\n</tr>\n<tr>\n<td><span>IK 04</span></td>\n<td><span>0.5 J</span></td>\n</tr>\n<tr>\n<td><span>IK 05</span></td>\n<td><span>0.7 J</span></td>\n</tr>\n<tr>\n<td><span>IK 06</span></td>\n<td><span>1 J</span></td>\n</tr>\n<tr>\n<td><span>IK 07</span></td>\n<td><span>2 J</span></td>\n</tr>\n<tr>\n<td><span>IK 08</span></td>\n<td><span>5 J</span></td>\n</tr>\n<tr>\n<td><span>IK 09</span></td>\n<td><span>10 J</span></td>\n</tr>\n<tr>\n<td><span>IK 10</span></td>\n<td><span>20 J</span></td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><span><b>IK Code </b></span></td>\n<td><span>IK 00</span></td>\n<td><span>IK 01 to IK 05</span></td>\n<td><span>IK 06</span></td>\n<td><span>IK 07</span></td>\n<td><span>IK 08</span></td>\n<td><span>IK 09</span></td>\n<td><span>IK 10</span></td>\n</tr>\n<tr>\n<td><span><b>Impact Energy</b></span></td>\n<td><span>–</span></td>\n<td><span>Less than 1 J</span></td>\n<td><span>1 J</span></td>\n<td><span>2 J</span></td>\n<td><span>5 J</span></td>\n<td><span>10 J</span></td>\n<td><span>20 J</span></td>\n</tr>\n<tr>\n<td><span><b>R mm (Radius striking element) &nbsp;</b></span></td>\n<td><span>–</span></td>\n<td><span>10</span></td>\n<td><span>10</span></td>\n<td><span>25</span></td>\n<td><span>25</span></td>\n<td><span>50</span></td>\n<td><span>50</span></td>\n</tr>\n<tr>\n<td><span><b>Material</b></span></td>\n<td><span>–</span></td>\n<td><span>Polyamide</span></td>\n<td><span>Polyamide</span></td>\n<td><span>Steel</span></td>\n<td><span>Steel</span></td>\n<td><span>Steel</span></td>\n<td><span>Steel</span></td>\n</tr>\n<tr>\n<td><span><b>Mass in Kgs </b></span></td>\n<td><span>–</span></td>\n<td><span>0.2</span></td>\n<td><span>0.5</span></td>\n<td><span>0.5</span></td>\n<td><span>1.7</span></td>\n<td><span>5</span></td>\n<td><span>5</span></td>\n</tr>\n<tr>\n<td><span><b>Pendulum Hammer</b></span></td>\n<td><span>–</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n</tr>\n<tr>\n<td><span><b>Spring hammer</b></span></td>\n<td><span>–</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗷</span></td>\n<td><span>🗷</span></td>\n<td><span>🗷</span></td>\n</tr>\n<tr>\n<td><span><b>Free Fall </b></span></td>\n<td><span>–</span></td>\n<td><span>🗷</span></td>\n<td><span>🗷</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n<td><span>🗹</span></td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>Spring Hammer </strong></td>\n<td><strong>Pendulum Hammer</strong></td>\n<td><strong>Free Fall </strong></td>\n</tr>\n<tr>\n<td><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNzUiIGhlaWdodD0iMTE2IiB2aWV3Qm94PSIwIDAgMTc1IDExNiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1142\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Spring-Hammer-1.webp\" alt=\"Spring Hammer\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1142\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Spring-Hammer-1.webp\" alt=\"Spring Hammer\" width=\"175\" height=\"116\" /></noscript></td>\n<td><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNzUiIGhlaWdodD0iMTQyIiB2aWV3Qm94PSIwIDAgMTc1IDE0MiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1143\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Pendulum-Hammer-1.webp\" alt=\"Pendulum Hammer\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1143\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Pendulum-Hammer-1.webp\" alt=\"Pendulum Hammer\" width=\"175\" height=\"142\" /></noscript></td>\n<td><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNzUiIGhlaWdodD0iMTc1IiB2aWV3Qm94PSIwIDAgMTc1IDE3NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1144\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall.webp\" alt=\"Free Fall\" data-srcset=\"https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall.webp 175w, https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall-150x150.webp 150w, https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall-100x100.webp 100w\" data-sizes=\"(max-width: 175px) 100vw, 175px\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1144\" src=\"https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall.webp\" alt=\"Free Fall\" width=\"175\" height=\"175\" srcset=\"https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall.webp 175w, https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall-150x150.webp 150w, https://www.itcindia.org/wp-content/uploads/2019/06/Free-Fall-100x100.webp 100w\" sizes=\"(max-width: 175px) 100vw, 175px\" /></noscript></td>\n</tr>\n</tbody>\n</table></div>\n<p><span style=\"color: #000000;\"><span style=\"font-weight: 400;\">For more details please</span><b> ITC India Pvt Ltd </b></span><span style=\"font-weight: 400;\"><span style=\"color: #000000;\">. Email</span> </span><a href=\"mailto:info@itcindia.org\"><span style=\"font-weight: 400;\">info@itcindia.org</span></a><span style=\"font-weight: 400;\"><span style=\"color: #000000;\"> or visit</span> </span><a href=\"https://www.itcindia.org\"><span style=\"font-weight: 400;\">www.itcindia.org</span></a></p>",
   "contentSource": "https://www.itcindia.org/en-iec-62262-impact-testing/",
   "contentImportedAt": "2026-11-29T05:47:05.557Z",
   "wpType": "post",

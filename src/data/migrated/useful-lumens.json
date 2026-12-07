@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "305 | – | LOW: add FAQ, links",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "useful-lumens",
   "path": "/useful-lumens/",
   "source": "https://www.itcindia.org/useful-lumens/",
@@ -35,19 +35,24 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/useful-lumens/52eeed1626f7.jpg",
+          "alt": "useful-lumens"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/useful-lumens/677548339e87.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/useful-lumens/52eeed1626f7.jpg",
+      "alt": "useful-lumens"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/useful-lumens/677548339e87.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/useful-lumens/52eeed1626f7.jpg",
+      "alt": "useful-lumens"
     }
   ],
   "relatedLinks": [],
@@ -61,5 +66,6 @@
   "datePublished": "2017-08-14T10:14:58+00:00",
   "dateModified": "2017-08-14T10:15:31+00:00",
   "ogImage": "/wp-content/uploads/2017/08/Useful-Lumens.webp",
-  "heroAlt": "Photometric test of an LED luminaire – Useful Lumens"
+  "heroAlt": "Photometric test of an LED luminaire – Useful Lumens",
+  "contentHtml": "<h2>“Useful Lumens”Directional Lamps verses Non directional Lamp</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/useful-lumens/52eeed1626f7.jpg\" alt=\"useful-lumens\" /><figcaption>useful-lumens</figcaption></figure>\n<p>Always when outcome is more lumens .. but what about useful lumens. Generally for Directional lights like spotlight estimating just total lumen or peak candela is not enough to illustrate the light output of the lamp or fitting, so new metric has derived called useful lumens.</p>\n<p>Before we discuss the USEFUL lumen , we must clarify the Directional and Non Directional lamps.</p>\n<p><strong>Directional lamp</strong>: is defined as one having at least 79% of its total light output in a cone of Pi steradians (120 degree). E.g. Reflectorised lamps – spot light.</p>\n<p><strong>Non Directional</strong> <strong>Lamps</strong>: is defined as one that is not directional per the previous definition.</p>\n<p>Now for the directional lamps not the total light output matter but, where the light is shining is matters.</p>\n<p>Till date we test the lamps for total flux using Integrating sphere, directional lamps for candela using a lux meter and luminaries for photometric data using a goniophotometer. With the introduction of the new useful lumens metric, we must now start to also measure the luminous intensity at each angle (in candelas) from a directional lamp over a 2pi steradian (180°) cone using a goniophotometer. We then integrate the angular intensity values over a 120° cone, first to prove that the desired 80% fractional flux is emiited within this cone and to yield the total number of lumens in that cone (the “useful lumens”).</p>\n<p>We can not get the total lumen emitted over all angle in a Integrating sphere instead perform a measurements of luminous Intensity at each angle using a goniophotometer. To fully satisfy the new European requirements, we can measure useful lumens as well as color rendering, power factor and luminous efficacy.</p>"
 }

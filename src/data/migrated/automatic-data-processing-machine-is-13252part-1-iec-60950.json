@@ -12,8 +12,8 @@
     "/images/page-sections/automatic-data-processing-machine-is-13252part-1-iec-60950-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "11 / 12 | 386 | no H2, 2 img no alt, few links | EXPAND – P10",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "automatic-data-processing-machine-is-13252part-1-iec-60950",
   "path": "/automatic-data-processing-machine-is-13252part-1-iec-60950/",
   "source": "https://www.itcindia.org/automatic-data-processing-machine-is-13252part-1-iec-60950/",
@@ -23,7 +23,7 @@
   "description": "Ensuring compliance with IS 13252 Part 1 and IEC 60950 Standards, we provide expert testing for Automatic Data Processing Machines at ITC (India) Pvt Ltd.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "In today’s tech-driven world, electronic devices are everywhere—from our homes and offices to factories and even in remote villages. But how do we know these devices are safe to use ? That’s where IS 13252 (Part 1) comes in.",
         "IS 13252 (Part 1) is a safety standard set by the Bureau of Indian Standards (BIS). It ensures that information technology devices like computers, projectors, storage drives, and other smart equipment are built safely—so they don’t overheat, catch fire, or pose an electric shock risk.",
@@ -38,63 +38,29 @@
         "Process that information quickly",
         "Store it securely",
         "Share it when needed",
-        "Passport Reader"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What Is an Automatic Data Processing Machine (ADPM)",
-      "paragraphs": [
-        "An automatic data processing machine is equipment that uses automated techniques to process data, typically handling large volumes of similar data through repetitive operations. Devices in the ADPM category include all-in-one PCs, industrial computers, mini desktop PCs, TV sticks, point-of-sale terminals, and barcode and optical fingerprint scanners. In India, these products are tested for safety to IS 13252 (Part 1) before BIS registration.",
-        "In simple terms, an automatic data processing machine can:"
-      ],
-      "bullets": [
-        "Read data, for example from magnetic cards or barcodes",
-        "Process that information quickly",
-        "Store it securely",
-        "Share it when needed"
-      ],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "In simple terms, an automatic data processing machine can:"
-      ]
-    },
-    {
-      "heading": "All-in-One PCs",
-      "paragraphs": [],
-      "bullets": [
+        "All-in-One PCs",
         "Industrial computers",
         "Mini desktop PCs",
         "TV sticks",
-        "Projectors"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Point Of Sale Terminals",
-      "paragraphs": [],
-      "bullets": [
+        "Projectors",
+        "Passport Reader",
+        "Point Of Sale Terminals",
         "Mail process Machines/Postage Machines/Franking Machine",
         "Power Banks to be used In moveable Applications",
         "Smart Card Reader",
         "Power Adaptors For It Equipments",
         "Cctv Cameras/Cctv Recorders",
-        "USB Driven Barcode Readers,Iris Scanners,"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Barcode Scanners and Optical Fingerprint Scanners",
-      "paragraphs": [],
-      "bullets": [
+        "USB Driven Barcode Readers,Iris Scanners,",
+        "Barcode Scanners and Optical Fingerprint Scanners",
         "External storage devices"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/automatic-data-processing-machine-is-13252part-1-iec-60950/c2948d74f352.jpg",
+          "alt": "automatic-data-processing-machine-is-13252part-1-iec-60950"
+        }
+      ]
     },
     {
       "heading": "Why is IS 13252 Certification a must ?",
@@ -110,19 +76,20 @@
         "It meets all Indian safety standards"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/automatic-data-processing-machine-is-13252part-1-iec-60950/f7bc37889e46.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/automatic-data-processing-machine-is-13252part-1-iec-60950/c2948d74f352.jpg",
+      "alt": "automatic-data-processing-machine-is-13252part-1-iec-60950"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/automatic-data-processing-machine-is-13252part-1-iec-60950/f7bc37889e46.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/automatic-data-processing-machine-is-13252part-1-iec-60950/c2948d74f352.jpg",
+      "alt": "automatic-data-processing-machine-is-13252part-1-iec-60950"
     }
   ],
   "relatedLinks": [
@@ -233,5 +200,6 @@
   "datePublished": "2022-10-27T06:20:48+00:00",
   "dateModified": "2025-04-09T06:47:01+00:00",
   "ogImage": "/wp-content/uploads/2022/10/Picture6.webp",
-  "heroAlt": "IT equipment safety test – IS 13252 (Part 1) Testing for IT Equipment"
+  "heroAlt": "IT equipment safety test – IS 13252 (Part 1) Testing for IT Equipment",
+  "contentHtml": "<p>In today’s tech-driven world, electronic devices are everywhere—from our homes and offices to factories and even in remote villages. But how do we know these devices are <strong>safe to use </strong>? That’s where <strong>IS 13252 (Part 1)</strong> comes in.</p>\n<p><strong>IS 13252 (Part 1)</strong> is a safety standard set by the <strong>Bureau of Indian Standards (BIS)</strong>. It ensures that information technology devices like computers, projectors, storage drives, and other smart equipment are <strong>built safely</strong>—so they don’t overheat, catch fire, or pose an electric shock risk.</p>\n<p><strong>What is an Automatic Data Processing Machine (ADPM)</strong></p>\n<p>Automatic processing machine refers to the usage of automated techniques to process the data. Typically, this uses repetitive activities to process large volumes of similar data.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/automatic-data-processing-machine-is-13252part-1-iec-60950/c2948d74f352.jpg\" alt=\"automatic-data-processing-machine-is-13252part-1-iec-60950\" /><figcaption>automatic-data-processing-machine-is-13252part-1-iec-60950</figcaption></figure>\n<p>At<strong> ITC (India) Pvt Ltd</strong>, we specialize in advanced digital solutions, including <strong>Automatic Data Processing Machines (ADPMs)</strong>. But what exactly are these machines?</p>\n<p>Think of ADPMs as <strong>smart computers or devices</strong> that can:</p>\n<ul><li><strong>Read data from magnetic cards or barcodes</strong></li><li><strong>Process that information quickly</strong></li><li><strong>Store it securely</strong></li><li><strong>Share it when needed</strong></li></ul>\n<p>All devices that fall under the ADPM category are :</p>\n<ul><li><strong>All-in-One PCs</strong></li><li><strong>Industrial computers</strong></li><li><strong>Mini desktop PCs</strong></li><li><strong>TV sticks</strong></li><li><strong>Projectors</strong></li><li><strong>Passport Reader</strong></li><li><strong>Point Of Sale Terminals</strong></li><li><strong>Mail process Machines/Postage Machines/Franking Machine</strong></li><li><strong>Power Banks to be used In moveable Applications</strong></li><li><strong>Smart Card Reader</strong></li><li><strong>Power Adaptors For It Equipments</strong></li><li><strong>Cctv Cameras/Cctv Recorders</strong></li><li><strong>USB Driven Barcode Readers,Iris Scanners,</strong></li><li><strong>Barcode Scanners and Optical Fingerprint Scanners</strong></li><li><strong>External storage devices</strong></li></ul>\n<h3>Why is IS 13252 Certification a must ?</h3>\n<p>Back in 2013, the <strong>BIS </strong>made it mandatory for companies to register these devices under the <strong>Compulsory Registration Scheme (CRS)</strong> if they fall under <strong>IS 13252 (Part 1)</strong>. That means before selling these products in the Indian market, manufacturers must ensure their products are tested, certified, and safe for public use.</p>\n<p>In 2025, with AI-driven devices, edge computing, and smart industrial solutions growing fast, this certification acts like a safety seal. It shows customers and regulators that:</p>\n<ul><li><strong>The product won’t malfunction dangerously</strong></li><li><strong>It’s been reviewed by independent labs</strong></li><li><strong>It meets all Indian safety standards</strong></li></ul>\n<p><strong>Whether you’re a consumer buying a smart TV stick or a company investing in mini PCs for your factory, products certified under IS 13252 mean peace of mind.</strong></p>\n<p>At <strong>ITC (India) Pvt Ltd </strong>, we are committed to not just innovation, but safe innovation. All our ADPM products fully comply with IS 13252 (Part 1):2010, ensuring safety, reliability, and long-term value.</p>"
 }

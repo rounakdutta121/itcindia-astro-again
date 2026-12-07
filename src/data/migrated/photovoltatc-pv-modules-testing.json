@@ -12,8 +12,8 @@
     "/images/page-sections/photovoltatc-pv-modules-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "expanded body content – fix label Photovoltaic, keep URL",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "photovoltatc-pv-modules-testing",
   "path": "/photovoltatc-pv-modules-testing/",
   "source": "https://www.itcindia.org/photovoltatc-pv-modules-testing/",
@@ -23,27 +23,12 @@
   "description": "ITC can do Photovoltaic (PV) Modules Product testing as per IEC 61215 & IEC 62108. General Safety Testing includes Visual Inspection, Insulation Test, Thermal Cycling, Humidity Freeze, Damp Heat, Wet Leakage Current Test and more.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC can do Electrical Safety testing against Photovoltaic (PV) Modules equipment for following types of products/standards:",
         "(Photovoltaic modules, Sun cubes, etc.)",
-        "Popular standards for Photovoltaic (PV) Modules Product testing are IEC 61215 & IEC 62108."
-      ],
-      "bullets": [
-        "Photovoltaic modules",
-        "Sun cubes",
-        "Related PV module equipment"
-      ],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "(Photovoltaic modules, Sun cubes, etc.)"
-      ]
-    },
-    {
-      "heading": "General Safety Testing for PV Modules",
-      "paragraphs": [
-        "General Safety Testing for PV Modules covers the following evaluations:"
+        "Popular standards for Photovoltaic (PV) Modules Product testing are IEC 61215 & IEC 62108",
+        "General Safety Testing for PV Modules"
       ],
       "bullets": [
         "Visual Inspection",
@@ -54,26 +39,23 @@
         "Wet Leakage Current Test"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/photovoltatc-pv-modules-testing/627d3dde138f.jpg",
+          "alt": "PV Modules Testing"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/photovoltatc-pv-modules-testing/c1dec114b27c.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/photovoltatc-pv-modules-testing/cfc0951f9a3f.webp",
+      "src": "/images/migrated/photovoltatc-pv-modules-testing/627d3dde138f.jpg",
       "alt": "PV Modules Testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/photovoltatc-pv-modules-testing/c1dec114b27c.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/photovoltatc-pv-modules-testing/cfc0951f9a3f.webp",
+      "src": "/images/migrated/photovoltatc-pv-modules-testing/627d3dde138f.jpg",
       "alt": "PV Modules Testing"
     }
   ],
@@ -185,5 +167,6 @@
   "datePublished": "2015-03-27T04:19:21+00:00",
   "dateModified": "2020-11-24T05:53:30+00:00",
   "ogImage": "/wp-content/uploads/2015/03/photovoltaic-module-testing.jpg",
-  "heroAlt": "Solar PV module test with solar simulator – Photovoltaic (PV) Modules Testing"
+  "heroAlt": "Solar PV module test with solar simulator – Photovoltaic (PV) Modules Testing",
+  "contentHtml": "<p>ITC can do Electrical Safety testing against <strong>Photovoltaic (PV) Modules</strong> equipment for following types of products/standards:</p>\n<p>(Photovoltaic modules, Sun cubes, etc.)</p>\n<p>Popular standards for Photovoltaic (PV) Modules Product testing are IEC 61215 &amp; IEC 62108</p>\n<p><strong>General Safety Testing for PV Modules</strong></p>\n<ul><li><strong>Visual Inspection</strong></li><li><strong>Insulation Test</strong></li><li><strong>Thermal Cycling</strong></li><li><strong>Humidity Freeze</strong></li><li><strong>Damp Heat</strong></li><li><strong>Wet Leakage Current Test</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/photovoltatc-pv-modules-testing/627d3dde138f.jpg\" alt=\"PV Modules Testing\" /><figcaption>PV Modules Testing</figcaption></figure>"
 }

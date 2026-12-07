@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "656 | no H2 | KEEP – add H2s; its image has 83 referring domains",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "cable-gland-testing",
   "path": "/cable-gland-testing/",
   "source": "https://www.itcindia.org/cable-gland-testing/",
@@ -23,9 +23,25 @@
   "description": "ITCIndia can do Safety testing of Cable Gland for following types of products/standards BS6121, IEC62444, BS-EN 50262, Retention, Anchorage, Anchorage twist",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
-        "ITC can do Electrical Safety testing against Cable Gland Testing for following types of products/standards:"
+        "ITC can do Electrical Safety testing against Cable Gland Testing for following types of products/standards:",
+        "Safety Testing of Cable Gland",
+        "ITC India Pvt ltd is a well equipped laboratory to test cable gland as per IEC/ BS EN/ EN standards. High tech environment and engineers are hired for testing your product. We have a good clientele for cable gland testing.",
+        "We are a NABL accredited laboratory covering all the scope of cable gland testing. The facility to test cable gland as per IEC 62444, EN 6121 is developed and testing is going in full swing.",
+        "All the equipment required are owned by the company. Let us explain the brief description of the testing procedure of cable gland as per IEC 62444.",
+        "This standard provides requirements and tests for the construction and performance of the cable glands. An ambient temperature (20±5)°C is maintained as per the requirement of the standard.",
+        "No. of samples =5",
+        "In case of a series of cable gland, 3 samples of largest and smallest and one sample of all other sizes of the same series shall be subjected to relevant test.",
+        "Cable gland are then classified for the test purpose according to Clause 6.1 to 6.5 .",
+        "After this durability of marking is checked with aliphatic solvent hexane. Documentation is provided by the supplier and compliance is checked by inspection.",
+        "Clause 8 construction is very important. All the relevant tests according to this clause are performed to check any flaws in construction. Measurements are done through calibrated Vernier caliper. Pre-condition of the cable gland is done by keeping the cable gland in Environment chamber at ambient temp. With 40 – 60 % of humidity. The cable gland is kept inside the chamber for 24 Hours or more if specified by the supplier. Temperature and humidity of the chamber is well calibrated, so that it might not affect the pre-conditioning. Resistant to corrosion is also be performed to check resistance against them.",
+        "After construction is the turn of mechanical properties, retention test apparatus is used for the testing, in which a load according to the table 2 is being applied for 5 min.",
+        "A cable anchorage test is performed on the cable gland with the cable anchorage test apparatus. The test mandrel is marked before load is applied and displacement is noted to check whether it pass or fail in the test. The test mandrel is pulled 50 times for 1 sec without jerks in the direction of its axis with load as per table 2. Also test Facility to test armored cable is available in our lab.",
+        "Before Resistance to impact test, the sample is placed in refrigerator for minimum of 8 hours. After removing from the refrigerator, impact test is carried out at the weakest point. The impact energy is calculated as per table 4. After the test there shall be no sign of disintegration nor shall there be any cracks visible.",
+        "Vitrek High voltage tester is used to test the Ground Bound bond test where resistance between bonding terminal of the cable gland and each accessible metal part of cable gland.",
+        "Electric current test, Electromagnetic compatibility, degree of protection against external influences is also carried out on cable glands.",
+        "The last test to be performed is resistance to fire. Glow wire test apparatus is carried out at 650°C. For passing the test, there should be no flame or glowing. If the flame is produced, it must be extinguished within 30 seconds or there must be no ignition on the tissue paper."
       ],
       "bullets": [
         "BS 6121: Specification for mechanical cable glands for elastomer and plastics insulated cables",
@@ -50,37 +66,26 @@
           ]
         }
       ],
-      "images": []
-    },
-    {
-      "heading": "Safety Testing of Cable Gland",
-      "paragraphs": [
-        "ITC India Pvt ltd is a well equipped laboratory to test cable gland as per IEC/ BS EN/ EN standards. High tech environment and engineers are hired for testing your product. We have a good clientele for cable gland testing.",
-        "We are a NABL accredited laboratory covering all the scope of cable gland testing. The facility to test cable gland as per IEC 62444, EN 6121 is developed and testing is going in full swing.",
-        "All the equipment required are owned by the company. Let us explain the brief description of the testing procedure of cable gland as per IEC 62444.",
-        "This standard provides requirements and tests for the construction and performance of the cable glands. An ambient temperature (20±5)°C is maintained as per the requirement of the standard.",
-        "No. of samples =5",
-        "In case of a series of cable gland, 3 samples of largest and smallest and one sample of all other sizes of the same series shall be subjected to relevant test.",
-        "Cable gland are then classified for the test purpose according to Clause 6.1 to 6.5 .",
-        "After this durability of marking is checked with aliphatic solvent hexane. Documentation is provided by the supplier and compliance is checked by inspection.",
-        "Clause 8 construction is very important. All the relevant tests according to this clause are performed to check any flaws in construction. Measurements are done through calibrated Vernier caliper. Pre-condition of the cable gland is done by keeping the cable gland in Environment chamber at ambient temp. With 40 – 60 % of humidity. The cable gland is kept inside the chamber for 24 Hours or more if specified by the supplier. Temperature and humidity of the chamber is well calibrated, so that it might not affect the pre-conditioning. Resistant to corrosion is also be performed to check resistance against them.",
-        "After construction is the turn of mechanical properties, retention test apparatus is used for the testing, in which a load according to the table 2 is being applied for 5 min.",
-        "A cable anchorage test is performed on the cable gland with the cable anchorage test apparatus. The test mandrel is marked before load is applied and displacement is noted to check whether it pass or fail in the test. The test mandrel is pulled 50 times for 1 sec without jerks in the direction of its axis with load as per table 2. Also test Facility to test armored cable is available in our lab.",
-        "Before Resistance to impact test, the sample is placed in refrigerator for minimum of 8 hours. After removing from the refrigerator, impact test is carried out at the weakest point. The impact energy is calculated as per table 4. After the test there shall be no sign of disintegration nor shall there be any cracks visible.",
-        "Vitrek High voltage tester is used to test the Ground Bound bond test where resistance between bonding terminal of the cable gland and each accessible metal part of cable gland.",
-        "Electric current test, Electromagnetic compatibility, degree of protection against external influences is also carried out on cable glands.",
-        "The last test to be performed is resistance to fire. Glow wire test apparatus is carried out at 650°C. For passing the test, there should be no flame or glowing. If the flame is produced, it must be extinguished within 30 seconds or there must be no ignition on the tissue paper."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "No. of samples =5"
+      "images": [
+        {
+          "src": "/images/migrated/cable-gland-testing/bfdaeeb22dc6.jpg",
+          "alt": "Cable Gland Testing as per IEC 62444"
+        }
       ]
     }
   ],
-  "images": [],
-  "scrapedImages": [],
+  "images": [
+    {
+      "src": "/images/migrated/cable-gland-testing/bfdaeeb22dc6.jpg",
+      "alt": "Cable Gland Testing as per IEC 62444"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/cable-gland-testing/bfdaeeb22dc6.jpg",
+      "alt": "Cable Gland Testing as per IEC 62444"
+    }
+  ],
   "relatedLinks": [
     {
       "href": "/control-panel-training-program/",
@@ -191,5 +196,6 @@
   "ogImage": "/og/cable-gland-testing.jpg",
   "heroAlt": "Brass cable gland clamped in a mechanical test fixture",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<ul></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/cable-gland-testing/bfdaeeb22dc6.jpg\" alt=\"Cable Gland Testing as per IEC 62444\" /><figcaption>Cable Gland Testing as per IEC 62444</figcaption></figure>\n<p>ITC can do Electrical Safety testing against <span style=\"color: #000000;\">Cable Gland Testing</span> for following types of products/standards:</p>\n<ul><li><strong>BS 6121:</strong> Specification for mechanical cable glands for elastomer and plastics insulated cables</li><li><strong>IEC 62444:</strong> Cable glands for electrical</li><li><strong>BS EN 50262:</strong> Cable glands for electrical installations. Test carried out under this standard are:</li></ul>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td>Cable retention test</td>\n<td>Cable anchorage test</td>\n<td>Cable anchorage twist test</td>\n<td>Impact test</td>\n</tr>\n<tr>\n<td>Torque test</td>\n<td>Ingress protection (IP) test</td>\n<td>Electrical continuity test</td>\n<td>Insulation resistance test and more…</td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Safety Testing of Cable Gland</strong></p>\n<p>ITC India Pvt ltd is a well equipped laboratory to test cable gland as per IEC/ BS EN/ EN standards. High tech environment and engineers are hired for testing your product. We have a good clientele for cable gland testing.</p>\n<p>We are a NABL accredited laboratory covering all the scope of cable gland testing. The facility to test cable gland as per IEC 62444, EN 6121 is developed and testing is going in full swing.</p>\n<p>All the equipment required are owned by the company. Let us explain the brief description of the testing procedure of cable gland as per IEC 62444.</p>\n<p>This standard provides requirements and tests for the construction and performance of the cable glands. An ambient temperature (20±5)°C is maintained as per the requirement of the standard.</p>\n<p>No. of samples =5</p>\n<p>In case of a series of cable gland, 3 samples of largest and smallest and one sample of all other sizes of the same series shall be subjected to relevant test.</p>\n<p>Cable gland are then classified for the test purpose according to Clause 6.1 to 6.5 .</p>\n<p>After this durability of marking is checked with aliphatic solvent hexane. Documentation is provided by the supplier and compliance is checked by inspection.</p>\n<p>Clause 8 construction is very important. All the relevant tests according to this clause are performed to check any flaws in construction. Measurements are done through calibrated Vernier caliper. Pre-condition of the cable gland is done by keeping the cable gland in Environment chamber at ambient temp. With 40 – 60 % of humidity. The cable gland is kept inside the chamber for 24 Hours or more if specified by the supplier. Temperature and humidity of the chamber is well calibrated, so that it might not affect the pre-conditioning. Resistant to corrosion is also be performed to check resistance against them.</p>\n<p>After construction is the turn of mechanical properties, retention test apparatus is used for the testing, in which a load according to the table 2 is being applied for 5 min.</p>\n<p>A cable anchorage test is performed on the cable gland with the cable anchorage test apparatus. The test mandrel is marked before load is applied and displacement is noted to check whether it pass or fail in the test. The test mandrel is pulled 50 times for 1 sec without jerks in the direction of its axis with load as per table 2. Also test Facility to test armored cable is available in our lab.</p>\n<p>Before Resistance to impact test, the sample is placed in refrigerator for minimum of 8 hours. After removing from the refrigerator, impact test is carried out at the weakest point. The impact energy is calculated as per table 4. After the test there shall be no sign of disintegration nor shall there be any cracks visible.</p>\n<p>Vitrek High voltage tester is used to test the Ground Bound bond test where resistance between bonding terminal of the cable gland and each accessible metal part of cable gland.</p>\n<p>Electric current test, Electromagnetic compatibility, degree of protection against external influences is also carried out on cable glands.</p>\n<p>The last test to be performed is resistance to fire. Glow wire test apparatus is carried out at 650°C. For passing the test, there should be no flame or glowing. If the flame is produced, it must be extinguished within 30 seconds or there must be no ignition on the tissue paper.</p>"
 }

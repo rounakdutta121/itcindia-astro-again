@@ -12,8 +12,8 @@
     "/images/page-sections/lithium-ion-battery-testing-s6.webp"
   ],
   "category": "battery",
-  "action": "EXPAND",
-  "note": "354 | no meta, no H2 | EXPAND – lithium battery hub (links IS 16046, UN 38.3, sodium-ion)",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "lithium-ion-battery-testing",
   "path": "/lithium-ion-battery-testing/",
   "source": "https://www.itcindia.org/lithium-ion-battery-testing/",
@@ -23,17 +23,9 @@
   "description": "ITC India Pvt Ltd is performing Lithium ion battery testing as per IEC / IS / UL/ EN Standards. If you are looking for a competent Laboratory that have ability to perform IEC 62133 testing and certification in a fast and professional way, please contact us! For more information write to info@itcindia.org.Thank you for reading…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
-        "ITC India Pvt Ltd is performing Lithium ion battery testing as per IEC / IS / UL/ EN Standards. If you are looking for a competent Laboratory that have ability to perform IEC 62133 testing and certification in a fast and professional way, please contact us! For more information write to info@itcindia.org."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Lithium Ion Battery over Lead Acid battery",
-      "paragraphs": [
+        "ITC India Pvt Ltd is performing Lithium ion battery testing as per IEC / IS / UL/ EN Standards. If you are looking for a competent Laboratory that have ability to perform IEC 62133 testing and certification in a fast and professional way, please contact us! For more information write to info@itcindia.org.",
         "A lithium-ion battery is a power storage product in which lithium-ions move through an electrolyte from the negative electrode to the positive electrode during battery discharge and from the positive electrode to the negative electrode during charging. The electrochemically active materials in lithium-ion batteries are typically a lithium metal oxide for the cathode and a lithiated carbon for the anode. The electrolytes can be liquid, gel, polymer or ceramic. For liquid electrolytes, a thin micro-porous film provides electrical separation between the cathode and anode.",
         "These batteries are more expensive than Lead acid battery but their lifetime per kWh is much lower when compared to lead acid batteries. The world is switching to Lithium ion batteries due to many advantages of it over lead acid batteries",
         "Due to above said advantages, Lithium ion batteries become more dominant rechargeable battery. As per IEC 62133/ IS 16046 Cells and batteries shall be so designed and constructed that they are safe under conditions of both intended use and reasonably foreseeable misuse.",
@@ -63,26 +55,35 @@
         "Free fall"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/lithium-ion-battery-testing/d4d8cd604a57.jpg",
+          "alt": "Lithium Ion Battery"
+        },
+        {
+          "src": "/images/migrated/lithium-ion-battery-testing/e8515a0c4155.jpg",
+          "alt": "Lithium ion battery testing"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/lithium-ion-battery-testing/30fa4030ccd5.webp",
-      "alt": "Grey camera battery pack and green lithium ion motorcycle battery, examples for lithium ion battery testing"
+      "src": "/images/migrated/lithium-ion-battery-testing/d4d8cd604a57.jpg",
+      "alt": "Lithium Ion Battery"
     },
     {
-      "src": "/images/migrated/lithium-ion-battery-testing/dbdf6218af36.webp",
+      "src": "/images/migrated/lithium-ion-battery-testing/e8515a0c4155.jpg",
       "alt": "Lithium ion battery testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/lithium-ion-battery-testing/30fa4030ccd5.webp",
-      "alt": "Grey camera battery pack and green lithium ion motorcycle battery, examples for lithium ion battery testing"
+      "src": "/images/migrated/lithium-ion-battery-testing/d4d8cd604a57.jpg",
+      "alt": "Lithium Ion Battery"
     },
     {
-      "src": "/images/migrated/lithium-ion-battery-testing/dbdf6218af36.webp",
+      "src": "/images/migrated/lithium-ion-battery-testing/e8515a0c4155.jpg",
       "alt": "Lithium ion battery testing"
     }
   ],
@@ -97,5 +98,6 @@
   "datePublished": "2019-01-16T07:24:45+00:00",
   "dateModified": "2019-05-24T08:46:51+00:00",
   "ogImage": "/wp-content/uploads/2019/01/Lithium-Ion-Battery.webp",
-  "heroAlt": "Lithium-ion battery pack under charge-discharge test – Lithium Ion Battery Testing"
+  "heroAlt": "Lithium-ion battery pack under charge-discharge test – Lithium Ion Battery Testing",
+  "contentHtml": "<p><strong>ITC India Pvt Ltd</strong> is performing Lithium ion battery testing as per IEC / IS / UL/ EN Standards. If you are looking for a competent Laboratory that have ability to perform IEC 62133 testing and certification in a fast and professional way, please contact us! For more information write to <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>.</p>\n<h5>Lithium Ion Battery over Lead Acid battery</h5>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lithium-ion-battery-testing/d4d8cd604a57.jpg\" alt=\"Lithium Ion Battery\" /><figcaption>Lithium Ion Battery</figcaption></figure>\n<p>A <strong>lithium-ion battery</strong> is a power storage product in which lithium-ions move through an electrolyte from the negative electrode to the positive electrode during battery discharge and from the positive electrode to the negative electrode during charging. The electrochemically active materials in lithium-ion batteries are typically a lithium metal oxide for the cathode and a lithiated carbon for the anode. The electrolytes can be liquid, gel, polymer or ceramic. For liquid electrolytes, a thin micro-porous film provides electrical separation between the cathode and anode.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/lithium-ion-battery-testing/e8515a0c4155.jpg\" alt=\"Lithium ion battery testing\" /><figcaption>Lithium ion battery testing</figcaption></figure>\n<p>These batteries are more expensive than Lead acid battery but their lifetime per kWh is much lower when compared to lead acid batteries. The world is switching to Lithium ion batteries due to many <strong>advantages</strong> of it over lead acid batteries</p>\n<ol><li><strong>More energy efficient</strong></li><li><strong>Less heavier</strong></li><li><strong>Higher density</strong></li><li><strong>Longer life cycle</strong></li><li><strong>Environment friendly</strong></li><li><strong>No maintenance</strong></li><li><strong>Space efficient</strong></li><li><strong>No leakage</strong></li></ol>\n<p>Due to above said advantages, Lithium ion batteries become more dominant rechargeable battery. As per <strong>IEC 62133/ IS 16046</strong> Cells and batteries shall be so designed and constructed that they are safe under conditions of both intended use and reasonably foreseeable misuse.</p>\n<p>Many of the tests described are very similar to those described in UL and IEEE Standards. However, a few tests specified by IEC are unique like “free fall” test which requires multiple drops of a cell or battery on a concrete floor, an overcharge test for cells that requires protection from high-voltage overcharging.</p>\n<p>List of test is as below…….</p>\n<ol><li><strong>Short circuit test</strong></li><li><strong>Abnormal charging test</strong></li><li><strong>Forced discharge test</strong></li><li><strong>Crush test</strong></li><li><strong>Shock test</strong></li><li><strong>Vibration test</strong></li><li><strong>Heating test</strong></li><li><strong>Temperature cycling test</strong></li><li><strong>Low pressure test</strong></li><li><strong>Continues low-Rate Charging</strong></li><li><strong>Molded case stress at high ambient temperature</strong></li><li><strong>Free fall</strong></li></ol>"
 }

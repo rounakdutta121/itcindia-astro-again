@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "482 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "conduit-testing-iec-61386-23",
   "path": "/conduit-testing-iec-61386-23/",
   "source": "https://www.itcindia.org/conduit-testing-iec-61386-23/",
@@ -28,68 +28,68 @@
         "Electrical conduit is a circular tube that routes and protects electrical wiring in industrial ,commercial and residential, buildings. Flexible Conduit which is properly tested and certified should be used . Flexible Electrical conduit as per IEC 61386-23 is a durable tube that protects electrical wiring even in hard turns and acute angle turns, such as in water heaters or lighting fixtures.",
         "In practice, Flexible Electrical conduit can be made up of metal, fiber or plastic. It is generally installed by professional electricians at the installation site. Electrical conduit fittings and liquid-tight jackets protect the wiring from stress, strain, corrosion, heat and moisture, thus it increases the life of the electrical cables.",
         "Conduit reliably protects electrical wiring systems from exposure and wear, shielding people from injury, equipment damage and electric shock. Quality of Flexible electrical conduit is very important because it has long term implications on building safety.",
-        "Conduit Testing IEC 61386/IS 9537 in testing lab is a must for any business or individual who wants to ensure the safety of their products. By running this test in a certified testing lab like ours, businesses and individuals can be sure that their products meet the highest safety standards. This test is important for businesses and individuals who want to protect their investment. It is a great way to ensure the safety of their products.",
-        "IEC 61346-23 flexible conduit testing"
+        "Conduit Testing IEC 61386/IS 9537 in testing lab is a must for any business or individual who wants to ensure the safety of their products. By running this test in a certified testing lab like ours, businesses and individuals can be sure that their products meet the highest safety standards. This test is important for businesses and individuals who want to protect their investment. It is a great way to ensure the safety of their products."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "IEC 61346-23 flexible conduit testing"
+      "images": [
+        {
+          "src": "/images/migrated/conduit-testing-iec-61386-23/798dfe35b0cc.jpg",
+          "alt": "flexible conduit testing lab"
+        }
       ]
     },
     {
       "heading": "Need of Conduit Testing IEC 61386-23/IS 9537",
       "paragraphs": [
         "As the global market for electrical and electronic products rapidly expands, the need for reliable and accurate testing of these products has become increasingly important. To meet this demand, our testing laboratory has sprung up around the world. It is offering their services to manufacturers and other customers.",
-        "The laboratory offers a wide range of tests for electrical and electronic products. This includes the IEC 61386 and ISO 9537 standards for Conduit Testing.",
-        "The IEC 61386 standard is used to test the electrical safety of products that use electrical conduits. For example cable trays, junction boxes, and wiring ducts. The test includes a number of requirements, such as the insulation resistance of the products, the dielectric strength of the insulation, and the mechanical strength of the products.",
-        "The ISO 9537 standard is used to test the mechanical strength of electrical and electronic products. The test includes a number of requirements, such as the maximum load that the product can withstand, the deformation of the product under load, and the resistance of the product to vibration.",
         "The laboratory is accredited by the International Electrotechnical Commission (IEC) and the International Organization for Standardization (ISO). It offers a wide range of tests for electrical and electronic products."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/conduit-testing-iec-61386-23/76f34f574040.jpg",
+          "alt": "IEC 61326-23 testing lab"
+        }
+      ]
     },
     {
       "heading": "IEC 61386-23 Testing in a lab",
       "paragraphs": [
-        "IEC 61386-23 prescribes the following tests for flexible conduit systems:"
+        "IEC IEC 61386-23 prescribes the following tests"
       ],
       "bullets": [
         "Dimensions",
         "Construction",
         "Mechanical properties",
-        "Electrical properties",
+        "Electrical properties.",
         "Thermal properties",
         "Fire hazard",
         "External influences",
         "Electromagnetic compatibility"
       ],
       "tables": [],
-      "images": [],
-      "keep": [
-        "IEC 61386-23 prescribes the following tests for flexible conduit systems:"
-      ]
+      "images": []
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/conduit-testing-iec-61386-23/688f4cd4b7c4.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/conduit-testing-iec-61386-23/798dfe35b0cc.jpg",
+      "alt": "flexible conduit testing lab"
     },
     {
-      "src": "/images/migrated/conduit-testing-iec-61386-23/aef1214d6f40.webp",
+      "src": "/images/migrated/conduit-testing-iec-61386-23/76f34f574040.jpg",
       "alt": "IEC 61326-23 testing lab"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/conduit-testing-iec-61386-23/688f4cd4b7c4.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/conduit-testing-iec-61386-23/798dfe35b0cc.jpg",
+      "alt": "flexible conduit testing lab"
     },
     {
-      "src": "/images/migrated/conduit-testing-iec-61386-23/aef1214d6f40.webp",
+      "src": "/images/migrated/conduit-testing-iec-61386-23/76f34f574040.jpg",
       "alt": "IEC 61326-23 testing lab"
     }
   ],
@@ -201,5 +201,6 @@
   "datePublished": "2022-10-13T05:48:07+00:00",
   "dateModified": "2022-11-23T11:13:34+00:00",
   "ogImage": "/wp-content/uploads/2022/11/flexible-conduit-pipe-iec-61346-23.jpg",
-  "heroAlt": "Conduit compression test – Flexible Conduit Testing IEC 61386-23"
+  "heroAlt": "Conduit compression test – Flexible Conduit Testing IEC 61386-23",
+  "contentHtml": "<h2>Flexible Conduit Testing lab IEC 61386-23/IS 9537-3</h2>\n<p>Electrical conduit is a circular tube that routes and protects electrical wiring in industrial ,commercial and residential, buildings. Flexible Conduit which is properly tested and certified should be used . Flexible Electrical conduit as per IEC 61386-23 is a durable tube that protects electrical wiring even in hard turns and acute angle turns, such as in water heaters or lighting fixtures.</p>\n<p>In practice, Flexible Electrical conduit can be made up of metal, fiber or plastic. It is generally installed by professional electricians at the installation site. Electrical conduit fittings and liquid-tight jackets protect the wiring from stress, strain, corrosion, heat and moisture, thus it increases the life of the electrical cables.</p>\n<p>Conduit reliably protects electrical wiring systems from exposure and wear, shielding people from injury, equipment damage and electric shock. Quality of Flexible electrical conduit is very important because it has long term implications on building safety.</p>\n<p>Conduit Testing IEC 61386/IS 9537 in testing lab is a must for any business or individual who wants to ensure the safety of their products. By running this test in a certified testing lab like ours, businesses and individuals can be sure that their products meet the highest safety standards. This test is important for businesses and individuals who want to protect their investment. It is a great way to ensure the safety of their products.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/conduit-testing-iec-61386-23/798dfe35b0cc.jpg\" alt=\"flexible conduit testing lab\" /><figcaption>IEC 61346-23 flexible conduit testing</figcaption></figure>\n<h2>Need of Conduit Testing IEC 61386-23/IS 9537</h2>\n<p>As the global market for electrical and electronic products rapidly expands, the need for reliable and accurate testing of these products has become increasingly important. To meet this demand, our testing laboratory has sprung up around the world. It is offering their services to manufacturers and other customers.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/conduit-testing-iec-61386-23/76f34f574040.jpg\" alt=\"IEC 61326-23 testing lab\" /><figcaption>Flexible Conduit Testing IEC 61386-23/IS 9537-3</figcaption></figure>\n<p>The laboratory is accredited by the International Electrotechnical Commission (IEC) and the International Organization for Standardization (ISO). It offers a wide range of tests for electrical and electronic products.</p>\n<h2>IEC 61386-23 Testing in a lab</h2>\n<p><a href=\"https://webstore.iec.ch/publication/66169\">IEC IEC 61386-23</a> prescribes the following tests</p>\n<ul><li><strong>Dimensions</strong></li><li><strong>Construction</strong></li><li><strong>Mechanical properties</strong></li><li><strong>Electrical properties.</strong></li><li><strong>Thermal properties</strong></li><li><strong>Fire hazard</strong></li><li><strong>External influences</strong></li><li><strong>Electromagnetic compatibility</strong></li></ul>"
 }

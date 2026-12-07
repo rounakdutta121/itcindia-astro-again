@@ -21,7 +21,7 @@
   ],
   "category": "ip",
   "action": "ADD",
-  "note": "994 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "rain-test-services-india",
   "path": "/rain-test-services-india/",
   "source": "https://www.itcindia.org/rain-test-services-india/",
@@ -31,15 +31,20 @@
   "description": "Rain testing services in India for electrical, electronic and industrial products. Water ingress and environmental rain testing support from ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC India provides rain testing services for electrical, electronic, industrial and defence-related products that may be exposed to rain, dripping water or water spray during storage, transportation or operation. Rain testing helps manufacturers evaluate whether enclosures, covers, seals, joints and other protective features can prevent harmful water ingress under defined environmental conditions.",
         "The required rain test depends on the product specification, intended operating environment and applicable standard. Tests may be specified under environmental standards such as IEC 60068-2-18, defence-related requirements such as MIL-STD-810H Method 506.6, or product-specific water-ingress requirements.",
-        "For products requiring a defined IP classification rather than environmental rain simulation, ITC India also provides testing through its <a href=\"/ip-testing-laboratory-india/\">IP Testing Laboratory in India</a>."
+        "For products requiring a defined IP classification rather than environmental rain simulation, ITC India also provides testing through its IP Testing Laboratory in India."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/rain-test-services-india/6f19afe59a41.jpg",
+          "alt": "rain-test-services-india"
+        }
+      ]
     },
     {
       "heading": "What Is Rain Testing?",
@@ -47,7 +52,7 @@
         "Rain testing is an environmental test used to assess how a product or enclosure performs when exposed to controlled water conditions that represent rain, spray or dripping water.",
         "The objective is not simply to make the specimen wet. A properly specified test evaluates whether water can penetrate through seals, covers, ventilation openings, cable entries, joints or other potential ingress paths and whether such exposure causes unacceptable effects.",
         "Depending on the applicable requirement, the product may be tested while operating, switched off or in a specified installation configuration.",
-        "Rain testing can form part of a broader <a href=\"/environmental-testing-services/\">environmental testing programme</a> where equipment must also withstand temperature, humidity, vibration, shock, solar radiation or other environmental stresses."
+        "Rain testing can form part of a broader environmental testing programme where equipment must also withstand temperature, humidity, vibration, shock, solar radiation or other environmental stresses."
       ],
       "bullets": [],
       "tables": [],
@@ -59,7 +64,7 @@
         "IEC 60068-2-18 covers environmental water tests for products that may experience water exposure during transportation, storage or service.",
         "The standard includes test methods relating to falling water drops, impacting water, immersion and other defined water conditions. It also includes an artificial rain test intended to provide a controlled environmental exposure based on natural rain conditions.",
         "The exact method and severity should therefore be selected according to the product requirement rather than applying one generic rain condition to every product.",
-        "Manufacturers requiring other climatic and environmental tests can review ITC India’s <a href=\"/iec-60068-environmental-conditioning/\">IEC 60068 Environmental Testing Laboratory</a> services."
+        "Manufacturers requiring other climatic and environmental tests can review ITC India’s IEC 60068 Environmental Testing Laboratory services."
       ],
       "bullets": [],
       "tables": [],
@@ -71,7 +76,7 @@
         "Defence, aerospace-support and ruggedized equipment may be required to undergo rain testing according to MIL-STD-810H Method 506.6.",
         "This method is intended to evaluate issues such as the effectiveness of protective covers, cases and seals; equipment performance during or after water exposure; physical deterioration caused by rain; and the effectiveness of water-removal arrangements.",
         "Test conditions under MIL-STD-810H should be tailored to the equipment’s intended lifecycle and contractual requirement rather than treated as one universal severity.",
-        "Defence products may also have additional environmental requirements under Indian defence specifications. ITC India provides related <a href=\"/jss-55555-testing/\">JSS 55555 environmental testing services</a> where applicable requirements call for broader environmental qualification."
+        "Defence products may also have additional environmental requirements under Indian defence specifications. ITC India provides related JSS 55555 environmental testing services where applicable requirements call for broader environmental qualification."
       ],
       "bullets": [],
       "tables": [],
@@ -83,7 +88,7 @@
         "Rain testing and IP testing are related, but they should not automatically be treated as the same test.",
         "Environmental rain standards are intended to reproduce specified rain, spray or dripping-water conditions relevant to equipment use. IP testing, on the other hand, assigns a defined degree of protection to an enclosure under standards such as IEC 60529.",
         "For example, IEC 60529 includes classifications covering dripping water, spraying water, splashing water, water jets and immersion.",
-        "If your product specification states a particular IP rating, the appropriate IP test should be followed. Manufacturers can review the <a href=\"/ip-testing-procedure/\">IP Testing Procedure under IEC 60529</a> to understand the different solid and liquid ingress test conditions."
+        "If your product specification states a particular IP rating, the appropriate IP test should be followed. Manufacturers can review the IP Testing Procedure under IEC 60529 to understand the different solid and liquid ingress test conditions."
       ],
       "bullets": [],
       "tables": [],
@@ -105,7 +110,7 @@
       "paragraphs": [
         "Water entering an enclosure can cause corrosion, deterioration of insulation, short circuits, electrical leakage, component malfunction and reduced product reliability.",
         "Rain testing allows manufacturers to identify potential weaknesses before a product is released for production or field use. Areas commonly reviewed include seals, gaskets, covers, joints, cable glands, connectors, drainage systems and enclosure openings.",
-        "Rain testing should not, however, be confused with corrosion testing. Where the objective is to evaluate corrosion resistance of metals or coatings, a dedicated test such as <a href=\"/salt-spray-testing/\">salt spray testing</a> may be required."
+        "Rain testing should not, however, be confused with corrosion testing. Where the objective is to evaluate corrosion resistance of metals or coatings, a dedicated test such as salt spray testing may be required."
       ],
       "bullets": [],
       "tables": [],
@@ -116,8 +121,15 @@
       "paragraphs": [
         "To define the appropriate rain test, manufacturers should provide the product name and model, dimensions, weight, applicable standard, required test method, exposure duration, operating condition and installation or mounting arrangement.",
         "Details about enclosure openings, connectors, cable entries, seals and acceptance criteria should also be supplied where available.",
-        "Submit these details through the <a href=\"/inquiry/\">ITC India testing inquiry</a> page so the laboratory can review the applicable requirement and test configuration."
+        "Submit these details through the ITC India testing inquiry page so the laboratory can review the applicable requirement and test configuration."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -129,7 +141,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which standard is used for rain testing?",
@@ -138,7 +151,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is rain testing the same as IP testing?",
@@ -147,7 +161,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What can fail during a rain test?",
@@ -156,7 +171,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is rain testing a corrosion test?",
@@ -165,7 +181,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "How can I request rain testing from ITC India?",
@@ -174,19 +191,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/rain-test-services-india/771cd4c3d952.webp",
-      "alt": "ITC India rain testing services banner with an electrical enclosure under water spray in a water ingress lab"
+      "src": "/images/migrated/rain-test-services-india/6f19afe59a41.jpg",
+      "alt": "rain-test-services-india"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/rain-test-services-india/771cd4c3d952.webp",
-      "alt": "ITC India rain testing services banner with an electrical enclosure under water spray in a water ingress lab"
+      "src": "/images/migrated/rain-test-services-india/6f19afe59a41.jpg",
+      "alt": "rain-test-services-india"
     }
   ],
   "relatedLinks": [
@@ -297,5 +315,6 @@
   "datePublished": "2026-02-16T07:58:41+00:00",
   "dateModified": "2026-10-13T11:05:04+00:00",
   "ogImage": "/wp-content/uploads/2026/10/ITC-India-Rain-Testing-Services-Banner-1024x512.webp",
-  "heroAlt": "IP66 water jet test on an outdoor luminaire – Rain Test Services in India | Water Ingress Lab | ITC India"
+  "heroAlt": "IP66 water jet test on an outdoor luminaire – Rain Test Services in India | Water Ingress Lab | ITC India",
+  "contentHtml": "<p>ITC India provides rain testing services for electrical, electronic, industrial and defence-related products that may be exposed to rain, dripping water or water spray during storage, transportation or operation. Rain testing helps manufacturers evaluate whether enclosures, covers, seals, joints and other protective features can prevent harmful water ingress under defined environmental conditions.</p>\n<p>The required rain test depends on the product specification, intended operating environment and applicable standard. Tests may be specified under environmental standards such as IEC 60068-2-18, defence-related requirements such as MIL-STD-810H Method 506.6, or product-specific water-ingress requirements.</p>\n<p>For products requiring a defined IP classification rather than environmental rain simulation, ITC India also provides testing through its <a href=\"https://www.itcindia.org/ip-testing-laboratory-india/\">IP Testing Laboratory in India</a>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/rain-test-services-india/6f19afe59a41.jpg\" alt=\"rain-test-services-india\" /><figcaption>rain-test-services-india</figcaption></figure>\n<h2>What Is Rain Testing?</h2>\n<p>Rain testing is an environmental test used to assess how a product or enclosure performs when exposed to controlled water conditions that represent rain, spray or dripping water.</p>\n<p>The objective is not simply to make the specimen wet. A properly specified test evaluates whether water can penetrate through seals, covers, ventilation openings, cable entries, joints or other potential ingress paths and whether such exposure causes unacceptable effects.</p>\n<p>Depending on the applicable requirement, the product may be tested while operating, switched off or in a specified installation configuration.</p>\n<p>Rain testing can form part of a broader <a href=\"https://www.itcindia.org/environmental-testing-services/\">environmental testing programme</a> where equipment must also withstand temperature, humidity, vibration, shock, solar radiation or other environmental stresses.</p>\n<h2>Rain Testing According to IEC 60068-2-18</h2>\n<p>IEC 60068-2-18 covers environmental water tests for products that may experience water exposure during transportation, storage or service.</p>\n<p>The standard includes test methods relating to falling water drops, impacting water, immersion and other defined water conditions. It also includes an artificial rain test intended to provide a controlled environmental exposure based on natural rain conditions.</p>\n<p>The exact method and severity should therefore be selected according to the product requirement rather than applying one generic rain condition to every product.</p>\n<p>Manufacturers requiring other climatic and environmental tests can review ITC India’s <a href=\"https://www.itcindia.org/iec-60068-environmental-conditioning/\">IEC 60068 Environmental Testing Laboratory</a> services.</p>\n<h2>MIL-STD-810H Rain Testing</h2>\n<p>Defence, aerospace-support and ruggedized equipment may be required to undergo rain testing according to <strong>MIL-STD-810H Method 506.6</strong>.</p>\n<p>This method is intended to evaluate issues such as the effectiveness of protective covers, cases and seals; equipment performance during or after water exposure; physical deterioration caused by rain; and the effectiveness of water-removal arrangements.</p>\n<p>Test conditions under MIL-STD-810H should be tailored to the equipment’s intended lifecycle and contractual requirement rather than treated as one universal severity.</p>\n<p>Defence products may also have additional environmental requirements under Indian defence specifications. ITC India provides related <a href=\"https://www.itcindia.org/jss-55555-testing/\">JSS 55555 environmental testing services</a> where applicable requirements call for broader environmental qualification.</p>\n<h2>Rain Testing vs IP Water Ingress Testing</h2>\n<p>Rain testing and IP testing are related, but they should not automatically be treated as the same test.</p>\n<p>Environmental rain standards are intended to reproduce specified rain, spray or dripping-water conditions relevant to equipment use. IP testing, on the other hand, assigns a defined degree of protection to an enclosure under standards such as IEC 60529.</p>\n<p>For example, IEC 60529 includes classifications covering dripping water, spraying water, splashing water, water jets and immersion.</p>\n<p>If your product specification states a particular IP rating, the appropriate IP test should be followed. Manufacturers can review the <a href=\"https://www.itcindia.org/ip-testing-procedure/\">IP Testing Procedure under IEC 60529</a> to understand the different solid and liquid ingress test conditions.</p>\n<h2>Products That May Require Rain Testing</h2>\n<p>Rain testing may be required for equipment intended for outdoor, transportation, industrial or exposed operating environments.</p>\n<p>Typical products can include outdoor electrical enclosures, control panels, lighting equipment, communication equipment, surveillance cameras, sensors, vehicle-mounted electronics, defence electronics, junction boxes, industrial controllers, power equipment and other products containing components that may be affected by water ingress.</p>\n<p>The correct test should always be selected using the product standard, customer specification, procurement requirement or actual environmental conditions expected during service.</p>\n<h2>Why Is Rain Testing Important?</h2>\n<p>Water entering an enclosure can cause corrosion, deterioration of insulation, short circuits, electrical leakage, component malfunction and reduced product reliability.</p>\n<p>Rain testing allows manufacturers to identify potential weaknesses before a product is released for production or field use. Areas commonly reviewed include seals, gaskets, covers, joints, cable glands, connectors, drainage systems and enclosure openings.</p>\n<p>Rain testing should not, however, be confused with corrosion testing. Where the objective is to evaluate corrosion resistance of metals or coatings, a dedicated test such as <a href=\"https://www.itcindia.org/salt-spray-testing/\">salt spray testing</a> may be required.</p>\n<h2>Information Required Before Rain Testing</h2>\n<p>To define the appropriate rain test, manufacturers should provide the product name and model, dimensions, weight, applicable standard, required test method, exposure duration, operating condition and installation or mounting arrangement.</p>\n<p>Details about enclosure openings, connectors, cable entries, seals and acceptance criteria should also be supplied where available.</p>\n<p>Submit these details through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry</a> page so the laboratory can review the applicable requirement and test configuration.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is a rain test?</h3>\n<p>A rain test exposes equipment to controlled rain, water spray or dripping-water conditions to evaluate enclosure protection and product performance.</p>\n<h3>Which standard is used for rain testing?</h3>\n<p>The applicable standard depends on the product. IEC 60068-2-18 covers environmental water testing, while MIL-STD-810H Method 506.6 may apply to specified defence and rugged equipment.</p>\n<h3>Is rain testing the same as IP testing?</h3>\n<p>No. Rain testing simulates specified environmental water exposure, while IP testing evaluates enclosure protection according to defined IP classifications such as those in IEC 60529.</p>\n<h3>What can fail during a rain test?</h3>\n<p>Potential failures include unacceptable water ingress, electrical malfunction, damaged seals, ineffective drainage, insulation problems or deterioration affecting the intended performance of the equipment.</p>\n<h3>Is rain testing a corrosion test?</h3>\n<p>No. Rain or water-ingress testing evaluates resistance to water exposure. Corrosion resistance normally requires separate environmental testing such as salt spray testing.</p>\n<h3>How can I request rain testing from ITC India?</h3>\n<p>Provide the applicable standard, product dimensions, test condition, mounting arrangement and technical specification to ITC India so the appropriate rain-test programme can be reviewed.</p>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "calibration",
   "action": "KEEP",
-  "note": "526 | few links | KEEP – link to pyranometer hub",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "cm4-calibration-as-per-iso-9060",
   "path": "/cm4-calibration-as-per-iso-9060/",
   "source": "https://www.itcindia.org/cm4-calibration-as-per-iso-9060/",
@@ -23,7 +23,7 @@
   "description": "CM4 calibration as per ISO 9060 helps companies ensure that their devices are accurately calibrated and compliant with ISO 9060.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "With the growth of digital applications and technologies, it is essential to ensure that devices and systems are calibrated properly. The CM4 calibration as per ISO 9060 helps companies ensure that their devices are accurately calibrated and compliant with ISO 9060.",
         "In this blog post, we explore why calibration is so important and how the CM4 standard applies to the industry. We look at what ISO 9060 specifies for calibration accuracy and how it affects businesses, as well as how companies can use the CM4 standard to meet these requirements. Finally, we discuss practical implementation tips for using the CM4 standard in your business."
@@ -40,12 +40,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/cm4-calibration-as-per-iso-9060/46845413df3e.jpg",
+          "alt": "CM4 calibration as per ISO 9060"
+        }
+      ]
     },
     {
       "heading": "ISO 9060 standards",
       "paragraphs": [
-        "There are two primary internationally recognized standards for calibrating radiometric instruments, ISO 9060 and ISO 12131. Both of these standards are very similar, but there are some key differences that users should be aware of. ISO 9060 is the primary standard for calibrating radiometric instruments used for measuring solar radiation. It specifies the procedures and requirements for calibration laboratories to follow when calibrating radiometers. This standard is widely used by calibration laboratories around the world, and is generally accepted as the most accurate way to calibrate radiometers. One key difference between ISO 9060 and ISO 12131 is that ISO 9060 includes a requirement for the use of a “black body” when calibrating instruments. A black body is a theoretical perfect radiator that absorbs all incoming radiation and reflects none of it. Black bodies are used as reference sources in many scientific applications, and their use in calibration helps to ensure the accuracy of measurements. Another key difference between the two standards is that ISO 12131 includes a requirement for the use of an artificial light source when calibrating certain types of instruments. This requirement is not present in ISO 9060, which means that some laboratories may not be able to provide calibrated measurements if they do not have access to an artificial light source."
+        "There are two primary internationally recognized standards for calibrating radiometric instruments, ISO 9060 and ISO 12131. Both of these standards are very similar, but there are some key differences that users should be aware of.",
+        "ISO 9060 is the primary standard for calibrating radiometric instruments used for measuring solar radiation. It specifies the procedures and requirements for calibration laboratories to follow when calibrating radiometers. This standard is widely used by calibration laboratories around the world, and is generally accepted as the most accurate way to calibrate radiometers.",
+        "One key difference between ISO 9060 and ISO 12131 is that ISO 9060 includes a requirement for the use of a “black body” when calibrating instruments. A black body is a theoretical perfect radiator that absorbs all incoming radiation and reflects none of it. Black bodies are used as reference sources in many scientific applications, and their use in calibration helps to ensure the accuracy of measurements.",
+        "Another key difference between the two standards is that ISO 12131 includes a requirement for the use of an artificial light source when calibrating certain types of instruments. This requirement is not present in ISO 9060, which means that some laboratories may not be able to provide calibrated measurements if they do not have access to an artificial light source."
       ],
       "bullets": [],
       "tables": [],
@@ -54,7 +62,11 @@
     {
       "heading": "CM4 calibration procedure",
       "paragraphs": [
-        "As per ISO standards, the CM4 calibration procedure involves four steps: 1. Select the appropriate CM4 configuration settings for your application. 2. Install and configure the CM4 software on your computer. 3. Connect the CM4 to your computer and launch the software. 4. Follow the on-screen instructions to calibrate your CM4."
+        "As per ISO standards, the CM4 calibration procedure involves four steps:",
+        "1. Select the appropriate CM4 configuration settings for your application.",
+        "2. Install and configure the CM4 software on your computer.",
+        "3. Connect the CM4 to your computer and launch the software.",
+        "4. Follow the on-screen instructions to calibrate your CM4."
       ],
       "bullets": [],
       "tables": [],
@@ -73,14 +85,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/cm4-calibration-as-per-iso-9060/32957c989a33.webp",
-      "alt": "Readout unit with display and control knob beside an optical assembly for CM4 calibration to ISO 9060"
+      "src": "/images/migrated/cm4-calibration-as-per-iso-9060/46845413df3e.jpg",
+      "alt": "CM4 calibration as per ISO 9060"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/cm4-calibration-as-per-iso-9060/32957c989a33.webp",
-      "alt": "Readout unit with display and control knob beside an optical assembly for CM4 calibration to ISO 9060"
+      "src": "/images/migrated/cm4-calibration-as-per-iso-9060/46845413df3e.jpg",
+      "alt": "CM4 calibration as per ISO 9060"
     }
   ],
   "relatedLinks": [
@@ -190,5 +202,6 @@
   "wpType": "page",
   "datePublished": "2023-01-25T06:59:44+00:00",
   "dateModified": "2023-01-25T06:59:45+00:00",
-  "heroAlt": "Pyranometer calibration rack – CM4 Calibration as per ISO 9060"
+  "heroAlt": "Pyranometer calibration rack – CM4 Calibration as per ISO 9060",
+  "contentHtml": "<p>With the growth of digital applications and technologies, it is essential to ensure that devices and systems are calibrated properly. The CM4 calibration as per ISO 9060 helps companies ensure that their devices are accurately calibrated and compliant with ISO 9060.</p>\n<p>In this blog post, we explore why calibration is so important and how the CM4 standard applies to the industry. We look at what ISO 9060 specifies for calibration accuracy and how it affects businesses, as well as how companies can use the CM4 standard to meet these requirements. Finally, we discuss practical implementation tips for using the CM4 standard in your business.</p>\n<h2>What is CM4 calibration?</h2>\n<p>The CM4 calibration is the process of verifying the accuracy of a CM4 measuring instrument. This type of calibration is typically performed by a certified lab.</p>\n<p>The process involves setting up the device under test, measuring the output of the device, and then comparing the results to the known values. If the device is found to be inaccurate, it can be adjusted or repaired.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/cm4-calibration-as-per-iso-9060/46845413df3e.jpg\" alt=\"CM4 calibration as per ISO 9060\" /><figcaption>CM4 calibration as per ISO 9060</figcaption></figure>\n<h2>ISO 9060 standards</h2>\n<p>There are two primary internationally recognized standards for calibrating radiometric instruments, <strong>ISO 9060 and ISO 12131</strong>. Both of these standards are very similar, but there are some key differences that users should be aware of.</p>\n<p>ISO 9060 is the primary standard for calibrating radiometric instruments used for measuring solar radiation. It specifies the procedures and requirements for calibration laboratories to follow when calibrating radiometers. This standard is widely used by calibration laboratories around the world, and is generally accepted as the most accurate way to calibrate radiometers.</p>\n<p>One key difference between ISO 9060 and ISO 12131 is that ISO 9060 includes a requirement for the use of a “black body” when calibrating instruments. A black body is a theoretical perfect radiator that absorbs all incoming radiation and reflects none of it. Black bodies are used as reference sources in many scientific applications, and their use in calibration helps to ensure the accuracy of measurements.</p>\n<p>Another key difference between the two standards is that ISO 12131 includes a requirement for the use of an artificial light source when calibrating certain types of instruments. This requirement is not present in ISO 9060, which means that some laboratories may not be able to provide calibrated measurements if they do not have access to an artificial light source.</p>\n<h2>CM4 calibration procedure</h2>\n<p>As per ISO standards, the CM4 calibration procedure involves four steps:</p>\n<p>1. Select the appropriate CM4 configuration settings for your application.</p>\n<p>2. Install and configure the CM4 software on your computer.</p>\n<p>3. Connect the CM4 to your computer and launch the software.</p>\n<p>4. Follow the on-screen instructions to calibrate your CM4.</p>\n<h2>Conclusion</h2>\n<p>CM4 calibration as per ISO 9060 is a method of testing and calibrating photovoltaic modules. It provides accurate, reliable results that can be used to determine the efficiency of the module and ensure its performance over time.</p>\n<p>CM4 calibration is an important part of ensuring your PV system performs optimally for long-term operations. With regular maintenance and periodic checks, you can make sure your PV system keeps producing efficient energy from day one.</p>"
 }

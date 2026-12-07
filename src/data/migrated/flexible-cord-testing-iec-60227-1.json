@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "LOW",
-  "note": "302 | in both sitemaps | LOW: list once in sitemap",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "flexible-cord-testing-iec-60227-1",
   "path": "/flexible-cord-testing-iec-60227-1/",
   "source": "https://www.itcindia.org/flexible-cord-testing-iec-60227-1/",
@@ -23,7 +23,7 @@
   "description": "Flexible Cord Testing IEC 60227-1 covers both PVC and rubber insulated cables which is an important part of many electrical products to ensure the safety and quality of these products.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "PVC insulated cables is applied in the standard IEC 60227. It includes requirements for construction, insulation, thermal resistance and other factors. Flexible cords must be tested to ensure they meet these requirements."
       ],
@@ -40,7 +40,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/flexible-cord-testing-iec-60227-1/fbe14673eee1.jpg",
+          "alt": "Flexible Cord"
+        }
+      ]
     },
     {
       "heading": "How to do the test?",
@@ -54,7 +59,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/flexible-cord-testing-iec-60227-1/d28731c2f4b2.jpg",
+          "alt": "Flexible Cord Testing IEC 60227-1"
+        }
+      ]
     },
     {
       "heading": "Key Takeaways:",
@@ -68,22 +78,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/e5be898b65af.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/fbe14673eee1.jpg",
+      "alt": "Flexible Cord"
     },
     {
-      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/134c52cb18fd.webp",
-      "alt": ""
+      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/d28731c2f4b2.jpg",
+      "alt": "Flexible Cord Testing IEC 60227-1"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/e5be898b65af.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/fbe14673eee1.jpg",
+      "alt": "Flexible Cord"
     },
     {
-      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/134c52cb18fd.webp",
-      "alt": ""
+      "src": "/images/migrated/flexible-cord-testing-iec-60227-1/d28731c2f4b2.jpg",
+      "alt": "Flexible Cord Testing IEC 60227-1"
     }
   ],
   "relatedLinks": [
@@ -196,5 +206,6 @@
   "ogImage": "/og/flexible-cord-testing-iec-60227-1.jpg",
   "heroAlt": "PVC flexible cords in a flexing test machine",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p><strong>PVC insulated cables</strong> is applied in the standard<strong> IEC 60227</strong>. It includes requirements for construction, insulation, thermal resistance and other factors. Flexible cords must be tested to ensure they meet these requirements.</p>\n<h2>Tests for PVC insulated cables</h2>\n<p>During an IEC 60227 test on flexible cords there are several tests that are conducted on flexible cords.</p>\n<p>These tests include insulation resistance testing, conductor resistance testing and dielectric strength testing.</p>\n<p>The standard covers both PVC and rubber insulated cables and it includes specifications for construction, dimensions, electrical and thermal properties, mechanical strength, and flame retardancy.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/flexible-cord-testing-iec-60227-1/fbe14673eee1.jpg\" alt=\"Flexible Cord\" /><figcaption>Flexible Cord</figcaption></figure>\n<h2>How to do the test?</h2>\n<p>There are two ways to test the PVC insulated cables. The first is the bending test, and the second is the torsion test.</p>\n<p>During the bending test, the cord is placed on a flat surface and a weight is placed on the cord.</p>\n<p>Then the cord is bent at a 90-degree angle on the process the force required to bend the cord at this angle is recorded.</p>\n<p>For the torsion test, the cord is wrapped around a cylindrical object and a weight is attached to one end of the cord and the other end is held stationary. The force required to twist the cord at this angle is recorded.</p>\n<p>Both of these tests are performed at different temperatures to simulate different conditions that the cord may be used in.</p>\n<p>The results of these tests are used to determine the flexibility and durability of the electrical cord.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/flexible-cord-testing-iec-60227-1/d28731c2f4b2.jpg\" alt=\"Flexible Cord Testing IEC 60227-1\" /><figcaption>Flexible Cord Testing IEC 60227-1</figcaption></figure>\n<h2>Key Takeaways:</h2>\n<p>PVC insulated cables is an important part of many electrical products and systems. In order to ensure the safety and quality of these products, it is really essential that they are tested to the standards set forth in IEC 60227-1.</p>"
 }

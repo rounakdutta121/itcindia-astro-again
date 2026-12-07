@@ -13,7 +13,7 @@
   ],
   "category": "calibration",
   "action": "ADD",
-  "note": "620 | no meta, 8 img no alt | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "calibration-of-electrical-fast-transients",
   "path": "/calibration-of-electrical-fast-transients/",
   "source": "https://www.itcindia.org/calibration-of-electrical-fast-transients/",
@@ -34,38 +34,18 @@
         "The repetition frequency of the individual transients,",
         "The varying amplitude of the transients composing a burst, determined mainly by the mechanical and electrical characteristics of the switching contact (speed of the contacts in the opening operation, voltage withstand capability of the contacts in their open condition)."
       ],
-      "tables": [
-        {
-          "headers": [
-            "Reference Standard",
-            "Calibration Parameter"
-          ],
-          "rows": [
-            [
-              "IEC 61000-4-4",
-              "Amplitude, Burst duration, Burst Period, Pulse Rise time, Pulse width, Repetition Rate"
-            ]
-          ]
-        }
-      ],
+      "tables": [],
       "images": []
     },
     {
       "heading": "Calibration of The Characteristics of Fast Transient/Burst Generator",
       "paragraphs": [
         "The test generator characteristics shall be calibrated in order to establish that they meet the requirements of this standard. For this purpose, the following procedure shall be undertaken.",
-        "The test generator output shall be connected to a 50 Ω and 1000 Ω coaxial termination respectively and the voltage monitored with an oscilloscope. The -3 dB bandwidth of the oscilloscope shall be at least 400 MHz. The test load impedance at 1000 Ω is likely to become a complex network. The characteristic of the test load impedance are:"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "(50 ± 1) Ω",
-      "paragraphs": [
+        "The test generator output shall be connected to a 50 Ω and 1000 Ω coaxial termination respectively and the voltage monitored with an oscilloscope. The -3 dB bandwidth of the oscilloscope shall be at least 400 MHz. The test load impedance at 1000 Ω is likely to become a complex network. The characteristic of the test load impedance are:",
         "The tolerance of the insertion loss of both test loads shall not exceed as follows:"
       ],
       "bullets": [
+        "(50 ± 1) Ω",
         "(1000 ± 20) Ω the resistance measurement is made at d.c.",
         "± 1 dB up to 100 MHz",
         "± 3 dB from 100 MHz up to 400 MHz"
@@ -76,288 +56,84 @@
     {
       "heading": "Block Diagram of Calibration Set up",
       "paragraphs": [
-        "Calibration at coaxial 50 Ohm output of the simulator with a 50 Ohm load"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Ratio with KW50 -> 1:400",
-      "paragraphs": [
+        "Calibration at coaxial 50 Ohm output of the simulator with a 50 Ohm load",
+        "Ratio with KW50 -> 1:400",
         "Example: 2000V Burst = 5V on scope",
-        "Calibration at coaxial 50 Ohm output of the simulator with a 1000 Ohm load"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "Example: 2000V Burst = 5V on scope"
-      ]
-    },
-    {
-      "heading": "Ratio with KW1000 -> 1:1000",
-      "paragraphs": [
+        "Calibration at coaxial 50 Ohm output of the simulator with a 1000 Ohm load",
+        "Ratio with KW1000 -> 1:1000",
         "Example: 2000V Burst = 2V on scope"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/calibration-of-electrical-fast-transients/57287740b762.jpg",
+          "alt": "calibration-of-electrical-fast-transients"
+        },
+        {
+          "src": "/images/migrated/calibration-of-electrical-fast-transients/98106c176b2d.jpg",
+          "alt": "calibration-of-electrical-fast-transients"
+        }
+      ]
     },
     {
       "heading": "Specification of calibration",
       "paragraphs": [
-        "According to standard Parameter and specification."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "EFT, 50Ω Load @ 5 KHz",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Parameter",
-            "Lower Limit",
-            "Nominal value",
-            "Higher Limit"
-          ],
-          "rows": [
-            [
-              "Amplitude",
-              "250-4000V, ± 10 %"
-            ],
-            [
-              "Burst duration (ms)",
-              "12",
-              "15",
-              "18"
-            ],
-            [
-              "Burst Period (ms)",
-              "240",
-              "300",
-              "360"
-            ],
-            [
-              "Pulse Rise time (ns)",
-              "3.5",
-              "5",
-              "6.5"
-            ],
-            [
-              "Pulse width (ns)",
-              "35",
-              "50",
-              "65"
-            ],
-            [
-              "Repetition Rate (սs)",
-              "160",
-              "200",
-              "240"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "EFT, 1000Ω Load @ 5 KHz",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Parameter",
-            "Lower Limit",
-            "Nominal value",
-            "Higher Limit"
-          ],
-          "rows": [
-            [
-              "Amplitude",
-              "240-3800V, ± 20 %"
-            ],
-            [
-              "Burst duration (ms)",
-              "12",
-              "15",
-              "18"
-            ],
-            [
-              "Burst Period (ms)",
-              "240",
-              "300",
-              "360"
-            ],
-            [
-              "Pulse Rise time (ns)",
-              "3.5",
-              "5",
-              "6.5"
-            ],
-            [
-              "Pulse width (ns)",
-              "35",
-              "50",
-              "150"
-            ],
-            [
-              "Repetition Rate (սs)",
-              "160",
-              "200",
-              "240"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "EFT, 50Ω Load @ 100 KHz",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Parameter",
-            "Lower Limit",
-            "Nominal value",
-            "Higher Limit"
-          ],
-          "rows": [
-            [
-              "Amplitude",
-              "250-4000V, ± 10 %"
-            ],
-            [
-              "Burst duration (ms)",
-              "0.6",
-              "0.75",
-              "0.9"
-            ],
-            [
-              "Burst Period (ms)",
-              "240",
-              "300",
-              "360"
-            ],
-            [
-              "Pulse Rise time (ns)",
-              "3.5",
-              "5",
-              "6.5"
-            ],
-            [
-              "Pulse width (ns)",
-              "35",
-              "50",
-              "65"
-            ],
-            [
-              "Repetition Rate (սs)",
-              "8",
-              "10",
-              "12"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "EFT, 1000Ω Load @ 100 KHz",
-      "paragraphs": [
+        "According to standard Parameter and specification.",
+        "EFT, 50Ω Load @ 5 KHz",
+        "EFT, 1000Ω Load @ 5 KHz",
+        "EFT, 50Ω Load @ 100 KHz",
+        "EFT, 1000Ω Load @ 100 KHz",
         "ITC provides ISO/IEC 17025 accredited Calibration Services for Electromagnetic Compatibility (EMC) Test Equipment. We are doing the testing in EMC/EMI and support your specific regulatory or industry compliance. In addition to calibrations of EMC & EMI testing equipment, our accredited labs offer calibration services for ESD Stimulator as per IEC 61000-4-2:2008, Burst Generator as per IEC 61000-4-4:2012, Surge generator as per IEC 61000-4-5:2014+AMD1:2017 and Voltage dips & short interruption as IEC 61000-4-11:2020."
       ],
       "bullets": [],
-      "tables": [
+      "tables": [],
+      "images": [
         {
-          "headers": [
-            "Parameter",
-            "Lower Limit",
-            "Nominal value",
-            "Higher Limit"
-          ],
-          "rows": [
-            [
-              "Amplitude",
-              "240-3800V, ± 20 %"
-            ],
-            [
-              "Burst duration (ms)",
-              "0.6",
-              "0.75",
-              "0.9"
-            ],
-            [
-              "Burst Period (ms)",
-              "240",
-              "300",
-              "360"
-            ],
-            [
-              "Pulse Rise time (ns)",
-              "3.5",
-              "5",
-              "6.5"
-            ],
-            [
-              "Pulse width (ns)",
-              "35",
-              "50",
-              "150"
-            ],
-            [
-              "Repetition Rate (սs)",
-              "8",
-              "10",
-              "12"
-            ]
-          ]
+          "src": "/images/migrated/calibration-of-electrical-fast-transients/c11b51902512.jpg",
+          "alt": "calibration-of-electrical-fast-transients"
+        },
+        {
+          "src": "/images/migrated/calibration-of-electrical-fast-transients/644948187728.jpg",
+          "alt": "calibration-of-electrical-fast-transients"
         }
-      ],
-      "images": []
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/05b004f52466.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/57287740b762.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     },
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/8e0729ce9d93.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/98106c176b2d.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     },
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/9c625cd7d4e4.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/c11b51902512.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     },
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/5a7801eaed67.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/644948187728.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/05b004f52466.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/57287740b762.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     },
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/8e0729ce9d93.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/98106c176b2d.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     },
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/9c625cd7d4e4.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/c11b51902512.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     },
     {
-      "src": "/images/migrated/calibration-of-electrical-fast-transients/5a7801eaed67.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-electrical-fast-transients/644948187728.jpg",
+      "alt": "calibration-of-electrical-fast-transients"
     }
   ],
   "relatedLinks": [
@@ -468,5 +244,6 @@
   "datePublished": "2021-06-23T11:31:31+00:00",
   "dateModified": "2021-06-23T11:31:32+00:00",
   "ogImage": "/wp-content/uploads/2021/06/Block-diagram-of-calibration.webp",
-  "heroAlt": "Calibration of an EMC test generator – Calibration of Electrical Fast Transients"
+  "heroAlt": "Calibration of an EMC test generator – Calibration of Electrical Fast Transients",
+  "contentHtml": "<h2>What are Electrical Fast Transients</h2>\n<p>The electrical fast transient burst (EFT/B) is generated by the switching of inductive loads.</p>\n<p>This switching transient is commonly referred to as fast transient and may be described in terms of:</p>\n<ul><li><strong>The duration of the burst (which is predominately determined by the energy stored in the inductance prior to switching);</strong></li><li><strong>The repetition frequency of the individual transients,</strong></li><li>The varying amplitude of the transients composing a burst, determined mainly by the mechanical and electrical characteristics of the switching contact (speed of the contacts in the opening operation, voltage withstand capability of the contacts in their open condition).</li></ul>\n<p>Generally, the EFT/B has no unique parameters that depend upon the characteristics of the switching contact or the switched load.</p>\n<h2>Calibration of The Characteristics of Fast Transient/Burst Generator</h2>\n<p>The test generator characteristics shall be calibrated in order to establish that they meet the requirements of this standard. For this purpose, the following procedure shall be undertaken.</p>\n<p>The test generator output shall be connected to a 50 Ω and 1000 Ω coaxial termination respectively and the voltage monitored with an oscilloscope. The -3 dB bandwidth of the oscilloscope shall be at least 400 MHz. The test load impedance at 1000 Ω is likely to become a complex network. The characteristic of the test load impedance are:</p>\n<ul><li><strong>(50 ± 1) Ω</strong></li><li><strong>(1000 ± 20) Ω the resistance measurement is made at d.c.</strong></li></ul>\n<p>The tolerance of the insertion loss of both test loads shall not exceed as follows:</p>\n<ul><li><strong>± 1 dB up to 100 MHz</strong></li><li><strong>± 3 dB from 100 MHz up to 400 MHz</strong></li></ul>\n<h2>Block Diagram of Calibration Set up</h2>\n<p><strong>Calibration at coaxial 50 Ohm output of the simulator with a 50 Ohm load</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-electrical-fast-transients/57287740b762.jpg\" alt=\"calibration-of-electrical-fast-transients\" /><figcaption>calibration-of-electrical-fast-transients</figcaption></figure>\n<p><strong>Ratio with KW50 -&gt; </strong>1:400</p>\n<p>Example: 2000V Burst = 5V on scope</p>\n<p><strong>Calibration at coaxial 50 Ohm output of the simulator with a 1000 Ohm load</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-electrical-fast-transients/98106c176b2d.jpg\" alt=\"calibration-of-electrical-fast-transients\" /><figcaption>calibration-of-electrical-fast-transients</figcaption></figure>\n<p><strong>Ratio with KW1000 -&gt; </strong>1:1000</p>\n<p>Example: 2000V Burst = 2V on scope</p>\n<h2>Specification of calibration</h2>\n<p>According to standard Parameter and specification.</p>\n<p><strong>EFT, 50</strong><strong>Ω</strong><strong> Load @ 5 KHz</strong></p>\n<p><strong>EFT, 1000</strong><strong>Ω</strong><strong> Load @ 5 KHz</strong></p>\n<p><strong>EFT, 50</strong><strong>Ω</strong><strong> Load @ 100 KHz</strong></p>\n<p><strong>EFT, 1000</strong><strong>Ω</strong><strong> Load @ 100 KHz</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-electrical-fast-transients/c11b51902512.jpg\" alt=\"calibration-of-electrical-fast-transients\" /><figcaption>calibration-of-electrical-fast-transients</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-electrical-fast-transients/644948187728.jpg\" alt=\"calibration-of-electrical-fast-transients\" /><figcaption>calibration-of-electrical-fast-transients</figcaption></figure>\n<p>ITC provides ISO/IEC 17025 accredited Calibration Services for Electromagnetic Compatibility (EMC) Test Equipment. We are doing the testing in EMC/EMI and support your specific regulatory or industry compliance. In addition to calibrations of EMC &amp; EMI testing equipment, our accredited labs offer calibration services for ESD Stimulator as per IEC 61000-4-2:2008, Burst Generator as per IEC 61000-4-4:2012, Surge generator as per IEC 61000-4-5:2014+AMD1:2017 and Voltage dips &amp; short interruption as IEC 61000-4-11:2020.</p>"
 }

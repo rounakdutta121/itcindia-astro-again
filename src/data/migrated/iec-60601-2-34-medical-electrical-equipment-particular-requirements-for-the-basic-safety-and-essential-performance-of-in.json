@@ -13,7 +13,7 @@
   ],
   "category": "medical",
   "action": "KEEP",
-  "note": "0 / 1 | 754 | long title | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment",
   "path": "/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/",
   "source": "https://www.itcindia.org/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/",
@@ -23,7 +23,7 @@
   "description": "The IEC 60601-2-34 standard is necessary to ensure that this equipment is safe and effective for use in medical settings.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "With the increasing development and use of medical electrical equipment, the need for standards to ensure safety and efficacy has become all the more important. As such, the International Electrotechnical Commission (IEC) has established a set of international standards that manufacturers must meet in order to meet regulatory requirements. The IEC 60601-2-34 is one such standard.",
         "It specifies particular requirements for basic safety and essential performance of invasive blood pressure monitoring equipment, ensuring that these devices are safe to use in healthcare settings.",
@@ -31,14 +31,26 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/4aed15c1e8c6.jpg",
+          "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
+        }
+      ]
     },
     {
       "heading": "What is the IEC 60601-2-34 standard?",
       "paragraphs": [
-        "Invasive blood pressure monitoring equipment is subject to the IEC 60601-2-34 standard. This standard specifies the requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment. The standard applies to devices that measure blood pressure by means of an invasive catheter. The IEC 60601-2-34 standard covers the following aspects of invasive blood pressure monitoring equipment: -General requirements -Construction requirements -Performance requirements -Marking and labeling requirements -Information for use"
+        "Invasive blood pressure monitoring equipment is subject to the IEC 60601-2-34 standard. This standard specifies the requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment. The standard applies to devices that measure blood pressure by means of an invasive catheter.",
+        "The IEC 60601-2-34 standard covers the following aspects of invasive blood pressure monitoring equipment:"
       ],
-      "bullets": [],
+      "bullets": [
+        "General requirements",
+        "Construction requirements",
+        "Performance requirements",
+        "Marking and labeling requirements",
+        "Information for use"
+      ],
       "tables": [],
       "images": []
     },
@@ -46,8 +58,10 @@
       "heading": "Why is this standard necessary?",
       "paragraphs": [
         "Invasive blood pressure monitoring equipment is used to measure the arterial blood pressure of a patient. This type of equipment is essential for the diagnosis and treatment of many cardiovascular conditions.",
-        "The IEC 60601-2-34 standard is necessary to ensure that this equipment is safe and effective for use in medical settings. This standard establishes requirements for the design, manufacture, and testing of invasive blood pressure monitoring equipment. It covers both digital as well analog devices.",
-        "The standard includes requirements for performance, safety, labeling, and user instructions. Manufacturers must test their products to ensure compliance with the standard before they can be used in medical settings. The IEC 60601-2-24 standard is necessary to ensure that invasive blood pressure monitoring equipment is safe and effective for use in medical settings.",
+        "The IEC 60601-2-34 standard is necessary to ensure that this equipment is safe and effective for use in medical settings.",
+        "This standard establishes requirements for the design, manufacture, and testing of invasive blood pressure monitoring equipment. It covers both digital as well analog devices.",
+        "The standard includes requirements for performance, safety, labeling, and user instructions. Manufacturers must test their products to ensure compliance with the standard before they can be used in medical settings.",
+        "The IEC 60601-2-24 standard is necessary to ensure that invasive blood pressure monitoring equipment is safe and effective for use in medical settings.",
         "This standard establishes requirements for the design, manufacture, and testing of these devices. Manufacturers must test their products to ensure compliance with the standard before they can be used in medical settings."
       ],
       "bullets": [],
@@ -62,14 +76,24 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/53b3ee82d16f.jpg",
+          "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
+        }
+      ]
     },
     {
       "heading": "What are the particular requirements for invasive blood pressure monitoring equipment?",
       "paragraphs": [
-        "Invasive blood pressure monitoring equipment must meet the particular requirements of IEC 60601-2-34 in order to ensure basic safety and essential performance. These requirements include: – The equipment must be designed and manufactured in a way that minimizes the risk of infection. – It must be easy to clean and disinfect. – The equipment must be designed to minimize the risk of tissue damage. – The equipment must be able to accurately measure blood pressure."
+        "Invasive blood pressure monitoring equipment must meet the particular requirements of IEC 60601-2-34 in order to ensure basic safety and essential performance. These requirements include:"
       ],
-      "bullets": [],
+      "bullets": [
+        "The equipment must be designed and manufactured in a way that minimizes the risk of infection.",
+        "It must be easy to clean and disinfect.",
+        "The equipment must be designed to minimize the risk of tissue damage.",
+        "The equipment must be able to accurately measure blood pressure."
+      ],
       "tables": [],
       "images": []
     },
@@ -77,12 +101,19 @@
       "heading": "How does this standard compare to other standards?",
       "paragraphs": [
         "There are a variety of standards that exist for medical electrical equipment. The IEC 60601-1 standard is the general standard that applies to all medical electrical equipment. IEC 60601-2-34 standard is the basic safety and essential performance.",
-        "However, there are particular standards that exist for specific types of medical electrical equipment. The IEC 60601-2-27 standard applies specifically to invasive blood pressure monitoring equipment. The IEC 60601-2-27 standard includes specific requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment. These requirements in addition to the general requirements specified in the IEC 60601-1 standard.",
-        "The IEC 60601-2-27 standard includes requirements for design, manufacture, testing, and labeling of invasive blood pressure monitoring equipment. The IEC 60601-2-27 standard is based on the assumption that invasive blood pressure monitoring equipment will be used in accordance with its intended use. Therefore, the requirements of this standard are not applicable if the equipment is used outside of its intended use."
+        "However, there are particular standards that exist for specific types of medical electrical equipment. The IEC 60601-2-27 standard applies specifically to invasive blood pressure monitoring equipment.",
+        "The IEC 60601-2-27 standard includes specific requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment. These requirements in addition to the general requirements specified in the IEC 60601-1 standard.",
+        "The IEC 60601-2-27 standard includes requirements for design, manufacture, testing, and labeling of invasive blood pressure monitoring equipment.",
+        "The IEC 60601-2-27 standard is based on the assumption that invasive blood pressure monitoring equipment will be used in accordance with its intended use. Therefore, the requirements of this standard are not applicable if the equipment is used outside of its intended use."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/58ec9badc3a4.jpg",
+          "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
+        }
+      ]
     },
     {
       "heading": "Conclusion",
@@ -97,29 +128,29 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/5c2d5bc37460.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/c93ed9ca3339.webp",
+      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/4aed15c1e8c6.jpg",
       "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
     },
     {
-      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/3fe4301cbd11.webp",
+      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/53b3ee82d16f.jpg",
+      "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
+    },
+    {
+      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/58ec9badc3a4.jpg",
       "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/5c2d5bc37460.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/c93ed9ca3339.webp",
+      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/4aed15c1e8c6.jpg",
       "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
     },
     {
-      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-invasive-blood-pressure-monitoring-equipment/3fe4301cbd11.webp",
+      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/53b3ee82d16f.jpg",
+      "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
+    },
+    {
+      "src": "/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/58ec9badc3a4.jpg",
       "alt": "IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment"
     }
   ],
@@ -231,5 +262,6 @@
   "datePublished": "2023-01-06T12:19:35+00:00",
   "dateModified": "2023-01-06T12:19:36+00:00",
   "ogImage": "/wp-content/uploads/2023/01/Neonatal_Invasive_BP_Monitoring.webp",
-  "heroAlt": "Blood pressure monitor test with simulator"
+  "heroAlt": "Blood pressure monitor test with simulator",
+  "contentHtml": "<p>With the increasing development and use of medical electrical equipment, the need for standards to ensure safety and efficacy has become all the more important. As such, the International Electrotechnical Commission (IEC) has established a set of international standards that manufacturers must meet in order to meet regulatory requirements. The IEC 60601-2-34 is one such standard.</p>\n<p>It specifies particular requirements for basic safety and essential performance of invasive blood pressure monitoring equipment, ensuring that these devices are safe to use in healthcare settings.</p>\n<p>In this article, we will explore this standard in more detail and discuss its implications for those involved in the manufacturing process.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/4aed15c1e8c6.jpg\" alt=\"IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment\" /><figcaption>IEC 60601-2-34 basic safety and essential performance of invasive blood pressure monitoring equipment</figcaption></figure>\n<h2>What is the IEC 60601-2-34 standard?</h2>\n<p><a href=\"http://www.memscap.com/applications-and-market-segments/medical-and-biomedical/invasive-blood-pressure\">Invasive blood pressure monitoring equipment</a> is subject to the IEC 60601-2-34 standard. This standard specifies the requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment. The standard applies to devices that measure blood pressure by means of an invasive catheter.</p>\n<p>The IEC 60601-2-34 standard covers the following aspects of invasive blood pressure monitoring equipment:</p>\n<ul><li><strong>General requirements</strong></li><li><strong>Construction requirements</strong></li><li><strong>Performance requirements</strong></li><li><strong>Marking and labeling requirements</strong></li><li><strong>Information for use</strong></li></ul>\n<h2>Why is this standard necessary?</h2>\n<p>Invasive blood pressure monitoring equipment is used to measure the arterial blood pressure of a patient. This type of equipment is essential for the diagnosis and treatment of many cardiovascular conditions.</p>\n<p>The IEC 60601-2-34 standard is necessary to ensure that this equipment is safe and effective for use in medical settings.</p>\n<p>This standard establishes requirements for the design, manufacture, and testing of invasive blood pressure monitoring equipment. It covers both digital as well analog devices.</p>\n<p>The standard includes requirements for performance, safety, labeling, and user instructions. Manufacturers must test their products to ensure compliance with the standard before they can be used in medical settings.</p>\n<p>The IEC 60601-2-24 standard is necessary to ensure that invasive blood pressure monitoring equipment is safe and effective for use in medical settings.</p>\n<p>This standard establishes requirements for the design, manufacture, and testing of these devices. Manufacturers must test their products to ensure compliance with the standard before they can be used in medical settings.</p>\n<h2>What does this standard cover?</h2>\n<p>IEC 60601-2-34 applies to invasive blood pressure monitoring equipment that is used in the diagnosis and treatment of patients in healthcare facilities. The objective of this standard is to ensure the basic safety and essential performance of such equipment.</p>\n<p>This standard does not apply to other types of medical electrical equipment, such as non-invasive blood pressure monitoring equipment.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/53b3ee82d16f.jpg\" alt=\"IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment\" /><figcaption>non-invasive blood pressure monitoring equipment</figcaption></figure>\n<h2>What are the particular requirements for invasive blood pressure monitoring equipment?</h2>\n<p>Invasive blood pressure monitoring equipment must meet the particular requirements of IEC 60601-2-34 in order to ensure basic safety and essential performance. These requirements include:</p>\n<ul><li><strong>The equipment must be designed and manufactured in a way that minimizes the risk of infection.</strong></li></ul>\n<ul><li><strong>It must be easy to clean and disinfect.</strong></li></ul>\n<ul><li><strong>The equipment must be designed to minimize the risk of tissue damage.</strong></li></ul>\n<ul><li><strong>The equipment must be able to accurately measure blood pressure.</strong></li></ul>\n<h2>How does this standard compare to other standards?</h2>\n<p>There are a variety of standards that exist for medical electrical equipment. The IEC 60601-1 standard is the general standard that applies to all medical electrical equipment. IEC 60601-2-34 standard is the basic safety and essential performance.</p>\n<p>However, there are particular standards that exist for specific types of medical electrical equipment. The IEC 60601-2-27 standard applies specifically to invasive blood pressure monitoring equipment.</p>\n<p>The IEC 60601-2-27 standard includes specific requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment. These requirements in addition to the general requirements specified in the IEC 60601-1 standard.</p>\n<p>The IEC 60601-2-27 standard includes requirements for design, manufacture, testing, and labeling of invasive blood pressure monitoring equipment.</p>\n<p>The IEC 60601-2-27 standard is based on the assumption that invasive blood pressure monitoring equipment will be used in accordance with its intended use. Therefore, the requirements of this standard are not applicable if the equipment is used outside of its intended use.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-34-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-in/58ec9badc3a4.jpg\" alt=\"IEC 60601-2-34 Medical electrical equipment Particular requirements for the basic safety and essential performance of invasive blood pressure monitoring equipment\" /><figcaption>IEC 60601-2-34</figcaption></figure>\n<h2>Conclusion</h2>\n<p>In conclusion, IEC 60601-2-34 is a standard that ensures the safety and essential performance of invasive blood pressure monitoring equipment. This helps to ensure that medical staff can provide the best care possible while minimizing any risks associated with using such equipment.</p>\n<p>The guidelines outlined in this document are constantly being updated as technology develops, so it’s important to stay up to date on changes and make sure you have the latest version available.</p>"
 }

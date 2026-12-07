@@ -23,7 +23,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "1 / 1 | 511 | no meta, 2 img no alt | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "drone-testing-services-by-itc-india",
   "path": "/drone-testing-services-by-itc-india/",
   "source": "https://www.itcindia.org/drone-testing-services-by-itc-india/",
@@ -33,13 +33,19 @@
   "description": "Pioneering Safe Skies with Certified UAV TestingThank you for reading this post, don't forget to subscribe! 📧 info@itcindia.org | 📞 +91 9316473033 | 🌐 www.itcindia.org 🛩️ Introduction As drones evolve from hobbyist gadgets to critical tools in defense, agriculture, logistics, surveying, and cinematography, ensuring their performance and safety becomes non-negotiable. ITC India, a leading NABL-accredited…Read More+",
   "sections": [
     {
-      "heading": "Pioneering Safe Skies with Certified UAV Testing",
+      "heading": "",
       "paragraphs": [
-        "📧 info@itcindia.org | 📞 +91 9316473033 | 🌐 <a href=\"/\">www.itcindia.org</a>"
+        "Pioneering Safe Skies with Certified UAV Testing",
+        "info@itcindia.org | +91 9316473033 | www.itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/drone-testing-services-by-itc-india/c03da3e4c57a.jpg",
+          "alt": "Drone Testing"
+        }
+      ]
     },
     {
       "heading": "🛩️ Introduction",
@@ -51,70 +57,40 @@
       "images": []
     },
     {
+      "heading": "✅ Drone Testing Standards and Certifications",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
       "heading": "🔍 International Testing Standards for UAVs",
       "paragraphs": [
         "ITC India adheres to globally recognized testing protocols and benchmarks, including:"
       ],
       "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Standard",
-            "Description"
-          ],
-          "rows": [
-            [
-              "ASTM F3266",
-              "Standard for Performance Requirements for Unmanned Aircraft Systems (UAS)."
-            ],
-            [
-              "ASTM F2910",
-              "Design and construction requirements for small UAS."
-            ],
-            [
-              "ASTM F3002",
-              "Guidelines for airworthiness certification and reliability evaluation."
-            ],
-            [
-              "DO-178C",
-              "Software development assurance for airborne systems."
-            ],
-            [
-              "DO-254",
-              "Certification guidelines for hardware systems on UAVs."
-            ],
-            [
-              "MIL-STD-810H",
-              "Environmental testing (vibration, temperature, shock, humidity) for military-grade drones."
-            ],
-            [
-              "ISO 21384-3",
-              "Unmanned aircraft systems — Operational procedures for commercial drone applications."
-            ],
-            [
-              "EU UAS Regulations",
-              "Testing aligned with EASA’s Open, Specific, and Certified categories."
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "Compliance Testing for EASA Certification (Europe)",
-      "paragraphs": [],
-      "bullets": [
-        "FCC/CE Certification Support (for electronics and radio frequency compliance)"
-      ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "Thermal & Structural Compliance Testing (MIL-STD & ASTM)",
+      "heading": "🏆 Certifications Offered through ITC India",
       "paragraphs": [],
       "bullets": [
+        "Airworthiness Reports for DGCA (India’s Directorate General of Civil Aviation)",
+        "Compliance Testing for EASA Certification (Europe)",
+        "FCC/CE Certification Support (for electronics and radio frequency compliance)",
+        "Thermal & Structural Compliance Testing (MIL-STD & ASTM)",
         "NABL-accredited Electrical, Mechanical, and EMC Tests"
       ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "🧪 Comprehensive Drone Testing at ITC India",
+      "paragraphs": [],
+      "bullets": [],
       "tables": [],
       "images": []
     },
@@ -131,7 +107,8 @@
         "RPM vs payload performance"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🌬️ Wind Tunnel & Environmental Simulation",
@@ -143,7 +120,8 @@
         "MIL-STD-810H testing for rain, dust, and temperature variations"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🔧 Structural and Vibration Testing",
@@ -153,7 +131,8 @@
         "Load-bearing tests to determine max payload capacity"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "📡 Electromagnetic Compatibility (EMC) Testing",
@@ -163,11 +142,13 @@
         "Avoid electromagnetic interference with other airborne systems"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "Using Imatest MTS, we test",
+      "heading": "📷 Camera & Sensor Calibration",
       "paragraphs": [
+        "Using Imatest MTS, we test:",
         "📸 Image: Drone camera testing setup with modular lighting environment"
       ],
       "bullets": [
@@ -177,7 +158,8 @@
         "Low-light performance"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "📘 Case Study: Precision Testing for Agri-Tech Drone",
@@ -197,7 +179,8 @@
         "Short battery life"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🛠️ ITC India’s Solution:",
@@ -208,7 +191,8 @@
         "Thrust Stand Testing identified inefficient propeller-motor pairing, boosting battery runtime by 25%."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "✅ Outcome:",
@@ -217,14 +201,49 @@
       ],
       "bullets": [],
       "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "🔗 Useful Links",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
       "images": []
     },
     {
-      "heading": "📞 Contact ITC India",
+      "heading": "📂 Internal Resources",
       "paragraphs": [],
       "bullets": [
-        "🌐 Website: <a href=\"/\">www.itcindia.org</a>",
-        "📧 Email: info@itcindia.org"
+        "Drone Testing Services – ITC India",
+        "NABL Accreditation Info",
+        "Schedule a Consultation"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "External References",
+      "paragraphs": [],
+      "bullets": [
+        "ASTM UAS Standards",
+        "EASA UAS Regulations",
+        "FAA DroneZone",
+        "Imatest for Drones",
+        "WingFlying Thrust Stands"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Contact ITC India",
+      "paragraphs": [],
+      "bullets": [
+        "Website: www.itcindia.org",
+        "Email: info@itcindia.org",
+        "Phone: +91 9316473033"
       ],
       "tables": [],
       "images": []
@@ -241,14 +260,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/drone-testing-services-by-itc-india/2cd2054d8f71.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/drone-testing-services-by-itc-india/c03da3e4c57a.jpg",
+      "alt": "Drone Testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/drone-testing-services-by-itc-india/2cd2054d8f71.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/drone-testing-services-by-itc-india/c03da3e4c57a.jpg",
+      "alt": "Drone Testing"
     }
   ],
   "relatedLinks": [],
@@ -258,7 +277,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 60%).",
-  "contentHtml": "<p class=\"wp-block-paragraph\"><strong>Pioneering Safe Skies with Certified UAV Testing</strong></p>\n\n<p class=\"wp-block-paragraph\">📧 <a>info@itcindia.org</a> | 📞 +91 9316473033 | 🌐 <a class=\"\" href=\"/\">www.itcindia.org</a></p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM.webp\"><img decoding=\"async\" width=\"1024\" height=\"683\" src=\"/wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM-1024x683.webp\" alt=\"Quadcopter drone clamped on a test stand beside a digital gauge and monitor during drone testing\" class=\"wp-image-6590\" srcset=\"/wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM-1024x683.webp 1024w, /wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM-300x200.webp 300w, /wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM-768x512.webp 768w, /wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM-380x254.webp 380w, /wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM-272x182.webp 272w, /wp-content/uploads/2025/05/ChatGPT-Image-May-29-2025-10_48_31-AM.webp 1536w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></a><figcaption>Drone Testing </figcaption></figure>\n\n<h2 class=\"wp-block-heading\" id=\"h-introduction\">🛩️ Introduction</h2>\n\n<p class=\"wp-block-paragraph\">As drones evolve from hobbyist gadgets to critical tools in <strong>defense, agriculture, logistics, surveying, and cinematography</strong>, ensuring their <strong>performance and safety</strong> becomes non-negotiable. <strong>ITC India</strong>, a leading NABL-accredited testing lab based in Chandigarh, offers <strong>Drone Testing Services by ITC India</strong> aligned with <strong>global standards</strong> to support manufacturers and integrators in achieving <strong>regulatory compliance and performance excellence</strong>.</p>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-drone-testing-standards-and-certifications\">✅ Drone Testing Standards and Certifications</h2>\n\n<h3 class=\"wp-block-heading\" id=\"h-international-testing-standards-for-uavs\">🔍 <strong>International Testing Standards for UAVs</strong></h3>\n\n<p class=\"wp-block-paragraph\">ITC India adheres to globally recognized testing protocols and benchmarks, including:</p>\n\n<figure class=\"wp-block-table\"><table><thead><tr><th><strong>Standard</strong></th><th><strong>Description</strong></th></tr></thead><tbody><tr><td><strong>ASTM F3266</strong></td><td>Standard for Performance Requirements for Unmanned Aircraft Systems (UAS).</td></tr><tr><td><strong>ASTM F2910</strong></td><td>Design and construction requirements for small UAS.</td></tr><tr><td><strong>ASTM F3002</strong></td><td>Guidelines for airworthiness certification and reliability evaluation.</td></tr><tr><td><strong>DO-178C</strong></td><td>Software development assurance for airborne systems.</td></tr><tr><td><strong>DO-254</strong></td><td>Certification guidelines for hardware systems on UAVs.</td></tr><tr><td><strong>MIL-STD-810H</strong></td><td>Environmental testing (vibration, temperature, shock, humidity) for military-grade drones.</td></tr><tr><td><strong>ISO 21384-3</strong></td><td>Unmanned aircraft systems — Operational procedures for commercial drone applications.</td></tr><tr><td><strong>EU UAS Regulations</strong></td><td>Testing aligned with EASA’s Open, Specific, and Certified categories.</td></tr></tbody></table></figure>\n\n<h3 class=\"wp-block-heading\" id=\"h-certifications-offered-through-itc-india\">🏆 <strong>Certifications Offered through ITC India</strong></h3>\n\n<ul class=\"wp-block-list\"><li><strong>Airworthiness Reports for DGCA</strong> (India’s Directorate General of Civil Aviation)</li><li><strong>Compliance Testing for EASA Certification</strong> (Europe)</li><li><strong>FCC/CE Certification Support</strong> (for electronics and radio frequency compliance)</li><li><strong>Thermal &amp; Structural Compliance Testing</strong> (MIL-STD &amp; ASTM)</li><li><strong>NABL-accredited Electrical, Mechanical, and EMC Tests</strong></li></ul>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-comprehensive-drone-testing-at-itc-india\">🧪 Comprehensive Drone Testing at ITC India</h2>\n\n<h3 class=\"wp-block-heading\" id=\"h-propulsion-and-performance-testing\">⚙️ <strong>Propulsion and Performance Testing</strong></h3>\n\n<p class=\"wp-block-paragraph\">Using high-precision equipment like the <strong>LY-10KGF Thrust Stand</strong>, ITC India evaluates:</p>\n\n<ul class=\"wp-block-list\"><li>Thrust-to-weight ratio</li><li>Torque</li><li>Power draw (voltage/current)</li><li>RPM vs payload performance</li></ul>\n\n<p class=\"wp-block-paragraph\">📸 <em>Image: LY-10KGF Thrust Stand (Source: wingflyingtech.com)</em></p>\n\n<h3 class=\"wp-block-heading\" id=\"h-wind-tunnel-environmental-simulation\">🌬️ <strong>Wind Tunnel &amp; Environmental Simulation</strong></h3>\n\n<ul class=\"wp-block-list\"><li>Real-time drone flight simulation in controlled wind environments</li><li>MIL-STD-810H testing for rain, dust, and temperature variations</li></ul>\n\n<p class=\"wp-block-paragraph\">📸 <em>Image: UAV in wind tunnel undergoing lateral thrust evaluation</em></p>\n\n<h3 class=\"wp-block-heading\" id=\"h-structural-and-vibration-testing\">🔧 <strong>Structural and Vibration Testing</strong></h3>\n\n<ul class=\"wp-block-list\"><li>Vibration analysis for flight stress and hardware fatigue</li><li>Load-bearing tests to determine max payload capacity</li></ul>\n\n<h3 class=\"wp-block-heading\" id=\"h-electromagnetic-compatibility-emc-testing\">📡 <strong>Electromagnetic Compatibility (EMC) Testing</strong></h3>\n\n<ul class=\"wp-block-list\"><li>Ensure safe operation of communication modules (RF, GPS, telemetry)</li><li>Avoid electromagnetic interference with other airborne systems</li></ul>\n\n<h3 class=\"wp-block-heading\" id=\"h-camera-sensor-calibration\">📷 <strong>Camera &amp; Sensor Calibration</strong></h3>\n\n<p class=\"wp-block-paragraph\">Using <strong>Imatest MTS</strong>, we test:</p>\n\n<ul class=\"wp-block-list\"><li>Lens distortion</li><li>Sharpness</li><li>Color reproduction</li><li>Low-light performance</li></ul>\n\n<p class=\"wp-block-paragraph\">📸 <em>Image: Drone camera testing setup with modular lighting environment</em></p>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-case-study-precision-testing-for-agri-tech-drone\">📘 Case Study: Precision Testing for Agri-Tech Drone</h2>\n\n<p class=\"wp-block-paragraph\"><strong>Client</strong>: AgriBot Systems Pvt. Ltd.<br><strong>Use Case</strong>: Agricultural spraying and crop health mapping.</p>\n\n<h3 class=\"wp-block-heading\" id=\"h-problem\">📌 Problem:</h3>\n\n<ul class=\"wp-block-list\"><li>Unstable hover in windy conditions</li><li>Poor thermal sensor accuracy</li><li>Short battery life</li></ul>\n\n<h3 class=\"wp-block-heading\" id=\"h-itc-india-s-solution\">🛠️ ITC India’s Solution:</h3>\n\n<ul class=\"wp-block-list\"><li><strong>Wind Tunnel Testing</strong> revealed aerodynamic inefficiencies; redesigned frame for wind resistance.</li><li><strong>Sensor Calibration</strong> corrected false data readings under direct sunlight.</li><li><strong>Thrust Stand Testing</strong> identified inefficient propeller-motor pairing, boosting battery runtime by 25%.</li></ul>\n\n<h3 class=\"wp-block-heading\" id=\"h-outcome\">✅ Outcome:</h3>\n\n<p class=\"wp-block-paragraph\">Drone passed <strong>ASTM F3266</strong>, MIL-STD-810H**, and <strong>ISO 21384-3</strong> tests, earning DGCA certification.</p>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-useful-links\">🔗 Useful Links</h2>\n\n<h3 class=\"wp-block-heading\" id=\"h-internal-resources\">📂 <strong>Internal Resources</strong></h3>\n\n<ul class=\"wp-block-list\"><li><a>Drone Testing Services – ITC India</a></li><li><a>NABL Accreditation Info</a></li><li><a>Schedule a Consultation</a></li></ul>\n\n<h3 class=\"wp-block-heading\" id=\"h-external-references\">🌐 <strong>External References</strong></h3>\n\n<ul class=\"wp-block-list\"><li><a>ASTM UAS Standards</a></li><li><a class=\"\" href=\"https://www.easa.europa.eu/domains/civil-drones-rpas\">EASA UAS Regulations</a></li><li><a>FAA DroneZone</a></li><li><a>Imatest for Drones</a></li><li><a class=\"\" href=\"https://www.wingflyingtech.com\">WingFlying Thrust Stands</a></li></ul>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-contact-itc-india\">📞 Contact ITC India</h2>\n\n<ul class=\"wp-block-list\"><li>🌐 Website: <a class=\"\" href=\"/\">www.itcindia.org</a></li><li>📧 Email: <a>info@itcindia.org</a></li><li>📞 Phone: +91 9316473033</li></ul>\n\n<hr class=\"wp-block-separator\">\n\n<h2 class=\"wp-block-heading\" id=\"h-conclusion\">📈 Conclusion</h2>\n\n<p class=\"wp-block-paragraph\">ITC India offers <strong>end-to-end drone testing and certification</strong> services that align with <strong>international standards</strong> such as ASTM, ISO, EASA, and MIL-STD. By ensuring <strong>quality, compliance, and safety</strong>, we empower drone developers and OEMs to <strong>enter global markets with confidence</strong>.</p>",
+  "contentHtml": "<p><strong>Pioneering Safe Skies with Certified UAV Testing</strong></p>\n<p><a>info@itcindia.org</a> | +91 9316473033 | <a class=\"\" href=\"https://www.itcindia.org\">www.itcindia.org</a></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/drone-testing-services-by-itc-india/c03da3e4c57a.jpg\" alt=\"Drone Testing\" /><figcaption>Drone Testing</figcaption></figure>\n<h2>🛩️ Introduction</h2>\n<p>As drones evolve from hobbyist gadgets to critical tools in <strong>defense, agriculture, logistics, surveying, and cinematography</strong>, ensuring their <strong>performance and safety</strong> becomes non-negotiable. <strong>ITC India</strong>, a leading NABL-accredited testing lab based in Chandigarh, offers <strong>Drone Testing Services by ITC India</strong> aligned with <strong>global standards</strong> to support manufacturers and integrators in achieving <strong>regulatory compliance and performance excellence</strong>.</p>\n<h2>✅ Drone Testing Standards and Certifications</h2>\n<h3>🔍 International Testing Standards for UAVs</h3>\n<p>ITC India adheres to globally recognized testing protocols and benchmarks, including:</p>\n<h3>🏆 Certifications Offered through ITC India</h3>\n<ul><li><strong>Airworthiness Reports for DGCA</strong> (India’s Directorate General of Civil Aviation)</li><li><strong>Compliance Testing for EASA Certification</strong> (Europe)</li><li><strong>FCC/CE Certification Support</strong> (for electronics and radio frequency compliance)</li><li><strong>Thermal &amp; Structural Compliance Testing</strong> (MIL-STD &amp; ASTM)</li><li><strong>NABL-accredited Electrical, Mechanical, and EMC Tests</strong></li></ul>\n<h2>🧪 Comprehensive Drone Testing at ITC India</h2>\n<h3>⚙️ Propulsion and Performance Testing</h3>\n<p>Using high-precision equipment like the <strong>LY-10KGF Thrust Stand</strong>, ITC India evaluates:</p>\n<ul><li><strong>Thrust-to-weight ratio</strong></li><li><strong>Torque</strong></li><li><strong>Power draw (voltage/current)</strong></li><li><strong>RPM vs payload performance</strong></li></ul>\n<p>📸 <em>Image: LY-10KGF Thrust Stand (Source: wingflyingtech.com)</em></p>\n<h3>🌬️ Wind Tunnel & Environmental Simulation</h3>\n<ul><li><strong>Real-time drone flight simulation in controlled wind environments</strong></li><li><strong>MIL-STD-810H testing for rain, dust, and temperature variations</strong></li></ul>\n<p>📸 <em>Image: UAV in wind tunnel undergoing lateral thrust evaluation</em></p>\n<h3>🔧 Structural and Vibration Testing</h3>\n<ul><li><strong>Vibration analysis for flight stress and hardware fatigue</strong></li><li><strong>Load-bearing tests to determine max payload capacity</strong></li></ul>\n<h3>📡 Electromagnetic Compatibility (EMC) Testing</h3>\n<ul><li><strong>Ensure safe operation of communication modules (RF, GPS, telemetry)</strong></li><li><strong>Avoid electromagnetic interference with other airborne systems</strong></li></ul>\n<h3>📷 Camera & Sensor Calibration</h3>\n<p>Using <strong>Imatest MTS</strong>, we test:</p>\n<ul><li><strong>Lens distortion</strong></li><li><strong>Sharpness</strong></li><li><strong>Color reproduction</strong></li><li><strong>Low-light performance</strong></li></ul>\n<p>📸 <em>Image: Drone camera testing setup with modular lighting environment</em></p>\n<h2>📘 Case Study: Precision Testing for Agri-Tech Drone</h2>\n<p><strong>Client</strong>: AgriBot Systems Pvt. Ltd. <strong>Use Case</strong>: Agricultural spraying and crop health mapping.</p>\n<h3>📌 Problem:</h3>\n<ul><li><strong>Unstable hover in windy conditions</strong></li><li><strong>Poor thermal sensor accuracy</strong></li><li><strong>Short battery life</strong></li></ul>\n<h3>🛠️ ITC India’s Solution:</h3>\n<ul><li><strong>Wind Tunnel Testing</strong> revealed aerodynamic inefficiencies; redesigned frame for wind resistance.</li><li><strong>Sensor Calibration</strong> corrected false data readings under direct sunlight.</li><li><strong>Thrust Stand Testing</strong> identified inefficient propeller-motor pairing, boosting battery runtime by 25%.</li></ul>\n<h3>✅ Outcome:</h3>\n<p>Drone passed <strong>ASTM F3266</strong>, MIL-STD-810H**, and <strong>ISO 21384-3</strong> tests, earning DGCA certification.</p>\n<h2>🔗 Useful Links</h2>\n<h3>📂 Internal Resources</h3>\n<ul><li><strong>Drone Testing Services</strong> – ITC India</li><li><strong>NABL Accreditation Info</strong></li><li><strong>Schedule a Consultation</strong></li></ul>\n<h3>External References</h3>\n<ul><li><strong>ASTM UAS Standards</strong></li><li><strong>EASA UAS Regulations</strong></li><li><strong>FAA DroneZone</strong></li><li><strong>Imatest for Drones</strong></li><li><strong>WingFlying Thrust Stands</strong></li></ul>\n<h2>Contact ITC India</h2>\n<ul><li><strong>Website:</strong> www.itcindia.org</li><li><strong>Email:</strong> info@itcindia.org</li><li><strong>Phone:</strong> +91 9316473033</li></ul>\n<h2>📈 Conclusion</h2>\n<p>ITC India offers <strong>end-to-end drone testing and certification</strong> services that align with <strong>international standards</strong> such as ASTM, ISO, EASA, and MIL-STD. By ensuring <strong>quality, compliance, and safety</strong>, we empower drone developers and OEMs to <strong>enter global markets with confidence</strong>.</p>",
   "contentSource": "https://www.itcindia.org/drone-testing-services-by-itc-india/",
   "contentImportedAt": "2026-11-29T05:46:55.461Z",
   "wpType": "post",

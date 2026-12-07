@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "REWRITE",
-  "note": "0 / 2 | 121 | no meta, thin | REWRITE – Electrical hub, P14 (full text in Content tab)",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "electrical-testing",
   "path": "/electrical-testing/",
   "source": "https://www.itcindia.org/electrical-testing/",
@@ -23,259 +23,29 @@
   "description": "Electrical testing for appliances, cables, enclosures, switchgear, batteries, motors and lighting to IS and IEC standards.",
   "sections": [
     {
-      "heading": "Electrical testing lab in Mohali, Punjab",
-      "paragraphs": [
-        "ITC India Pvt Ltd runs an NABL-accredited electrical testing lab in Mohali, Punjab, near Chandigarh. Since 2009 we have tested electrical products for manufacturers, importers and exporters: household appliances, cables and wiring accessories, switchgear and enclosures, motors, batteries, solar products, lighting and laboratory equipment.",
-        "Electrical safety testing shows that a product will not give an electric shock, overheat, catch fire or fail dangerously, both in normal use and with a single fault. We test to the Indian (IS) or international (IEC / EN) standard that applies to your product and issue a test report you can use for certification, tenders and buyer approvals."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Electrical safety tests we carry out",
-      "paragraphs": [
-        "The tests depend on the product standard. A typical electrical safety test programme includes:"
-      ],
-      "bullets": [
-        "Dielectric strength (high-voltage) test and insulation resistance",
-        "Leakage current and protective earth continuity",
-        "Temperature rise in normal operation",
-        "Abnormal operation and single-fault conditions",
-        "Endurance and mechanical strength",
-        "Resistance to heat and fire, including glow-wire tests",
-        "Protection against moisture and dust (IP rating)",
-        "Check of markings, instructions and construction"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Household appliances",
-      "paragraphs": [
-        "Appliance safety is tested to the IEC 60335 and IS 302 series. The household page lists irons, washing machines, refrigerators, kitchen machines and the other appliances in that family."
-      ],
-      "bullets": [
-        "<a href=\"/household/\">Household appliance testing</a>",
-        "<a href=\"/iec-60335-1-safety-testing-india/\">IEC 60335-1 general safety requirements</a>",
-        "<a href=\"/electrical-kitchen-machine-testing/\">Testing of electric food mixers and grinders as per IS 4250</a>",
-        "<a href=\"/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/\">Plugs and socket-outlets</a>",
-        "<a href=\"/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/\">Testing of automatic sanitizer dispenser / soap dispenser as per IEC 60335-1</a>",
-        "<a href=\"/washing-machine-safety-testing/\">Washing machine safety testing</a>",
-        "<a href=\"/iec-60335-2-24-safety-testing-india/\">Refrigerator safety testing, IEC 60335-2-24</a>",
-        "<a href=\"/iec-60335-2-3-safety-testing-india/\">Electric iron safety testing</a>",
-        "<a href=\"/iec-60335-2-9-electrical-cooking-appliances-testing/\">Cooking appliance testing, IEC 60335-2-9</a>",
-        "<a href=\"/room-heater-testing/\">Room heater testing</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Cables, glands, trays and enclosures",
-      "paragraphs": [
-        "Cable and enclosure work covers glands, trays, conduits and empty switchgear enclosures, including mechanical load and ingress checks where the standard asks for them."
-      ],
-      "bullets": [
-        "<a href=\"/cable-gland-testing/\">Cable gland testing</a>",
-        "<a href=\"/cable-tray-testing-laboratory/\">Cable tray testing</a>",
-        "<a href=\"/conduit-testing-iec-61386-23/\">Flexible conduit testing, IEC 61386-23</a>",
-        "<a href=\"/iec-62208-testing-empty-enclosures-for-low-voltage-switchgear-and-controlgear-assemblies/\">Empty enclosures, IEC 62208</a>",
-        "<a href=\"/insulation-resistance-test-on-cable-as-per-is-10810/\">Insulation resistance test on cables, IS 10810</a>",
-        "<a href=\"/flexible-cord-testing-iec-60227-1/\">PVC insulated cables, IEC 60227-1</a>",
-        "<a href=\"/flame-testing-on-cable-iec-60332-1-2-iec-60332-1-1/\">Flame test on cables, IEC 60332-1</a>",
-        "<a href=\"/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/\">Switchgear assemblies, IEC 61439-1</a>",
-        "<a href=\"/iec-60947-4-1-low-voltage-switchgear-and-controlgear/\">Contactors and motor starters, IEC 60947-4-1</a>",
-        "<a href=\"/switch-test-as-per-iec-60669-1/\">Switch testing, IEC 60669-1</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Machines, batteries, motors and lighting",
-      "paragraphs": [
-        "The same electrical laboratory also tests machinery electrical equipment, motors, stationary batteries and lighting products."
-      ],
-      "bullets": [
-        "<a href=\"/iec-60204-1-testing/\">IEC 60204-1 machinery electrical equipment</a>",
-        "<a href=\"/electrical-motor-testing-lab/\">Testing of electric motors as per IEC 60034 and IS 325 / IS 996 / IS 9283</a>",
-        "<a href=\"/battery-testing/\">Battery testing</a>",
-        "<a href=\"/electrical-safety-testing-for-lighting-products/\">Testing for lighting products</a>",
-        "<a href=\"/iec-61010-testing-lab/\">Lab and measuring instruments testing</a>",
-        "<a href=\"/electrical-testing-for-automotive-components-2/\">Electrical testing of automotive components</a>",
-        "<a href=\"/testing-of-packing-for-transportations-lithium-ion-batteries/\">Testing of packing for transportation of lithium-ion batteries</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Solar, power and laboratory equipment",
-      "paragraphs": [
-        "The electrical lab also tests solar products, power conversion equipment and electrical equipment used in laboratories."
-      ],
-      "bullets": [
-        "<a href=\"/photovoltatc-pv-modules-testing/\">Photovoltaic (PV) module testing</a>",
-        "<a href=\"/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/\">Solar inverters and power converters, IEC 62109-1 / IS 16221</a>",
-        "<a href=\"/electric-cable-testing-for-photovoltaic-systems/\">Cables for photovoltaic systems</a>",
-        "<a href=\"/solar-fence-energizer-testing/\">Solar fence energizer testing</a>",
-        "<a href=\"/is-8448-automatic-line-voltage-correctorsalvc/\">Automatic line voltage correctors, IS 8448</a>",
-        "<a href=\"/smps-units-and-transformers-for-smps-units-iec-61558-2-16/\">SMPS units and transformers, IEC 61558-2-16</a>",
-        "<a href=\"/iec-61010-1-testing/\">Laboratory and measuring equipment, IEC 61010-1</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Standards we test electrical products to",
-      "paragraphs": [
-        "These are the standards most often used for each product group. Send us your product details if you are not sure which one applies."
-      ],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Product group",
-            "Typical standards"
-          ],
-          "rows": [
-            [
-              "Household and similar appliances",
-              "IEC 60335-1 with the IEC 60335-2-x part for the product; IS 302"
-            ],
-            [
-              "Plugs, sockets and switches",
-              "IEC 60884-1, IEC 60669-1"
-            ],
-            [
-              "Cables and cords",
-              "IEC 60227, IS 694, IS 10810, IEC 60332-1"
-            ],
-            [
-              "Switchgear and enclosures",
-              "IEC 61439-1, IEC 60947 series, IEC 62208"
-            ],
-            [
-              "Machinery electrical equipment",
-              "IEC 60204-1"
-            ],
-            [
-              "Laboratory and measuring equipment",
-              "IEC 61010-1 and IEC 61010-2-x"
-            ],
-            [
-              "Batteries",
-              "IS 1651, IEC 60896, IEC 62133, UN 38.3"
-            ],
-            [
-              "Solar products",
-              "IEC 62109-1, IS 16221"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "How electrical testing works at ITC India",
-      "paragraphs": [
-        "Most electrical testing projects follow these four steps:"
-      ],
-      "bullets": [
-        "Send the product name, model, ratings and target market (or the standard, if you know it).",
-        "We confirm the test scope, the number of samples, the cost and the timeline in a quotation.",
-        "Your samples are tested in our Mohali laboratory by qualified engineers.",
-        "You receive the test report. If a test fails, we explain the clause so you can fix the design and retest."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Electrical testing services",
+      "heading": "",
       "paragraphs": [],
       "bullets": [
-        "<a href=\"/machinery-equipment-testing-2/\">Machinery Equipment Testing</a>",
-        "<a href=\"/ip-testing-laboratory-india/\">IP Testing</a>",
-        "<a href=\"/battery-testing/\">Battery Testing</a>",
-        "<a href=\"/cable-gland-testing/\">Cable Gland Testing</a>",
-        "<a href=\"/cable-tray-testing-laboratory/\">Cable Tray Testing</a>",
-        "<a href=\"/household/\">Household Equipment Testing</a>",
-        "<a href=\"/photovoltatc-pv-modules-testing/\">Photovoltaic Modules Testing</a>",
-        "<a href=\"/iec-61010-testing-lab/\">Lab and Measuring Instruments Testing</a>",
-        "<a href=\"/electrical-safety-testing-for-lighting-products/\">Testing for Lighting Products</a>",
-        "<a href=\"/solar-fence-energizer-testing/\">Solar Fence Energizer Testing</a>",
-        "<a href=\"/electrical-kitchen-machine-testing/\">Testing of Electric Food Mixers & Grinders as per standard IS 4250</a>",
-        "<a href=\"/electrical-motor-testing-lab/\">Testing of Electric Motors as per standard IEC 60034 and IS 325 /IS 996 /IS 9283</a>",
-        "<a href=\"/iec-60204-1-testing/\">IEC 60204-1 Safety of Machinery – Electrical Equipment of Machines</a>",
-        "<a href=\"/electrical-testing-for-automotive-components-2/\">Electrical testing /Fatigue Testing/Perfromance Tetsing of Automotive components /Automotive Luminaries</a>",
-        "<a href=\"/iec-61010-2-051-testing/\">Mixing and Stirring laboratory Equipment Testing as per standard IEC 61010-2-051</a>",
-        "<a href=\"/iec-60335-2-24-safety-testing-india/\">Testing of Commercial Refrigerators & Freezers 60035-2-24</a>",
-        "<a href=\"/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/\">Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1</a>",
-        "<a href=\"/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/\">Plugs and socket testing Lab</a>",
-        "<a href=\"/testing-of-packing-for-transportations-lithium-ion-batteries/\">Testing of Packing for Transportations Lithium ion Batteries</a>"
+        "Machinery Equipment Testing",
+        "IP Testing",
+        "Battery Testing",
+        "Cable Gland Testing",
+        "Cable Tray Testing",
+        "Household Equipment Testing",
+        "Photovoltaic Modules Testing",
+        "Lab and Measuring Instruments Testing",
+        "Testing for Lighting Products",
+        "Solar Fence Energizer Testing",
+        "Testing of Electric Food Mixers & Grinders as per standard IS 4250",
+        "Testing of Electric Motors as per standard IEC 60034 and IS 325 /IS 996 /IS 9283",
+        "IEC 60204-1 Safety of Machinery – Electrical Equipment of Machines",
+        "Electrical testing /Fatigue Testing/Perfromance Tetsing of Automotive components /Automotive Luminaries",
+        "Mixing and Stirring laboratory Equipment Testing as per standard IEC 61010-2-051",
+        "Testing of Commercial Refrigerators & Freezers 60035-2-24",
+        "Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1",
+        "Plugs and socket testing Lab",
+        "Testing of Packing for Transportations Lithium ion Batteries"
       ],
-      "bulletsAs": "h3",
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Related testing services",
-      "paragraphs": [
-        "Many electrical products also need EMC, environmental or IP testing. These services are in the same laboratory:"
-      ],
-      "bullets": [
-        "<a href=\"/electronic-testing/\">Electronic product testing</a>",
-        "<a href=\"/emc-emi-testing/\">EMC / EMI testing</a>",
-        "<a href=\"/environmental-testing-services/\">Environmental testing</a>",
-        "<a href=\"/ip-testing-laboratory-india/\">IP (ingress protection) testing</a>",
-        "<a href=\"/photometry-testing/\">Photometry testing for lighting</a>",
-        "<a href=\"/mechanical-testing/\">Mechanical testing</a>",
-        "<a href=\"/calibration-services/\">Calibration services</a>",
-        "<a href=\"/nabl-scope-certificate-india/\">NABL scope and certificates</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What is electrical testing?",
-      "paragraphs": [
-        "Electrical testing checks that an electrical product is safe and performs as intended. In a testing laboratory it usually means type testing a sample against a safety standard such as IEC 60335 or IEC 61010: insulation, leakage current, earthing, temperature rise and behaviour under fault conditions."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Is ITC India an NABL-accredited electrical testing laboratory?",
-      "paragraphs": [
-        "Yes. ITC India's electrical testing laboratory in Mohali is accredited by NABL. The accredited tests and standards are listed in our <a href=\"/nabl-scope-certificate-india/\">NABL scope</a>."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What do I need to send for an electrical testing quotation?",
-      "paragraphs": [
-        "Send the product name and model, electrical ratings, a datasheet or photos, the target market or standard, and the number of models. We reply with the scope, the number of samples needed, the cost and the timeline."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Do you test electrical products for export?",
-      "paragraphs": [
-        "Yes. Besides Indian (IS) standards we test to IEC and EN standards used in export markets such as the European Union and the Gulf countries, for example for <a href=\"/g-mark-certification/\">G Mark certification</a>."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Where is your electrical testing lab?",
-      "paragraphs": [
-        "Our laboratory is at Plot No. 146, JLPL Industrial Area, Sector 82, Mohali, Punjab 160062, about 15 km from Chandigarh. Call +91 93164 73033 or email info@itcindia.org."
-      ],
-      "bullets": [],
       "tables": [],
       "images": []
     }
@@ -310,5 +80,6 @@
   "datePublished": "2018-07-20T04:31:44+00:00",
   "dateModified": "2020-04-28T07:20:03+00:00",
   "heroAlt": "Electrical safety testing at ITC India – Electrical Testing Services",
-  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept.",
+  "contentHtml": "<ul><li><strong>Machinery Equipment Testing</strong></li><li><strong>IP Testing</strong></li><li><strong>Battery Testing</strong></li><li><strong>Cable Gland Testing</strong></li><li><strong>Cable Tray Testing</strong></li><li><strong>Household Equipment Testing</strong></li><li><strong>Photovoltaic Modules Testing</strong></li><li><strong>Lab and Measuring Instruments Testing</strong></li><li><strong>Testing for Lighting Products</strong></li><li><strong>Solar Fence Energizer Testing</strong></li><li><strong>Testing of Electric Food Mixers & Grinders as per standard IS 4250</strong></li><li><strong>Testing of Electric Motors as per standard IEC 60034 and IS 325 /IS 996 /IS 9283</strong></li><li><strong>IEC 60204-1 Safety of Machinery</strong> – Electrical Equipment of Machines</li><li><strong>Electrical testing /Fatigue Testing/Perfromance Tetsing of Automotive components /Automotive Luminaries</strong></li><li><strong>Mixing and Stirring laboratory Equipment Testing as per standard IEC 61010-2-051</strong></li><li><strong>Testing of Commercial Refrigerators & Freezers 60035-2-24</strong></li><li><strong>Testing of Automatic Sanitizer Dispenser/Soap Dispenser as per IEC 60335-1</strong></li><li><strong>Plugs and socket testing Lab</strong></li><li><strong>Testing of Packing for Transportations Lithium ion Batteries</strong></li></ul>"
 }

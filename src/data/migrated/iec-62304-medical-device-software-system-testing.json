@@ -13,7 +13,7 @@
   ],
   "category": "medical",
   "action": "KEEP",
-  "note": "0 / 19 | 746 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-62304-medical-device-software-system-testing",
   "path": "/iec-62304-medical-device-software-system-testing/",
   "source": "https://www.itcindia.org/iec-62304-medical-device-software-system-testing/",
@@ -23,7 +23,7 @@
   "description": "IEC 62304 is the international standard for medical device software development, and it provides guidance on how to carry out system testing.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "System testing is a vital part of developing any medical device software. This process helps to ensure that the software meets all the necessary safety and performance requirements.",
         "IEC 62304 is the international standard for medical device software development, and it provides guidance on how to carry out system testing.",
@@ -37,38 +37,67 @@
       "heading": "What is IEC 62304 medical device software?",
       "paragraphs": [
         "IEC 62304 medical device software System Testing is an international standard for the software development of medical devices. It was developed by the International Electrotechnical Commission (IEC) and published in 2006.",
-        "The standard covers the software life cycle from requirements gathering to maintenance and support. IEC 62304 defines four levels of risk, with Level 1 being the highest and Level 4 being the lowest. Medical device software must be developed in accordance with the risk level assigned to it.",
-        "For example, Level 1 software must be designed and tested to a higher level of rigor than Level 4 software. The standard also contains guidance on how to select an appropriate development methodology and testing approach for each risk level.",
+        "The standard covers the software life cycle from requirements gathering to maintenance and support.",
+        "IEC 62304 defines four levels of risk, with Level 1 being the highest and Level 4 being the lowest. Medical device software must be developed in accordance with the risk level assigned to it.",
+        "For example, Level 1 software must be designed and tested to a higher level of rigor than Level 4 software.",
+        "The standard also contains guidance on how to select an appropriate development methodology and testing approach for each risk level.",
         "IEC 62304 can be used by any type of medical device, including diagnostic, therapeutic, and monitoring devices."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-62304-medical-device-software-system-testing/59f9e10f8ece.jpg",
+          "alt": "IEC 62304 medical device software System Testing"
+        }
+      ]
     },
     {
       "heading": "What are the benefits of IEC 62304 medical device software System Testing?",
       "paragraphs": [
-        "IEC 62304 medical device software System Testing can have many benefits, including: -Ensuring safety and efficacy of the device -Detecting errors and potential problems early on -Improving the overall quality of the software -Reducing development costs by finding issues sooner System testing is an essential part of developing safe and effective medical devices. By catching errors and potential problems early on, it can save time and money in the long run."
+        "IEC 62304 medical device software System Testing can have many benefits, including:",
+        "System testing is an essential part of developing safe and effective medical devices. By catching errors and potential problems early on, it can save time and money in the long run."
       ],
-      "bullets": [],
+      "bullets": [
+        "Ensuring safety and efficacy of the device",
+        "Detecting errors and potential problems early on",
+        "Improving the overall quality of the software",
+        "Reducing development costs by finding issues sooner"
+      ],
       "tables": [],
       "images": []
     },
     {
       "heading": "What are the different types of system tests?",
       "paragraphs": [
-        "IEC 62304 medical device software System Testing is a process of verifying the functionality of a medical device software system. There are four different types of system tests: -Integration testing: This type of testing verifies that the various components of the system work together as intended. -Functional testing: This type of testing verifies that the system performs its intended functions. -Usability testing: This type of testing assesses how easy it is to use the system. -Performance testing: This type of testing assesses how well the system performs under different conditions."
+        "IEC 62304 medical device software System Testing is a process of verifying the functionality of a medical device software system. There are four different types of system tests:"
       ],
-      "bullets": [],
+      "bullets": [
+        "Integration testing: This type of testing verifies that the various components of the system work together as intended.",
+        "Functional testing: This type of testing verifies that the system performs its intended functions.",
+        "Usability testing: This type of testing assesses how easy it is to use the system.",
+        "Performance testing: This type of testing assesses how well the system performs under different conditions."
+      ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-62304-medical-device-software-system-testing/bbb01f483111.jpg",
+          "alt": "IEC 62304 medical device software System Testing"
+        }
+      ]
     },
     {
       "heading": "How to properly conduct system tests on medical device software?",
       "paragraphs": [
-        "1. How to properly conduct system tests on medical device software? System testing of medical device software is important to ensure the safety and effectiveness of the software.",
-        "There are specific guidelines that should be followed when conducting system tests on medical device software. These guidelines are set forth by the International Electrotechnical Commission (IEC). The IEC has established a standard for system testing of medical device software, IEC 62304. This standard provides guidance on how to conduct system tests and includes a list of required test cases.",
-        "Following this standard will help to ensure that your system tests are thorough and complete. In addition to following the IEC 62304 standard, there are other best practices that should be followed when conducting system tests on medical device software. These best practices include: 1) Creating a comprehensive test plan: A comprehensive test plan should be created before any testing is conducted. This plan should detail all aspects of the testing process, including what types of tests will be conducted, who will be responsible for each test, and how the results will be documented and tracked. 2) Conducting risk-based testing: Not all aspects of the medical device software need to be tested in every system test. Testing should be based on risk, with more critical areas of the software being tested more thoroughly than less critical areas. 3) Selecting an appropriate testing methodology: There are many different methodologies that can be used for conducting system tests. The methodology"
+        "1. How to properly conduct system tests on medical device software?",
+        "System testing of medical device software is important to ensure the safety and effectiveness of the software.",
+        "There are specific guidelines that should be followed when conducting system tests on medical device software. These guidelines are set forth by the International Electrotechnical Commission (IEC).",
+        "The IEC has established a standard for system testing of medical device software, IEC 62304. This standard provides guidance on how to conduct system tests and includes a list of required test cases.",
+        "Following this standard will help to ensure that your system tests are thorough and complete.",
+        "In addition to following the IEC 62304 standard, there are other best practices that should be followed when conducting system tests on medical device software. These best practices include:",
+        "1) Creating a comprehensive test plan: A comprehensive test plan should be created before any testing is conducted. This plan should detail all aspects of the testing process, including what types of tests will be conducted, who will be responsible for each test, and how the results will be documented and tracked.",
+        "2) Conducting risk-based testing: Not all aspects of the medical device software need to be tested in every system test. Testing should be based on risk, with more critical areas of the software being tested more thoroughly than less critical areas.",
+        "3) Selecting an appropriate testing methodology: There are many different methodologies that can be used for conducting system tests. The methodology"
       ],
       "bullets": [],
       "tables": [],
@@ -83,35 +112,40 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-62304-medical-device-software-system-testing/ea16cd8d726a.jpg",
+          "alt": "IEC 62304 medical device software System Testing"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/912dd9eb8e81.jpg",
-      "alt": "Bedside patient monitor screen displaying vital sign readings"
+      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/59f9e10f8ece.jpg",
+      "alt": "IEC 62304 medical device software System Testing"
     },
     {
-      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/97abca924830.jpg",
-      "alt": "Software-controlled medical device display in an operating theatre during surgery"
+      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/bbb01f483111.jpg",
+      "alt": "IEC 62304 medical device software System Testing"
     },
     {
-      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/2f961e6ef739.jpg",
-      "alt": "Clinical laboratory with automated analysers that run on IEC 62304 medical device software"
+      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/ea16cd8d726a.jpg",
+      "alt": "IEC 62304 medical device software System Testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/912dd9eb8e81.jpg",
-      "alt": "Bedside patient monitor screen displaying vital sign readings"
+      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/59f9e10f8ece.jpg",
+      "alt": "IEC 62304 medical device software System Testing"
     },
     {
-      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/97abca924830.jpg",
-      "alt": "Software-controlled medical device display in an operating theatre during surgery"
+      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/bbb01f483111.jpg",
+      "alt": "IEC 62304 medical device software System Testing"
     },
     {
-      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/2f961e6ef739.jpg",
-      "alt": "Clinical laboratory with automated analysers that run on IEC 62304 medical device software"
+      "src": "/images/migrated/iec-62304-medical-device-software-system-testing/ea16cd8d726a.jpg",
+      "alt": "IEC 62304 medical device software System Testing"
     }
   ],
   "relatedLinks": [
@@ -224,5 +258,6 @@
   "ogImage": "/og/iec-62304-medical-device-software-system-testing.jpg",
   "heroAlt": "Medical device module wired to a software test interface for IEC 62304 system testing",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>System testing is a vital part of developing any medical device software. This process helps to ensure that the software meets all the necessary safety and performance requirements.</p>\n<p>IEC 62304 is the international standard for medical device software development, and it provides guidance on how to carry out system testing.</p>\n<p>In this blog post, we will explore what IEC 62304 says about system testing, and how you can ensure your software meets the standards.</p>\n<h2>What is IEC 62304 medical device software?</h2>\n<p>IEC 62304 medical device software System Testing is an international standard for the software development of medical devices. It was developed by the International Electrotechnical Commission (IEC) and published in 2006.</p>\n<p>The standard covers the software life cycle from requirements gathering to maintenance and support.</p>\n<p>IEC 62304 defines four levels of risk, with Level 1 being the highest and Level 4 being the lowest. Medical device software must be developed in accordance with the risk level assigned to it.</p>\n<p>For example, Level 1 software must be designed and tested to a higher level of rigor than Level 4 software.</p>\n<p>The standard also contains guidance on how to select an appropriate development methodology and testing approach for each risk level.</p>\n<p>IEC 62304 can be used by any type of medical device, including diagnostic, therapeutic, and monitoring devices.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-62304-medical-device-software-system-testing/59f9e10f8ece.jpg\" alt=\"IEC 62304 medical device software System Testing\" /><figcaption>IEC 62304 medical device software System Testing</figcaption></figure>\n<h2>What are the benefits of IEC 62304 medical device software System Testing?</h2>\n<p>IEC 62304 medical device software System Testing can have many benefits, including:</p>\n<ul><li><strong>Ensuring safety and efficacy of the device</strong></li><li><strong>Detecting errors and potential problems early on</strong></li><li><strong>Improving the overall quality of the software</strong></li><li><strong>Reducing development costs by finding issues sooner</strong></li></ul>\n<p>System testing is an essential part of developing safe and effective medical devices. By catching errors and potential problems early on, it can save time and money in the long run.</p>\n<h2>What are the different types of system tests?</h2>\n<p>IEC 62304 <a href=\"https://tateeda.com/blog/medical-software-testing-and-quality-assurance-in-medicine\">medical device software System</a> Testing is a process of verifying the functionality of a medical device software system. There are four different types of system tests:</p>\n<ul><li><strong>Integration testing: This type of testing verifies that the various components of the system work together as intended.</strong></li><li><strong>Functional testing: This type of testing verifies that the system performs its intended functions.</strong></li><li><strong>Usability testing: This type of testing assesses how easy it is to use the system.</strong></li><li><strong>Performance testing: This type of testing assesses how well the system performs under different conditions.</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-62304-medical-device-software-system-testing/bbb01f483111.jpg\" alt=\"IEC 62304 medical device software System Testing\" /><figcaption>medical device software System</figcaption></figure>\n<h2>How to properly conduct system tests on medical device software?</h2>\n<p>1. How to properly conduct system tests on medical device software?</p>\n<p>System testing of medical device software is important to ensure the safety and effectiveness of the software.</p>\n<p>There are specific guidelines that should be followed when conducting system tests on medical device software. These guidelines are set forth by the International Electrotechnical Commission (IEC).</p>\n<p>The IEC has established a standard for system testing of medical device software, IEC 62304. This standard provides guidance on how to conduct system tests and includes a list of required test cases.</p>\n<p>Following this standard will help to ensure that your system tests are thorough and complete.</p>\n<p>In addition to following the IEC 62304 standard, there are other best practices that should be followed when conducting system tests on medical device software. These best practices include:</p>\n<p><strong>1) Creating a comprehensive test plan:</strong> A comprehensive test plan should be created before any testing is conducted. This plan should detail all aspects of the testing process, including what types of tests will be conducted, who will be responsible for each test, and how the results will be documented and tracked.</p>\n<p><strong>2) Conducting risk-based testing:</strong> Not all aspects of the medical device software need to be tested in every system test. Testing should be based on risk, with more critical areas of the software being tested more thoroughly than less critical areas.</p>\n<p><strong>3) Selecting an appropriate testing methodology</strong>: There are many different methodologies that can be used for conducting system tests. The methodology</p>\n<h2>Conclusion</h2>\n<p>After reading this article on IEC 62304 medical device software system testing, you should have a good understanding of what it is and why it’s important.</p>\n<p>System testing is essential to ensure that medical devices are safe and effective, and IEC 62304 provides a framework for how to conduct these tests.</p>\n<p>If you’re responsible for testing medical device software be sure to familiarize yourself with IEC 62304 so that you can properly assess the safety and efficacy of the products you’re testing.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-62304-medical-device-software-system-testing/ea16cd8d726a.jpg\" alt=\"IEC 62304 medical device software System Testing\" /><figcaption>medical device software System Testing</figcaption></figure>"
 }

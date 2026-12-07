@@ -18,8 +18,8 @@
     "/images/page-sections/electrical-surgical-unit-esu-s12.webp"
   ],
   "category": "electrical",
-  "action": "FIX_TITLE",
-  "note": "622 | no meta, title ends \" 1\" | FIX TITLE + add meta",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "electrical-surgical-unit-esu",
   "path": "/electrical-surgical-unit-esu/",
   "source": "https://www.itcindia.org/electrical-surgical-unit-esu/",
@@ -29,30 +29,19 @@
   "description": "By ITC India – Ensuring Compliance, Performance & Patient Safety📍 Mohali, Punjab | 📧 info@itcindia.org | 📞 +91-9316473033Website: www.itcindia.org Thank you for reading this post, don't forget to subscribe! Regular testing of Electrosurgical Units isn’t just about ticking a compliance box. It’s about saving lives, protecting patients, and ensuring surgical excellence. At ITC India, we…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
-        "By ITC India – Ensuring Compliance, Performance &amp; Patient Safety 📍 Mohali, Punjab | 📧 info@itcindia.org | 📞 +91-9316473033 Website: <a href=\"/\">www.itcindia.org</a>",
+        "By ITC India – Ensuring Compliance, Performance & Patient Safety 📍 Mohali, Punjab | info@itcindia.org | +91-9316473033 Website: www.itcindia.org",
         "Regular testing of Electrosurgical Units isn’t just about ticking a compliance box. It’s about saving lives, protecting patients, and ensuring surgical excellence. At ITC India, we combine top-tier analyzers with expert biomedical engineers to deliver trustworthy, traceable, and timely results.Electrical Surgical Unit (ESU) Testing Services IEC 60601-2-2 Standard"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "🔗 Internal & External Links",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
-      "heading": "⚙️ Why Choose ITC India for ESU Testing?",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
+      "images": [
+        {
+          "src": "/images/migrated/electrical-surgical-unit-esu/d7f7f2e101dd.jpg",
+          "alt": "electrical-surgical-unit-esu"
+        }
+      ]
     },
     {
       "heading": "🔍 What is Electrical Surgical Unit Testing?",
@@ -60,23 +49,39 @@
         "An Electrosurgical Unit (ESU) is a critical device used in modern surgeries to cut tissue or coagulate bleeding using high-frequency electric currents. Proper testing of these units is vital for clinical safety, regulatory compliance, and device performance.",
         "At ITC India, we offer comprehensive ESU in accordance with IEC 60601-2-2, ensuring that each device meets international safety and performance standards. Electrical Surgical Unit (ESU) Testing Services"
       ],
-      "bullets": [
-        "NABL-Accredited Lab"
-      ],
+      "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/electrical-surgical-unit-esu/6c1f4b4be7f4.jpg",
+          "alt": "electrical-surgical-unit-esu"
+        },
+        {
+          "src": "/images/migrated/electrical-surgical-unit-esu/7dff5884b54b.jpg",
+          "alt": "electrical-surgical-unit-esu"
+        }
+      ],
+      "level": 3
     },
     {
-      "heading": "Based in Mohali, Punjab",
+      "heading": "⚙️ Why Choose ITC India for ESU Testing?",
       "paragraphs": [],
       "bullets": [
+        "NABL-Accredited Lab",
+        "Based in Mohali, Punjab",
         "On-site and off-site testing support",
         "Latest calibrated test equipment",
         "Fast turnaround and technical support",
         "Detailed compliance reports for CE marking, CDSCO, and FDA submissions. Electrical Surgical Unit (ESU) Testing Services"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/electrical-surgical-unit-esu/548e65cfa934.jpg",
+          "alt": "electrical-surgical-unit-esu"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "🔬 Key Tests Conducted on Electrosurgical Units",
@@ -84,58 +89,22 @@
         "We follow IEC 60601-2-2 and IEC 60601-1 for device-specific and general safety testing."
       ],
       "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Test Type",
-            "Description"
-          ],
-          "rows": [
-            [
-              "High-Frequency Leakage Current",
-              "Ensures patient safety from unintended current"
-            ],
-            [
-              "Output Power Testing",
-              "Confirms power output within acceptable tolerance"
-            ],
-            [
-              "Crest Factor & Waveform",
-              "Evaluates the shape and peak of the output wave"
-            ],
-            [
-              "Monopolar & Bipolar Mode Verification",
-              "Verifies mode functions for precision surgery"
-            ],
-            [
-              "Neutral Electrode Safety",
-              "Tests contact quality monitoring for burns risk"
-            ],
-            [
-              "EMI/EMC Tests",
-              "Ensures electromagnetic compatibility with other equipment"
-            ],
-            [
-              "Earth Continuity & Isolation",
-              "Electrical grounding verification for safety"
-            ]
-          ]
-        }
-      ],
-      "images": []
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🛠️ How It Works- Electrical Surgical Unit (ESU) Testing Services",
       "paragraphs": [],
       "bullets": [
-        "Connection Setup: The active output from the ESU is connected to a dummy load, simulating tissue resistance.",
-        "Monitoring Neutral Electrode: The return (neutral) electrode is connected to monitor unintended leakage.",
+        "Connection Setup:The active output from the ESU is connected to a dummy load, simulating tissue resistance.",
+        "Monitoring Neutral Electrode:The return (neutral) electrode is connected to monitor unintended leakage.",
         "Analyzer Testing: Fluke QA-ES III Analyzer, to measure leakage current from the active and neutral lines.",
-        "Compliance Validation: We validate that measured leakage is within IEC 60601-2-2 standards:Max active HF leakage: < 150 mA",
-        "Max return electrode HF leakage: < 10 mA"
+        "Compliance Validation:We validate that measured leakage is within IEC 60601-2-2 standards:Max active HF leakage: < 150 mAMax return electrode HF leakage: < 10 mA"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "✅ Why This Test is Critical Electrical Surgical Unit (ESU) Testing Services",
@@ -146,7 +115,8 @@
         "Highlights potential degradation in insulation or neutral electrode detection systems over time."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🔗 Learn More & Enhance Your Testing",
@@ -156,7 +126,8 @@
         "For detailed guidance on analyser setup and load selection, refer to the ESU analyzer manual in “ESU‑2300 user guide” section “Operational Testing – RF Leakage” .Electrical Surgical Unit (ESU) Testing Services"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🖼️ Equipment Used for Testing",
@@ -165,7 +136,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🎯 Applications & Beneficiaries",
@@ -177,73 +149,83 @@
         "Clinical Engineers & Technicians"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "🛠️ Standards We Follow",
-      "paragraphs": [],
-      "bullets": [
-        "IEC 60601-1: General Requirements for Medical Electrical Equipment",
-        "IEC 60601-2-2: Particular Requirements for High-Frequency Surgical Equipment"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "ISO 13485 & MDR Guidelines for Quality Compliance",
       "paragraphs": [
         "For detailed information on standards, visit the IEC Standards Portal."
       ],
-      "bullets": [],
+      "bullets": [
+        "IEC 60601-1: General Requirements for Medical Electrical Equipment",
+        "IEC 60601-2-2: Particular Requirements for High-Frequency Surgical Equipment",
+        "ISO 13485 & MDR Guidelines for Quality Compliance"
+      ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "🔗 Internal & External Links",
+      "paragraphs": [],
+      "bullets": [
+        "✅ Infusion Pump Testing – ITC India",
+        "✅ Spectrometer Calibration – ITC India",
+        "IEC 60601-2-2 Standard Overview",
+        "FDA Electrosurgical Guidance",
+        "CDSCO Medical Device Testing Guide"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "📄 Request a Quote or Schedule Testing",
       "paragraphs": [
         "If you manufacture, distribute, or maintain electrosurgical equipment, it’s critical to test and certify each device. ITC India provides full-service ESU testing, from design validation to pre-market compliance.",
-        "📞 Call Now: +91-9316473033 📧 Email: info@itcindia.org 🌐 Visit: <a href=\"/\">www.itcindia.org</a>",
-        "🧪 “Precision testing today ensures safe surgeries tomorrow.”"
+        "Call Now: +91-9316473033 Email: info@itcindia.org Visit: www.itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/17dd88a0c1ee.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/electrical-surgical-unit-esu/d7f7f2e101dd.jpg",
+      "alt": "electrical-surgical-unit-esu"
     },
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/7e5b3a721169.jpg",
-      "alt": ""
+      "src": "/images/migrated/electrical-surgical-unit-esu/6c1f4b4be7f4.jpg",
+      "alt": "electrical-surgical-unit-esu"
     },
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/7501183129f7.jpg",
-      "alt": "Technician holding test leads in front of an electrosurgical unit analyser"
+      "src": "/images/migrated/electrical-surgical-unit-esu/7dff5884b54b.jpg",
+      "alt": "electrical-surgical-unit-esu"
     },
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/a0a4a150cb29.jpg",
-      "alt": "Engineer operating an electrosurgical analyser with connected test leads"
+      "src": "/images/migrated/electrical-surgical-unit-esu/548e65cfa934.jpg",
+      "alt": "electrical-surgical-unit-esu"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/17dd88a0c1ee.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/electrical-surgical-unit-esu/d7f7f2e101dd.jpg",
+      "alt": "electrical-surgical-unit-esu"
     },
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/7e5b3a721169.jpg",
-      "alt": ""
+      "src": "/images/migrated/electrical-surgical-unit-esu/6c1f4b4be7f4.jpg",
+      "alt": "electrical-surgical-unit-esu"
     },
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/7501183129f7.jpg",
-      "alt": "Technician holding test leads in front of an electrosurgical unit analyser"
+      "src": "/images/migrated/electrical-surgical-unit-esu/7dff5884b54b.jpg",
+      "alt": "electrical-surgical-unit-esu"
     },
     {
-      "src": "/images/migrated/electrical-surgical-unit-esu/a0a4a150cb29.jpg",
-      "alt": "Engineer operating an electrosurgical analyser with connected test leads"
+      "src": "/images/migrated/electrical-surgical-unit-esu/548e65cfa934.jpg",
+      "alt": "electrical-surgical-unit-esu"
     }
   ],
   "relatedLinks": [],
@@ -257,5 +239,6 @@
   "datePublished": "2025-07-04T06:51:58+00:00",
   "dateModified": "2025-07-04T07:02:57+00:00",
   "ogImage": "/wp-content/uploads/2025/07/4-1024x624.webp",
-  "heroAlt": "Electrosurgical unit output test – Electrical Surgical Unit (ESU)"
+  "heroAlt": "Electrosurgical unit output test – Electrical Surgical Unit (ESU)",
+  "contentHtml": "<p><strong>By ITC India – Ensuring Compliance, Performance &amp; Patient Safety</strong> 📍 Mohali, Punjab | <a>info@itcindia.org</a> | +91-9316473033 Website: <a class=\"\" href=\"https://www.itcindia.org\">www.itcindia.org</a></p>\n<p>Regular testing of Electrosurgical Units isn’t just about ticking a compliance box. It’s about <strong>saving lives</strong>, <strong>protecting patients</strong>, and <strong>ensuring surgical excellence</strong>. At ITC India, we combine top-tier analyzers with expert biomedical engineers to deliver <strong>trustworthy, traceable, and timely results</strong>.Electrical Surgical Unit (ESU) Testing Services <a>IEC 60601-2-2 Standar</a>d</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electrical-surgical-unit-esu/d7f7f2e101dd.jpg\" alt=\"electrical-surgical-unit-esu\" /><figcaption>electrical-surgical-unit-esu</figcaption></figure>\n<h3>🔍 What is Electrical Surgical Unit Testing?</h3>\n<p>An <strong>Electrosurgical Unit (ESU)</strong> is a critical device used in modern surgeries to cut tissue or coagulate bleeding using high-frequency electric currents. Proper testing of these units is vital for <strong>clinical safety</strong>, <strong>regulatory compliance</strong>, and <strong>device performance</strong>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electrical-surgical-unit-esu/6c1f4b4be7f4.jpg\" alt=\"electrical-surgical-unit-esu\" /><figcaption>electrical-surgical-unit-esu</figcaption></figure>\n<p>At <strong>ITC India</strong>, we offer <strong>comprehensive E</strong>SU in accordance with IEC 60601-2-2, ensuring that each device meets international safety and performance standards. Electrical Surgical Unit (ESU) Testing Services</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electrical-surgical-unit-esu/7dff5884b54b.jpg\" alt=\"electrical-surgical-unit-esu\" /><figcaption>electrical-surgical-unit-esu</figcaption></figure>\n<h3>⚙️ Why Choose ITC India for ESU Testing?</h3>\n<ul><li><strong>NABL-Accredited Lab</strong></li><li>Based in <strong>Mohali, Punjab</strong></li><li><strong>On-site and off-site testing support</strong></li><li><strong>Latest calibrated test equipment</strong></li><li><strong>Fast turnaround and technical support</strong></li><li><strong>Detailed compliance reports for CE marking, CDSCO, and FDA submissions. Electrical Surgical Unit (ESU) Testing Services</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electrical-surgical-unit-esu/548e65cfa934.jpg\" alt=\"electrical-surgical-unit-esu\" /><figcaption>electrical-surgical-unit-esu</figcaption></figure>\n<h3>🔬 Key Tests Conducted on Electrosurgical Units</h3>\n<p>We follow <strong>IEC 60601-2-2</strong> and <strong>IEC 60601-1</strong> for device-specific and general safety testing.</p>\n<h3>🛠️ How It Works- Electrical Surgical Unit (ESU) Testing Services</h3>\n<ol><li><strong>Connection Setup</strong>:<br>The <strong>active output</strong> from the ESU is connected to a <strong>dummy load</strong>, simulating tissue resistance.</li><li><strong>Monitoring Neutral Electrode</strong>:<br>The <strong>return (neutral) electrode</strong> is connected to monitor unintended leakage.</li><li><strong>Analyzer Testing</strong>:<br> <strong>Fluke QA-ES III Analyzer</strong>, to measure <strong>leakage current</strong> from the active and neutral lines.</li><li><strong>Compliance Validation</strong>:<br>We validate that measured leakage is within IEC 60601-2-2 standards:<ul><li>Max active HF leakage: <strong>&lt; 150 mA</strong></li><li>Max return electrode HF leakage: <strong>&lt; 10 mA</strong></li></ul></li></ol>\n<h3>✅ Why This Test is Critical Electrical Surgical Unit (ESU) Testing Services</h3>\n<ul><li>Ensures <strong>patient safety</strong> by verifying no excessive RF currents pass through unintended paths.</li><li>Verifies <strong>compliance with IEC 60601‑2‑2 standards</strong>, essential for CE, FDA, and CDSCO certifications.</li><li>Highlights potential <strong>degradation</strong> in insulation or neutral electrode detection systems over time.</li></ul>\n<h3>🔗 Learn More & Enhance Your Testing</h3>\n<ul><li>Check Fluke’s <em>Next Level Electrosurgery Testing</em> resource on accurate, safe connections <a href=\"https://www.rigelmedical.com/products/electrosurgery/?utm_source=chatgpt.com\" target=\"_blank\" rel=\"noreferrer noopener\">rigelmedical.com+1flukebiomedical.com+1</a><a href=\"https://www.medicalexpo.com/prod/rigel-medical/product-78424-629333.html?utm_source=chatgpt.com\" target=\"_blank\" rel=\"noreferrer noopener\">desmitmedical.com+3medicalexpo.com+3rigelmedical.com+3</a><a href=\"https://www.flukebiomedical.com/resource/video/next-level-electrosurgery-testing?utm_source=chatgpt.com\" target=\"_blank\" rel=\"noreferrer noopener\">documents.cdn.ifixit.com+4flukebiomedical.com+4rigelmedical.com+4</a>.</li><li>For detailed guidance on analyser setup and load selection, refer to the <em>ESU analyzer manual</em> in “ESU‑2300 user guide” section “Operational Testing – RF Leakage” .Electrical Surgical Unit (ESU) Testing Services</li></ul>\n<h3>🖼️ Equipment Used for Testing</h3>\n<p><strong>Visual Description of Setup</strong>: A test lab setup includes the <strong>Fluke QA-ESIII Electrosurgical Analyzer</strong>, <strong>isolation transformer</strong>, <strong>IEC-standard dummy loads</strong>, and <strong>oscilloscopes</strong>. Our engineers wear <strong>anti-static gear</strong> and use <strong>calibrated probes</strong> to ensure accurate measurements. Electrical Surgical Unit (ESU) Testing Services</p>\n<h3>🎯 Applications & Beneficiaries</h3>\n<ul><li><strong>Hospitals &amp; Surgical Centers</strong></li><li><strong>Medical Device Manufacturers</strong></li><li><strong>Importers &amp; Distributors (CDSCO/CE)</strong></li><li><strong>Clinical Engineers &amp; Technicians</strong></li></ul>\n<h3>🛠️ Standards We Follow</h3>\n<ul><li><strong>IEC 60601-1:</strong> General Requirements for Medical Electrical Equipment</li><li><strong>IEC 60601-2-2:</strong> Particular Requirements for High-Frequency Surgical Equipment</li><li><strong>ISO 13485 & MDR Guidelines for Quality Compliance</strong></li></ul>\n<p>For detailed information on standards, visit the <a>IEC Standards Portal</a>.</p>\n<h3>🔗 Internal & External Links</h3>\n<ul><li><strong>✅ Infusion Pump Testing</strong> – ITC India</li><li><strong>✅ Spectrometer Calibration</strong> – ITC India</li><li><strong>IEC 60601-2-2 Standard Overview</strong></li><li><strong>FDA Electrosurgical Guidance</strong></li><li><strong>CDSCO Medical Device Testing Guide</strong></li></ul>\n<h3>📄 Request a Quote or Schedule Testing</h3>\n<p>If you manufacture, distribute, or maintain electrosurgical equipment, it’s critical to <strong>test and certify</strong> each device. ITC India provides full-service <strong>ESU testing</strong>, from <strong>design validation</strong> to <strong>pre-market compliance</strong>.</p>\n<p><strong>Call Now</strong>: +91-9316473033 <strong>Email</strong>: <a>info@itcindia.org</a> <strong>Visit</strong>: <a class=\"\" href=\"https://www.itcindia.org\">www.itcindia.org</a></p>"
 }

@@ -12,8 +12,8 @@
     "/images/page-sections/batteries-for-portable-products-testing-lab-is-16046-iec-62133-s6.webp"
   ],
   "category": "battery",
-  "action": "EXPAND",
-  "note": "21 / 8 | 112 | no meta, long title, thin, few links | EXPAND – P7 (new sections in Content tab)",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "batteries-for-portable-products-testing-lab-is-16046-iec-62133",
   "path": "/batteries-for-portable-products-testing-lab-is-16046-iec-62133/",
   "source": "https://www.itcindia.org/batteries-for-portable-products-testing-lab-is-16046-iec-62133/",
@@ -23,106 +23,61 @@
   "description": "Why necessary:Thank you for reading this post, don't forget to subscribe! Portable products have chargeable batteries like laptop, power banks, cameras, mobile phones etc which have many risks and foreseeable misuse for overcome of these risks and misuses testing is necessary as per IEC 62133/IS 16046. Scope: IEC 62133/IS 16046 specifies requirements and tests for…Read More+",
   "sections": [
     {
-      "heading": "Why necessary",
+      "heading": "",
       "paragraphs": [
+        "Why necessary:",
         "Portable products have chargeable batteries like laptop, power banks, cameras, mobile phones etc which have many risks and foreseeable misuse for overcome of these risks and misuses testing is necessary as per IEC 62133/IS 16046.",
         "Scope:",
-        "IEC 62133/IS 16046 specifies requirements and tests for the safe operation of portable sealed secondary nickel cells and batteries containing alkaline electrolyte, under intended use and reasonably foreseeable misuse."
+        "IEC 62133/IS 16046 specifies requirements and tests for the safe operation of portable sealed secondary nickel cells and batteries containing alkaline electrolyte, under intended use and reasonably foreseeable misuse.",
+        "Main/Critical Tests:"
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Main/Critical Tests",
-      "paragraphs": [],
       "bullets": [
-        "Charging / Discharging Test"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Insulation Resistance Test",
-      "paragraphs": [],
-      "bullets": [
-        "Continuous charging Test"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Vibration Test",
-      "paragraphs": [],
-      "bullets": [
-        "Molded case stress at high ambient temperature Test"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Temperature Cycling Test",
-      "paragraphs": [],
-      "bullets": [
-        "Incorrect installation Test"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Crushing Test",
-      "paragraphs": [],
-      "bullets": [
+        "Charging / Discharging Test",
+        "Insulation Resistance Test",
+        "Continuous charging Test",
+        "Vibration Test",
+        "Molded case stress at high ambient temperature Test",
+        "Temperature Cycling Test",
+        "Incorrect installation Test",
+        "Crushing Test",
         "External short circuit Test",
-        "Free fall Test"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Mechanical Shock Test",
-      "paragraphs": [],
-      "bullets": [
-        "Thermal abuse Test"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Over-charging Test",
-      "paragraphs": [],
-      "bullets": [
+        "Free fall Test",
+        "Mechanical Shock Test",
+        "Thermal abuse Test",
+        "Low-pressure Test",
+        "Over-charging Test",
         "Forced discharge Test"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/9fcf0ae6a088.jpg",
+          "alt": "battery testing for Portable products IEC 62133"
+        },
+        {
+          "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/b30e72f0e308.jpg",
+          "alt": "battery testing for Portable products IS 16046"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/68a0b7195cb2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/f7bb54e52d7f.webp",
+      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/9fcf0ae6a088.jpg",
       "alt": "battery testing for Portable products IEC 62133"
     },
     {
-      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/031e228640c8.webp",
+      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/b30e72f0e308.jpg",
       "alt": "battery testing for Portable products IS 16046"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/68a0b7195cb2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/f7bb54e52d7f.webp",
+      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/9fcf0ae6a088.jpg",
       "alt": "battery testing for Portable products IEC 62133"
     },
     {
-      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/031e228640c8.webp",
+      "src": "/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/b30e72f0e308.jpg",
       "alt": "battery testing for Portable products IS 16046"
     }
   ],
@@ -230,7 +185,7 @@
   "robots": "index, follow",
   "sheetAction": "EXPAND",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 50%).",
-  "contentHtml": "<p class=\"wp-block-paragraph\"><strong><u>Why necessary:</u></strong></p>\n\n<div class=\"wp-block-image\"><figure class=\"alignright size-large is-resized\"><img decoding=\"async\" src=\"/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IEC-62133.jpg\" alt=\"battery testing for Portable products IEC 62133\" class=\"wp-image-1295\" width=\"239\" height=\"195\"></figure></div>\n\n<p class=\"wp-block-paragraph\">Portable products have chargeable batteries like laptop, power banks, cameras, mobile phones etc which have many risks and foreseeable misuse for overcome of these risks and misuses testing is necessary as per IEC 62133/IS 16046.</p>\n\n<p class=\"wp-block-paragraph\"><strong><u>Scope:</u></strong></p>\n\n<p class=\"wp-block-paragraph\">IEC 62133/IS 16046 specifies requirements and tests for the safe operation of portable sealed secondary nickel cells and batteries containing alkaline electrolyte, under intended use and reasonably foreseeable misuse.</p>\n\n<p class=\"wp-block-paragraph\"><strong><u>Main/Critical Tests:</u></strong></p>\n\n<div class=\"wp-block-image\"><figure class=\"alignright size-large\"><img decoding=\"async\" width=\"269\" height=\"181\" src=\"/wp-content/uploads/2020/04/battery-testing-for-Portable-products-IS-16046.jpg\" alt=\"battery testing for Portable products IS 16046\" class=\"wp-image-1296\"></figure></div>\n\n<ul class=\"wp-block-list\"><li>Charging / Discharging Test</li><li>Insulation Resistance Test</li><li>Continuous charging Test</li><li>Vibration Test</li><li>Molded case stress at high ambient temperature Test</li><li>Temperature Cycling Test</li><li>Incorrect installation Test</li><li>Crushing Test</li><li>External short circuit Test</li><li>Free fall Test</li><li>Mechanical Shock Test</li><li>Thermal abuse Test</li><li>Low-pressure Test</li><li>Over-charging Test</li><li>Forced discharge Test</li></ul>",
+  "contentHtml": "<p><strong><u>Why necessary:</u></strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/9fcf0ae6a088.jpg\" alt=\"battery testing for Portable products IEC 62133\" /><figcaption>battery testing for Portable products IEC 62133</figcaption></figure>\n<p>Portable products have chargeable batteries like laptop, power banks, cameras, mobile phones etc which have many risks and foreseeable misuse for overcome of these risks and misuses testing is necessary as per IEC 62133/IS 16046.</p>\n<p><strong><u>Scope:</u></strong></p>\n<p>IEC 62133/IS 16046 specifies requirements and tests for the safe operation of portable sealed secondary nickel cells and batteries containing alkaline electrolyte, under intended use and reasonably foreseeable misuse.</p>\n<p><strong><u>Main/Critical Tests:</u></strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/batteries-for-portable-products-testing-lab-is-16046-iec-62133/b30e72f0e308.jpg\" alt=\"battery testing for Portable products IS 16046\" /><figcaption>battery testing for Portable products IS 16046</figcaption></figure>\n<ul><li><strong>Charging / Discharging Test</strong></li><li><strong>Insulation Resistance Test</strong></li><li><strong>Continuous charging Test</strong></li><li><strong>Vibration Test</strong></li><li><strong>Molded case stress at high ambient temperature Test</strong></li><li><strong>Temperature Cycling Test</strong></li><li><strong>Incorrect installation Test</strong></li><li><strong>Crushing Test</strong></li><li><strong>External short circuit Test</strong></li><li><strong>Free fall Test</strong></li><li><strong>Mechanical Shock Test</strong></li><li><strong>Thermal abuse Test</strong></li><li><strong>Low-pressure Test</strong></li><li><strong>Over-charging Test</strong></li><li><strong>Forced discharge Test</strong></li></ul>",
   "contentSource": "https://www.itcindia.org/batteries-for-portable-products-testing-lab-is-16046-iec-62133/",
   "contentImportedAt": "2026-11-29T05:46:51.245Z",
   "wpType": "page",

@@ -15,7 +15,7 @@
   ],
   "category": "photometry",
   "action": "KEEP",
-  "note": "0 / 3 | 482 | no H2, few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "lm-80-testing",
   "path": "/lm-80-testing/",
   "source": "https://www.itcindia.org/lm-80-testing/",
@@ -27,11 +27,12 @@
     {
       "heading": "Who can perform LM 80 Testing?",
       "paragraphs": [
-        "The recognized laboratory is authorized to do the LM 80 testing, as reports issued by such laboratories are valid. ITC india pvt located in panchkula is a authorized laboratory, who has the facility for LM 80. Competent engineer with well equipped lab is here to provide you the best service. Just visit us at <a href=\"/\">www.itcindia.org</a> for more details and have a look at the scope too"
+        "The recognized laboratory is authorized to do the LM 80 testing, as reports issued by such laboratories are valid. ITC india pvt located in panchkula is a authorized laboratory, who has the facility for LM 80. Competent engineer with well equipped lab is here to provide you the best service. Just visit us at www.itcindia.org for more details and have a look at the scope too"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is LM 80?",
@@ -40,7 +41,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What does LM 80 covers?",
@@ -49,7 +51,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What LM 80 does not cover?",
@@ -59,7 +62,8 @@
         "Does not define method for estimation of lumen life."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is difference between LM 79 and LM 80 ?",
@@ -91,7 +95,8 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What are the end user benefits of LM 80?",
@@ -104,17 +109,18 @@
         "There is a shift of color point under different surroundings."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the measurement method of LM 80?",
       "paragraphs": [],
       "bullets": [
-        "Case Temperature and testing interval Measured at 3 different temperature 55°c , 85°c and manufacturer selects the 3rd",
-        "6000 hours (preferably 10000 hours) with interval measurements."
+        "Case Temperature and testing interval Measured at 3 different temperature 55°c , 85°c and manufacturer selects the 3rd 6000 hours (preferably 10000 hours) with interval measurements."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What information is provided in the LM 80 report?",
@@ -122,15 +128,8 @@
       "bullets": [
         "Number of LED light sources tested",
         "Description of LED light source",
-        "Description of auxiliary equipment"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Operating Cycle",
-      "paragraphs": [],
-      "bullets": [
+        "Description of auxiliary equipment",
+        "Operating Cycle",
         "Ambient conditions including Airflow, temperature and relative Humidity",
         "Case temperature ( test point temperature)",
         "Drive current of LED light source during lifetime test.",
@@ -142,7 +141,8 @@
         "Chromaticity shift reported over the measurement time."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -254,5 +254,6 @@
   "wpType": "page",
   "datePublished": "2016-08-09T09:19:43+00:00",
   "dateModified": "2020-11-23T07:41:23+00:00",
-  "heroAlt": "LED lumen maintenance (LM-80) test racks – LM 80 Testing"
+  "heroAlt": "LED lumen maintenance (LM-80) test racks – LM 80 Testing",
+  "contentHtml": "<h3>Who can perform LM 80 Testing?</h3>\n<p>The recognized laboratory is authorized to do the LM 80 testing, as reports issued by such laboratories are valid. ITC india pvt located in panchkula is a authorized laboratory, who has the facility for LM 80. Competent engineer with well equipped lab is here to provide you the best service. Just visit us at <a href=\"https://www.itcindia.org\">www.itcindia.org</a> for more details and have a look at the scope too</p>\n<h3>What is LM 80?</h3>\n<p>This is an approved method, which covers the measurement of Lumen maintenance of inorganic LED based package, arrays and module. Lumen maintenance is a characteristic measured under controlled conditions. Performance in a particular application may be different. This method does not provide guidance or make any recommendation regarding predictive estimations or extrapolation for Lumen maintenance beyond the limits of the lumen maintenance determined from actual measurements.</p>\n<h3>What does LM 80 covers?</h3>\n<p>It is a method to measure the Lumen depreciation of Solid state light source, array and module.</p>\n<h3>What LM 80 does not cover?</h3>\n<ul><li><strong>Does not cover the measurement of luminaries.</strong></li><li><strong>Does not define method for estimation of lumen life.</strong></li></ul>\n<h3>What is difference between LM 79 and LM 80 ?</h3>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>S.no</strong></td>\n<td><strong>LM 79</strong></td>\n<td><strong>LM 80</strong></td>\n</tr>\n<tr>\n<td>1</td>\n<td>LM-79&nbsp;is an approved method for taking electrical and photometric measurements of&nbsp;<em><span>complete</span></em>&nbsp;SSL products.</td>\n<td>Lm 80 &nbsp;is the approved method for&nbsp;<em>measuring</em>&nbsp;the&nbsp;<em>lumen maintenance</em>&nbsp;of LED packages, arrays, and modules at various temperature.</td>\n</tr>\n<tr>\n<td>2</td>\n<td>It does not state the sampling size.</td>\n<td>Sampling method and sampling size used shall be mentioned in report.</td>\n</tr>\n<tr>\n<td>3</td>\n<td>LM 79 is a testing procedure on Efficacy of LED’s</td>\n<td>LM-80 is a testing procedure on the lifespan of LEDs.</td>\n</tr>\n</tbody>\n</table></div>\n<h3>What are the end user benefits of LM 80?</h3>\n<p>The manufacturer will be able to understand</p>\n<ul><li><strong>How the LED’s light output degrades with different surrounding.</strong></li><li><strong>The useful lifespan of the component in which the LED is used.</strong></li><li><strong>There is a shift of color point under different surroundings.</strong></li></ul>\n<h3>What is the measurement method of LM 80?</h3>\n<ol><li>Case Temperature and testing interval\n<ul>\n<li>Measured at 3 different temperature 55°c , 85°c and manufacturer selects the 3<sup>rd</sup></li>\n<li>6000 hours (preferably 10000 hours) with interval measurements.</li>\n</ul></li></ol>\n<h3>What information is provided in the LM 80 report?</h3>\n<ul><li><strong>Number of LED light sources tested</strong></li><li><strong>Description of LED light source</strong></li><li><strong>Description of auxiliary equipment</strong></li><li><strong>Operating Cycle</strong></li><li><strong>Ambient conditions including Airflow, temperature and relative Humidity</strong></li><li><strong>Case temperature ( test point temperature)</strong></li><li><strong>Drive current of LED light source during lifetime test.</strong></li><li><strong>Initial luminous flux and forward voltage at photometric measurement current.</strong></li><li>Lumen maintenance data for each individual LED light source along with median value, standard deviation, minimum and maximum lumen maintenance value for the entire LED light source.</li><li><strong>Observation of LED light source failure including the failures conditions and time of failure.</strong></li><li><strong>LED light source monitoring interval</strong></li><li><strong>Photometric measurement Uncertainty</strong></li><li><strong>Chromaticity shift reported over the measurement time.</strong></li></ul>"
 }

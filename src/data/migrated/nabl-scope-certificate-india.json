@@ -22,7 +22,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 1 | 994 | 2 img no alt | KEEP – keep scope PDF paths",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "nabl-scope-certificate-india",
   "path": "/nabl-scope-certificate-india/",
   "source": "https://www.itcindia.org/nabl-scope-certificate-india/",
@@ -32,7 +32,7 @@
   "description": "ITC India is a NABL-accredited testing and calibration laboratory in Mohali. Review laboratory capabilities, ISO/IEC 17025 accreditation and scope information.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC India is a NABL-accredited testing and calibration laboratory based in Mohali, Punjab, supporting manufacturers, product developers, importers and organizations requiring laboratory testing and calibration services.",
         "NABL accreditation provides independent recognition of a laboratory’s technical competence for specific tests, measurements and calibration activities included within its approved scope. Testing and calibration laboratories are accredited against ISO/IEC 17025, the international standard covering competence, impartiality and consistent laboratory operation.",
@@ -40,7 +40,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/nabl-scope-certificate-india/b52ff018fa39.jpg",
+          "alt": "nabl-scope-certificate-india"
+        }
+      ]
     },
     {
       "heading": "What Is NABL Accreditation?",
@@ -48,7 +53,7 @@
         "NABL stands for the National Accreditation Board for Testing and Calibration Laboratories. It provides accreditation to conformity assessment bodies, including testing and calibration laboratories.",
         "For testing and calibration laboratories, accreditation to ISO/IEC 17025 demonstrates that the laboratory has established systems and technical processes for areas such as personnel competence, equipment, measurement traceability, test methods, quality control and reporting.",
         "NABL accreditation should not be confused with product certification. A laboratory can perform testing against a particular standard, while a separate certification or regulatory process may be required before the product can enter a specific market.",
-        "Manufacturers looking for information about ITC India’s facilities and technical capabilities can also review the <a href=\"/about-us/\">About ITC India</a> page."
+        "Manufacturers looking for information about ITC India’s facilities and technical capabilities can also review the About ITC India page."
       ],
       "bullets": [],
       "tables": [],
@@ -57,15 +62,8 @@
     {
       "heading": "Understanding the NABL Scope of Accreditation",
       "paragraphs": [
-        "A NABL scope certificate identifies the activities for which a laboratory is accredited. This is one of the most important documents to review when selecting a laboratory."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "The scope can specify details such as",
-      "paragraphs": [
+        "A NABL scope certificate identifies the activities for which a laboratory is accredited. This is one of the most important documents to review when selecting a laboratory.",
+        "The scope can specify details such as:",
         "A laboratory may offer additional technical services that are outside its accredited scope. Therefore, the existence of NABL accreditation should not be interpreted to mean that every service offered by the laboratory is automatically NABL accredited.",
         "For any project requiring an accredited result, ITC India recommends confirming the current approved scope for the exact standard or parameter before testing begins."
       ],
@@ -83,7 +81,7 @@
     {
       "heading": "Electrical Safety Testing",
       "paragraphs": [
-        "ITC India provides a wide range of <a href=\"/electrical-testing/\">Electrical Equipment Testing Services</a> for products such as household appliances, laboratory equipment, lighting products, industrial equipment and other electrical or electronic products.",
+        "ITC India provides a wide range of Electrical Equipment Testing Services for products such as household appliances, laboratory equipment, lighting products, industrial equipment and other electrical or electronic products.",
         "Electrical safety evaluation can include protection against electric shock, leakage current, dielectric strength, temperature rise, mechanical hazards, earthing, creepage and clearance distances and other requirements defined by the applicable product standard.",
         "The exact accreditation status for a requested test should be checked against the current NABL scope."
       ],
@@ -95,7 +93,7 @@
       "heading": "EMC and EMI Testing",
       "paragraphs": [
         "Manufacturers developing electrical and electronic equipment may also require electromagnetic compatibility evaluation.",
-        "ITC India’s <a href=\"/emc-emi-testing/\">EMC Testing Laboratory</a> supports emission and immunity testing against applicable IEC, CISPR and other EMC standards. Depending on the product, evaluation can include conducted emissions, radiated emissions, electrostatic discharge, RF immunity, electrical fast transients, surge and voltage-dip testing.",
+        "ITC India’s EMC Testing Laboratory supports emission and immunity testing against applicable IEC, CISPR and other EMC standards. Depending on the product, evaluation can include conducted emissions, radiated emissions, electrostatic discharge, RF immunity, electrical fast transients, surge and voltage-dip testing.",
         "Where an accredited EMC report is specifically required, the applicable test method should be verified against the current NABL scope before scheduling."
       ],
       "bullets": [],
@@ -106,8 +104,8 @@
       "heading": "Environmental and Ingress Protection Testing",
       "paragraphs": [
         "Products used outdoors, in industrial environments or under demanding operating conditions can require climatic and mechanical environmental testing.",
-        "ITC India provides <a href=\"/environmental-testing-services/\">Environmental Testing Laboratory</a> services covering applicable temperature, humidity, vibration, shock and related environmental evaluations.",
-        "Manufacturers requiring enclosure protection can also use ITC India’s <a href=\"/ip-testing-laboratory-india/\">IP Testing Laboratory</a> for applicable dust and water ingress testing under IEC 60529 and related requirements."
+        "ITC India provides Environmental Testing Laboratory services covering applicable temperature, humidity, vibration, shock and related environmental evaluations.",
+        "Manufacturers requiring enclosure protection can also use ITC India’s IP Testing Laboratory for applicable dust and water ingress testing under IEC 60529 and related requirements."
       ],
       "bullets": [],
       "tables": [],
@@ -117,7 +115,7 @@
       "heading": "Medical Electrical Equipment Testing",
       "paragraphs": [
         "Medical electrical products require careful evaluation because electrical and functional failures can create risks for patients and operators.",
-        "ITC India supports manufacturers with safety testing for applicable medical electrical equipment, including <a href=\"/iec-60601-1-testing/\">IEC 60601-1 Testing</a> for basic safety and essential performance requirements.",
+        "ITC India supports manufacturers with safety testing for applicable medical electrical equipment, including IEC 60601-1 Testing for basic safety and essential performance requirements.",
         "Product-specific particular standards and EMC requirements may also apply depending on the medical equipment."
       ],
       "bullets": [],
@@ -128,7 +126,7 @@
       "heading": "NABL Calibration Services",
       "paragraphs": [
         "Calibration provides measurement traceability and confidence that instruments used for inspection, testing or production are operating within appropriate tolerances.",
-        "ITC India provides calibration capabilities for different types of equipment and parameters. For example, manufacturers and laboratories using EMC equipment can review ITC India’s <a href=\"/calibration-of-electrical-fast-transients/\">Calibration of Electrical Fast Transient equipment</a> services.",
+        "ITC India provides calibration capabilities for different types of equipment and parameters. For example, manufacturers and laboratories using EMC equipment can review ITC India’s Calibration of Electrical Fast Transient equipment services.",
         "The required parameter, range and measurement capability should always be compared with the latest approved calibration scope when an accredited calibration certificate is required."
       ],
       "bullets": [],
@@ -141,8 +139,15 @@
         "Working with a NABL-accredited laboratory can provide greater confidence in laboratory competence, measurement traceability and standardized testing processes.",
         "Accredited test or calibration reports may also be requested by manufacturers, buyers, regulators, certification bodies or procurement authorities as part of compliance and quality-assurance programmes.",
         "However, acceptance requirements differ between schemes and markets. Manufacturers should therefore confirm both the required product standard and any accreditation requirements before laboratory testing begins.",
-        "For testing, calibration or scope-related enquiries, submit the applicable standard, product details and required parameters through the <a href=\"/inquiry/\">ITC India inquiry form</a>."
+        "For testing, calibration or scope-related enquiries, submit the applicable standard, product details and required parameters through the ITC India inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -154,7 +159,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is a NABL scope certificate?",
@@ -163,7 +169,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is every test performed by a NABL laboratory accredited?",
@@ -172,7 +179,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What standard applies to NABL testing laboratories?",
@@ -181,7 +189,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is NABL accreditation the same as product certification?",
@@ -190,7 +199,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Where is ITC India’s laboratory located?",
@@ -199,19 +209,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/nabl-scope-certificate-india/dfd990ee7501.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/nabl-scope-certificate-india/b52ff018fa39.jpg",
+      "alt": "nabl-scope-certificate-india"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/nabl-scope-certificate-india/dfd990ee7501.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/nabl-scope-certificate-india/b52ff018fa39.jpg",
+      "alt": "nabl-scope-certificate-india"
     }
   ],
   "relatedLinks": [
@@ -324,5 +335,6 @@
   "ogImage": "/og/nabl-scope-certificate-india.jpg",
   "heroAlt": "Reference instruments on a calibration bench in an accredited laboratory",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>ITC India is a <strong>NABL-accredited testing and calibration laboratory</strong> based in Mohali, Punjab, supporting manufacturers, product developers, importers and organizations requiring laboratory testing and calibration services.</p>\n<p>NABL accreditation provides independent recognition of a laboratory’s technical competence for specific tests, measurements and calibration activities included within its approved scope. Testing and calibration laboratories are accredited against <strong>ISO/IEC 17025</strong>, the international standard covering competence, impartiality and consistent laboratory operation.</p>\n<p>ITC India supports customers across electrical, electronic, EMC, environmental, medical electrical and other technical disciplines. Because NABL accreditation is <strong>scope-specific</strong>, customers should always confirm that the required standard, test method, parameter and measurement range are included in the laboratory’s current scope before requesting an accredited report.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/nabl-scope-certificate-india/b52ff018fa39.jpg\" alt=\"nabl-scope-certificate-india\" /><figcaption>nabl-scope-certificate-india</figcaption></figure>\n<h2>What Is NABL Accreditation?</h2>\n<p>NABL stands for the <strong>National Accreditation Board for Testing and Calibration Laboratories</strong>. It provides accreditation to conformity assessment bodies, including testing and calibration laboratories.</p>\n<p>For testing and calibration laboratories, accreditation to ISO/IEC 17025 demonstrates that the laboratory has established systems and technical processes for areas such as personnel competence, equipment, measurement traceability, test methods, quality control and reporting.</p>\n<p>NABL accreditation should not be confused with product certification. A laboratory can perform testing against a particular standard, while a separate certification or regulatory process may be required before the product can enter a specific market.</p>\n<p>Manufacturers looking for information about ITC India’s facilities and technical capabilities can also review the <a href=\"https://www.itcindia.org/about-us/\">About ITC India</a> page.</p>\n<h2>Understanding the NABL Scope of Accreditation</h2>\n<p>A <strong>NABL scope certificate</strong> identifies the activities for which a laboratory is accredited. This is one of the most important documents to review when selecting a laboratory.</p>\n<p>The scope can specify details such as:</p>\n<ul><li><strong>Testing or calibration discipline</strong></li><li><strong>Product or material category</strong></li><li><strong>Test method or reference standard</strong></li><li><strong>Measurand or parameter</strong></li><li><strong>Measurement or testing range</strong></li><li><strong>Applicable laboratory location</strong></li></ul>\n<p>A laboratory may offer additional technical services that are outside its accredited scope. Therefore, the existence of NABL accreditation should not be interpreted to mean that every service offered by the laboratory is automatically NABL accredited.</p>\n<p>For any project requiring an accredited result, ITC India recommends confirming the <strong>current approved scope for the exact standard or parameter</strong> before testing begins.</p>\n<h2>Electrical Safety Testing</h2>\n<p>ITC India provides a wide range of <a href=\"https://www.itcindia.org/electrical-testing/\">Electrical Equipment Testing Services</a> for products such as household appliances, laboratory equipment, lighting products, industrial equipment and other electrical or electronic products.</p>\n<p>Electrical safety evaluation can include protection against electric shock, leakage current, dielectric strength, temperature rise, mechanical hazards, earthing, creepage and clearance distances and other requirements defined by the applicable product standard.</p>\n<p>The exact accreditation status for a requested test should be checked against the current NABL scope.</p>\n<h2>EMC and EMI Testing</h2>\n<p>Manufacturers developing electrical and electronic equipment may also require electromagnetic compatibility evaluation.</p>\n<p>ITC India’s <a href=\"https://www.itcindia.org/emc-testing/\">EMC Testing Laboratory</a> supports emission and immunity testing against applicable IEC, CISPR and other EMC standards. Depending on the product, evaluation can include conducted emissions, radiated emissions, electrostatic discharge, RF immunity, electrical fast transients, surge and voltage-dip testing.</p>\n<p>Where an accredited EMC report is specifically required, the applicable test method should be verified against the current NABL scope before scheduling.</p>\n<h2>Environmental and Ingress Protection Testing</h2>\n<p>Products used outdoors, in industrial environments or under demanding operating conditions can require climatic and mechanical environmental testing.</p>\n<p>ITC India provides <a href=\"https://www.itcindia.org/environmental-testing-services/\">Environmental Testing Laboratory</a> services covering applicable temperature, humidity, vibration, shock and related environmental evaluations.</p>\n<p>Manufacturers requiring enclosure protection can also use ITC India’s <a href=\"https://www.itcindia.org/ip-testing-laboratory-india/\">IP Testing Laboratory</a> for applicable dust and water ingress testing under IEC 60529 and related requirements.</p>\n<h2>Medical Electrical Equipment Testing</h2>\n<p>Medical electrical products require careful evaluation because electrical and functional failures can create risks for patients and operators.</p>\n<p>ITC India supports manufacturers with safety testing for applicable medical electrical equipment, including <a href=\"https://www.itcindia.org/iec-60601-1-testing/\">IEC 60601-1 Testing</a> for basic safety and essential performance requirements.</p>\n<p>Product-specific particular standards and EMC requirements may also apply depending on the medical equipment.</p>\n<h2>NABL Calibration Services</h2>\n<p>Calibration provides measurement traceability and confidence that instruments used for inspection, testing or production are operating within appropriate tolerances.</p>\n<p>ITC India provides calibration capabilities for different types of equipment and parameters. For example, manufacturers and laboratories using EMC equipment can review ITC India’s <a href=\"https://www.itcindia.org/calibration-of-electrical-fast-transients/\">Calibration of Electrical Fast Transient equipment</a> services.</p>\n<p>The required parameter, range and measurement capability should always be compared with the latest approved calibration scope when an accredited calibration certificate is required.</p>\n<h2>Why Work with a NABL Accredited Laboratory?</h2>\n<p>Working with a NABL-accredited laboratory can provide greater confidence in laboratory competence, measurement traceability and standardized testing processes.</p>\n<p>Accredited test or calibration reports may also be requested by manufacturers, buyers, regulators, certification bodies or procurement authorities as part of compliance and quality-assurance programmes.</p>\n<p>However, acceptance requirements differ between schemes and markets. Manufacturers should therefore confirm both the required product standard and any accreditation requirements before laboratory testing begins.</p>\n<p>For testing, calibration or scope-related enquiries, submit the applicable standard, product details and required parameters through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>Is ITC India a NABL accredited laboratory?</h3>\n<p>ITC India describes its Mohali facility as a NABL-accredited testing and calibration laboratory. Customers should review the current accreditation scope to confirm whether their exact standard, test or calibration parameter is covered.</p>\n<h3>What is a NABL scope certificate?</h3>\n<p>A NABL scope certificate identifies the specific tests, calibration parameters, methods and ranges for which a laboratory has received accreditation.</p>\n<h3>Is every test performed by a NABL laboratory accredited?</h3>\n<p>No. NABL accreditation is scope-specific. A laboratory may provide services outside its accredited scope, so the required test method should be verified before testing.</p>\n<h3>What standard applies to NABL testing laboratories?</h3>\n<p>Testing and calibration laboratories are accredited against ISO/IEC 17025 requirements.</p>\n<h3>Is NABL accreditation the same as product certification?</h3>\n<p>No. NABL accredits laboratories and other conformity assessment bodies. Product certification is a separate process that may use laboratory test results as supporting evidence.</p>\n<h3>Where is ITC India’s laboratory located?</h3>\n<p>ITC India is located in Sector 82, Mohali, Punjab, India, and provides testing and calibration support for manufacturers and organizations across India.</p>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "chemical",
   "action": "KEEP",
-  "note": "0 / 3 | 980 | – | KEEP – headings + image positions matched to live itcindia.org",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iso-54122022-compostable-plastic-shopping-bags-testing",
   "path": "/iso-54122022-compostable-plastic-shopping-bags-testing/",
   "source": "https://www.itcindia.org/iso-54122022-compostable-plastic-shopping-bags-testing/",
@@ -23,10 +23,18 @@
   "description": "ISO 5412:2022 compostable plastic shopping bags Testing measures the degradation of a plastic bag in a simulated composting environment over a period of time.",
   "sections": [
     {
-      "heading": "What is ISO 5412:2022?",
+      "heading": "",
       "paragraphs": [
         "The requirements for ISO 5412:2022 compostable plastic shopping bags Testing are specified. This standard defines the minimum properties that such bags must exhibit to be considered compostable.",
-        "A working group of experts from around the world developed the standard. It is based on the best available evidence at the time of publication. This blog post will provide an overview of the requirements for compostable plastic shopping bags as specified in ISO 5412:2022.",
+        "A working group of experts from around the world developed the standard. It is based on the best available evidence at the time of publication. This blog post will provide an overview of the requirements for compostable plastic shopping bags as specified in ISO 5412:2022."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is ISO 5412:2022?",
+      "paragraphs": [
         "The international standard ISO 5412:2022 establishes a method for testing the compostability of plastic shopping bags. The test measures the degradation of a plastic bag in a simulated composting environment over a period of time. The results of the test are used to determine whether or not a plastic bag is compostable.",
         "Compostability is determined by measuring the amount of carbon dioxide and other gases that are produced during the degradation process. The amount of carbon dioxide produced is an indicator of how much the material has been broken down. The more carbon dioxide that is produced, the more compostable the material is.",
         "ISO 5412:2022 also establishes criteria for determining whether or not a plastic bag is suitable for composting. These criteria include the rate of degradation, production of harmful gases, and the impact on the quality of the compost.",
@@ -36,8 +44,8 @@
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/84838f02a539.webp",
-          "alt": "plastic shopping bags"
+          "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/4bd4c614f137.jpg",
+          "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
         }
       ]
     },
@@ -69,7 +77,7 @@
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/03fa8ec42605.webp",
+          "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/765a30f44651.jpg",
           "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
         }
       ]
@@ -100,7 +108,7 @@
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/2716c4f31885.webp",
+          "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/600afec5a820.jpg",
           "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
         }
       ]
@@ -118,29 +126,29 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/84838f02a539.webp",
-      "alt": "plastic shopping bags"
-    },
-    {
-      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/03fa8ec42605.webp",
+      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/4bd4c614f137.jpg",
       "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
     },
     {
-      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/2716c4f31885.webp",
+      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/765a30f44651.jpg",
+      "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
+    },
+    {
+      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/600afec5a820.jpg",
       "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/84838f02a539.webp",
-      "alt": "plastic shopping bags"
-    },
-    {
-      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/03fa8ec42605.webp",
+      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/4bd4c614f137.jpg",
       "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
     },
     {
-      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/2716c4f31885.webp",
+      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/765a30f44651.jpg",
+      "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
+    },
+    {
+      "src": "/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/600afec5a820.jpg",
       "alt": "ISO 5412:2022 compostable plastic shopping bags Testing"
     }
   ],
@@ -253,5 +261,5 @@
   "dateModified": "2022-12-09T05:56:18+00:00",
   "ogImage": "/wp-content/uploads/2022/12/shopping-g6e777f909_1920-1024x683.jpg",
   "heroAlt": "Biodegradability test reactors – ISO 5412:2022 compostable plastic shopping bags Testing",
-  "contentHtml": "<p>The requirements for ISO 5412:2022 compostable plastic shopping bags Testing are specified. This standard defines the minimum properties that such bags must exhibit to be considered compostable.</p>\n<p>A working group of experts from around the world developed the standard. It is based on the best available evidence at the time of publication. This blog post will provide an overview of the requirements for compostable plastic shopping bags as specified in ISO 5412:2022.</p>\n<h2>What is ISO 5412:2022?</h2>\n<p>The international standard ISO 5412:2022 establishes a method for testing the compostability of plastic shopping bags. The test measures the degradation of a plastic bag in a simulated composting environment over a period of time. The results of the test are used to determine whether or not a plastic bag is compostable.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/84838f02a539.webp\" alt=\"plastic shopping bags\" width=\"1024\" height=\"683\" /><figcaption>plastic shopping bags</figcaption></figure>\n<p>Compostability is determined by measuring the amount of carbon dioxide and other gases that are produced during the degradation process. The amount of carbon dioxide produced is an indicator of how much the material has been broken down. The more carbon dioxide that is produced, the more compostable the material is.</p>\n<p>ISO 5412:2022 also establishes criteria for determining whether or not a plastic bag is suitable for composting. These criteria include the rate of degradation, production of harmful gases, and the impact on the quality of the compost.</p>\n<p>The purpose of this blog article is to provide information about ISO 5412:2022 and how it can be used to determine if a plastic bag is compostable.</p>\n<h2>Why is this standard important?</h2>\n<p>The standard is important because it provides a way to test whether a plastic shopping bag is capable of being composted. This is important because it allows manufacturers to produce bags that are more environmentally friendly and reduces the the waste.</p>\n<p>The standard is based on the ability of a plastic bag to disintegrate in a specified time frame when subjected to certain environmental conditions, such as those found in a commercial compost facility. The time frame and conditions are chosen so that the bags will not cause any harm to the composting process or the finished product.</p>\n<p>There are two main benefits of using compostable plastic shopping bags. First, they reduce the amount of waste sent to landfills. Second, they can be used as a source of nutrients for plants.</p>\n<p>Compostable plastic shopping bags are made from renewable resources, such as cornstarch or other plant-based materials. They are designed to break down completely into carbon dioxide, water vapor, and biomass within a specified period of time when exposed to oxygen, heat, and moisture.</p>\n<h2>What are the requirements for compostable plastic shopping bags?</h2>\n<p>In order for a plastic shopping bag to be classified as compostable, it must meet the requirements set forth in ISO 18606. This standard establishes minimum requirements for the degradation of organic matter, including plastic bags, in controlled composting environments. under this standard in order to consider plastic bag compostable, it must:</p>\n<ul><li><strong>degrade at a rate comparable to that of other organic matter in the composting environment</strong></li><li><strong>disintegrate into fragments no larger than 2mm</strong></li><li><strong>lose all optical properties and become unrecognizable as a plastic bag</strong></li><li><strong>retain no more than 10% of its original mass</strong></li><li><strong>generate no toxic leachates during degradation</strong></li></ul>\n<p>Additionally, the packaging materials used to store or transport compostable plastic bags must also meet certain requirements in order to ensure that they do not hinder the degradation process.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/03fa8ec42605.webp\" alt=\"ISO 5412:2022 compostable plastic shopping bags Testing\" width=\"1024\" height=\"683\" /><figcaption>ISO 5412:2022 compostable plastic shopping bags Testing</figcaption></figure>\n<h2>Test methods</h2>\n<p>There are currently two main methods for testing the compostability of plastic shopping bags: the ASTM D6400 and ISO 14855 standards.</p>\n<p>The ASTM D6400 is the most commonly used test method in the United States, and it is also recognized by many other countries.</p>\n<p>The test involves placing a sample of the bag in an aerobic composting environment for a period of time (usually about 90 days) and then measuring the amount of carbon dioxide that is released.</p>\n<p>The bags must release at least 60% of their carbon dioxide within this time frame to be considered compostable.</p>\n<p>The ISO 14855 standard is newer and not as widely recognized, but it is gaining popularity in Europe.</p>\n<p>This test method involves placing a sample of the bag in an anaerobic digestion reactor for a period of time (usually about 120 days) and then measuring the amount of methane that is produced. The bags must produce at least 70% methane to be considered compostable.</p>\n<p>So, which method is better? That depends on your interpretation. Some people argue that the ASTM D6400 standard is more stringent because it requires complete breakdown of the bag within a shorter timeframe. Others argue that the ISO 14855 standard is more realistic because it simulates the conditions of a landfill more accurately.</p>\n<h2>Evaluation</h2>\n<p>It is important to know that not all compostable plastic bags are created equal. Some may say they are made from renewable resources, but not all of them will actually break down in a composting setting. The only way to be sure your bag will compost is to look for the ISO symbol.</p>\n<p>The ISO has a specific test for compostability, which involves exposing the material to different types of bacteria and fungi. If the material breaks down completely within a certain timeframe, it is considered compostable.</p>\n<p>If you’re not sure whether or not your bag is truly compostable, you can always contact the manufacturer and ask for more information.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/2716c4f31885.webp\" alt=\"ISO 5412:2022 compostable plastic shopping bags Testing\" width=\"1024\" height=\"683\" /><figcaption>ISO 5412:2022 compostable plastic shopping bags Testing</figcaption></figure>\n<h2>Conclusion</h2>\n<p>The ISO 5412:2022 compostable plastic shopping bags standard provides a way to test whether a plastic bag is truly compostable. This article has provided an overview of the standard and how it can be used to ensure that a compostable plastic bag really is able to break down in a composting environment.</p>\n<p>With this information, you can make sure that you are using truly compostable bags and not contributing to the growing problem of plastic pollution.</p>"
+  "contentHtml": "<p>The requirements for ISO 5412:2022 compostable plastic shopping bags Testing are specified. This standard defines the minimum properties that such bags must exhibit to be considered compostable.</p>\n<p>A working group of experts from around the world developed the standard. It is based on the best available evidence at the time of publication. This blog post will provide an overview of the requirements for compostable plastic shopping bags as specified in ISO 5412:2022.</p>\n<h2>What is ISO 5412:2022?</h2>\n<p>The international standard ISO 5412:2022 establishes a method for testing the <a href=\"https://www.researchgate.net/publication/268512463_Evaluation_of_biodegradability_of_plastics_bags_in_composting_conditions\">compostability of plastic shopping bags</a>. The test measures the degradation of a plastic bag in a simulated composting environment over a period of time. The results of the test are used to determine whether or not a plastic bag is compostable.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/4bd4c614f137.jpg\" alt=\"ISO 5412:2022 compostable plastic shopping bags Testing\" /><figcaption>plastic shopping bags</figcaption></figure>\n<p>Compostability is determined by measuring the amount of carbon dioxide and other gases that are produced during the degradation process. The amount of carbon dioxide produced is an indicator of how much the material has been broken down. The more carbon dioxide that is produced, the more compostable the material is.</p>\n<p>ISO 5412:2022 also establishes criteria for determining whether or not a plastic bag is suitable for composting. These criteria include the rate of degradation, production of harmful gases, and the impact on the quality of the compost.</p>\n<p>The purpose of this blog article is to provide information about ISO 5412:2022 and how it can be used to determine if a plastic bag is compostable.</p>\n<h2>Why is this standard important?</h2>\n<p>The standard is important because it provides a way to test whether a plastic shopping bag is capable of being composted. This is important because it allows manufacturers to produce bags that are more environmentally friendly and reduces the the waste.</p>\n<p>The standard is based on the ability of a plastic bag to disintegrate in a specified time frame when subjected to certain environmental conditions, such as those found in a commercial compost facility. The time frame and conditions are chosen so that the bags will not cause any harm to the composting process or the finished product.</p>\n<p>There are two main benefits of using compostable plastic shopping bags. First, they reduce the amount of waste sent to landfills. Second, they can be used as a source of nutrients for plants.</p>\n<p>Compostable plastic shopping bags are made from renewable resources, such as cornstarch or other plant-based materials. They are designed to break down completely into carbon dioxide, water vapor, and biomass within a specified period of time when exposed to oxygen, heat, and moisture.</p>\n<h2>What are the requirements for compostable plastic shopping bags?</h2>\n<p>In order for a plastic shopping bag to be classified as compostable, it must meet the requirements set forth in ISO 18606. This standard establishes minimum requirements for the degradation of organic matter, including plastic bags, in controlled composting environments. under this standard in order to consider plastic bag compostable, it must:</p>\n<ul><li><strong>degrade at a rate comparable to that of other organic matter in the composting environment</strong></li><li><strong>disintegrate into fragments no larger than 2mm</strong></li><li><strong>lose all optical properties and become unrecognizable as a plastic bag</strong></li><li><strong>retain no more than 10% of its original mass</strong></li><li><strong>generate no toxic leachates during degradation</strong></li></ul>\n<p>Additionally, the packaging materials used to store or transport compostable plastic bags must also meet certain requirements in order to ensure that they do not hinder the degradation process.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/765a30f44651.jpg\" alt=\"ISO 5412:2022 compostable plastic shopping bags Testing\" /><figcaption>ISO 5412:2022 compostable plastic shopping bags Testing</figcaption></figure>\n<h2>Test methods</h2>\n<p>There are currently two main methods for testing the compostability of plastic shopping bags: the ASTM D6400 and ISO 14855 standards.</p>\n<p>The ASTM D6400 is the most commonly used test method in the United States, and it is also recognized by many other countries.</p>\n<p>The test involves placing a sample of the bag in an aerobic composting environment for a period of time (usually about 90 days) and then measuring the amount of carbon dioxide that is released.</p>\n<p>The bags must release at least 60% of their carbon dioxide within this time frame to be considered compostable.</p>\n<p>The ISO 14855 standard is newer and not as widely recognized, but it is gaining popularity in Europe.</p>\n<p>This test method involves placing a sample of the bag in an anaerobic digestion reactor for a period of time (usually about 120 days) and then measuring the amount of methane that is produced. The bags must produce at least 70% methane to be considered compostable.</p>\n<p>So, which method is better? That depends on your interpretation. Some people argue that the ASTM D6400 standard is more stringent because it requires complete breakdown of the bag within a shorter timeframe. Others argue that the ISO 14855 standard is more realistic because it simulates the conditions of a landfill more accurately.</p>\n<h2>Evaluation</h2>\n<p>It is important to know that not all compostable plastic bags are created equal. Some may say they are made from renewable resources, but not all of them will actually break down in a composting setting. The only way to be sure your bag will compost is to look for the ISO symbol.</p>\n<p>The ISO has a specific test for compostability, which involves exposing the material to different types of bacteria and fungi. If the material breaks down completely within a certain timeframe, it is considered compostable.</p>\n<p>If you’re not sure whether or not your bag is truly compostable, you can always contact the manufacturer and ask for more information.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-54122022-compostable-plastic-shopping-bags-testing/600afec5a820.jpg\" alt=\"ISO 5412:2022 compostable plastic shopping bags Testing\" /><figcaption>ISO 5412:2022 compostable plastic shopping bags Testing</figcaption></figure>\n<h2>Conclusion</h2>\n<p>The ISO 5412:2022 compostable plastic shopping bags standard provides a way to test whether a plastic bag is truly compostable. This article has provided an overview of the standard and how it can be used to ensure that a compostable plastic bag really is able to break down in a composting environment.</p>\n<p>With this information, you can make sure that you are using truly compostable bags and not contributing to the growing problem of plastic pollution.</p>"
 }

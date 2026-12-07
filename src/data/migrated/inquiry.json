@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "71 | form page | KEEP – main quote page",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "inquiry",
   "path": "/inquiry/",
   "source": "https://www.itcindia.org/inquiry/",
@@ -23,7 +23,7 @@
   "description": "if you are interested in Our Testing & Certification services. you can drop your Inquiry with product Technical specifications.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Thanks for showing your interest in Institute of Testing & certification India Pvt. ltd.",
         "For general inquiries, including Technical assistance related to Electrical Safety Testing & Certification Please fill the below inquiry form and a Technical Person will be in contact promptly to address your inquiry.",
@@ -154,5 +154,6 @@
   "heroAlt": "Product samples waiting on a laboratory receiving bench",
   "ogImage": "/og/inquiry.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Thanks for showing your interest in Institute of Testing &amp; certification India Pvt. ltd.</p>\n<p>For general inquiries, including Technical assistance related to Electrical Safety Testing &amp; Certification Please fill the below inquiry form and a Technical Person will be in contact promptly to address your inquiry.</p>\n<p>For More Clarification You can write at <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a> or can call us at 09316473033.</p>\n<h3>Inquiry Form</h3>\n<ul></ul>"
 }

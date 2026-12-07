@@ -12,8 +12,8 @@
     "/images/page-sections/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course-s6.webp"
   ],
   "category": "emc",
-  "action": "EXPAND",
-  "note": "133 | no meta, thin | LOW: expand course page; link from /training/",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course",
   "path": "/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/",
   "source": "https://www.itcindia.org/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/",
@@ -29,7 +29,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/a2044daa8c71.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        }
+      ]
     },
     {
       "heading": "Look no further! Our comprehensive course is designed to teach you",
@@ -39,14 +44,28 @@
         "Ensure reliable performance in electromagnetic environments."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/421cf631b2bc.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        },
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/ddea9ca9af7f.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        }
+      ]
     },
     {
-      "heading": "Our expert instructors will guide you through the entire PCB design process Understanding EMC requirements to implement EMC mitigation techniques.",
+      "heading": "Our expert instructors will guide you through the entire PCB design processUnderstanding EMC requirements to implement EMC mitigation techniques.",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/7fd5143de02f.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        }
+      ]
     },
     {
       "heading": "What will you learn?",
@@ -66,7 +85,13 @@
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/9ead402351b5.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "Keys Benefits:-",
@@ -75,113 +100,119 @@
         "EMC-proof your PCB designs",
         "Reduce Re-work in PCB designing",
         "Learn from industry experts",
-        "Hands-on and practical approach"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Excellence Product Quality",
-      "paragraphs": [],
-      "bullets": [
+        "Hands-on and practical approach",
+        "Excellence Product Quality",
         "Pass EMC tests with ease",
         "Satisfaction of yours & your customers",
         "Double your current revenue"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/3339fdbd8dcf.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        },
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/e239320cb863.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        },
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/5ed5868b050f.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        },
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/b9d386a31c9c.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        },
+        {
+          "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/c9906cae9b7c.jpg",
+          "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/3ddac29ab524.jpeg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/a2044daa8c71.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/6516f102d398.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/421cf631b2bc.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/c393c143f9b3.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/ddea9ca9af7f.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/818ed5e1658a.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/7fd5143de02f.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/e8532f980b85.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/9ead402351b5.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/698499854a8c.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/3339fdbd8dcf.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/851f3f42ec6c.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/e239320cb863.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/f4f434db4c23.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/5ed5868b050f.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/a89e65ce817f.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/b9d386a31c9c.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/1124f8ca6cde.webp",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/8c040be17887.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/c9906cae9b7c.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/3ddac29ab524.jpeg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/a2044daa8c71.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/6516f102d398.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/421cf631b2bc.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/c393c143f9b3.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/ddea9ca9af7f.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/818ed5e1658a.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/7fd5143de02f.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/e8532f980b85.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/9ead402351b5.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/698499854a8c.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/3339fdbd8dcf.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/851f3f42ec6c.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/e239320cb863.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/f4f434db4c23.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/5ed5868b050f.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/a89e65ce817f.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/b9d386a31c9c.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     },
     {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/1124f8ca6cde.webp",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/8c040be17887.webp",
-      "alt": ""
+      "src": "/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/c9906cae9b7c.jpg",
+      "alt": "welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course"
     }
   ],
   "relatedLinks": [
@@ -288,7 +319,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 40%).",
-  "contentHtml": "<h2 class=\"wp-block-heading\" id=\"h-do-you-struggle-with-electromagnetic-compatibility-emc-issues-in-your-printed-circuit-board-pcb-designs\">Do you struggle with Electromagnetic Compatibility (EMC) issues in your Printed Circuit Board (PCB) designs?</h2>\n\n<p class=\"wp-block-paragraph\"><em>Invest in your business &amp; take it to next level</em></p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2023/05/Emc-proof-image-1.webp\"><img decoding=\"async\" width=\"1024\" height=\"1024\" src=\"/wp-content/uploads/2023/05/Emc-proof-image-1-1024x1024.webp\" alt=\"\" class=\"wp-image-3591\" srcset=\"/wp-content/uploads/2023/05/Emc-proof-image-1-1024x1024.webp 1024w, /wp-content/uploads/2023/05/Emc-proof-image-1-300x300.webp 300w, /wp-content/uploads/2023/05/Emc-proof-image-1-150x150.webp 150w, /wp-content/uploads/2023/05/Emc-proof-image-1-768x768.webp 768w, /wp-content/uploads/2023/05/Emc-proof-image-1.webp 1080w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></a></figure>\n\n<h2 class=\"wp-block-heading\">Look no further! Our comprehensive course is designed to teach you</h2>\n\n<ul class=\"wp-block-list\"><li>How to design PCBs that meet EMC standards</li><li>Ensure reliable performance in electromagnetic environments.</li></ul>\n\n<figure class=\"wp-block-image size-large is-resized is-style-rounded\"><a href=\"/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM.jpeg\"><img decoding=\"async\" src=\"/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM.jpeg\" alt=\"Engineer probing a circuit board while an oscilloscope shows the signal waveform, as in PCB EMC debugging\" class=\"wp-image-3594\" width=\"581\" height=\"373\" srcset=\"/wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM.jpeg 1024w, /wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM-300x192.jpeg 300w, /wp-content/uploads/2023/05/WhatsApp-Image-2023-05-17-at-11.07.01-AM-768x493.jpeg 768w\" sizes=\"(max-width: 581px) 100vw, 581px\"></a></figure>\n\n<div class=\"wp-block-media-text alignwide has-media-on-the-right is-stacked-on-mobile has-pale-ocean-gradient-background has-background\"><figure class=\"wp-block-media-text__media\"><img decoding=\"async\" width=\"380\" height=\"254\" src=\"/wp-content/uploads/2023/05/emc-lab-3-380x254.jpg\" alt=\"\" class=\"wp-image-3597 size-alante-thinkup-column3-2/3\" srcset=\"/wp-content/uploads/2023/05/emc-lab-3-380x254.jpg 380w, /wp-content/uploads/2023/05/emc-lab-3-272x182.jpg 272w\" sizes=\"(max-width: 380px) 100vw, 380px\"></figure><div class=\"wp-block-media-text__content\">\n<h2 class=\"has-text-align-left has-white-background-color has-background wp-block-heading\" id=\"block-f3e7d68b-2ecc-42a6-893c-7da4aefcf6b2\">Our expert instructors will guide you through the entire PCB design process<br>Understanding EMC requirements to implement EMC mitigation techniques.</h2>\n</div></div>\n\n<div class=\"wp-block-media-text alignwide is-stacked-on-mobile has-pale-ocean-gradient-background has-background\"><figure class=\"wp-block-media-text__media\"><img decoding=\"async\" width=\"1024\" height=\"1024\" src=\"/wp-content/uploads/2023/05/image-2-1-1024x1024.webp\" alt=\"\" class=\"wp-image-3598 size-full\" srcset=\"/wp-content/uploads/2023/05/image-2-1-1024x1024.webp 1024w, /wp-content/uploads/2023/05/image-2-1-300x300.webp 300w, /wp-content/uploads/2023/05/image-2-1-150x150.webp 150w, /wp-content/uploads/2023/05/image-2-1-768x768.webp 768w, /wp-content/uploads/2023/05/image-2-1.webp 1080w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></figure><div class=\"wp-block-media-text__content\">\n<h2 class=\"has-medium-font-size wp-block-heading\">What will you learn?&nbsp;</h2>\n\n<ul class=\"wp-block-list\"><li>EMC fundamentals</li><li>PCB layout</li><li>Routing considerations</li><li>Grounding and shielding techniques</li><li>And much more.</li></ul>\n\n<h3 class=\"wp-block-heading\">With our practical and hands-on approach, you will gain the skills and knowledge.&nbsp;</h3>\n</div></div>\n\n<div class=\"wp-block-media-text alignwide has-media-on-the-right is-stacked-on-mobile is-image-fill has-blush-light-purple-gradient-background has-background\"><figure class=\"wp-block-media-text__media\"></figure><div class=\"wp-block-media-text__content\">\n<h2 class=\"wp-block-heading\">Keys Benefits:-</h2>\n\n<ul class=\"wp-block-list\"><li>EMC-proof your PCB designs</li><li>Reduce Re-work in PCB designing</li><li>Learn from industry experts</li><li>Hands-on and practical approach</li><li>Excellence Product Quality</li><li>Pass EMC tests with ease</li><li>Satisfaction of yours &amp; your customers</li><li>Double your current revenue</li></ul>\n</div></div>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2023/05/Roadmap-1.jpg\"></a></figure>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2023/05/noise-testing.webp\"><img decoding=\"async\" width=\"1024\" height=\"428\" src=\"/wp-content/uploads/2023/05/noise-testing-1024x428.webp\" alt=\"Before and after graphic of a power unit: bad noise before and no noise after EMC mitigation techniques\" class=\"wp-image-3602\" srcset=\"/wp-content/uploads/2023/05/noise-testing-1024x428.webp 1024w, /wp-content/uploads/2023/05/noise-testing-300x125.webp 300w, /wp-content/uploads/2023/05/noise-testing-768x321.webp 768w, /wp-content/uploads/2023/05/noise-testing-1536x642.webp 1536w, /wp-content/uploads/2023/05/noise-testing.webp 1920w\" sizes=\"(max-width: 1024px) 100vw, 1024px\"></a></figure>\n\n<figure class=\"wp-block-image size-large is-resized is-style-default\"><a href=\"/wp-content/uploads/2023/05/Screenshot-2023-05-17-121658.webp\"></a></figure>\n\n<figure class=\"wp-block-image size-large is-style-default\"><a href=\"/wp-content/uploads/2023/05/emc-lab-2.webp\"></a></figure>\n\n<figure class=\"wp-block-image size-full is-resized is-style-rounded\"><a href=\"/wp-content/uploads/2023/05/Screenshot-2023-05-17-123303-1.webp\"></a></figure>\n\n \n\n<p class=\"wp-block-paragraph\"></p>",
+  "contentHtml": "<h2>Do you struggle with Electromagnetic Compatibility (EMC) issues in your Printed Circuit Board (PCB) designs?</h2>\n<p><em>Invest in your business &amp; take it to next level</em></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/a2044daa8c71.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<h2>Look no further! Our comprehensive course is designed to teach you</h2>\n<ul><li><strong>How to design PCBs that meet EMC standards</strong></li><li><strong>Ensure reliable performance in electromagnetic environments.</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/421cf631b2bc.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/ddea9ca9af7f.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<h2>Our expert instructors will guide you through the entire PCB design processUnderstanding EMC requirements to implement EMC mitigation techniques.</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/7fd5143de02f.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<h2>What will you learn?</h2>\n<ul><li><strong>EMC fundamentals</strong></li><li><strong>PCB layout</strong></li><li><strong>Routing considerations</strong></li><li><strong>Grounding and shielding techniques</strong></li><li><strong>And much more.</strong></li></ul>\n<h3>With our practical and hands-on approach, you will gain the skills and knowledge.</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/9ead402351b5.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<h2>Keys Benefits:-</h2>\n<ul><li><strong>EMC-proof your PCB designs</strong></li><li><strong>Reduce Re-work in PCB designing</strong></li><li><strong>Learn from industry experts</strong></li><li><strong>Hands-on and practical approach</strong></li><li><strong>Excellence Product Quality</strong></li><li><strong>Pass EMC tests with ease</strong></li><li><strong>Satisfaction of yours & your customers</strong></li><li><strong>Double your current revenue</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/3339fdbd8dcf.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/e239320cb863.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/5ed5868b050f.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/b9d386a31c9c.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course/c9906cae9b7c.jpg\" alt=\"welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course\" /><figcaption>welcome-to-itc-india-welcome-to-get-your-pcb-in-an-emc-proof-way-course</figcaption></figure>",
   "contentSource": "https://www.itcindia.org/welcome-to-itc-india/welcome-to-get-your-pcb-in-an-emc-proof-way-course/",
   "contentImportedAt": "2026-11-29T05:47:11.382Z",
   "wpType": "page",

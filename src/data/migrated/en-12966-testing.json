@@ -6,7 +6,7 @@
   "generatedSections": [],
   "category": "electronic",
   "action": "ADD",
-  "note": "scraped from live site for internal nav",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "en-12966-testing",
   "path": "/en-12966-testing/",
   "source": "https://www.itcindia.org/en-12966-testing/",
@@ -25,78 +25,19 @@
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/en-12966-testing/4f86c64c3b01.jpg",
-          "alt": ""
+          "src": "/images/migrated/en-12966-testing/6ee213a8f8af.jpg",
+          "alt": "en-12966-testing"
         }
       ]
     },
     {
       "heading": "2.0 Visual performance requirements of continuous & discontinuous VMS:",
       "paragraphs": [
-        "Class designation of the visual performance parameters of VMS"
-      ],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Visual performance Class designation Remarks",
-            "Class designation",
-            "Remarks"
-          ],
-          "rows": [
-            [
-              "Colour",
-              "C1, C2",
-              "C2 is the more restrictive"
-            ],
-            [
-              "Luminance (La)",
-              "L1, L2, L3,L1(*), L2(*),L3(*)",
-              "L3 has the highest luminance"
-            ],
-            [
-              "Luminance (La)",
-              "L1(T), L2(T), L3(T)",
-              "These classes are for tunnel use"
-            ],
-            [
-              "Luminance ratio (LR)",
-              "R1, R2, R3",
-              "R3 has the highest luminance ratio"
-            ],
-            [
-              "Beam width",
-              "B1,B2,B3,B4,B5,B6,B7",
-              "B7 has the widest beam"
-            ]
-          ]
-        }
-      ],
-      "images": [
-        {
-          "src": "/images/migrated/en-12966-testing/614b4905b6f5.jpg",
-          "alt": ""
-        }
-      ]
-    },
-    {
-      "heading": "2.1 Visual Performance Test",
-      "paragraphs": [
+        "Class designation of the visual performance parameters of VMS",
+        "2.1 Visual Performance Test:",
         "Test Angle is main part in Visual performance this angle is given by the manufacturer’s specifications testing angles based on Beam-width class declared by the manufacture. A Solar simulator with 40000 lux and luminance meter are use for testing,all optical tests shall be repeated for each individual colour of the colour class the VMS is required to display.The tests ambient temperature shall be (20 ± 3) °C.",
-        "As shown in Figure some angles are limited in order to limit measuring errors. The measuring aperture of the luminance meter shall not be greater than 3°. The beam divergence of the solar simulator at the area of interest shall not be larger than 3°. The aperture of the solar simulator and the luminance meter, as seen from the VMS/ test module, shall not be larger than 2° and 0.5°, respectively."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [
-        {
-          "src": "/images/migrated/en-12966-testing/2e358dd00c5e.webp",
-          "alt": ""
-        }
-      ]
-    },
-    {
-      "heading": "2.2 Luminance Ratio",
-      "paragraphs": [
+        "As shown in Figure some angles are limited in order to limit measuring errors. The measuring aperture of the luminance meter shall not be greater than 3°. The beam divergence of the solar simulator at the area of interest shall not be larger than 3°. The aperture of the solar simulator and the luminance meter, as seen from the VMS/ test module, shall not be larger than 2° and 0.5°, respectively.",
+        "2.2 Luminance Ratio",
         "To achieve classes L1, L2 or L3, luminance La10 and reflection Lb10 of the area under test shall be measured under external illumination of 40000Ix/10°, luminance ratio LR10 shall be calculated.",
         "Luminance ratio LR10 shall be calculated as follows:",
         "a) all elements of the test area ON;",
@@ -110,67 +51,23 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/en-12966-testing/75aa455ff174.jpg",
+          "alt": "en-12966-testing"
+        },
+        {
+          "src": "/images/migrated/en-12966-testing/b87bd2264f41.jpg",
+          "alt": "en-12966-testing"
+        }
+      ]
     },
     {
       "heading": "3.0 Physical Performance:",
       "paragraphs": [
-        "Physical Performance Includes follow which are Temperature, Ingress Protection(IP), Corrosion, Wind Load, Temporary Deflection and Permanent deflections caused by snow load. All these classes are declared by manufacture."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Class Designation",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "External conditions",
-            "Class designation",
-            "Remarks"
-          ],
-          "rows": [
-            [
-              "Temperature",
-              "T1, T2, T3, T4",
-              "—"
-            ],
-            [
-              "Ingress protection against water and dust",
-              "IP44, IP45, IP54, IP55, IP56",
-              "IP56 is the most restrictive"
-            ],
-            [
-              "Corrosion",
-              "SP0,SP1, SP2",
-              "SP2 is the most restrictive"
-            ],
-            [
-              "Temporary deflections caused by wind loads",
-              "WL0-WL9",
-              "WL9 is the most restrictive"
-            ],
-            [
-              "Temporary deflections caused by bending",
-              "TDB0 – TDB6",
-              "TDB1 is the most restrictive"
-            ],
-            [
-              "Permanent deflections caused by dynamic snow loads",
-              "DSL0- DSL4",
-              "DSL4 is the most restrictive"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "3.1 Mechanical Safety",
-      "paragraphs": [
+        "Physical Performance Includes follow which are Temperature, Ingress Protection(IP), Corrosion, Wind Load, Temporary Deflection and Permanent deflections caused by snow load. All these classes are declared by manufacture.",
+        "Class Designation",
+        "3.1 Mechanical Safety:",
         "VMS shall be capable of withstanding impact, representative test module shall be tested in accordance IEC 60598-1."
       ],
       "bullets": [],
@@ -204,82 +101,82 @@
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/en-12966-testing/6bab00bb21e1.webp",
-          "alt": ""
+          "src": "/images/migrated/en-12966-testing/8960782adbaa.jpg",
+          "alt": "Example of the design of the letter ‘E’ in a regular orthogonal matrix"
         },
         {
-          "src": "/images/migrated/en-12966-testing/6415038aa1b0.webp",
-          "alt": ""
+          "src": "/images/migrated/en-12966-testing/3e09c9b5512b.jpg",
+          "alt": "Example of VMS using (64×64) elements with colour"
         },
         {
-          "src": "/images/migrated/en-12966-testing/0e78d0203b55.webp",
-          "alt": ""
+          "src": "/images/migrated/en-12966-testing/34ce80578a3a.jpg",
+          "alt": "Example of VMS using (32×32) elements with colour"
         },
         {
-          "src": "/images/migrated/en-12966-testing/4d0e16105841.webp",
-          "alt": ""
+          "src": "/images/migrated/en-12966-testing/321f88170faf.jpg",
+          "alt": "Example of VMS using (48×48) elements with colour"
         }
       ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/en-12966-testing/4f86c64c3b01.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/en-12966-testing/6ee213a8f8af.jpg",
+      "alt": "en-12966-testing"
     },
     {
-      "src": "/images/migrated/en-12966-testing/614b4905b6f5.jpg",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/75aa455ff174.jpg",
+      "alt": "en-12966-testing"
     },
     {
-      "src": "/images/migrated/en-12966-testing/2e358dd00c5e.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/b87bd2264f41.jpg",
+      "alt": "en-12966-testing"
     },
     {
-      "src": "/images/migrated/en-12966-testing/6bab00bb21e1.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/8960782adbaa.jpg",
+      "alt": "Example of the design of the letter ‘E’ in a regular orthogonal matrix"
     },
     {
-      "src": "/images/migrated/en-12966-testing/6415038aa1b0.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/3e09c9b5512b.jpg",
+      "alt": "Example of VMS using (64×64) elements with colour"
     },
     {
-      "src": "/images/migrated/en-12966-testing/0e78d0203b55.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/34ce80578a3a.jpg",
+      "alt": "Example of VMS using (32×32) elements with colour"
     },
     {
-      "src": "/images/migrated/en-12966-testing/4d0e16105841.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/321f88170faf.jpg",
+      "alt": "Example of VMS using (48×48) elements with colour"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/en-12966-testing/4f86c64c3b01.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/en-12966-testing/6ee213a8f8af.jpg",
+      "alt": "en-12966-testing"
     },
     {
-      "src": "/images/migrated/en-12966-testing/614b4905b6f5.jpg",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/75aa455ff174.jpg",
+      "alt": "en-12966-testing"
     },
     {
-      "src": "/images/migrated/en-12966-testing/2e358dd00c5e.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/b87bd2264f41.jpg",
+      "alt": "en-12966-testing"
     },
     {
-      "src": "/images/migrated/en-12966-testing/6bab00bb21e1.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/8960782adbaa.jpg",
+      "alt": "Example of the design of the letter ‘E’ in a regular orthogonal matrix"
     },
     {
-      "src": "/images/migrated/en-12966-testing/6415038aa1b0.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/3e09c9b5512b.jpg",
+      "alt": "Example of VMS using (64×64) elements with colour"
     },
     {
-      "src": "/images/migrated/en-12966-testing/0e78d0203b55.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/34ce80578a3a.jpg",
+      "alt": "Example of VMS using (32×32) elements with colour"
     },
     {
-      "src": "/images/migrated/en-12966-testing/4d0e16105841.webp",
-      "alt": ""
+      "src": "/images/migrated/en-12966-testing/321f88170faf.jpg",
+      "alt": "Example of VMS using (48×48) elements with colour"
     }
   ],
   "relatedLinks": [
@@ -386,7 +283,7 @@
   "robots": "index, follow",
   "sheetAction": "UPDATE",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 60%).",
-  "contentHtml": "<h2 class=\"wp-block-heading\" id=\"h-1-0-scope-of-en-12966\">1.0 Scope of EN 12966</h2>\n\n<div class=\"wp-block-image\"><figure class=\"alignright size-large is-resized\"><a href=\"/wp-content/uploads/2021/12/message-traffic-sign.jpg\"><img decoding=\"async\" src=\"/wp-content/uploads/2021/12/message-traffic-sign.jpg\" alt=\"\" class=\"wp-image-2181\" width=\"183\" height=\"183\" srcset=\"/wp-content/uploads/2021/12/message-traffic-sign.jpg 331w, /wp-content/uploads/2021/12/message-traffic-sign-300x300.jpg 300w, /wp-content/uploads/2021/12/message-traffic-sign-150x150.jpg 150w\" sizes=\"(max-width: 183px) 100vw, 183px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">This European Standard provides specifications for two types of variable message signs (VMS); i.e. continuous and discontinuous.This European Standard covers mobile, temporary and permanently installed VMS used in circulation areas, on public and private land, including tunnels for the information, guidance, warning and/or direction of traffic.Test modules are used to demonstrate compliance with the requirements.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>This European Standard does not cover</strong> sign gantries, cantilevers, posts (supports) and foundations, signal heads, sizes and shapes of VMS messages, control units and monitoring units unless inside the VMS, control of sign luminance.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-2-0-visual-performance-requirements-of-continuous-discontinuous-vms\">2.0 Visual performance requirements of continuous &amp; discontinuous VMS:</h2>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/Visual-performance-requirements.jpg\"><img decoding=\"async\" width=\"383\" height=\"394\" src=\"/wp-content/uploads/2021/12/Visual-performance-requirements.jpg\" alt=\"\" class=\"wp-image-2175\" srcset=\"/wp-content/uploads/2021/12/Visual-performance-requirements.jpg 383w, /wp-content/uploads/2021/12/Visual-performance-requirements-292x300.jpg 292w\" sizes=\"(max-width: 383px) 100vw, 383px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>C</strong><strong>l</strong><strong>ass designatio</strong><strong>n </strong><strong>o</strong><strong>f </strong><strong>the vis</strong><strong>ua</strong><strong>l pe</strong><strong>rf</strong><strong>orma</strong><strong>n</strong><strong>c</strong><strong>e pa</strong><strong>r</strong><strong>a</strong><strong>m</strong><strong>ete</strong><strong>r</strong><strong>s of V</strong><strong>M</strong><strong>S</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>V</strong><strong>i</strong><strong>s</strong><strong>ual perfo</strong><strong>r</strong><strong>ma</strong><strong>nc</strong><strong>e </strong><strong>C</strong><strong>la</strong><strong>ss </strong><strong>de</strong><strong>sig</strong><strong>n</strong><strong>at</strong><strong>i</strong><strong>o</strong><strong>n </strong><strong>Rema</strong><strong>r</strong><strong>k</strong><strong>s</strong><strong></strong></td><td><strong>Class designation</strong></td><td><strong>Remarks</strong></td></tr><tr><td><strong>Colour</strong></td><td>C1, C2</td><td>C2 is the more restrictive</td></tr><tr><td><strong>Luminance (La)</strong> <strong>&nbsp;</strong></td><td>L1, L2, L3,L1(*), L2(*),L3(*)</td><td>L3 has the highest luminance</td></tr><tr><td><strong>Luminance (La)</strong></td><td>L1(T), L2(T), L3(T)</td><td>These classes are for tunnel use</td></tr><tr><td><strong>Luminance ratio (LR)</strong></td><td>R1, R2, R3</td><td>R3 has the highest luminance ratio</td></tr><tr><td><strong>Beam width</strong></td><td>B1,B2,B3,B4,B5,B6,B7</td><td>B7 has the widest beam</td></tr></tbody></table></figure>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>2.1&nbsp; Visual Performance Test:</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Test Angle is main part in Visual performance this angle is given by the manufacturer’s specifications testing angles based on Beam-width class declared by the manufacture. A Solar simulator with 40000 lux and luminance meter are use for testing,all optical tests shall be repeated for each individual colour of the colour class the VMS is required to display.The tests ambient temperature shall be (20 ± 3) °C.</p>\n\n<div class=\"wp-block-image\"><figure class=\"aligncenter size-large\"><a href=\"/wp-content/uploads/2021/12/visual-performance-test.webp\"><img decoding=\"async\" width=\"609\" height=\"317\" src=\"/wp-content/uploads/2021/12/visual-performance-test.webp\" alt=\"\" class=\"wp-image-2176\" srcset=\"/wp-content/uploads/2021/12/visual-performance-test.webp 609w, /wp-content/uploads/2021/12/visual-performance-test-300x156.webp 300w\" sizes=\"(max-width: 609px) 100vw, 609px\"></a></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">As shown in Figure some angles are limited in order to limit measuring errors. The measuring aperture of the luminance meter shall not be greater than 3°. The beam divergence of the solar simulator at the area of interest shall not be larger than 3°. The aperture of the solar simulator and the luminance meter, as seen from the VMS/ test module, shall not be larger than 2° and 0.5°, respectively.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\" id=\"h-2-2-luminance-ratio\"><strong>2.2 Luminance Ratio</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">To achieve classes L1, L2 or L3, luminance La<strong>10</strong> and reflection Lb<strong>10</strong> of the area under test shall be measured under external illumination of 40000Ix/10°, luminance ratio LR<strong>10</strong> shall be calculated.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Luminance ratio LR<strong>10</strong> shall be calculated as follows:</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">a) all elements of the test area ON;</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">b) all elements of the test area OFF.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Luminance ratio: LR10=La10-Lb10/Lb10&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; </strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>And</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>L</strong><strong>a</strong><strong>10</strong><strong>=Le/Lb</strong><strong>10</strong><strong></strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>L</strong><strong>a</strong><strong>1</strong><strong>0</strong><em> </em>is the measured luminance of the VMS/test module in the ON-state when illuminated at 10° with 40000 lx.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>L</strong><strong>e</strong><em> </em>is the measured luminance of the VMS/test module in the ON-state without external illumination.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Lb</strong><strong>10</strong> is the measured luminance of the VMS/test module in the OFF-state when illuminated at 10° with 40000 Ix.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-3-0-physical-performance\">3.0 Physical Performance:</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Physical Performance Includes follow which are Temperature, Ingress Protection(IP), Corrosion, Wind Load, Temporary Deflection and Permanent deflections caused by snow load. All these classes are declared by manufacture.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong>Class Designation</strong></p>\n\n<figure class=\"wp-block-table\"><table><tbody><tr><td><strong>External conditions</strong><strong></strong></td><td><strong>Class designation</strong><strong></strong></td><td><strong>Remarks</strong><strong></strong></td></tr><tr><td>Temperature</td><td>T1, T2, T3, T4</td><td>—</td></tr><tr><td>Ingress protection against water and dust</td><td>IP44, IP45, IP54, IP55, IP56</td><td>IP56 is the most restrictive</td></tr><tr><td>Corrosion</td><td>SP0,SP1, SP2</td><td>SP2 is the most restrictive</td></tr><tr><td>Temporary deflections caused by wind loads</td><td>WL0-WL9</td><td>WL9 is the most restrictive</td></tr><tr><td>Temporary deflections caused by bending</td><td>TDB0 – TDB6</td><td>TDB1 is the most restrictive</td></tr><tr><td>Permanent deflections caused by dynamic snow loads</td><td>DSL0- DSL4</td><td>DSL4 is the most restrictive</td></tr></tbody></table></figure>\n\n<p class=\"has-normal-font-size wp-block-paragraph\" id=\"h-3-1mechanical-safety\"><strong>3.1 Mechanical Safety:</strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">VMS shall be capable of withstanding impact, representative test module shall be tested in accordance IEC 60598-1.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-4-0-electrical-performance\">4.0 Electrical Performance:</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Electrical Performance Include Electrical supply and limits, Maximum power consumption, Nominal voltages, Operating voltage range, Mains frequency,Low voltage, Effect of voltage interruption,Temporary over voltage.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-5-0-electrical-safety\">5.0 Electrical Safety:</h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Electrical Safety of VMS shall comply with requirements of EN 50556:2011, 5.1, EN 60950-1:2006, and EN 60950-22:2006 as applicable</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-6-0-electromagnetic-compatibility-requirements\">6.0 Electromagnetic compatibility requirements: </h2>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">All types of environment the VMS shall confirm accordingly with EN 50293:2012.</p>\n\n<div class=\"wp-block-group\"><div class=\"wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow\">\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/12/E.webp\"><img decoding=\"async\" width=\"563\" height=\"375\" src=\"/wp-content/uploads/2021/12/E.webp\" alt=\"\" class=\"wp-image-2177\" srcset=\"/wp-content/uploads/2021/12/E.webp 563w, /wp-content/uploads/2021/12/E-300x200.webp 300w, /wp-content/uploads/2021/12/E-380x254.webp 380w, /wp-content/uploads/2021/12/E-272x182.webp 272w\" sizes=\"(max-width: 563px) 100vw, 563px\"></a><figcaption>Example of the design of the letter ‘E’ in a regular orthogonal matrix</figcaption></figure>\n</div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/12/VMS.webp\"><img decoding=\"async\" width=\"561\" height=\"256\" src=\"/wp-content/uploads/2021/12/VMS.webp\" alt=\"\" class=\"wp-image-2178\" srcset=\"/wp-content/uploads/2021/12/VMS.webp 561w, /wp-content/uploads/2021/12/VMS-300x137.webp 300w\" sizes=\"(max-width: 561px) 100vw, 561px\"></a><figcaption>Example of VMS using (64×64) elements with colour</figcaption></figure>\n</div>\n</div>\n</div></div>\n\n<div class=\"wp-block-group\"><div class=\"wp-block-group__inner-container is-layout-flow wp-block-group-is-layout-flow\">\n<div class=\"wp-block-columns is-layout-flex wp-container-core-columns-is-layout-8f761849 wp-block-columns-is-layout-flex\">\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/12/VMS-32x32-1.webp\"><img decoding=\"async\" width=\"597\" height=\"283\" src=\"/wp-content/uploads/2021/12/VMS-32x32-1.webp\" alt=\"\" class=\"wp-image-2179\" srcset=\"/wp-content/uploads/2021/12/VMS-32x32-1.webp 597w, /wp-content/uploads/2021/12/VMS-32x32-1-300x142.webp 300w\" sizes=\"(max-width: 597px) 100vw, 597px\"></a><figcaption>Example of VMS using (32×32) elements with colour</figcaption></figure>\n</div>\n\n<div class=\"wp-block-column is-layout-flow wp-block-column-is-layout-flow\">\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2021/12/VMS-48x48-1.webp\"><img decoding=\"async\" width=\"567\" height=\"268\" src=\"/wp-content/uploads/2021/12/VMS-48x48-1.webp\" alt=\"\" class=\"wp-image-2180\" srcset=\"/wp-content/uploads/2021/12/VMS-48x48-1.webp 567w, /wp-content/uploads/2021/12/VMS-48x48-1-300x142.webp 300w\" sizes=\"(max-width: 567px) 100vw, 567px\"></a><figcaption>Example of VMS using (48×48) elements with colour </figcaption></figure>\n</div>\n</div>\n</div></div>",
+  "contentHtml": "<h2>1.0 Scope of EN 12966</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-12966-testing/6ee213a8f8af.jpg\" alt=\"en-12966-testing\" /><figcaption>en-12966-testing</figcaption></figure>\n<p>This European Standard provides specifications for two types of variable message signs (VMS); i.e. continuous and discontinuous.This European Standard covers mobile, temporary and permanently installed VMS used in circulation areas, on public and private land, including tunnels for the information, guidance, warning and/or direction of traffic.Test modules are used to demonstrate compliance with the requirements.</p>\n<p><strong>This European Standard does not cover</strong> sign gantries, cantilevers, posts (supports) and foundations, signal heads, sizes and shapes of VMS messages, control units and monitoring units unless inside the VMS, control of sign luminance.</p>\n<h2>2.0 Visual performance requirements of continuous & discontinuous VMS:</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-12966-testing/75aa455ff174.jpg\" alt=\"en-12966-testing\" /><figcaption>en-12966-testing</figcaption></figure>\n<p><strong>C</strong><strong>l</strong><strong>ass designatio</strong><strong>n </strong><strong>o</strong><strong>f </strong><strong>the vis</strong><strong>ua</strong><strong>l pe</strong><strong>rf</strong><strong>orma</strong><strong>n</strong><strong>c</strong><strong>e pa</strong><strong>r</strong><strong>a</strong><strong>m</strong><strong>ete</strong><strong>r</strong><strong>s of V</strong><strong>M</strong><strong>S</strong></p>\n<p><strong>2.1 Visual Performance Test:</strong></p>\n<p>Test Angle is main part in Visual performance this angle is given by the manufacturer’s specifications testing angles based on Beam-width class declared by the manufacture. A Solar simulator with 40000 lux and luminance meter are use for testing,all optical tests shall be repeated for each individual colour of the colour class the VMS is required to display.The tests ambient temperature shall be (20 ± 3) °C.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-12966-testing/b87bd2264f41.jpg\" alt=\"en-12966-testing\" /><figcaption>en-12966-testing</figcaption></figure>\n<p>As shown in Figure some angles are limited in order to limit measuring errors. The measuring aperture of the luminance meter shall not be greater than 3°. The beam divergence of the solar simulator at the area of interest shall not be larger than 3°. The aperture of the solar simulator and the luminance meter, as seen from the VMS/ test module, shall not be larger than 2° and 0.5°, respectively.</p>\n<p><strong>2.2 Luminance Ratio</strong></p>\n<p>To achieve classes L1, L2 or L3, luminance La<strong>10</strong> and reflection Lb<strong>10</strong> of the area under test shall be measured under external illumination of 40000Ix/10°, luminance ratio LR<strong>10</strong> shall be calculated.</p>\n<p>Luminance ratio LR<strong>10</strong> shall be calculated as follows:</p>\n<p>a) all elements of the test area ON;</p>\n<p>b) all elements of the test area OFF.</p>\n<p><strong>Luminance ratio: LR10=La10-Lb10/Lb10 </strong></p>\n<p><strong>And</strong></p>\n<p><strong>L</strong><strong>a</strong><strong>10</strong><strong>=Le/Lb</strong><strong>10</strong><strong></strong></p>\n<p><strong>L</strong><strong>a</strong><strong>1</strong><strong>0</strong><em> </em>is the measured luminance of the VMS/test module in the ON-state when illuminated at 10° with 40000 lx.</p>\n<p><strong>L</strong><strong>e</strong><em> </em>is the measured luminance of the VMS/test module in the ON-state without external illumination.</p>\n<p><strong>Lb</strong><strong>10</strong> is the measured luminance of the VMS/test module in the OFF-state when illuminated at 10° with 40000 Ix.</p>\n<h2>3.0 Physical Performance:</h2>\n<p>Physical Performance Includes follow which are Temperature, Ingress Protection(IP), Corrosion, Wind Load, Temporary Deflection and Permanent deflections caused by snow load. All these classes are declared by manufacture.</p>\n<p><strong>Class Designation</strong></p>\n<p><strong>3.1 Mechanical Safety:</strong></p>\n<p>VMS shall be capable of withstanding impact, representative test module shall be tested in accordance IEC 60598-1.</p>\n<h2>4.0 Electrical Performance:</h2>\n<p>Electrical Performance Include Electrical supply and limits, Maximum power consumption, Nominal voltages, Operating voltage range, Mains frequency,Low voltage, Effect of voltage interruption,Temporary over voltage.</p>\n<h2>5.0 Electrical Safety:</h2>\n<p>Electrical Safety of VMS shall comply with requirements of EN 50556:2011, 5.1, EN 60950-1:2006, and EN 60950-22:2006 as applicable</p>\n<h2>6.0 Electromagnetic compatibility requirements:</h2>\n<p>All types of environment the VMS shall confirm accordingly with EN 50293:2012.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-12966-testing/8960782adbaa.jpg\" alt=\"Example of the design of the letter ‘E’ in a regular orthogonal matrix\" /><figcaption>Example of the design of the letter ‘E’ in a regular orthogonal matrix</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-12966-testing/3e09c9b5512b.jpg\" alt=\"Example of VMS using (64×64) elements with colour\" /><figcaption>Example of VMS using (64×64) elements with colour</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-12966-testing/34ce80578a3a.jpg\" alt=\"Example of VMS using (32×32) elements with colour\" /><figcaption>Example of VMS using (32×32) elements with colour</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/en-12966-testing/321f88170faf.jpg\" alt=\"Example of VMS using (48×48) elements with colour\" /><figcaption>Example of VMS using (48×48) elements with colour</figcaption></figure>",
   "contentSource": "https://www.itcindia.org/en-12966-testing/",
   "contentImportedAt": "2026-11-29T05:46:56.332Z",
   "wpType": "page",

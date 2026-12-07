@@ -12,8 +12,8 @@
     "/images/page-sections/cispr-22-s6.webp"
   ],
   "category": "emc",
-  "action": "EXPAND",
-  "note": "0 / 3 | 268 | thin | EXPAND – add note that CISPR 32 replaced it; link /cispr-32-en-55032/",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "cispr-22",
   "path": "/cispr-22/",
   "source": "https://www.itcindia.org/cispr-22/",
@@ -23,15 +23,9 @@
   "description": "CISPR 22 (An EMC standard for Information Technology (IT) Equipment) CISPR 22 for Radio Disturbance Characteristics-Limits and Methods of Measurement. Applicable for IT equipment with a rated supply voltage not exceeding 600 V.",
   "sections": [
     {
-      "heading": "Overview",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "CISPR 22",
+      "heading": "",
       "paragraphs": [
+        "CISPR 22",
         "CISPR 22 (An EMC standard for Information Technology (IT) Equipment)",
         "CISPR 22 for Radio Disturbance Characteristics-Limits and Methods of Measurement. Applicable for IT equipment with a rated supply voltage not exceeding 600 V.",
         "ITC India Pvt Ltd is a NABL approved lab in electronics, electrical and photometry. BIS approved for all lighting products and TEC approved for Electronics. We are performing EMI/EMC testing on electromedical, IT equipment, lighting, Laboratory, and household product. Testing is conducted in a shielding room.",
@@ -156,29 +150,23 @@
           ]
         }
       ],
-      "images": [],
-      "keep": [
-        "A brief of CISPR22 Limits"
+      "images": [
+        {
+          "src": "/images/migrated/cispr-22/23d384e95a93.jpg",
+          "alt": "CISPR 22"
+        }
       ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/cispr-22/ae80cb4696aa.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/cispr-22/1676ba092499.webp",
+      "src": "/images/migrated/cispr-22/23d384e95a93.jpg",
       "alt": "CISPR 22"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/cispr-22/ae80cb4696aa.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/cispr-22/1676ba092499.webp",
+      "src": "/images/migrated/cispr-22/23d384e95a93.jpg",
       "alt": "CISPR 22"
     }
   ],
@@ -192,5 +180,6 @@
   "wpType": "post",
   "datePublished": "2019-09-09T05:08:29+00:00",
   "ogImage": "/wp-content/uploads/2019/09/CISPR-22.webp",
-  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – CISPR 22"
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – CISPR 22",
+  "contentHtml": "<p>CISPR 22</p>\n<p><strong>CISPR 22 </strong><strong>(An EMC standard for Information Technology (IT) Equipment)</strong></p>\n<p>CISPR 22 for Radio Disturbance Characteristics-Limits and Methods of Measurement. Applicable for IT equipment with a rated supply voltage not exceeding 600 V.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/cispr-22/23d384e95a93.jpg\" alt=\"CISPR 22\" /><figcaption>CISPR 22</figcaption></figure>\n<p><strong>ITC India Pvt Ltd</strong> is a NABL approved lab in electronics, electrical and photometry. BIS approved for all lighting products and TEC approved for Electronics. We are performing EMI/EMC testing on electromedical, IT equipment, lighting, Laboratory, and household product. Testing is conducted in a shielding room.</p>\n<p>CISPR 22 is accepted by most members of the European Community.</p>\n<p>CISPR 22 discriminates between Class A and Class B equipment and it gives figures for conducted and radiated emissions for each class. In addition, CISPR 22 requires certification over the frequency range of 0.15 MHz to 30 MHz for conducted emissions. CISPR limits are provided in dBµV</p>\n<p>A brief of CISPR22 Limits</p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"4\"><strong>&nbsp;</strong><strong>CISPR 22 CLASS A CONDUCTED EMI LIMIT</strong></td>\n</tr>\n<tr>\n<td></td>\n<td>Frequency of Emission(MHz)</td>\n<td>Conducted Limit (DBMV)</td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td></td>\n<td>Quasi Peak</td>\n<td>Average</td>\n</tr>\n<tr>\n<td></td>\n<td>0.15 – 0.50</td>\n<td>79</td>\n<td>66</td>\n</tr>\n<tr>\n<td></td>\n<td>0.50-30.00</td>\n<td>73</td>\n<td>60</td>\n</tr>\n<tr>\n<td colspan=\"4\"><strong>CISPR 22 CLASS B CONDUCTED EMI LIMIT</strong></td>\n</tr>\n<tr>\n<td></td>\n<td>Frequency of Emission(MHz)</td>\n<td>Conducted Limit (DBMV)</td>\n<td></td>\n</tr>\n<tr>\n<td></td>\n<td>0.15-0.50</td>\n<td>66 to 56</td>\n<td>56 to 46</td>\n</tr>\n<tr>\n<td></td>\n<td>0.50-5.00</td>\n<td>56</td>\n<td>46</td>\n</tr>\n<tr>\n<td></td>\n<td>5.00- 30.00</td>\n<td>60</td>\n<td>50</td>\n</tr>\n<tr>\n<td colspan=\"4\"><strong>&nbsp;</strong><strong>CISPR 22 CLASS A 10-METRE RADIATED EMI LIMIT</strong></td>\n</tr>\n<tr>\n<td></td>\n<td>Frequency of Emission(MHz)</td>\n<td colspan=\"2\">Field strength limit(DBMV/M)</td>\n</tr>\n<tr>\n<td></td>\n<td>30- 88</td>\n<td colspan=\"2\">39</td>\n</tr>\n<tr>\n<td></td>\n<td>88-216</td>\n<td colspan=\"2\">43.5</td>\n</tr>\n<tr>\n<td></td>\n<td>216-960</td>\n<td colspan=\"2\">46.5</td>\n</tr>\n<tr>\n<td></td>\n<td>Above 960</td>\n<td colspan=\"2\">49.5</td>\n</tr>\n<tr>\n<td colspan=\"4\"><strong>CISPR 22 CLASS B 3-METRE RADIATED EMI LIMIT</strong></td>\n</tr>\n<tr>\n<td></td>\n<td>Frequency of Emission(MHz)</td>\n<td colspan=\"2\">Field strength limit(DBMV/M)</td>\n</tr>\n<tr>\n<td></td>\n<td>31- 88</td>\n<td colspan=\"2\">40</td>\n</tr>\n<tr>\n<td></td>\n<td>88-216</td>\n<td colspan=\"2\">43.5</td>\n</tr>\n<tr>\n<td></td>\n<td>216-960</td>\n<td colspan=\"2\">46.0</td>\n</tr>\n<tr>\n<td></td>\n<td>Above 960</td>\n<td colspan=\"2\">54.0</td>\n</tr>\n</tbody>\n</table></div>"
 }

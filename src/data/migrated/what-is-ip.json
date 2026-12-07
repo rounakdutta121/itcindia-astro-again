@@ -4,8 +4,179 @@
   "ok": false,
   "seoOnly": true,
   "source": "https://www.itcindia.org/what-is-ip/",
-  "sections": [],
-  "images": [],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "IP is known as Ingress Protection, Classifies and Rates the degree of protection provided against Enclosure, dust, accidental contact, and water by mechanical casings and electrical enclosures. For more info Visit our Website www.itcindia.com or mail us on info@itcindia.org"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Our Accreditations (ITC India Pvt. Ltd.)",
+      "paragraphs": [
+        "ITC India Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) & BIS. For any query Email us (info@itcindia.org ) or Visit our Website (www.itcindia.org )"
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "<img decoding=\"async\" class=\"size-full wp-image-996\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/IEC.webp\" alt=\"IEC\" width=\"58\" height=\"58\" />",
+            "To Classifies and Rates the degree of protection IEC (International Electro-technical Commission) Introduces a standard IEC 60529."
+          ],
+          "rows": []
+        }
+      ],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "What is IEC 60529 :",
+      "paragraphs": [
+        "IEC 60259 standard determines how well a enclosure (EUT) protects internal working parts from dust & water and fingers, tools, and wires. It is used for consumer safety and enclosure testing."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Scope of This Standard :",
+      "paragraphs": [
+        "This standard applies to the classification of degrees of protection provided by enclosures for electrical equipment with a rated voltage not exceeding 72,5 kV"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "IEC 60259 : Dust and Water Resistance by Category",
+      "paragraphs": [
+        "The IEC 60259 ratings use a two-digit system to Provide the level of protection that each product features. Ratings are listed as “IP__ __,” with the first digit indicating solid ingress protection, and the second digit representing liquid ingress protection. Additional letters may follow the two digits, specifying additional ingress protection."
+      ],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "There are six levels of solid ingress protection under the IEC 60259 rating system :"
+          ],
+          "rows": [
+            [
+              "l",
+              "The product is protected against entry by a solid object larger than 50 mm in size, such as a hand."
+            ],
+            [
+              "l",
+              "The product is protected against entry from solid objects larger than 12.5 mm, such as a finger"
+            ],
+            [
+              "l",
+              "The product is protected against entry of solid objects larger than 2.5 mm, such as a screwdriver"
+            ],
+            [
+              "l",
+              "The product protects against entry by solid objects larger than 1mm, such as a wire"
+            ],
+            [
+              "l",
+              "The product is protected against a limited amount of dust exposure. Dust entry will not interfere/Degrade with product operation assuming dust exposure"
+            ],
+            [
+              "l",
+              "Total dust protection. Dust ingress is not possible to enter in Product during Testing"
+            ],
+            [
+              "ITC India Pvt. Ltd. Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) & BIS. For any query Email us (info@itcindia.org ) or Visit our Website (www.itcindia.org )"
+            ]
+          ]
+        }
+      ],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Equipments Used for IP Testing (Solid)",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [
+        {
+          "headers": [
+            "Second digit representing nine levels of water ingress protection"
+          ],
+          "rows": [
+            [
+              "l",
+              "The product is protected under vertically falling water drops. Some limited ingress is allowed"
+            ],
+            [
+              "l",
+              "When tilted at 15° from the vertical, the product resists vertically falling water drops. Again, limited ingress is permitted"
+            ],
+            [
+              "l",
+              "When water sprays are applied up to 60° from the vertical, the product allows limited intrusion for a period of three minutes"
+            ],
+            [
+              "l",
+              "The product allows limited ingress when water is splashed on it from all directions"
+            ],
+            [
+              "l",
+              "Limited ingress is permitted when water jets are applied to the product"
+            ],
+            [
+              "l",
+              "Heavy seawater and powerful jets of water will not enter the product in damaging quantities"
+            ],
+            [
+              "l",
+              "The product is protected against the effects of water intrusion when immersed in water between 15 cm and 1 m for up to 30 minutes"
+            ],
+            [
+              "l",
+              "The product withstands water intrusion when immersed in water under pressure for long periods"
+            ],
+            [
+              "l",
+              "The product is protected against the effects of high-pressure and high-temperature water jets"
+            ]
+          ]
+        }
+      ],
+      "images": [
+        {
+          "src": "/images/migrated/what-is-ip/9a178f8a244b.jpg",
+          "alt": "what-is-ip"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "Equipments Used for IP Testing(Water)",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/what-is-ip/2ace279b8046.jpg",
+          "alt": "what-is-ip"
+        }
+      ],
+      "level": 3
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/what-is-ip/9a178f8a244b.jpg",
+      "alt": "what-is-ip"
+    },
+    {
+      "src": "/images/migrated/what-is-ip/2ace279b8046.jpg",
+      "alt": "what-is-ip"
+    }
+  ],
   "hero": null,
   "seoTitle": "What is IP Rating? IEC 60529 Explained | ITC India",
   "metaDescription": "IP (Ingress Protection) rates how well an enclosure keeps out dust and water under IEC 60529. See what each IP digit means and how it is tested.",
@@ -14,12 +185,23 @@
   "robots": "index, follow",
   "sheetAction": "MERGE-LATER",
   "contentTask": "IMPORT FROM WORDPRESS – page missing on staging (\"Coming soon\").",
-  "contentHtml": "<p><span><em><i>IP is known&nbsp;</i></em><em><i>as </i></em><strong><em><b><i>Ingress Protection,</i></b></em></strong><em><i>&nbsp;</i></em><em><i>C</i></em><em><i>lassifies and </i></em><em><i>R</i></em><em><i>ates the degree of protection provided against </i></em><em><i>Enclosure,</i></em><em><i>&nbsp;dust, accidental contact, and water by mechanical casings and electrical enclosures</i></em><em><i>. </i></em><em><i>F</i></em><em><i>or more info Visit our Website </i></em><a href=\"https://itcindia.com\"><em><u><i>www.itcindia.com</i></u></em></a><em><i>&nbsp;or mail us on </i></em><a href=\"mailto:info@itcindia.org\"><em><u><i>info@itcindia.org</i></u></em></a></span></p>\n<h3><span><strong><em><b><i>Our Accreditations </i></b></em></strong><strong><em><b><i>&nbsp;</i></b></em></strong><em><i>(</i></em><em><i>ITC India </i></em><em><i>P</i></em><em><i>vt</i></em><em><i>.</i></em><em><i>&nbsp;</i></em><em><i>L</i></em><em><i>td</i></em><em><i>.)</i></em></span></h3>\n<p><span><em><i>ITC India Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) &amp; BIS. For any query Email us (</i></em><a href=\"mailto:info@itcindia.org\"><em><i>info@itcindia.org</i></em></a><em><i>&nbsp;) or Visit our Website (</i></em><a href=\"/\"><em><i>www.itcindia.org</i></em></a><em><i>&nbsp;) &nbsp;</i></em></span></p>\n<table>\n<tbody>\n<tr>\n<td width=\"81\"><em><i>&nbsp;</i></em>\n<p><em><i>&nbsp;</i></em></p>\n<p></p>\n<p><span><em><i>&nbsp;</i></em></span></p></td>\n<td width=\"577\"><span><em><i>To C</i></em><em><i>lassifies and </i></em><em><i>R</i></em><em><i>ates the degree of protection</i></em><em><i>&nbsp;IEC (</i></em><strong><em><b><i>International Electro-technical Commission) </i></b></em></strong><em><i>Introduces</i></em><strong><em><b><i>&nbsp;</i></b></em></strong><em><i>a standard </i></em><strong><em><b><i>IEC 60529</i></b></em></strong></span><em><i>.</i></em></td>\n</tr>\n</tbody>\n</table>\n<h2><strong><em><b><i>What is IEC 60529</i></b></em></strong><strong><em><b><i>&nbsp;:</i></b></em></strong></h2>\n<p><span><strong><em><b><i>IEC 60259</i></b></em></strong><em><i>&nbsp;</i></em><em><i>standard determines how well a enclosure</i></em><em><i>&nbsp;(EUT)</i></em><em><i>&nbsp;protects internal working parts from dust</i></em><em><i>&nbsp;&amp; </i></em><em><i>water and fingers, tools, and wires. It is used for consumer safety and enclosure testing</i></em><em><i>.</i></em></span></p>\n<h3><strong><em><b><i>Scope of This Standard :</i></b></em></strong></h3>\n<p><span><em><i>This standard applies to the classification of degrees of protection provided by enclosures for electrical equipment with a rated voltage not exceeding 72,5 kV</i></em></span></p>\n<h3><strong><em><b><i>IEC 60259 : Dust and Water Resistance by Category</i></b></em></strong></h3>\n<p><span><em><i>The </i></em><strong><em><b><i>IEC 60259</i></b></em></strong><em><i>&nbsp;ratings use a two-digit system to </i></em><em><i>Provide</i></em><em><i>&nbsp;the level of protection that each product features. Ratings are listed as “IP__ __,” with the first digit indicating solid ingress protection, and the second digit representing liquid ingress protection</i></em><em><i>. </i></em><em><i>Additional letters may follow the two digits, specifying additional ingress protection</i></em><em><i>.</i></em></span></p>\n<table>\n<tbody>\n<tr>\n<td colspan=\"2\" width=\"661\"><span><strong><em><b><i>There are six levels of&nbsp;solid ingress protection&nbsp;under the IEC 60259 rating system</i></b></em></strong><strong><em><b><i>&nbsp;:</i></b></em></strong></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"641\"><span><em><i>The product is protected against </i></em><em><i>entry</i></em><em><i>&nbsp;by a solid object larger than 50 mm in size, such as a hand.&nbsp;</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"641\"><span><em><i>The product is protected against </i></em><em><i>entry</i></em><em><i>&nbsp;from solid objects larger than 12.5 mm, such as a finge</i></em><em><i>r</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"641\"><span><em><i>The product is protected against </i></em><em><i>entry</i></em><em><i>&nbsp;of solid objects larger than 2.5 mm, such as a screwdriver</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"641\"><span><em><i>The product protects against </i></em><em><i>entry</i></em><em><i>&nbsp;by solid objects larger than 1mm, such as a wire</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"641\"><span><em><i>The product is protected against a limited amount of dust exposure. Dust </i></em><em><i>entry</i></em><em><i>&nbsp;will not interfere</i></em><em><i>/Degrade</i></em><em><i>&nbsp;with product operation assuming dust exposure</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"641\"><span><em><i>Total dust protection. Dust ingress is not possible </i></em><em><i>to enter in Product during Testing</i></em></span>\n<p><span><em><i>&nbsp;</i></em></span></p></td>\n</tr>\n<tr>\n<td colspan=\"2\" width=\"661\"><span><strong><em><b><i>ITC India Pvt. Ltd.</i></b></em></strong><em><i>&nbsp;Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) &amp; BIS. For any query Email us (</i></em><i><a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></i>&nbsp;) or Visit our Website (<i><a href=\"/\">www.itcindia.org</a></i>&nbsp;)</span></td>\n</tr>\n</tbody>\n</table>\n<h3><span><strong><em><b><i>Equipments Used for IP Testing (Solid)</i></b></em></strong></span></h3>\n<p><img decoding=\"async\" src=\"/wp-content/uploads/2019/04/Equipments-Used-for-IP-Testing-Solid.webp\" alt=\"\" width=\"653\" height=\"311\"></p>\n<table>\n<tbody>\n<tr>\n<td colspan=\"2\" width=\"662\"><span><strong><em><b><i>Second digit representing nine levels of&nbsp;water ingress protection</i></b></em></strong></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>The product is protected under vertically falling water drops. Some limited ingress is allowed</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>When tilted at 15° from the vertical, the product resists vertically falling water drops. Again, limited ingress is permitted</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>When water sprays are applied up to 60° from the vertical, the product allows limited intrusion for a period of three minutes</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>The product allows limited ingress when water is splashed on it from all directions</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>Limited ingress is permitted when water jets are applied to the product</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>Heavy seawater and powerful jets of water will not enter the product in damaging quantities</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>The product is protected against the effects of water intrusion when immersed in water between 15 cm and 1 m for up to 30 minutes</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>The product withstands water intrusion when immersed in water under pressure for long periods</i></em></span></td>\n</tr>\n<tr>\n<td width=\"20\"><span><i>l&nbsp;</i></span></td>\n<td width=\"642\"><span><em><i>The product is protected against the effects of high-pressure and high-temperature water jets</i></em></span></td>\n</tr>\n</tbody>\n</table>\n<h3><span><strong><em><b><i>Equipments Used for IP Testing(Water)</i></b></em></strong></span></h3>\n<p><img decoding=\"async\" src=\"/wp-content/uploads/2019/04/Equipments-Used-for-IP-TestingWater.webp\" alt=\"\" width=\"422\" height=\"200\"></p>",
+  "contentHtml": "<p><span style=\"color: #000000;\"><em><i>IP is known </i></em><em><i>as </i></em><strong><em><b><i>Ingress Protection,</i></b></em></strong><em><i> </i></em><em><i>C</i></em><em><i>lassifies and </i></em><em><i>R</i></em><em><i>ates the degree of protection provided against </i></em><em><i>Enclosure,</i></em><em><i> dust, accidental contact, and water by mechanical casings and electrical enclosures</i></em><em><i>. </i></em><em><i>F</i></em><em><i>or more info Visit our Website </i></em><a style=\"color: #000000;\" href=\"https://itcindia.com\"><em><u><i>www.itcindia.com</i></u></em></a><em><i> or mail us on </i></em><a style=\"color: #000000;\" href=\"mailto:info@itcindia.org\"><em><u><i>info@itcindia.org</i></u></em></a></span></p>\n<h3>Our Accreditations (ITC India Pvt. Ltd.)</h3>\n<p><span style=\"color: #000000;\"><em><i>ITC India Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) &amp; BIS. For any query Email us (</i></em><a style=\"color: #000000;\" href=\"mailto:info@itcindia.org\"><em><i>info@itcindia.org</i></em></a><em><i> ) or Visit our Website (</i></em><a style=\"color: #000000;\" href=\"https://www.itcindia.org\"><em><i>www.itcindia.org</i></em></a><em><i> ) </i></em></span></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><em><i>&nbsp;</i></em><p></p>\n<p><em><i>&nbsp;</i></em></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI1OCIgaGVpZ2h0PSI1OCIgdmlld0JveD0iMCAwIDU4IDU4Ij48cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBzdHlsZT0iZmlsbDojY2ZkNGRiO2ZpbGwtb3BhY2l0eTogMC4xOyIvPjwvc3ZnPg==\" decoding=\"async\" class=\"size-full wp-image-996\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/IEC.webp\" alt=\"IEC\"><noscript><img decoding=\"async\" class=\"size-full wp-image-996\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/IEC.webp\" alt=\"IEC\" width=\"58\" height=\"58\" /></noscript></p>\n<p><span><em><i>&nbsp;</i></em></span></p></td>\n<td><span><em><i>To C</i></em><em><i>lassifies and </i></em><em><i>R</i></em><em><i>ates the degree of protection</i></em><em><i>&nbsp;IEC (</i></em><strong><em><b><i>International Electro-technical Commission) </i></b></em></strong><em><i>Introduces</i></em><strong><em><b><i>&nbsp;</i></b></em></strong><em><i>a standard </i></em><strong><em><b><i>IEC 60529</i></b></em></strong></span><em><i>.</i></em></td>\n</tr>\n</tbody>\n</table></div>\n<h2>What is IEC 60529 :</h2>\n<p><span style=\"color: #000000;\"><strong><em><b><i>IEC 60259</i></b></em></strong><em><i> </i></em><em><i>standard determines how well a enclosure</i></em><em><i> (EUT)</i></em><em><i> protects internal working parts from dust</i></em><em><i> &amp; </i></em><em><i>water and fingers, tools, and wires. It is used for consumer safety and enclosure testing</i></em><em><i>.</i></em></span></p>\n<h3>Scope of This Standard :</h3>\n<p><span style=\"color: #000000;\"><em><i>This standard applies to the classification of degrees of protection provided by enclosures for electrical equipment with a rated voltage not exceeding 72,5 kV</i></em></span></p>\n<h3>IEC 60259 : Dust and Water Resistance by Category</h3>\n<p><span style=\"color: #000000;\"><em><i>The </i></em><strong><em><b><i>IEC 60259</i></b></em></strong><em><i> ratings use a two-digit system to </i></em><em><i>Provide</i></em><em><i> the level of protection that each product features. Ratings are listed as “IP__ __,” with the first digit indicating solid ingress protection, and the second digit representing liquid ingress protection</i></em><em><i>. </i></em><em><i>Additional letters may follow the two digits, specifying additional ingress protection</i></em><em><i>.</i></em></span></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"2\"><span><strong><em><b><i>There are six levels of&nbsp;solid ingress protection&nbsp;under the IEC 60259 rating system</i></b></em></strong><strong><em><b><i>&nbsp;:</i></b></em></strong></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product is protected against </i></em><em><i>entry</i></em><em><i>&nbsp;by a solid object larger than 50 mm in size, such as a hand.&nbsp;</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product is protected against </i></em><em><i>entry</i></em><em><i>&nbsp;from solid objects larger than 12.5 mm, such as a finge</i></em><em><i>r</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product is protected against </i></em><em><i>entry</i></em><em><i>&nbsp;of solid objects larger than 2.5 mm, such as a screwdriver</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product protects against </i></em><em><i>entry</i></em><em><i>&nbsp;by solid objects larger than 1mm, such as a wire</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product is protected against a limited amount of dust exposure. Dust </i></em><em><i>entry</i></em><em><i>&nbsp;will not interfere</i></em><em><i>/Degrade</i></em><em><i>&nbsp;with product operation assuming dust exposure</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>Total dust protection. Dust ingress is not possible </i></em><em><i>to enter in Product during Testing</i></em></span><p></p>\n<p><span><em><i>&nbsp;</i></em></span></p></td>\n</tr>\n<tr>\n<td colspan=\"2\"><span><strong><em><b><i>ITC India Pvt. Ltd.</i></b></em></strong><em><i>&nbsp;Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) &amp; BIS. For any query Email us (</i></em><i><a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></i>&nbsp;) or Visit our Website (<i><a href=\"https://www.itcindia.org\">www.itcindia.org</a></i>&nbsp;)</span></td>\n</tr>\n</tbody>\n</table></div>\n<h3>Equipments Used for IP Testing (Solid)</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-ip/9a178f8a244b.jpg\" alt=\"what-is-ip\" /><figcaption>what-is-ip</figcaption></figure>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"2\"><span><strong><em><b><i>Second digit representing nine levels of&nbsp;water ingress protection</i></b></em></strong></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product is protected under vertically falling water drops. Some limited ingress is allowed</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>When tilted at 15° from the vertical, the product resists vertically falling water drops. Again, limited ingress is permitted</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>When water sprays are applied up to 60° from the vertical, the product allows limited intrusion for a period of three minutes</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product allows limited ingress when water is splashed on it from all directions</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>Limited ingress is permitted when water jets are applied to the product</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>Heavy seawater and powerful jets of water will not enter the product in damaging quantities</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product is protected against the effects of water intrusion when immersed in water between 15 cm and 1 m for up to 30 minutes</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product withstands water intrusion when immersed in water under pressure for long periods</i></em></span></td>\n</tr>\n<tr>\n<td><span><i>l&nbsp;</i></span></td>\n<td><span><em><i>The product is protected against the effects of high-pressure and high-temperature water jets</i></em></span></td>\n</tr>\n</tbody>\n</table></div>\n<h3>Equipments Used for IP Testing(Water)</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/what-is-ip/2ace279b8046.jpg\" alt=\"what-is-ip\" /><figcaption>what-is-ip</figcaption></figure>",
   "contentSource": "https://www.itcindia.org/what-is-ip/",
   "contentImportedAt": "2026-11-29T05:46:46.649Z",
   "wpType": "post",
   "datePublished": "2019-04-23T04:59:22+00:00",
   "dateModified": "2019-05-24T08:38:43+00:00",
   "ogImage": "/wp-content/uploads/2019/04/IEC.webp",
-  "heroAlt": "IP ingress protection test chamber – What Is IP?"
+  "heroAlt": "IP ingress protection test chamber – What Is IP?",
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/what-is-ip/9a178f8a244b.jpg",
+      "alt": "what-is-ip"
+    },
+    {
+      "src": "/images/migrated/what-is-ip/2ace279b8046.jpg",
+      "alt": "what-is-ip"
+    }
+  ],
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org"
 }

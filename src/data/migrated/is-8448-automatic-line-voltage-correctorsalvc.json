@@ -12,8 +12,8 @@
     "/images/page-sections/is-8448-automatic-line-voltage-correctorsalvc-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "246 | no meta, thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "is-8448-automatic-line-voltage-correctorsalvc",
   "path": "/is-8448-automatic-line-voltage-correctorsalvc/",
   "source": "https://www.itcindia.org/is-8448-automatic-line-voltage-correctorsalvc/",
@@ -23,7 +23,7 @@
   "description": "Automatic Line Voltage Correctors (ALVC) are devices used for the correction of voltage for Domestic Use (Up to 5 kVA). These devices are used in various industries and homes to maintain the voltage at desired levels.Thank you for reading this post, don't forget to subscribe! Reasons to have Automatic Line Voltage Corrector The voltage supplied…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Automatic Line Voltage Correctors (ALVC) are devices used for the correction of voltage for Domestic Use (Up to 5 kVA). These devices are used in various industries and homes to maintain the voltage at desired levels."
       ],
@@ -39,7 +39,12 @@
         "The voltage levels keep fluctuating and this can cause problems in the functioning of electrical equipment."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/is-8448-automatic-line-voltage-correctorsalvc/d33917fe0c52.jpg",
+          "alt": "is-8448-automatic-line-voltage-correctorsalvc"
+        }
+      ]
     },
     {
       "heading": "Benefits of ISO 8448 – Step Type Line Voltage Correctors",
@@ -59,13 +64,7 @@
         "UL 845: Automatic line voltage correctors"
       ],
       "tables": [],
-      "images": [],
-      "keep": [
-        "– improved power quality",
-        "– reduced electricity bills",
-        "– reduced maintenance costs",
-        "– improved safety"
-      ]
+      "images": []
     },
     {
       "heading": "Applicability",
@@ -79,14 +78,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/is-8448-automatic-line-voltage-correctorsalvc/1571ba524f0f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/is-8448-automatic-line-voltage-correctorsalvc/d33917fe0c52.jpg",
+      "alt": "is-8448-automatic-line-voltage-correctorsalvc"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/is-8448-automatic-line-voltage-correctorsalvc/1571ba524f0f.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/is-8448-automatic-line-voltage-correctorsalvc/d33917fe0c52.jpg",
+      "alt": "is-8448-automatic-line-voltage-correctorsalvc"
     }
   ],
   "relatedLinks": [
@@ -199,5 +198,6 @@
   "ogImage": "/og/is-8448-automatic-line-voltage-correctorsalvc.jpg",
   "heroAlt": "Automatic voltage corrector cabinet with power cables during a performance test",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Automatic Line Voltage Correctors (ALVC) are devices used for the correction of voltage for Domestic Use (Up to 5 kVA). These devices are used in various industries and homes to maintain the voltage at desired levels.</p>\n<h2>Reasons to have Automatic Line Voltage Corrector</h2>\n<ul><li><strong>The voltage supplied by the utility company is not always at the desired level.</strong></li><li><strong>The voltage levels keep fluctuating and this can cause problems in the functioning of electrical equipment.</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/is-8448-automatic-line-voltage-correctorsalvc/d33917fe0c52.jpg\" alt=\"is-8448-automatic-line-voltage-correctorsalvc\" /><figcaption>is-8448-automatic-line-voltage-correctorsalvc</figcaption></figure>\n<h2>Benefits of ISO 8448 – Step Type Line Voltage Correctors</h2>\n<p>ISO 8448 is an international standard that establishes the basic design and performance requirements for automatic line voltage correctors (step type) for domestic use. These devices are used to improve the power quality of the electrical supply by correcting voltage fluctuations.</p>\n<p>There are many benefits of using ISO 8448 line voltage correctors:</p>\n<p>– improved power quality</p>\n<p>– reduced electricity bills</p>\n<p>– extended lifespan of electrical appliances</p>\n<p>– reduced maintenance costs</p>\n<p>– improved safety</p>\n<p>There are several applicable standards for Automatic Line Voltage Correctors (Step Type) for Domestic Use (Upto kVA). These standards include the following:</p>\n<ul><li><strong>IEC 60755-1:</strong> Automatic line voltage correctors for domestic use up to kVA</li><li><strong>IEC 60755-2-1:</strong> Automatic line voltage correctors for industrial use up to kVA – Part 2-1: Requirements and tests</li><li><strong>UL 845:</strong> Automatic line voltage correctors</li></ul>\n<h2>Applicability</h2>\n<p>This standard is applicable to <strong>single-phase</strong>, <strong>two-wire</strong> and <strong>three-wire </strong>systems with a nominal supply voltage not exceeding 240 V at 50 Hz or 60 Hz.</p>"
 }

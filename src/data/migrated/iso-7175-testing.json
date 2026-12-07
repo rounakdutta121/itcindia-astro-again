@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "698 | – | LOW: add FAQ, links",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iso-7175-testing",
   "path": "/iso-7175-testing/",
   "source": "https://www.itcindia.org/iso-7175-testing/",
@@ -23,15 +23,9 @@
   "description": "ISO 7175 Testing Part 1 - Safety requirements of Children Cots and folding cots for domestic use, Part 2: Test Methods of Children Cots and Folding cots for Domestic Use,",
   "sections": [
     {
-      "heading": "Overview",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "ISO 7175 Testing",
+      "heading": "",
       "paragraphs": [
+        "ISO 7175 Testing",
         "Part 1 – Safety requirements of Children Cots and folding cots for domestic use",
         "Part 2: Test Methods of Children Cots and Folding cots for Domestic Use",
         "Internal Length between 900mm to 1400 mm",
@@ -46,9 +40,27 @@
     {
       "heading": "Safety Requirement as per ISO 7175 -1",
       "paragraphs": [
-        "Part 2 Test Method : Children’s cot and folding cots for domestic use"
+        "Part 2 Test Method : Children’s cot and folding cots for domestic use",
+        "ISO 7175 Testing 2",
+        "This standard is designed to prevent the child from climbing out. Does not apply to swinging and rocking chair.",
+        "Test equipment",
+        "Test forces must be applied with suitable object like cones, cones of dia 7mm, 25mm, 45mm, 60mm, 65mm and 85mm made of plastic or other hard material are required for applying force.",
+        "Measurements/ Testing",
+        "1 . Before testing, Assemble and inspect the cot visually . Tight all the fittings. Determine whether exposed edges, screws, bolts, zips and other fittings are rounded off and do not have sharp edges.",
+        "For more information please visit www.itcindia.org or write info@itcindia.org"
       ],
-      "bullets": [],
+      "bullets": [
+        "Measure the height of sides, holes and distance between slats of cot base, mesh width, side slats, clearance between cot base and sides and ends.",
+        "Impact testing",
+        "Stability tests",
+        "Locking and location device",
+        "Bend testing",
+        "Fatigue testing",
+        "Endurance testing",
+        "Static loading testing",
+        "Inspection",
+        "Mechanical testing"
+      ],
       "tables": [
         {
           "headers": [
@@ -206,63 +218,10 @@
         }
       ],
       "images": []
-    },
-    {
-      "heading": "ISO 7175 Testing 2",
-      "paragraphs": [
-        "This standard is designed to prevent the child from climbing out. Does not apply to swinging and rocking chair.",
-        "Test equipment",
-        "Test forces must be applied with suitable object like cones, cones of dia 7mm, 25mm, 45mm, 60mm, 65mm and 85mm made of plastic or other hard material are required for applying force."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "Test equipment"
-      ]
-    },
-    {
-      "heading": "Measurements/ Testing",
-      "paragraphs": [
-        "1 . Before testing, Assemble and inspect the cot visually . Tight all the fittings. Determine whether exposed edges, screws, bolts, zips and other fittings are rounded off and do not have sharp edges.",
-        "For more information please visit <a href=\"/\">www.itcindia.org</a> or write info@itcindia.org"
-      ],
-      "bullets": [
-        "Measure the height of sides, holes and distance between slats of cot base, mesh width, side slats, clearance between cot base and sides and ends.",
-        "Impact testing",
-        "Stability tests",
-        "Locking and location device",
-        "Bend testing",
-        "Fatigue testing",
-        "Endurance testing",
-        "Static loading testing",
-        "Inspection",
-        "Mechanical testing"
-      ],
-      "tables": [],
-      "images": []
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/iso-7175-testing/639555b5e720.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/iso-7175-testing/4410cecd17b1.webp",
-      "alt": "ISO 7175 Testing 2"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/iso-7175-testing/639555b5e720.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/iso-7175-testing/4410cecd17b1.webp",
-      "alt": "ISO 7175 Testing 2"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "ISO 7175 Children's Cot Testing | ITC India",
   "metaDescription": "ISO 7175 safety requirements and test methods for children's cots and folding cots for domestic use. Get cots tested at ITC India. Testing since 2009.",
@@ -273,5 +232,6 @@
   "wpType": "post",
   "datePublished": "2019-06-19T11:06:23+00:00",
   "ogImage": "/wp-content/uploads/2019/06/ISO-7175-Testing.webp",
-  "heroAlt": "Safety test of a baby cot – ISO 7175 Testing"
+  "heroAlt": "Safety test of a baby cot – ISO 7175 Testing",
+  "contentHtml": "<p>ISO 7175 Testing</p>\n<p><span style=\"color: #000000;\"><strong><b>Part 1 – Safety requirements of Children Cots and folding cots for domestic use</b></strong> </span></p>\n<p><span style=\"color: #000000;\"><strong><b>Part 2: Test Methods of Children Cots and Folding cots for Domestic Use</b></strong> </span></p>\n<p><span style=\"color: #000000;\">Internal Length between<strong><b> 900mm to 1400 mm </b></strong></span></p>\n<p><span style=\"color: #000000;\">This standard applies to cots that are<strong><b> Fully assembled</b></strong> and are <strong><b>ready to use.</b></strong> It is possible that additional requirements be applied for cots that can be converted into other items (e.g. changing units, playpens).</span></p>\n<p><span style=\"color: #000000;\">This standard does <strong><b>not apply to carry cots, cribs, cradles, rocking and swinging cots </b></strong></span></p>\n<p><span style=\"color: #000000;\">Clause 4 of ISO 7175 part 1 specifies the SAFETY REQUIREMENT apply both <strong><b>before and after testing as per ISO 7175 part 2 </b></strong></span></p>\n<h2>Safety Requirement as per ISO 7175 -1</h2>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><span><strong><b>S.N</b></strong></span></td>\n<td><span><strong><b>Clause </b></strong></span></td>\n<td><span><strong><b>Test </b></strong></span></td>\n<td><span><strong><b>Requirement</b></strong></span></td>\n</tr>\n<tr>\n<td><span>1</span></td>\n<td><span>4.2.1</span></td>\n<td><span>Material and surface</span></td>\n<td><span>Must meet the requirement of ISO 8124-3</span></td>\n</tr>\n<tr>\n<td><span>2</span></td>\n<td><span>4.2.2</span></td>\n<td><span>Flammability of textile coated textile and plastic coverings &nbsp;</span></td>\n<td><span>The maximum rate of flame shall be 30 m/s in accordance with ISO 8124-2</span></td>\n</tr>\n<tr>\n<td><span>3</span></td>\n<td><span>4.3</span></td>\n<td><span>Initial stability</span></td>\n<td><span>The cot should not overturn in accordance with ISO 7175-2 (Cl 6.2 )</span></td>\n</tr>\n<tr>\n<td><span>4</span></td>\n<td><span>4.4.1.1</span></td>\n<td><span>Edges and protruding&nbsp;parts</span></td>\n<td><span>Edges shall be round and free of burrs and sharp edges</span></td>\n</tr>\n<tr>\n<td><span>5</span></td>\n<td><span>4.4.1.2</span></td>\n<td><span>Self-tapping screw</span></td>\n<td><span>This screw shall not be used to fasten components when dismantling the cot for transportation.</span></td>\n</tr>\n<tr>\n<td><span>6</span></td>\n<td><span>4.4.1.3</span></td>\n<td><span>Labels and decals</span></td>\n<td><span>Should not be used on the internal surface of cot sides and ends</span></td>\n</tr>\n<tr>\n<td><span>7</span></td>\n<td><span>4.4.1.4</span></td>\n<td><span>Small parts</span></td>\n<td><span>In accordance with ISO 7175-2</span></td>\n</tr>\n<tr>\n<td><span>8</span></td>\n<td><span>4.4.1.5</span></td>\n<td><span>Castor and Wheels</span></td>\n<td><span>Should not be fitted exception are there</span></td>\n</tr>\n<tr>\n<td><span>9</span></td>\n<td><span>4.4.2.2</span></td>\n<td><span>Assembly holes</span></td>\n<td><span>No accessible hole between 7 mm dia and 12 mm dia unless depth is less than 10mm.</span></td>\n</tr>\n<tr>\n<td><span>10</span></td>\n<td><span>4.4.2.3</span></td>\n<td><span>Distance between cot base and sides and end s</span></td>\n<td><span>25 mm cone shall not pass between cot base and sides and between cot base and ends.</span></td>\n</tr>\n<tr>\n<td><span>11</span></td>\n<td><span>4.4.2.4</span></td>\n<td><span>Opening in mesh sides and ends</span></td>\n<td><span>7mm cone shall not pass through the mesh openings.</span></td>\n</tr>\n<tr>\n<td><span>12</span></td>\n<td><span>4.4.2.5</span></td>\n<td><span>Distance between slats of cot base</span></td>\n<td><span>60 mm cone should not pass between two adjacent slats of the cot base.</span></td>\n</tr>\n<tr>\n<td><span>13</span></td>\n<td><span>4.4.2.6</span></td>\n<td><span>Opening in the mesh of cot base</span></td>\n<td><span>85 mm cone shall not pass through a cot base made of mesh.</span></td>\n</tr>\n<tr>\n<td><span>14</span></td>\n<td><span>4.4.3</span></td>\n<td><span>Head Entrapment on the exterior of the cot</span></td>\n<td><span>In accordance with ISO 7175 – 2</span></td>\n</tr>\n<tr>\n<td><span>15</span></td>\n<td><span>4.4.4</span></td>\n<td><span>Shear and squeeze points</span></td>\n<td><span>In accordance with ISO 7175 – 2</span></td>\n</tr>\n<tr>\n<td><span>16</span></td>\n<td><span>4.4.5</span></td>\n<td><span>Snag points</span></td>\n<td><span>In accordance with ISO 7175 – 2</span></td>\n</tr>\n<tr>\n<td><span>17</span></td>\n<td><span>4.4.6</span></td>\n<td><span>Locking System</span></td>\n<td><span>All cots should be equipped with at least two locking system</span></td>\n</tr>\n<tr>\n<td><span>18</span></td>\n<td><span>4.4.7</span></td>\n<td><span>Cot base</span></td>\n<td><span>In accordance with ISO 7175 – 2</span></td>\n</tr>\n<tr>\n<td><span>19</span></td>\n<td><span>4.4.8</span></td>\n<td><span>Sides and ends</span></td>\n<td><span>In accordance with ISO 7175 – 2</span></td>\n</tr>\n<tr>\n<td><span>20</span></td>\n<td><span>4.4.9</span></td>\n<td><span>Cot rim</span></td>\n<td><span>No filing shall be removed from cot rim when testing as per 7175-2, 6.6 bite test</span></td>\n</tr>\n<tr>\n<td><span>21</span></td>\n<td><span>4.5</span></td>\n<td><span>Final Stability</span></td>\n<td><span>The cot should not overturn as per cl 6.12 of ISO 7175-2</span></td>\n</tr>\n<tr>\n<td><span>22</span></td>\n<td><span>4.6</span></td>\n<td><span>Mattress size &nbsp;</span></td>\n<td><span>The distance between mattress and sides shall be less than 30mm</span></td>\n</tr>\n<tr>\n<td><span>23</span></td>\n<td><span>5</span></td>\n<td><span>Packaging</span></td>\n<td><span>The plasting covering should be tested as per ISO 8124-1</span></td>\n</tr>\n<tr>\n<td><span>24</span></td>\n<td><span>6</span></td>\n<td><span>Instruction for use</span></td>\n<td><span>Read carefully and alphabet size &gt;5mm</span></td>\n</tr>\n</tbody>\n</table></div>\n<p><span style=\"color: #000000;\"><strong><b>Part 2 Test Method : Children</b></strong><strong><b>’s </b></strong><strong><b>cot and folding cots for domestic use</b></strong></span></p>\n<p>ISO 7175 Testing 2</p>\n<p><span style=\"color: #000000;\">This standard is designed to prevent the child from climbing out. Does not apply to swinging and rocking chair.</span></p>\n<p><span style=\"color: #000000;\"><strong><b>Test equipment </b></strong></span></p>\n<p><span style=\"color: #000000;\">Test forces must be applied with suitable object like cones, cones of dia 7mm, 25mm, 45mm, 60mm, 65mm and 85mm made of plastic or other hard material are required for applying force.</span></p>\n<p><span style=\"color: #000000;\"><strong><b>Measurements/ Testing </b></strong></span></p>\n<p><span style=\"color: #000000;\">1 . Before testing, Assemble and inspect the cot visually . Tight all the fittings. Determine whether exposed edges, screws, bolts, zips and other fittings are rounded off and do not have sharp edges.</span></p>\n<ol><li><span style=\"color: #000000;\">Measure the height of sides, holes and distance between slats of cot base, mesh width, side slats, clearance between cot base and sides and ends.</span></li><li><strong>Impact testing</strong></li><li><strong>Stability tests</strong></li><li><strong>Locking and location device</strong></li><li><strong>Bend testing</strong></li><li><strong>Fatigue testing</strong></li><li><strong>Endurance testing</strong></li><li><strong>Static loading testing</strong></li><li><strong>Inspection</strong></li><li><strong>Mechanical testing</strong></li></ol>\n<p><span style=\"color: #000000;\"> For more information please visit <a style=\"color: #000000;\" href=\"https://www.itcindia.org\"><u>www.itcindia.org</u></a> or write <a style=\"color: #000000;\" href=\"mailto:info@itcindia.org\"><u>info@itcindia.org</u></a> </span></p>"
 }

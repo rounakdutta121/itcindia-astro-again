@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "30 / 8 | 613 | – | ADD – NEMA vs IP table + CTA",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "what-is-nema-certification",
   "path": "/what-is-nema-certification/",
   "source": "https://www.itcindia.org/what-is-nema-certification/",
@@ -54,61 +54,61 @@
               "Type 1",
               "1. Indoor Use 2. General Purpose (Not Exposed To Unusual Conditions)",
               "l Falling Dirt",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1038\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-1.webp\" alt=\"Type 1\" width=\"131\" height=\"172\" />"
             ],
             [
               "Type 2",
               "Indoor Use",
               "l Falling Dirt l Dripping Non-Corrosive Liquid l Light Splashing of Non-Corrosive Liquid",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1043\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-2.webp\" alt=\"Type 2\" width=\"149\" height=\"189\" />"
             ],
             [
               "Type 3",
               "1. Indoor Use 2. Outdoor Use",
               "l Falling Dirt, Rain, Sleet, and Snow l Windblown Dust Undamaged by the External Formation of Ice.",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1039\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3.webp\" alt=\"Type 3\" width=\"157\" height=\"107\" />"
             ],
             [
               "Type 3R",
               "1. Indoor Use 2. Out door Use",
               "l Falling Dirt, Rain, Sleet, and Snow Not Dustproof, Snowproof, or Sleetproof. Undamaged by the External Formation of Ice",
-              ""
+              "<img decoding=\"async\" class=\"aligncenter size-full wp-image-1040\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3R.webp\" alt=\"Type 3R\" width=\"122\" height=\"185\" />"
             ],
             [
               "Type 3S",
               "1. Indoor Use 2. Out door Use",
               "l Falling Dirt, Rain, Sleet, Snow, and Windblown Dust External Mechanism(s) remain Operable When Ice Laden",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1041\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3S.webp\" alt=\"Type 3S\" width=\"106\" height=\"145\" />"
             ],
             [
               "Type 4",
               "1. Indoor Use 2. Out door Use",
               "l Windblown Dust and Rain l Splashing Water l Hose Directed Water Undamaged by the External Formation of Ice",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1042\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-4.webp\" alt=\"Type 4\" width=\"128\" height=\"145\" />"
             ],
             [
               "Type 4X",
               "1. Indoor Use 2. Out door Use",
               "l Windblown Dust and Rain l Splashing Water l Hose Directed Water l Damage from External Ice Formation l Corrosion Resistive",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1044\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-4X.webp\" alt=\"Type 4X\" width=\"126\" height=\"145\" />"
             ],
             [
               "Type 5",
               "Indoor Use",
               "l Falling Dirt, Settling Airborne Dust, Lint, Fibers, and Flyings l Dripping and Light Splashing of Noncorrosive Liquids",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1045\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-5.webp\" alt=\"Type 5\" width=\"114\" height=\"189\" />"
             ],
             [
               "Type 6",
               "1. Indoor Use 2. Out door Use",
               "l Falling Dirt l Hose Directed Water l Damage From External Ice Formation l Entry of Water During Occasional Temporary Submersion at a Limited Depth",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1046\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-6.webp\" alt=\"Type 6\" width=\"136\" height=\"148\" />"
             ],
             [
               "Type 7",
               "Indoor use in locations classified as Class I, Groups A, B, C, or D, as defined in the NEC®.",
               "Protection against Hazardous Location atmospheres containing Gases and Vapors.",
-              "Type 7"
+              "<img decoding=\"async\" aria-describedby=\"caption-attachment-1047\" class=\"size-full wp-image-1047\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-7.webp\" alt=\"Type 7\" width=\"143\" height=\"192\" />Type 7"
             ],
             [
               "Type 8",
@@ -120,7 +120,7 @@
               "Type 9",
               "Indoor use in locations classified as Class II, Groups E, F, or G, as defined in the NEC®.",
               "l Protection against Hazardous Location atmospheres containing Dust.",
-              "Type 9"
+              "<img decoding=\"async\" aria-describedby=\"caption-attachment-1048\" class=\"size-full wp-image-1048\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-9.webp\" alt=\"Type 9\" width=\"121\" height=\"161\" />Type 9"
             ],
             [
               "Type 10",
@@ -132,156 +132,33 @@
               "Type 12",
               "Indoor use",
               "l Circulating Dust l Falling Dirt l Dripping Non corrosive Liquid l Circulating Lint, Fibers and Flyings (Nonhazardous and not considered Class III Type ignitable fibers or flyings)",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1049\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-12.webp\" alt=\"Type 12\" width=\"146\" height=\"274\" />"
             ],
             [
               "Type 13",
               "1. Indoor Use 2. Outdoor Use",
               "l Dust l Spraying of Water, Oil, and Noncorrosive Coolant l Oil and Coolant Seepage",
-              ""
+              "<img decoding=\"async\" class=\"size-full wp-image-1050\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-13.webp\" alt=\"Type 13\" width=\"98\" height=\"181\" />"
             ]
           ]
         }
       ],
-      "images": [
-        {
-          "src": "/wp-content/uploads/2019/04/Type-1.webp",
-          "alt": "Type 1"
-        }
-      ]
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Conversion of NEMA Types to IEC IP Designations",
-      "paragraphs": [],
+      "paragraphs": [
+        "Conversion of NEMA Types to IEC IP Designations"
+      ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
-  "images": [
-    {
-      "src": "/wp-content/uploads/2019/04/Type-1.webp",
-      "alt": "Type 1"
-    },
-    {
-      "src": "/images/migrated/what-is-nema-certification/b148eae24649.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-2.webp",
-      "alt": "Type 2"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-3.webp",
-      "alt": "Type 3"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-3R.webp",
-      "alt": "Type 3R"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-3S.webp",
-      "alt": "Type 3S"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-4.webp",
-      "alt": "Type 4"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-4X.webp",
-      "alt": "Type 4X"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-5.webp",
-      "alt": "Type 5"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-6.webp",
-      "alt": "Type 6"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-7.webp",
-      "alt": "Type 7"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-9.webp",
-      "alt": "Type 9"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-12.webp",
-      "alt": "Type 12"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-13.webp",
-      "alt": "Type 13"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Conversion-of-NEMA-Types-to-IEC-IP-Designations.webp",
-      "alt": "Conversion of NEMA Types to IEC IP Designations"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/wp-content/uploads/2019/04/Type-1.webp",
-      "alt": "Type 1"
-    },
-    {
-      "src": "/images/migrated/what-is-nema-certification/b148eae24649.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-2.webp",
-      "alt": "Type 2"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-3.webp",
-      "alt": "Type 3"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-3R.webp",
-      "alt": "Type 3R"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-3S.webp",
-      "alt": "Type 3S"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-4.webp",
-      "alt": "Type 4"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-4X.webp",
-      "alt": "Type 4X"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-5.webp",
-      "alt": "Type 5"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-6.webp",
-      "alt": "Type 6"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-7.webp",
-      "alt": "Type 7"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-9.webp",
-      "alt": "Type 9"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-12.webp",
-      "alt": "Type 12"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Type-13.webp",
-      "alt": "Type 13"
-    },
-    {
-      "src": "/wp-content/uploads/2019/04/Conversion-of-NEMA-Types-to-IEC-IP-Designations.webp",
-      "alt": "Conversion of NEMA Types to IEC IP Designations"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "What is NEMA Certification? | ITC India",
   "metaDescription": "NEMA ratings grade electrical enclosures used in North America. See NEMA types (1, 3R, 4, 4X, 12), the NEMA vs IP chart and enclosure testing in India.",
@@ -293,5 +170,6 @@
   "datePublished": "2019-04-25T05:46:18+00:00",
   "dateModified": "2019-05-24T08:43:47+00:00",
   "ogImage": "/wp-content/uploads/2019/04/Type-1.webp",
-  "heroAlt": "Enclosure test for NEMA rating – What is NEMA Certification?"
+  "heroAlt": "Enclosure test for NEMA rating – What is NEMA Certification?",
+  "contentHtml": "<h2>NEMA (National Electrical Manufacturers Association) Certification</h2>\n<p>For various grades of Electrical Enclosures that are used in Industry in North America , NEMA defines standard in which enclosure are rated to provide protection against environmentalism Hazards like dust, water, oil or coolant.</p>\n<p>Note:</p>\n<ol><li>There is no standard sizes for NEMA Enclosures. The NEMA 250 standard provides construction, test requirement, but manufacturer design their own Enclosures.</li><li><strong>NEMA do not manufacture or sell enclosures.</strong></li><li>NEMA standards are optional. NEMA neither test products nor certify that the product comply NEMA standard. For example: a manufacturer can choose self certify that enclosure meets NEMA 250 standard or can go for third party verification.</li><li>Enclosures that meet the requirements for more than one type of rating can be identified by a combination of type numbers – the smaller number being given first. The designation may include a combination of indoor, outdoor, hazardous location, and non-hazardous location ratings if they apply to the enclosure in question.</li></ol>\n<h3>Types of enclosures</h3>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td>Enclosure Type</td>\n<td>Description</td>\n<td>Degree of protection From</td>\n<td>Image</td>\n</tr>\n<tr>\n<td>Type 1</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;General Purpose (Not Exposed To Unusual Conditions)</p>\n<p>&nbsp;</p></td>\n<td>l&nbsp;&nbsp;Falling Dirt<p></p>\n<p>&nbsp;</p></td>\n<td><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzEiIGhlaWdodD0iMTcyIiB2aWV3Qm94PSIwIDAgMTMxIDE3MiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1038\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-1.webp\" alt=\"Type 1\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1038\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-1.webp\" alt=\"Type 1\" width=\"131\" height=\"172\" /></noscript></td>\n</tr>\n<tr>\n<td>Type 2</td>\n<td>&nbsp;Indoor Use</td>\n<td>l&nbsp;Falling Dirt<p></p>\n<p>l&nbsp;Dripping Non-Corrosive Liquid</p>\n<p>l&nbsp;Light Splashing of Non-Corrosive Liquid</p></td>\n<td>&nbsp;<p></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDkiIGhlaWdodD0iMTg5IiB2aWV3Qm94PSIwIDAgMTQ5IDE4OSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1043\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-2.webp\" alt=\"Type 2\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1043\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-2.webp\" alt=\"Type 2\" width=\"149\" height=\"189\" /></noscript></p></td>\n</tr>\n<tr>\n<td>Type 3</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;Outdoor Use</p></td>\n<td>l&nbsp;Falling Dirt, Rain, Sleet, and Snow<p></p>\n<p>l&nbsp;Windblown Dust</p>\n<p><em><i>Undamaged by the External Formation of Ice.</i></em></p></td>\n<td>&nbsp;<p></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNTciIGhlaWdodD0iMTA3IiB2aWV3Qm94PSIwIDAgMTU3IDEwNyI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1039\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3.webp\" alt=\"Type 3\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1039\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3.webp\" alt=\"Type 3\" width=\"157\" height=\"107\" /></noscript></p></td>\n</tr>\n<tr>\n<td>Type 3R</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;Out door Use</p></td>\n<td>l&nbsp;Falling Dirt, Rain, Sleet, and Snow<p></p>\n<p>&nbsp;</p>\n<p><em><i>Not Dustproof, Snowproof, or Sleetproof.</i></em></p>\n<p><em><i>Undamaged by the External Formation of Ice</i></em></p>\n<p>&nbsp;</p></td>\n<td>&nbsp;<img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjIiIGhlaWdodD0iMTg1IiB2aWV3Qm94PSIwIDAgMTIyIDE4NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"aligncenter size-full wp-image-1040\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3R.webp\" alt=\"Type 3R\"><noscript><img decoding=\"async\" class=\"aligncenter size-full wp-image-1040\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3R.webp\" alt=\"Type 3R\" width=\"122\" height=\"185\" /></noscript></td>\n</tr>\n<tr>\n<td>Type 3S</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;Out door Use</p></td>\n<td>l&nbsp;Falling Dirt, Rain, Sleet, Snow, and Windblown Dust<p></p>\n<p><em><i>External Mechanism(s) remain Operable When Ice Laden</i></em></p>\n<p>&nbsp;</p></td>\n<td><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMDYiIGhlaWdodD0iMTQ1IiB2aWV3Qm94PSIwIDAgMTA2IDE0NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1041\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3S.webp\" alt=\"Type 3S\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1041\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-3S.webp\" alt=\"Type 3S\" width=\"106\" height=\"145\" /></noscript></td>\n</tr>\n<tr>\n<td>Type 4</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;Out door Use</p></td>\n<td>l&nbsp;Windblown Dust and Rain<p></p>\n<p>l&nbsp;Splashing Water</p>\n<p>l&nbsp;Hose Directed Water</p>\n<p><em><i>Undamaged by the External Formation of Ice</i></em></p>\n<p>&nbsp;</p></td>\n<td>&nbsp;<p></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjgiIGhlaWdodD0iMTQ1IiB2aWV3Qm94PSIwIDAgMTI4IDE0NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1042\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-4.webp\" alt=\"Type 4\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1042\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-4.webp\" alt=\"Type 4\" width=\"128\" height=\"145\" /></noscript></p></td>\n</tr>\n<tr>\n<td>Type 4X</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;Out door Use</p></td>\n<td>l&nbsp;Windblown Dust and Rain<p></p>\n<p>l&nbsp;Splashing Water</p>\n<p>l&nbsp;Hose Directed Water</p>\n<p>l&nbsp;Damage from External Ice Formation</p>\n<p>l&nbsp;Corrosion Resistive</p>\n<p>&nbsp;</p></td>\n<td><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjYiIGhlaWdodD0iMTQ1IiB2aWV3Qm94PSIwIDAgMTI2IDE0NSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1044\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-4X.webp\" alt=\"Type 4X\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1044\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-4X.webp\" alt=\"Type 4X\" width=\"126\" height=\"145\" /></noscript></td>\n</tr>\n<tr>\n<td>Type 5</td>\n<td>Indoor Use</td>\n<td>l&nbsp;Falling Dirt, Settling Airborne Dust, Lint, Fibers, and Flyings<p></p>\n<p>l&nbsp;Dripping and Light Splashing of Noncorrosive Liquids</p>\n<p>&nbsp;</p></td>\n<td>&nbsp;<p></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMTQiIGhlaWdodD0iMTg5IiB2aWV3Qm94PSIwIDAgMTE0IDE4OSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1045\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-5.webp\" alt=\"Type 5\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1045\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-5.webp\" alt=\"Type 5\" width=\"114\" height=\"189\" /></noscript></p></td>\n</tr>\n<tr>\n<td>Type 6</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;Out door Use</p></td>\n<td>l&nbsp;Falling Dirt<p></p>\n<p>l&nbsp;Hose Directed Water</p>\n<p>l&nbsp;Damage From External Ice Formation</p>\n<p>l&nbsp;Entry of Water During Occasional Temporary Submersion at a Limited Depth</p>\n<p>&nbsp;</p></td>\n<td>&nbsp;<p></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMzYiIGhlaWdodD0iMTQ4IiB2aWV3Qm94PSIwIDAgMTM2IDE0OCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1046\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-6.webp\" alt=\"Type 6\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1046\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-6.webp\" alt=\"Type 6\" width=\"136\" height=\"148\" /></noscript></p></td>\n</tr>\n<tr>\n<td>Type 7</td>\n<td>Indoor use in locations classified as Class I, Groups A, B, C, or D, as defined in the NEC®.</td>\n<td>Protection against Hazardous Location atmospheres containing Gases and Vapors.<p></p>\n<p>&nbsp;</p></td>\n<td>\n<p></p><div id=\"attachment_1047\" class=\"wp-caption aligncenter\"><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDMiIGhlaWdodD0iMTkyIiB2aWV3Qm94PSIwIDAgMTQzIDE5MiI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" aria-describedby=\"caption-attachment-1047\" class=\"size-full wp-image-1047\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-7.webp\" alt=\"Type 7\"><noscript><img decoding=\"async\" aria-describedby=\"caption-attachment-1047\" class=\"size-full wp-image-1047\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-7.webp\" alt=\"Type 7\" width=\"143\" height=\"192\" /></noscript><p id=\"caption-attachment-1047\" class=\"wp-caption-text\">Type 7</p></div></td>\n</tr>\n<tr>\n<td>Type 8</td>\n<td>Indoor or Outdoor use in locations classified as Class I, Groups A, B, C, or D, as defined in the NEC®.<p></p>\n<p>&nbsp;</p></td>\n<td>l&nbsp;Protection against Hazardous Location atmospheres containing Gases and Vapors.<p></p>\n<p>l&nbsp;Arcing contacts, connections, … are immersed in oil in order to confine ignition source.</p>\n<p>l</p></td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td>Type 9</td>\n<td>Indoor use in locations classified as Class II, Groups E, F, or G, as defined in the NEC®.<p></p>\n<p>&nbsp;</p></td>\n<td>l&nbsp;Protection against Hazardous Location atmospheres containing Dust.<p></p>\n<p>&nbsp;</p></td>\n<td>\n<p></p><div id=\"attachment_1048\" class=\"wp-caption aligncenter\"><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxMjEiIGhlaWdodD0iMTYxIiB2aWV3Qm94PSIwIDAgMTIxIDE2MSI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" aria-describedby=\"caption-attachment-1048\" class=\"size-full wp-image-1048\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-9.webp\" alt=\"Type 9\"><noscript><img decoding=\"async\" aria-describedby=\"caption-attachment-1048\" class=\"size-full wp-image-1048\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-9.webp\" alt=\"Type 9\" width=\"121\" height=\"161\" /></noscript><p id=\"caption-attachment-1048\" class=\"wp-caption-text\">Type 9</p></div></td>\n</tr>\n<tr>\n<td>Type 10</td>\n<td>Capable of meeting the requirements of the (MSHA) Mine Safety and Health Administration, 30 C.F.R., Part 18.</td>\n<td>&nbsp;</td>\n<td>&nbsp;</td>\n</tr>\n<tr>\n<td><em><i>Type 12 </i></em></td>\n<td><em><i>Indoor use </i></em></td>\n<td><i>l&nbsp;</i><em><i>Circulating Dust</i></em><p></p>\n<p><i>l&nbsp;</i><em><i>&nbsp;Falling Dirt</i></em></p>\n<p><i>l&nbsp;</i><em><i>&nbsp;Dripping Non corrosive Liquid</i></em></p>\n<p><i>l&nbsp;</i><em><i>&nbsp;Circulating Lint, Fibers and Flyings </i></em><em><i>(Nonhazardous and not considered Class III Type ignitable fibers or flyings)</i></em></p>\n<p><em><i>&nbsp;</i></em></p></td>\n<td><em><i>&nbsp;</i></em><p></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIxNDYiIGhlaWdodD0iMjc0IiB2aWV3Qm94PSIwIDAgMTQ2IDI3NCI+PHJlY3Qgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgc3R5bGU9ImZpbGw6I2NmZDRkYjtmaWxsLW9wYWNpdHk6IDAuMTsiLz48L3N2Zz4=\" decoding=\"async\" class=\"size-full wp-image-1049\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-12.webp\" alt=\"Type 12\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1049\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-12.webp\" alt=\"Type 12\" width=\"146\" height=\"274\" /></noscript></p></td>\n</tr>\n<tr>\n<td>Type 13</td>\n<td>1.&nbsp;Indoor Use<p></p>\n<p>2.&nbsp;Outdoor Use</p></td>\n<td>l&nbsp;Dust<p></p>\n<p>l&nbsp;Spraying of Water, Oil, and Noncorrosive Coolant</p>\n<p>l&nbsp;Oil and Coolant Seepage</p>\n<p>&nbsp;</p></td>\n<td>&nbsp;<p></p>\n<p><img data-lazyloaded=\"1\" src=\"data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI5OCIgaGVpZ2h0PSIxODEiIHZpZXdCb3g9IjAgMCA5OCAxODEiPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIHN0eWxlPSJmaWxsOiNjZmQ0ZGI7ZmlsbC1vcGFjaXR5OiAwLjE7Ii8+PC9zdmc+\" decoding=\"async\" class=\"size-full wp-image-1050\" data-src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-13.webp\" alt=\"Type 13\"><noscript><img decoding=\"async\" class=\"size-full wp-image-1050\" src=\"https://www.itcindia.org/wp-content/uploads/2019/04/Type-13.webp\" alt=\"Type 13\" width=\"98\" height=\"181\" /></noscript></p></td>\n</tr>\n</tbody>\n</table></div>\n<h3>Conversion of NEMA Types to IEC IP Designations</h3>\n<p>Conversion of NEMA Types to IEC IP Designations</p>"
 }

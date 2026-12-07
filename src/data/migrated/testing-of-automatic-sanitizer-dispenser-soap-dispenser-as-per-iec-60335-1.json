@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "341 | long title, no H2 | LOW: add H2s, FAQ, links",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1",
   "path": "/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/",
   "source": "https://www.itcindia.org/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/",
@@ -30,7 +30,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is Automatic Sanitizer Dispenser?",
@@ -39,36 +40,24 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "Improve Hygiene",
-      "paragraphs": [],
+      "heading": "Benefits of Automatic Sanitizer Dispenser?",
+      "paragraphs": [
+        "Improve Hygiene",
+        "Encourage Usability",
+        "Economical",
+        "Standard under Automatic Sanitizer Dispenser/Soap Dispenser:"
+      ],
       "bullets": [
         "Automatic dispenser is used to sanitize the workers or staff in the work place is the best option of Hygiene. Because manual operated sanitizer in work place direct contact every time a worker needs to use it that’s why automatic sanitizer dispenser is safe or hygiene",
-        "It decreases chances of disease by avoiding direct contact."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Encourage Usability",
-      "paragraphs": [
-        "Economical"
-      ],
-      "bullets": [
+        "It decreases chances of disease by avoiding direct contact.",
         "Automatic dispenser also encourage the Staff/Workers in offices/factories",
         "Automatic dispenser also encourages the people in crowded area like Malls/cinema halls/hospitals etc.",
         "Automatic dispensers are fun to use.",
-        "Automatic dispenser is economical because a specified amount liquid is dispensed."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Standard under Automatic Sanitizer Dispenser/Soap Dispenser",
-      "paragraphs": [],
-      "bullets": [
+        "Automatic dispenser is economical because a specified amount liquid is dispensed.",
         "IEC 60335-1: Household and similar electrical appliances – Safety – Part 1: General requirements",
         "IEC 60068: Environmental testing – Part 2: Tests – ALL PARTS",
         "IEC 61000: Electromagnetic compatibility (EMC)",
@@ -76,11 +65,18 @@
         "Also note We Provide CE Certification for the same."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9afa75d1f1e1.jpg",
+          "alt": "Automatic Dispenser testing lab"
+        }
+      ],
+      "level": 3
     },
     {
-      "heading": "Benefits of Testing",
+      "heading": "Testing of Automatic Dispenser",
       "paragraphs": [
+        "Benefits of Testing",
         "Following are the key benefits of Tested Automatic Sanitizer Dispenser:"
       ],
       "bullets": [
@@ -92,153 +88,40 @@
         "Meets all requirement of IEC /EN /ROHs standards"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9985aed0e6a3.jpg",
+          "alt": "Dispenser testing Lab"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "List of Major Test as per IEC 60335",
       "paragraphs": [],
       "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "S.No.",
-            "Clause No.",
-            "Title of test"
-          ],
-          "rows": [
-            [
-              "1.",
-              "7",
-              "Marking and instructions"
-            ],
-            [
-              "2.",
-              "8",
-              "Protection against access to live parts"
-            ],
-            [
-              "3.",
-              "10",
-              "Power input and current"
-            ],
-            [
-              "4.",
-              "11",
-              "Heating"
-            ],
-            [
-              "5.",
-              "13",
-              "Leakage current and electric strength at operating temperature"
-            ],
-            [
-              "6.",
-              "14",
-              "Transient overvoltages"
-            ],
-            [
-              "7.",
-              "15",
-              "Moisture resistance"
-            ],
-            [
-              "8.",
-              "16",
-              "Leakage current and electric strength"
-            ],
-            [
-              "9.",
-              "18",
-              "Endurance"
-            ],
-            [
-              "10.",
-              "19",
-              "Abnormal operation"
-            ],
-            [
-              "11.",
-              "20",
-              "Stability and mechanical hazards"
-            ],
-            [
-              "12.",
-              "21",
-              "Mechanical strength"
-            ],
-            [
-              "13.",
-              "22",
-              "Construction"
-            ],
-            [
-              "14.",
-              "23",
-              "Internal wiring"
-            ],
-            [
-              "15.",
-              "24",
-              "Components"
-            ],
-            [
-              "16.",
-              "25",
-              "Supply connection and external flexible cords"
-            ],
-            [
-              "17.",
-              "26",
-              "Terminals for external conductors"
-            ],
-            [
-              "18.",
-              "27",
-              "Provision for earthing"
-            ],
-            [
-              "19.",
-              "28",
-              "Screws and connections"
-            ],
-            [
-              "20.",
-              "29",
-              "Clearances, creepage distances and solid insulation"
-            ],
-            [
-              "21.",
-              "30",
-              "Resistance to heat and fire"
-            ],
-            [
-              "22.",
-              "31",
-              "Resistance to rusting"
-            ]
-          ]
-        }
-      ],
-      "images": []
+      "tables": [],
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/0e32751c2b31.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9afa75d1f1e1.jpg",
+      "alt": "Automatic Dispenser testing lab"
     },
     {
-      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/3da251ce8fd5.jpg",
+      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9985aed0e6a3.jpg",
       "alt": "Dispenser testing Lab"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/0e32751c2b31.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9afa75d1f1e1.jpg",
+      "alt": "Automatic Dispenser testing lab"
     },
     {
-      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/3da251ce8fd5.jpg",
+      "src": "/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9985aed0e6a3.jpg",
       "alt": "Dispenser testing Lab"
     }
   ],
@@ -346,7 +229,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 30%).",
-  "contentHtml": "<h3 class=\"wp-block-heading\">Testing lab for Automatic Dispenser</h3>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">ITC INDIA is the best maintained and Managed Electrical &amp; Electronic laboratory.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">ITC is accredited by NABL, TEC &amp; BIS.</p>\n\n<h3 class=\"wp-block-heading\"><u><span>What is Automatic Sanitizer Dispenser?</span></u></h3>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Automatic sanitizer dispenser is an appliance which dispense a specific amount of soap solution or a similar liquid like hand sanitizer.</p>\n\n<h3 class=\"wp-block-heading\"><u>Benefits of Automatic Sanitizer Dispenser?</u></h3>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong><u><span>Improve Hygiene</span></u></strong></p>\n\n<ul class=\"wp-block-list\"><li>Automatic dispenser is used to sanitize the workers or staff in the work place is the best option of Hygiene. Because manual operated sanitizer in work place direct contact every time a worker needs to use it that’s why automatic sanitizer dispenser is safe or hygiene</li><li>It decreases chances of disease by avoiding direct contact.</li></ul>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong><u>Encourage Usability</u></strong></p>\n\n<div class=\"wp-block-image\"><figure class=\"alignright size-large is-resized\"><img decoding=\"async\" src=\"/wp-content/uploads/2020/04/Photo-1-Dispenser.jpg\" alt=\"Automatic Dispenser testing lab\" class=\"wp-image-1432\" width=\"231\" height=\"392\" srcset=\"/wp-content/uploads/2020/04/Photo-1-Dispenser.jpg 264w, /wp-content/uploads/2020/04/Photo-1-Dispenser-177x300.jpg 177w\" sizes=\"(max-width: 231px) 100vw, 231px\"></figure></div>\n\n<ul class=\"wp-block-list\"><li>Automatic dispenser also encourage the Staff/Workers in offices/factories</li><li>Automatic dispenser also encourages the people in crowded area like Malls/cinema halls/hospitals etc.</li><li>Automatic dispensers are fun to use.</li></ul>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong><u>Economical</u></strong></p>\n\n<ul class=\"wp-block-list\"><li>Automatic dispenser is economical because a specified amount liquid is dispensed.</li></ul>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong><u>Standard under Automatic Sanitizer Dispenser/Soap Dispenser:</u></strong></p>\n\n<ul class=\"wp-block-list\"><li>IEC 60335-1: Household and similar electrical appliances – Safety – Part 1: General requirements</li><li>IEC 60068: Environmental testing – Part 2: Tests – ALL PARTS</li><li>IEC 61000: Electromagnetic compatibility (EMC)</li><li>ROHs</li><li>Also note We Provide CE Certification for the same.</li></ul>\n\n<h3 class=\"wp-block-heading\">Testing of Automatic Dispenser</h3>\n\n<p class=\"has-normal-font-size wp-block-paragraph\"><strong><u>Benefits of Testing</u></strong></p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">Following are the key benefits of Tested Automatic Sanitizer Dispenser:</p>\n\n<div class=\"wp-block-image\"><figure class=\"alignright size-large is-resized\"><img decoding=\"async\" src=\"/wp-content/uploads/2020/04/Dispenser-photo-2.jpg\" alt=\"Dispenser testing Lab\" class=\"wp-image-1433\" width=\"274\" height=\"274\" srcset=\"/wp-content/uploads/2020/04/Dispenser-photo-2.jpg 336w, /wp-content/uploads/2020/04/Dispenser-photo-2-150x150.jpg 150w, /wp-content/uploads/2020/04/Dispenser-photo-2-300x300.jpg 300w, /wp-content/uploads/2020/04/Dispenser-photo-2-100x100.jpg 100w\" sizes=\"(max-width: 274px) 100vw, 274px\"></figure></div>\n\n<ul class=\"wp-block-list\"><li>Provide safety for Automatic Sanitizer Dispenser as per IEC relevant standard.</li><li>Represent your product worldwide with an independent Third party Test Report.</li><li>Reduces risk of company in the aspects of the document as per safety standards.</li><li>Improve Safety as well as performance of the product.</li><li>Saves money for after sales maintenance for a bad product.</li><li>Meets all requirement of IEC /EN /ROHs standards</li></ul>\n\n<h3 class=\"wp-block-heading\"><u>List of Major Test as per IEC 60335</u></h3>\n\n<figure class=\"wp-block-table is-style-stripes\"><table class=\"has-subtle-pale-blue-background-color has-background\"><tbody><tr><td>S.No.</td><td>Clause No.</td><td>Title of test</td></tr><tr><td>1.</td><td>7</td><td>Marking and instructions</td></tr><tr><td>2.</td><td>8</td><td>Protection against access to live parts</td></tr><tr><td>3.</td><td>10</td><td>Power input and current</td></tr><tr><td>4.</td><td>11</td><td>Heating</td></tr><tr><td>5.</td><td>13</td><td>Leakage current and electric strength at operating temperature</td></tr><tr><td>6.</td><td>14</td><td>Transient overvoltages</td></tr><tr><td>7.</td><td>15</td><td>Moisture resistance</td></tr><tr><td>8.</td><td>16</td><td>Leakage current and electric strength</td></tr><tr><td>9.</td><td>18</td><td>Endurance</td></tr><tr><td>10.</td><td>19</td><td>Abnormal operation</td></tr><tr><td>11.</td><td>20</td><td>Stability and mechanical hazards</td></tr><tr><td>12.</td><td>21</td><td>Mechanical strength</td></tr><tr><td>13.</td><td>22</td><td>Construction</td></tr><tr><td>14.</td><td>23</td><td>Internal wiring</td></tr><tr><td>15.</td><td>24</td><td>Components</td></tr><tr><td>16.</td><td>25</td><td>Supply connection and external flexible cords</td></tr><tr><td>17.</td><td>26</td><td>Terminals for external conductors</td></tr><tr><td>18.</td><td>27</td><td>Provision for earthing</td></tr><tr><td>19.</td><td>28</td><td>Screws and connections</td></tr><tr><td>20.</td><td>29</td><td>Clearances, creepage distances and solid insulation</td></tr><tr><td>21.</td><td>30</td><td>Resistance to heat and fire</td></tr><tr><td>22.</td><td>31</td><td>Resistance to rusting</td></tr></tbody></table></figure>",
+  "contentHtml": "<h3>Testing lab for Automatic Dispenser</h3>\n<p>ITC INDIA is the best maintained and Managed Electrical &amp; Electronic laboratory.</p>\n<p>ITC is accredited by NABL, TEC &amp; BIS.</p>\n<h3>What is Automatic Sanitizer Dispenser?</h3>\n<p>Automatic sanitizer dispenser is an appliance which dispense a specific amount of soap solution or a similar liquid like hand sanitizer.</p>\n<h3>Benefits of Automatic Sanitizer Dispenser?</h3>\n<p><strong><u><span style=\"text-decoration: underline;\">Improve Hygiene</span></u></strong></p>\n<ul><li>Automatic dispenser is used to sanitize the workers or staff in the work place is the best option of Hygiene. Because manual operated sanitizer in work place direct contact every time a worker needs to use it that’s why automatic sanitizer dispenser is safe or hygiene</li><li><strong>It decreases chances of disease by avoiding direct contact.</strong></li></ul>\n<p><strong><u>Encourage Usability</u></strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9afa75d1f1e1.jpg\" alt=\"Automatic Dispenser testing lab\" /><figcaption>Automatic Dispenser testing lab</figcaption></figure>\n<ul><li><strong>Automatic dispenser also encourage the Staff/Workers in offices/factories</strong></li><li><strong>Automatic dispenser also encourages the people in crowded area like Malls/cinema halls/hospitals etc.</strong></li><li><strong>Automatic dispensers are fun to use.</strong></li></ul>\n<p><strong><u>Economical</u></strong></p>\n<ul><li><strong>Automatic dispenser is economical because a specified amount liquid is dispensed.</strong></li></ul>\n<p><strong><u>Standard under Automatic Sanitizer Dispenser/Soap Dispenser:</u></strong></p>\n<ul><li><strong>IEC 60335-1:</strong> Household and similar electrical appliances – Safety – Part 1: General requirements</li><li><strong>IEC 60068:</strong> Environmental testing – Part 2: Tests – ALL PARTS</li><li><strong>IEC 61000:</strong> Electromagnetic compatibility (EMC)</li><li><strong>ROHs</strong></li><li><strong>Also note We Provide CE Certification for the same.</strong></li></ul>\n<h3>Testing of Automatic Dispenser</h3>\n<p><strong><u>Benefits of Testing</u></strong></p>\n<p>Following are the key benefits of Tested Automatic Sanitizer Dispenser:</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/9985aed0e6a3.jpg\" alt=\"Dispenser testing Lab\" /><figcaption>Dispenser testing Lab</figcaption></figure>\n<ul><li><strong>Provide safety for Automatic Sanitizer Dispenser as per IEC relevant standard.</strong></li><li><strong>Represent your product worldwide with an independent Third party Test Report.</strong></li><li><strong>Reduces risk of company in the aspects of the document as per safety standards.</strong></li><li><strong>Improve Safety as well as performance of the product.</strong></li><li><strong>Saves money for after sales maintenance for a bad product.</strong></li><li><strong>Meets all requirement of IEC /EN /ROHs standards</strong></li></ul>\n<h3>List of Major Test as per IEC 60335</h3>",
   "contentSource": "https://www.itcindia.org/testing-of-automatic-sanitizer-dispenser-soap-dispenser-as-per-iec-60335-1/",
   "contentImportedAt": "2026-11-29T05:47:10.791Z",
   "wpType": "page",

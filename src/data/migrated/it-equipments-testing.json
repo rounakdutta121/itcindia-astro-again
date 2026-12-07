@@ -12,8 +12,8 @@
     "/images/page-sections/it-equipments-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "99 | thin | EXPAND – or merge into /electronic-testing/",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "it-equipments-testing",
   "path": "/it-equipments-testing/",
   "source": "https://www.itcindia.org/it-equipments-testing/",
@@ -28,15 +28,9 @@
         "ITC can do Electrical Safety testing against Information Technology Instruments equipments for following types of products/standards:",
         "Popular standards for Information Technology Product testing are IEC 60950.",
         "(Monitor , SMPS, Network card ,UPS, Computer, Modem ,Cable tester , Balance, Refrigerated enclosure)",
-        "Popular standards for Information Technology Product testing are IEC 60950"
+        "Popular standards for Information Technology Product testing are IEC 60950",
+        "General Safety Testing for IT Equipment"
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "General Safety Testing for IT Equipment",
-      "paragraphs": [],
       "bullets": [
         "List of critical components",
         "Electrical data",
@@ -44,20 +38,14 @@
         "Access to energized parts",
         "Limited power source measurement",
         "Protection against hazardous moving parts",
-        "Stability"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Drop Test",
-      "paragraphs": [],
-      "bullets": [
+        "Stability",
+        "Drop Test",
         "Touch current and protective conductor current",
         "Impulse test"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -172,5 +160,6 @@
   "heroAlt": "Open computer chassis with test leads during an IT equipment safety test",
   "ogImage": "/og/it-equipments-testing.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h3>Information Technology Testing</h3>\n<p>ITC can do Electrical Safety testing against Information Technology Instruments equipments for following types of products/standards:</p>\n<p>Popular standards for Information Technology Product testing are IEC 60950.</p>\n<p>(Monitor , SMPS, Network card ,UPS, Computer, Modem ,Cable tester , Balance, Refrigerated enclosure)</p>\n<p>Popular standards for Information Technology Product testing are IEC 60950</p>\n<p><strong>General Safety Testing for IT Equipment</strong></p>\n<ul><li><strong>List of critical components</strong></li><li><strong>Electrical data</strong></li><li><strong>Durability</strong></li><li><strong>Access to energized parts</strong></li><li><strong>Limited power source measurement</strong></li><li><strong>Protection against hazardous moving parts</strong></li><li><strong>Stability</strong></li><li><strong>Drop Test</strong></li><li><strong>Touch current and protective conductor current</strong></li><li><strong>Impulse test</strong></li></ul>"
 }

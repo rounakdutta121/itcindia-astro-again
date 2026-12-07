@@ -4,8 +4,93 @@
   "ok": false,
   "seoOnly": true,
   "source": "https://www.itcindia.org/iec-60601-1/",
-  "sections": [],
-  "images": [],
+  "sections": [
+    {
+      "heading": "What is IEC 60601-1?",
+      "paragraphs": [
+        "Standards are an integral part of product design and development, and are certainly important in medical applications. IEC 60601 is a series of technical standards applies to Medical Electrical Equipment & Medical Electrical System for Basic Safety & Essential Performance. The basic scope of IEC 60601-1 is safety of patient, user and the equipment."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-1/0884b8a133a1.jpg",
+          "alt": "iec-60601-1"
+        }
+      ]
+    },
+    {
+      "heading": "Some of examples of Medical Electrical Equipments:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/iec-60601-1/047fe1654636.jpg",
+          "alt": "iec-60601-1"
+        }
+      ],
+      "level": 3
+    },
+    {
+      "heading": "Why IEC 60601-1 ?",
+      "paragraphs": [
+        "IEC 60601-1 is the primary standard governing medical device design, Safety & essential Performance so compliance with this standard has become requirement for bringing new medical devices into Market. Medical products must go through compliance testing and device approval before they can be marketed. Also, IEC 60601 compliance issues can result in delays when you prepare your medical device regulatory submission for a specific market, leading to delayed market entry. ITC India can assist with IEC 60601 compliance and regulatory submissions to the European Notified Bodies for CE Marking and for other regulators to gain market access. It is also a mandatory standard for UL and CSA markings."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Amendments in IEC 60601-1:",
+      "paragraphs": [
+        "60601-1 Edition 3.1 was introduced in 2012 by the IEC to address many issues identified as unclear or ambiguous in the original 3.0 standard that was released in 2005. Formally referred to as IEC 60601-1: 2005+AMD1: 2012, this updated standard includes almost 500 changes and clarifications across a spectrum of subjects, including essential performance, risk management, mechanical testing, temperature testing, and humidity testing. The amended standard also defines several new specifications for mechanical and electrical hazards."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Collateral & Particular Standards of IEC 60601-1.",
+      "paragraphs": [
+        "There are 8 Collateral and 47 Particular Standards in IEC 60601 Series.The general requirements of 60601-1 apply to all medical electrical equipment and part 2 (Particular)standards apply to specific categories of medical electrical equipment. However, there is another level in this hierarchy of standards: the collateral standards. These are applied more selectively than the general requirements, either in terms of the topic they cover or the type of equipment, but they are not as specific as the part 2(Particular) standards. In standards world they are referred to as semi-horizontal standards."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "The global adoption of IEC 60601-1:",
+      "paragraphs": [
+        "ITC India Pvt Ltd offers testing for compliance with Standard IEC 60601-1, We are India based Electrical Safety Testing Laboratory Accredited by NABL (ISO/IEC 17025). We also have EMC, EMI testing facility to get your Medical Electrical Equipment compliance with EMC & EMI Standards Requirement. For more information please visit to www.itcindia.org or email us on info@itcindia.org or call us on +91 9316473033"
+      ],
+      "bullets": [
+        "Member countries of the European Union and many other countries in Europe currently.",
+        "comply with the 3rd edition of the standard, known in Europe as EN60601-1:2006.",
+        "The US and Canada currently require compliance with Edition 3.1 and originally targeted April 1, 2017 for compliance with the changes required by IEC 60601-1-2.",
+        "Japan compliance to the 3rdedition standard.",
+        "China is currently aligned to 2nd edition.",
+        "Brazil has required compliance to Edition 3.1 of the standard.",
+        "South Korea has required 3rd edition compliance.",
+        "Taiwan requires 2nd edition compliance with 3.0 and 3.1 editions being optional."
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/iec-60601-1/0884b8a133a1.jpg",
+      "alt": "iec-60601-1"
+    },
+    {
+      "src": "/images/migrated/iec-60601-1/047fe1654636.jpg",
+      "alt": "iec-60601-1"
+    }
+  ],
   "hero": "/images/page-heroes/iec-60601-1.webp",
   "seoTitle": "What is IEC 60601-1? - Why IEC 60601-1 ? | ITC India",
   "metaDescription": "IEC 60601-1 sets basic safety and essential performance rules for medical electrical equipment. See what it covers and why manufacturers need it.",
@@ -14,7 +99,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "IMPORT FROM WORDPRESS – page missing on staging (\"Coming soon\").",
-  "contentHtml": "<h2><span><strong><u><b>What is IEC 60601-1</b></u></strong><strong><u><b>?</b></u></strong></span></h2>\n<p><span>Standards are an integral part of product design and development, and are certainly important in medical applications. IEC 60601 is a series of technical standards applies to Medical Electrical Equipment &amp; Medical Electrical System for Basic Safety &amp; Essential Performance.&nbsp;The basic scope of IEC 60601-1 is safety of patient, user and the equipment.</span></p>\n<p><img decoding=\"async\" src=\"/wp-content/uploads/2019/04/What-is-IEC-60601-1.webp\" alt=\"\" width=\"449\" height=\"225\"></p>\n<h3><span>Some of examples of Medical Electrical Equipments:</span></h3>\n<p><img decoding=\"async\" src=\"/wp-content/uploads/2019/04/Some-of-examples-of-Medical-Electrical-Equipments.webp\" alt=\"\" width=\"596\" height=\"211\"></p>\n<h2><span><strong><b>Why IEC 60601-1 ?</b></strong></span></h2>\n<p><span>IEC 60601-1 is the primary standard governing medical device design, Safety &amp; essential Performance so compliance with this standard has become&nbsp;requirement for bringing new medical devices into Market. Medical products must go through compliance testing and device approval before they can be marketed.&nbsp;Also, IEC 60601 compliance issues can result in delays when you prepare your medical device regulatory submission for a specific market, leading to delayed market entry. ITC India can assist with IEC 60601 compliance and regulatory submissions to the European Notified Bodies for CE Marking and for other regulators to gain market access.&nbsp;It is also a mandatory standard for UL and CSA markings.</span></p>\n<h3><span><strong><b>Amendments in IEC 60601-1:</b></strong></span></h3>\n<p><span>60601-1 Edition 3.1 was introduced in 2012 by the IEC to address many issues identified as unclear or ambiguous in the original 3.0 standard that was released in 2005. Formally referred to as IEC 60601-1: 2005+AMD1: 2012, this updated standard includes almost 500 changes and clarifications across a spectrum of subjects, including essential performance, risk management, mechanical testing, temperature testing, and humidity testing. The amended standard also defines several new specifications for mechanical and electrical hazards.</span></p>\n<h3><span><strong><b>Collateral &amp; Particular Standards of IEC 60601-1</b></strong><strong><b>.</b></strong></span></h3>\n<p><span>There are 8 Collateral and 47 Particular Standards in IEC 60601 Series.The general requirements of 60601-1 apply to all medical electrical equipment and part 2&nbsp;(Particular)standards apply to specific categories of medical electrical equipment. However, there is another level in this hierarchy of standards: <strong><b>the collateral standard</b></strong>s. These are applied more selectively than the general requirements, either in terms of the topic they cover or the type of equipment, but they are not as specific as the part 2(Particular) standards. In standards&nbsp;world&nbsp;they are referred to as semi-horizontal standards.</span></p>\n<h3><span><strong><b>The global adoption of </b></strong><strong><b>IEC</b></strong><strong><b>&nbsp;60601-1:</b></strong></span></h3>\n<ul>\n<li><span>Member countries of the European Union and many other countries in Europe currently.</span></li>\n<li><span>comply with the 3rd edition of the standard, known in Europe as EN60601-1:2006.</span></li>\n<li><span>The US and Canada currently require compliance with Edition 3.1 and originally targeted April 1, 2017 for compliance with the changes required by IEC 60601-1-2.</span></li>\n<li><span>Japan compliance to the 3rdedition standard.</span></li>\n<li><span>China is currently aligned to 2nd edition.</span></li>\n<li><span>Brazil has required compliance to Edition 3.1 of the standard.</span></li>\n<li><span>South Korea has required 3rd edition compliance.</span></li>\n<li><span>Taiwan requires 2nd edition compliance with 3.0 and 3.1 editions being optional.</span></li>\n</ul>\n<p><span><strong><b>ITC India Pvt Ltd</b></strong>&nbsp;offers testing for compliance with Standard IEC 60601-1, We are India based Electrical Safety Testing Laboratory Accredited&nbsp;by NABL (ISO/IEC 17025).&nbsp;We also have EMC, EMI testing facility to get your Medical Electrical Equipment compliance with EMC &amp; EMI Standards Requirement. For more information please visit to <a href=\"/\"><u>www.itcindia.org</u></a>&nbsp;or email us on <a href=\"mailto:info@itcindia.org\"><u>info@itcindia.org</u></a>&nbsp;or call us on +91 9316473033</span></p>",
+  "contentHtml": "<h2>What is IEC 60601-1?</h2>\n<p><span style=\"color: #000000;\">Standards are an integral part of product design and development, and are certainly important in medical applications. IEC 60601 is a series of technical standards applies to Medical Electrical Equipment &amp; Medical Electrical System for Basic Safety &amp; Essential Performance. The basic scope of IEC 60601-1 is safety of patient, user and the equipment.</span></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-1/0884b8a133a1.jpg\" alt=\"iec-60601-1\" /><figcaption>iec-60601-1</figcaption></figure>\n<h3>Some of examples of Medical Electrical Equipments:</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-1/047fe1654636.jpg\" alt=\"iec-60601-1\" /><figcaption>iec-60601-1</figcaption></figure>\n<h2>Why IEC 60601-1 ?</h2>\n<p><span style=\"color: #000000;\">IEC 60601-1 is the primary standard governing medical device design, Safety &amp; essential Performance so compliance with this standard has become requirement for bringing new medical devices into Market. Medical products must go through compliance testing and device approval before they can be marketed. Also, IEC 60601 compliance issues can result in delays when you prepare your medical device regulatory submission for a specific market, leading to delayed market entry. ITC India can assist with IEC 60601 compliance and regulatory submissions to the European Notified Bodies for CE Marking and for other regulators to gain market access. It is also a mandatory standard for UL and CSA markings.</span></p>\n<h3>Amendments in IEC 60601-1:</h3>\n<p><span style=\"color: #000000;\">60601-1 Edition 3.1 was introduced in 2012 by the IEC to address many issues identified as unclear or ambiguous in the original 3.0 standard that was released in 2005. Formally referred to as IEC 60601-1: 2005+AMD1: 2012, this updated standard includes almost 500 changes and clarifications across a spectrum of subjects, including essential performance, risk management, mechanical testing, temperature testing, and humidity testing. The amended standard also defines several new specifications for mechanical and electrical hazards.</span></p>\n<h3>Collateral & Particular Standards of IEC 60601-1.</h3>\n<p><span style=\"color: #000000;\">There are 8 Collateral and 47 Particular Standards in IEC 60601 Series.The general requirements of 60601-1 apply to all medical electrical equipment and part 2 (Particular)standards apply to specific categories of medical electrical equipment. However, there is another level in this hierarchy of standards: <strong><b>the collateral standard</b></strong>s. These are applied more selectively than the general requirements, either in terms of the topic they cover or the type of equipment, but they are not as specific as the part 2(Particular) standards. In standards world they are referred to as semi-horizontal standards.</span></p>\n<h3>The global adoption of IEC 60601-1:</h3>\n<ul><li><strong>Member countries of the European Union and many other countries in Europe currently.</strong></li><li><strong>comply with the 3rd edition of the standard, known in Europe as EN60601-1:2006.</strong></li><li><span style=\"color: #000000;\">The US and Canada currently require compliance with Edition 3.1 and originally targeted April 1, 2017 for compliance with the changes required by IEC 60601-1-2.</span></li><li><strong>Japan compliance to the 3rdedition standard.</strong></li><li><strong>China is currently aligned to 2nd edition.</strong></li><li><strong>Brazil has required compliance to Edition 3.1 of the standard.</strong></li><li><strong>South Korea has required 3rd edition compliance.</strong></li><li><strong>Taiwan requires 2nd edition compliance with 3.0 and 3.1 editions being optional.</strong></li></ul>\n<p><span style=\"color: #000000;\"><strong><b>ITC India Pvt Ltd</b></strong> offers testing for compliance with Standard IEC 60601-1, We are India based Electrical Safety Testing Laboratory Accredited by NABL (ISO/IEC 17025). We also have EMC, EMI testing facility to get your Medical Electrical Equipment compliance with EMC &amp; EMI Standards Requirement. For more information please visit to <a style=\"color: #000000;\" href=\"https://www.itcindia.org\"><u>www.itcindia.org</u></a> or email us on <a style=\"color: #000000;\" href=\"mailto:info@itcindia.org\"><u>info@itcindia.org</u></a> or call us on +91 9316473033</span></p>",
   "contentSource": "https://www.itcindia.org/iec-60601-1/",
   "contentImportedAt": "2026-11-29T05:46:45.295Z",
   "wpType": "post",
@@ -24,5 +109,16 @@
   "heroAlt": "Medical device electrical safety test – What is IEC 60601-1?",
   "heroPortrait": "/images/page-heroes/iec-60601-1.webp",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/iec-60601-1/0884b8a133a1.jpg",
+      "alt": "iec-60601-1"
+    },
+    {
+      "src": "/images/migrated/iec-60601-1/047fe1654636.jpg",
+      "alt": "iec-60601-1"
+    }
+  ],
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org"
 }

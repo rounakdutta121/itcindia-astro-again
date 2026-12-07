@@ -20,7 +20,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "856 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-61010-1-testing",
   "path": "/iec-61010-1-testing/",
   "source": "https://www.itcindia.org/iec-61010-1-testing/",
@@ -30,15 +30,20 @@
   "description": "IEC 61010-1 / EN 61010-1 testing for electrical equipment for laboratories, industrial control. Safety & compliance with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Electrical equipment used for measurement, control and laboratory applications may expose operators to electrical, mechanical, thermal, fire and other hazards if it is not designed and evaluated correctly. IEC 61010-1 establishes general safety requirements intended to reduce these risks throughout normal use and reasonably foreseeable conditions.",
         "ITC India provides IEC 61010-1 testing in India for manufacturers and product developers of electrical test equipment, measuring instruments, industrial control equipment and laboratory equipment. Testing can help identify safety-related non-conformities before certification, export or commercial production.",
-        "Manufacturers working across the complete IEC 61010 family can also review ITC India’s broader <a href=\"/iec-61010-testing-lab\">IEC 61010 Testing Laboratory</a> services."
+        "Manufacturers working across the complete IEC 61010 family can also review ITC India’s broader IEC 61010 Testing Laboratory services."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-61010-1-testing/0615f430e453.jpg",
+          "alt": "iec-61010-1-testing"
+        }
+      ]
     },
     {
       "heading": "What Equipment Is Covered by IEC 61010-1?",
@@ -60,7 +65,7 @@
       "paragraphs": [
         "The required test program varies according to product design, rated voltage, insulation system, intended environment and applicable particular standard. Typical IEC 61010-1 evaluations may include:",
         "These evaluations help determine whether foreseeable hazards to operators and the surrounding environment have been adequately controlled.",
-        "For additional product electrical-safety requirements, manufacturers can also review ITC India’s <a href=\"/electrical-testing\">Electrical Equipment Testing Services</a>."
+        "For additional product electrical-safety requirements, manufacturers can also review ITC India’s Electrical Equipment Testing Services."
       ],
       "bullets": [
         "Marking and documentation",
@@ -89,8 +94,8 @@
       "heading": "IEC 61010-1 and Product-Specific Part 2 Standards",
       "paragraphs": [
         "IEC 61010-1 is the general standard, but certain products require an applicable Part 2 standard in addition to Part 1.",
-        "For example, laboratory equipment used for heating materials may require <a href=\"/iec-61010-2-010-testing\">IEC 61010-2-010 testing</a>. Laboratory refrigerators and similar equipment may require <a href=\"/iec-61010-2-011-testing\">IEC 61010-2-011 testing</a>.",
-        "Equipment used for mechanical mixing or stirring can require <a href=\"/iec-61010-2-051-testing\">IEC 61010-2-051 testing</a>, while in-vitro diagnostic equipment may require additional evaluation under <a href=\"/iec-61010-2-101-testing-services\">IEC 61010-2-101 testing</a>.",
+        "For example, laboratory equipment used for heating materials may require IEC 61010-2-010 testing. Laboratory refrigerators and similar equipment may require IEC 61010-2-011 testing.",
+        "Equipment used for mechanical mixing or stirring can require IEC 61010-2-051 testing, while in-vitro diagnostic equipment may require additional evaluation under IEC 61010-2-101 testing.",
         "Selecting the correct combination of Part 1 and applicable Part 2 requirements before laboratory testing helps reduce unnecessary retesting and compliance delays."
       ],
       "bullets": [],
@@ -102,7 +107,7 @@
       "paragraphs": [
         "IEC 61010-1 primarily addresses product safety. Electromagnetic compatibility is normally evaluated separately under the applicable IEC 61326 requirements for electrical equipment used for measurement, control and laboratory applications.",
         "Equipment containing electronic controls, digital interfaces, sensors or communication functions may therefore require both safety and EMC assessment.",
-        "ITC India provides dedicated <a href=\"/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing\">IEC 61326 EMC testing for electrical measurement, control and laboratory equipment</a>, allowing manufacturers to plan related safety and EMC evaluations as part of the same overall compliance program."
+        "ITC India provides dedicated IEC 61326 EMC testing for electrical measurement, control and laboratory equipment, allowing manufacturers to plan related safety and EMC evaluations as part of the same overall compliance program."
       ],
       "bullets": [],
       "tables": [],
@@ -134,9 +139,16 @@
       "paragraphs": [
         "ITC India supports manufacturers with safety evaluation of laboratory, measuring and control equipment against applicable IEC and EN requirements.",
         "Testing during product development can help identify issues involving electrical insulation, earthing, accessible parts, excessive temperatures, mechanical construction, fire hazards, clearances and protective devices before final product approval.",
-        "Manufacturers evaluating laboratory capability can also review ITC India’s <a href=\"/nabl-scope-certificate-india\">NABL accreditation and scope information</a>.",
-        "For IEC 61010-1 or EN 61010-1 testing in India, submit your product specifications, technical documents and applicable market requirements through the <a href=\"/inquiry\">ITC India testing inquiry form</a>."
+        "Manufacturers evaluating laboratory capability can also review ITC India’s NABL accreditation and scope information.",
+        "For IEC 61010-1 or EN 61010-1 testing in India, submit your product specifications, technical documents and applicable market requirements through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -148,7 +160,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which products require IEC 61010-1 testing?",
@@ -157,7 +170,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IEC 61010-1 enough for all laboratory equipment?",
@@ -166,7 +180,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the difference between IEC 61010-1 and IEC 61326?",
@@ -175,7 +190,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is EN 61010-1 related to IEC 61010-1?",
@@ -184,7 +200,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can ITC India test laboratory and measuring equipment?",
@@ -193,19 +210,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-61010-1-testing/34debea21416.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61010-1-testing/0615f430e453.jpg",
+      "alt": "iec-61010-1-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-61010-1-testing/34debea21416.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61010-1-testing/0615f430e453.jpg",
+      "alt": "iec-61010-1-testing"
     }
   ],
   "relatedLinks": [
@@ -312,7 +330,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
-  "contentHtml": "<p class=\"wp-block-paragraph\">Electrical equipment used for measurement, control and laboratory applications may expose operators to electrical, mechanical, thermal, fire and other hazards if it is not designed and evaluated correctly. <strong>IEC 61010-1</strong> establishes general safety requirements intended to reduce these risks throughout normal use and reasonably foreseeable conditions.</p>\n\n<p class=\"wp-block-paragraph\">ITC India provides <strong>IEC 61010-1 testing in India</strong> for manufacturers and product developers of electrical test equipment, measuring instruments, industrial control equipment and laboratory equipment. Testing can help identify safety-related non-conformities before certification, export or commercial production.</p>\n\n<p class=\"wp-block-paragraph\">Manufacturers working across the complete IEC 61010 family can also review ITC India’s broader <a href=\"/iec-61010-testing-lab/\">IEC 61010 Testing Laboratory</a> services.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2026/10/IEC-61010-1-Laboratory-Safety-Testing-Banner.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2026/10/IEC-61010-1-Laboratory-Safety-Testing-Banner-1024x578.webp\" alt=\"Oscilloscopes, multimeter and lab instruments with icons for IEC 61010-1 safety tests on measuring equipment\" class=\"wp-image-8065\" width=\"1024\" height=\"578\"></a></figure>\n\n<h2 class=\"wp-block-heading\">What Equipment Is Covered by IEC 61010-1?</h2>\n\n<p class=\"wp-block-paragraph\">IEC 61010-1 provides general safety requirements for three main categories of electrical equipment and associated accessories:</p>\n\n<ul class=\"wp-block-list\">\n<li>Electrical test and measurement equipment</li>\n\n<li>Electrical industrial process-control equipment</li>\n\n<li>Electrical laboratory equipment</li>\n</ul>\n\n<p class=\"wp-block-paragraph\">Typical products may include measuring instruments, laboratory analysers, power supplies, controllers, transmitters, test equipment and other electrically operated laboratory or measurement systems.</p>\n\n<p class=\"wp-block-paragraph\">The exact applicable standard depends on the equipment’s function and construction. IEC 61010-1 provides the general requirements, while additional Part 2 standards can introduce specific requirements for particular product categories.</p>\n\n<h2 class=\"wp-block-heading\">Major IEC 61010-1 Safety Tests</h2>\n\n<p class=\"wp-block-paragraph\">The required test program varies according to product design, rated voltage, insulation system, intended environment and applicable particular standard. Typical IEC 61010-1 evaluations may include:</p>\n\n<ul class=\"wp-block-list\">\n<li>Marking and documentation</li>\n\n<li>Protection against electric shock</li>\n\n<li>Accessibility of hazardous live parts</li>\n\n<li>Protective bonding and earthing</li>\n\n<li>Dielectric strength</li>\n\n<li>Creepage and clearance distances</li>\n\n<li>Mechanical strength</li>\n\n<li>Drop and impact testing</li>\n\n<li>Stability assessment</li>\n\n<li>Protection against spread of fire</li>\n\n<li>Temperature-rise testing</li>\n\n<li>Resistance to excessive heat</li>\n\n<li>Single-fault condition testing</li>\n\n<li>Protection against fluids and fluid pressure</li>\n\n<li>Radiation-related hazards where applicable</li>\n\n<li>Protection against explosion and implosion</li>\n\n<li>Interlocks and protective devices</li>\n\n<li>Component and construction evaluation</li>\n</ul>\n\n<p class=\"wp-block-paragraph\">These evaluations help determine whether foreseeable hazards to operators and the surrounding environment have been adequately controlled.</p>\n\n<p class=\"wp-block-paragraph\">For additional product electrical-safety requirements, manufacturers can also review ITC India’s <a href=\"/electrical-testing/\">Electrical Equipment Testing Services</a>.</p>\n\n<h2 class=\"wp-block-heading\">IEC 61010-1 and Product-Specific Part 2 Standards</h2>\n\n<p class=\"wp-block-paragraph\">IEC 61010-1 is the general standard, but certain products require an applicable Part 2 standard in addition to Part 1.</p>\n\n<p class=\"wp-block-paragraph\">For example, laboratory equipment used for heating materials may require <a href=\"/iec-61010-2-010-testing/\">IEC 61010-2-010 testing</a>. Laboratory refrigerators and similar equipment may require <a href=\"/iec-61010-2-011-testing/\">IEC 61010-2-011 testing</a>.</p>\n\n<p class=\"wp-block-paragraph\">Equipment used for mechanical mixing or stirring can require <a href=\"/iec-61010-2-051-testing/\">IEC 61010-2-051 testing</a>, while in-vitro diagnostic equipment may require additional evaluation under <a href=\"/iec-61010-2-101-testing-services/\">IEC 61010-2-101 testing</a>.</p>\n\n<p class=\"wp-block-paragraph\">Selecting the correct combination of Part 1 and applicable Part 2 requirements before laboratory testing helps reduce unnecessary retesting and compliance delays.</p>\n\n<h2 class=\"wp-block-heading\">IEC 61010-1 and EMC Requirements</h2>\n\n<p class=\"wp-block-paragraph\">IEC 61010-1 primarily addresses product safety. Electromagnetic compatibility is normally evaluated separately under the applicable IEC 61326 requirements for electrical equipment used for measurement, control and laboratory applications.</p>\n\n<p class=\"wp-block-paragraph\">Equipment containing electronic controls, digital interfaces, sensors or communication functions may therefore require both safety and EMC assessment.</p>\n\n<p class=\"wp-block-paragraph\">ITC India provides dedicated <a href=\"/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/\">IEC 61326 EMC testing for electrical measurement, control and laboratory equipment</a>, allowing manufacturers to plan related safety and EMC evaluations as part of the same overall compliance program.</p>\n\n<h2 class=\"wp-block-heading\">Documents Required for IEC 61010-1 Testing</h2>\n\n<p class=\"wp-block-paragraph\">Providing complete product information before testing helps establish the correct test scope. Manufacturers should typically prepare available documentation such as:</p>\n\n<ul class=\"wp-block-list\">\n<li>Product specifications and model information</li>\n\n<li>Rated voltage, frequency and power</li>\n\n<li>Circuit diagrams and schematics</li>\n\n<li>Critical component list</li>\n\n<li>Insulation details</li>\n\n<li>PCB and mechanical drawings</li>\n\n<li>Product labels and markings</li>\n\n<li>User instructions</li>\n\n<li>Intended-use information</li>\n\n<li>Applicable IEC 61010 Part 2 standards</li>\n</ul>\n\n<p class=\"wp-block-paragraph\">Additional documents may be required depending on the equipment and destination market.</p>\n\n<h2 class=\"wp-block-heading\">Why Choose ITC India for IEC 61010-1 Testing?</h2>\n\n<p class=\"wp-block-paragraph\">ITC India supports manufacturers with safety evaluation of laboratory, measuring and control equipment against applicable IEC and EN requirements.</p>\n\n<p class=\"wp-block-paragraph\">Testing during product development can help identify issues involving electrical insulation, earthing, accessible parts, excessive temperatures, mechanical construction, fire hazards, clearances and protective devices before final product approval.</p>\n\n<p class=\"wp-block-paragraph\">Manufacturers evaluating laboratory capability can also review ITC India’s <a href=\"/nabl-scope-certificate-india/\">NABL accreditation and scope information</a>.</p>\n\n<p class=\"wp-block-paragraph\">For <strong>IEC 61010-1 or EN 61010-1 testing in India</strong>, submit your product specifications, technical documents and applicable market requirements through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>.</p>\n\n<h2 class=\"wp-block-heading\">Frequently Asked Questions</h2>\n\n<h3 class=\"wp-block-heading\">What is IEC 61010-1?</h3>\n\n<p class=\"wp-block-paragraph\">IEC 61010-1 specifies general safety requirements for electrical equipment used for measurement, control and laboratory applications.</p>\n\n<h3 class=\"wp-block-heading\">Which products require IEC 61010-1 testing?</h3>\n\n<p class=\"wp-block-paragraph\">The standard can apply to electrical test and measuring instruments, industrial process-control equipment, laboratory equipment and relevant accessories.</p>\n\n<h3 class=\"wp-block-heading\">Is IEC 61010-1 enough for all laboratory equipment?</h3>\n\n<p class=\"wp-block-paragraph\">Not always. Some products also require a particular IEC 61010 Part 2 standard covering hazards specific to that equipment.</p>\n\n<h3 class=\"wp-block-heading\">What is the difference between IEC 61010-1 and IEC 61326?</h3>\n\n<p class=\"wp-block-paragraph\">IEC 61010-1 primarily covers product safety, while the IEC 61326 series addresses electromagnetic compatibility requirements for measurement, control and laboratory electrical equipment.</p>\n\n<h3 class=\"wp-block-heading\">Is EN 61010-1 related to IEC 61010-1?</h3>\n\n<p class=\"wp-block-paragraph\">Yes. EN 61010-1 is the European adoption of the IEC 61010-1 safety requirements. Manufacturers should confirm the applicable edition and regional requirements for their target market.</p>\n\n<h3 class=\"wp-block-heading\">Can ITC India test laboratory and measuring equipment?</h3>\n\n<p class=\"wp-block-paragraph\">ITC India provides safety-testing support for laboratory, measurement and control equipment against applicable IEC 61010 requirements. The exact test scope should be determined from the product construction, intended use and applicable particular standard.</p>",
+  "contentHtml": "<p>Electrical equipment used for measurement, control and laboratory applications may expose operators to electrical, mechanical, thermal, fire and other hazards if it is not designed and evaluated correctly. <strong>IEC 61010-1</strong> establishes general safety requirements intended to reduce these risks throughout normal use and reasonably foreseeable conditions.</p>\n<p>ITC India provides <strong>IEC 61010-1 testing in India</strong> for manufacturers and product developers of electrical test equipment, measuring instruments, industrial control equipment and laboratory equipment. Testing can help identify safety-related non-conformities before certification, export or commercial production.</p>\n<p>Manufacturers working across the complete IEC 61010 family can also review ITC India’s broader <a href=\"https://www.itcindia.org/iec-61010-testing-lab/\">IEC 61010 Testing Laboratory</a> services.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-61010-1-testing/0615f430e453.jpg\" alt=\"iec-61010-1-testing\" /><figcaption>iec-61010-1-testing</figcaption></figure>\n<h2>What Equipment Is Covered by IEC 61010-1?</h2>\n<p>IEC 61010-1 provides general safety requirements for three main categories of electrical equipment and associated accessories:</p>\n<ul><li><strong>Electrical test and measurement equipment</strong></li><li><strong>Electrical industrial process-control equipment</strong></li><li><strong>Electrical laboratory equipment</strong></li></ul>\n<p>Typical products may include measuring instruments, laboratory analysers, power supplies, controllers, transmitters, test equipment and other electrically operated laboratory or measurement systems.</p>\n<p>The exact applicable standard depends on the equipment’s function and construction. IEC 61010-1 provides the general requirements, while additional Part 2 standards can introduce specific requirements for particular product categories.</p>\n<h2>Major IEC 61010-1 Safety Tests</h2>\n<p>The required test program varies according to product design, rated voltage, insulation system, intended environment and applicable particular standard. Typical IEC 61010-1 evaluations may include:</p>\n<ul><li><strong>Marking and documentation</strong></li><li><strong>Protection against electric shock</strong></li><li><strong>Accessibility of hazardous live parts</strong></li><li><strong>Protective bonding and earthing</strong></li><li><strong>Dielectric strength</strong></li><li><strong>Creepage and clearance distances</strong></li><li><strong>Mechanical strength</strong></li><li><strong>Drop and impact testing</strong></li><li><strong>Stability assessment</strong></li><li><strong>Protection against spread of fire</strong></li><li><strong>Temperature-rise testing</strong></li><li><strong>Resistance to excessive heat</strong></li><li><strong>Single-fault condition testing</strong></li><li><strong>Protection against fluids and fluid pressure</strong></li><li><strong>Radiation-related hazards where applicable</strong></li><li><strong>Protection against explosion and implosion</strong></li><li><strong>Interlocks and protective devices</strong></li><li><strong>Component and construction evaluation</strong></li></ul>\n<p>These evaluations help determine whether foreseeable hazards to operators and the surrounding environment have been adequately controlled.</p>\n<p>For additional product electrical-safety requirements, manufacturers can also review ITC India’s <a href=\"https://www.itcindia.org/electrical-testing/\">Electrical Equipment Testing Services</a>.</p>\n<h2>IEC 61010-1 and Product-Specific Part 2 Standards</h2>\n<p>IEC 61010-1 is the general standard, but certain products require an applicable Part 2 standard in addition to Part 1.</p>\n<p>For example, laboratory equipment used for heating materials may require <a href=\"https://www.itcindia.org/iec-61010-2-010-testing/\">IEC 61010-2-010 testing</a>. Laboratory refrigerators and similar equipment may require <a href=\"https://www.itcindia.org/iec-61010-2-011-testing/\">IEC 61010-2-011 testing</a>.</p>\n<p>Equipment used for mechanical mixing or stirring can require <a href=\"https://www.itcindia.org/iec-61010-2-051-testing/\">IEC 61010-2-051 testing</a>, while in-vitro diagnostic equipment may require additional evaluation under <a href=\"https://www.itcindia.org/iec-61010-2-101-testing-services/\">IEC 61010-2-101 testing</a>.</p>\n<p>Selecting the correct combination of Part 1 and applicable Part 2 requirements before laboratory testing helps reduce unnecessary retesting and compliance delays.</p>\n<h2>IEC 61010-1 and EMC Requirements</h2>\n<p>IEC 61010-1 primarily addresses product safety. Electromagnetic compatibility is normally evaluated separately under the applicable IEC 61326 requirements for electrical equipment used for measurement, control and laboratory applications.</p>\n<p>Equipment containing electronic controls, digital interfaces, sensors or communication functions may therefore require both safety and EMC assessment.</p>\n<p>ITC India provides dedicated <a href=\"https://www.itcindia.org/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/\">IEC 61326 EMC testing for electrical measurement, control and laboratory equipment</a>, allowing manufacturers to plan related safety and EMC evaluations as part of the same overall compliance program.</p>\n<h2>Documents Required for IEC 61010-1 Testing</h2>\n<p>Providing complete product information before testing helps establish the correct test scope. Manufacturers should typically prepare available documentation such as:</p>\n<ul><li><strong>Product specifications and model information</strong></li><li><strong>Rated voltage, frequency and power</strong></li><li><strong>Circuit diagrams and schematics</strong></li><li><strong>Critical component list</strong></li><li><strong>Insulation details</strong></li><li><strong>PCB and mechanical drawings</strong></li><li><strong>Product labels and markings</strong></li><li><strong>User instructions</strong></li><li><strong>Intended-use information</strong></li><li><strong>Applicable IEC 61010 Part 2 standards</strong></li></ul>\n<p>Additional documents may be required depending on the equipment and destination market.</p>\n<h2>Why Choose ITC India for IEC 61010-1 Testing?</h2>\n<p>ITC India supports manufacturers with safety evaluation of laboratory, measuring and control equipment against applicable IEC and EN requirements.</p>\n<p>Testing during product development can help identify issues involving electrical insulation, earthing, accessible parts, excessive temperatures, mechanical construction, fire hazards, clearances and protective devices before final product approval.</p>\n<p>Manufacturers evaluating laboratory capability can also review ITC India’s <a href=\"https://www.itcindia.org/nabl-scope-certificate-india/\">NABL accreditation and scope information</a>.</p>\n<p>For <strong>IEC 61010-1 or EN 61010-1 testing in India</strong>, submit your product specifications, technical documents and applicable market requirements through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is IEC 61010-1?</h3>\n<p>IEC 61010-1 specifies general safety requirements for electrical equipment used for measurement, control and laboratory applications.</p>\n<h3>Which products require IEC 61010-1 testing?</h3>\n<p>The standard can apply to electrical test and measuring instruments, industrial process-control equipment, laboratory equipment and relevant accessories.</p>\n<h3>Is IEC 61010-1 enough for all laboratory equipment?</h3>\n<p>Not always. Some products also require a particular IEC 61010 Part 2 standard covering hazards specific to that equipment.</p>\n<h3>What is the difference between IEC 61010-1 and IEC 61326?</h3>\n<p>IEC 61010-1 primarily covers product safety, while the IEC 61326 series addresses electromagnetic compatibility requirements for measurement, control and laboratory electrical equipment.</p>\n<h3>Is EN 61010-1 related to IEC 61010-1?</h3>\n<p>Yes. EN 61010-1 is the European adoption of the IEC 61010-1 safety requirements. Manufacturers should confirm the applicable edition and regional requirements for their target market.</p>\n<h3>Can ITC India test laboratory and measuring equipment?</h3>\n<p>ITC India provides safety-testing support for laboratory, measurement and control equipment against applicable IEC 61010 requirements. The exact test scope should be determined from the product construction, intended use and applicable particular standard.</p>",
   "contentSource": "https://www.itcindia.org/iec-61010-1-testing/",
   "contentImportedAt": "2026-11-29T05:47:08.521Z",
   "wpType": "page",

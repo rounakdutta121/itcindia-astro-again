@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "813 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-62471-photobiological-safety-of-lamps-and-lamp-systems",
   "path": "/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
   "source": "https://www.itcindia.org/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/",
@@ -23,7 +23,7 @@
   "description": "IEC 62471 Photobiological safety of lamps and lamp systems standard provides guidance on how much light a person can be exposed to without causing harm or discomfort.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Welcome to our latest blog post on IEC 62471 – the standard that sets photobiological safety requirements for lamps and lamp systems.",
         "Lighting is an essential aspect of our lives, but it’s also crucial to ensure that the light we use is safe for human exposure.",
@@ -32,13 +32,22 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/c9415c9ffd83.jpg",
+          "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
+        }
+      ]
     },
     {
       "heading": "What is IEC 62471 Photobiological safety of lamps and lamp systems?",
       "paragraphs": [
         "IEC 62471 is an international safety standard for lamps and lamp systems. It is published by the International Electrotechnical Commission (IEC).",
-        "It aims to provide a uniform method for assessing the photobiological safety of lamps and lamp systems. The standard is divided into two parts: Part 1: Assessment of blue light hazard from solid-state lighting sources This part of the standard defines methods for measuring the amount of blue light emitted by a lamp or lighting system, as well as methods for calculating the risk of photochemical eye damage (e.g., macular degeneration) from exposure to this light. Part 2: Minimum requirements for safe operation This part of the standard establishes minimum requirements for the design and operation of lamps and lighting systems in order to minimize the risk of photobiological hazards.",
+        "It aims to provide a uniform method for assessing the photobiological safety of lamps and lamp systems. The standard is divided into two parts:",
+        "Part 1: Assessment of blue light hazard from solid-state lighting sources",
+        "This part of the standard defines methods for measuring the amount of blue light emitted by a lamp or lighting system, as well as methods for calculating the risk of photochemical eye damage (e.g., macular degeneration) from exposure to this light.",
+        "Part 2: Minimum requirements for safe operation",
+        "This part of the standard establishes minimum requirements for the design and operation of lamps and lighting systems in order to minimize the risk of photobiological hazards.",
         "It includes requirements on things like maximum permitted exposure times, minimum distances between lamps and eyes, appropriate warnings and labels."
       ],
       "bullets": [],
@@ -49,17 +58,26 @@
       "heading": "The Different Types of Lamps Covered Under IEC 62471 Photobiological safety of lamps and lamp systems",
       "paragraphs": [
         "There are three different types of lamps that are covered under IEC 62471 Photobiological safety of lamps and lamp systems such as:-",
-        "Fluorescent, high-intensity discharge (HID), and incandescent lamps. People commonly use fluorescent lamps in both commercial and residential settings. These lamps contain a gas that is excited by an electric current, which then produces visible light. Fluorescent lamps come in a variety of sizes, shapes, and wattages. People typically use HID lamps in industrial settings or for outdoor lighting, such as streetlights.These lamps produce a very bright light by using an electrical arc between two electrodes. HID lamps come in different sizes and wattages. People have used incandescent lamps as the traditional type of light bulb for many years.These lamps work by heating a filament inside the bulb until it becomes white hot and emits light. Incandescent bulbs come in different sizes, shapes, and wattages."
+        "Fluorescent, high-intensity discharge (HID), and incandescent lamps.",
+        "People commonly use fluorescent lamps in both commercial and residential settings. These lamps contain a gas that is excited by an electric current, which then produces visible light. Fluorescent lamps come in a variety of sizes, shapes, and wattages.",
+        "People typically use HID lamps in industrial settings or for outdoor lighting, such as streetlights.These lamps produce a very bright light by using an electrical arc between two electrodes. HID lamps come in different sizes and wattages.",
+        "People have used incandescent lamps as the traditional type of light bulb for many years.These lamps work by heating a filament inside the bulb until it becomes white hot and emits light. Incandescent bulbs come in different sizes, shapes, and wattages."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/171f9db9d5fe.jpg",
+          "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
+        }
+      ]
     },
     {
       "heading": "Why is IEC 62471 Important?",
       "paragraphs": [
         "As light sources become more efficient, it is important to ensure that they are also safe. IEC 62471 provides a uniform method for measuring the photobiological safety of lamps and lamp systems.",
-        "This allows manufacturers to compare different products and make informed decisions about which ones are safest to use. IEC 62471 also provides guidance on how to label products so that consumers can easily see which ones meet the safety standards.",
+        "This allows manufacturers to compare different products and make informed decisions about which ones are safest to use.",
+        "IEC 62471 also provides guidance on how to label products so that consumers can easily see which ones meet the safety standards.",
         "This helps to ensure that people are not exposed to unsafe levels of light, whether they are using lamps at home or in workplaces."
       ],
       "bullets": [],
@@ -70,12 +88,21 @@
       "heading": "How to Use IEC 62471",
       "paragraphs": [
         "When it comes to the photobiological safety of lamps and lamp systems, IEC 62471 is the international standard that provides guidance on how to assess the risks.",
-        "This standard is important because it helps manufacturers and users alike to understand the potential hazards of optical radiation emitted by these products, and how to mitigate those risks. There are three main parts to IEC 62471 Photobiological safety of lamps and lamp systems 1) Classification of optical radiation sources: This part of the standard classifies optical radiation sources according to their emission spectrum and maximum output power. This classification is important because it determines the level of risk associated with each type of source. 2) Exposure assessment methods: This part of the standard provides guidance on how to assess exposure to optical radiation emitted by lamps and lamp systems.",
-        "It includes information on measuring both external and internal exposures, as well as assessing risks associated with different exposure scenarios. 3) Mitigation measures: The standard’s guidance on mitigation measures that can be used to reduce the risks associated with exposure to optical radiation from lamps and lamp systems is provided in this part.These measures include things like providing adequate eye protection, using filters or enclosures, and limiting exposure time."
+        "This standard is important because it helps manufacturers and users alike to understand the potential hazards of optical radiation emitted by these products, and how to mitigate those risks.",
+        "There are three main parts to IEC 62471 Photobiological safety of lamps and lamp systems",
+        "1) Classification of optical radiation sources: This part of the standard classifies optical radiation sources according to their emission spectrum and maximum output power. This classification is important because it determines the level of risk associated with each type of source.",
+        "2) Exposure assessment methods: This part of the standard provides guidance on how to assess exposure to optical radiation emitted by lamps and lamp systems.",
+        "It includes information on measuring both external and internal exposures, as well as assessing risks associated with different exposure scenarios.",
+        "3) Mitigation measures: The standard’s guidance on mitigation measures that can be used to reduce the risks associated with exposure to optical radiation from lamps and lamp systems is provided in this part.These measures include things like providing adequate eye protection, using filters or enclosures, and limiting exposure time."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/83e78ad7a831.jpg",
+          "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
+        }
+      ]
     },
     {
       "heading": "Conclusion",
@@ -90,29 +117,29 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/e73294492946.jpg",
-      "alt": "Pile of compact fluorescent and LED lamps"
+      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/c9415c9ffd83.jpg",
+      "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
     },
     {
-      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/79c69d2d0414.jpg",
-      "alt": "Glowing filament lamp, one of the lamp types assessed for IEC 62471 photobiological safety"
+      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/171f9db9d5fe.jpg",
+      "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
     },
     {
-      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/ae5612a37884.jpg",
+      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/83e78ad7a831.jpg",
       "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/e73294492946.jpg",
-      "alt": "Pile of compact fluorescent and LED lamps"
+      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/c9415c9ffd83.jpg",
+      "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
     },
     {
-      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/79c69d2d0414.jpg",
-      "alt": "Glowing filament lamp, one of the lamp types assessed for IEC 62471 photobiological safety"
+      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/171f9db9d5fe.jpg",
+      "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
     },
     {
-      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/ae5612a37884.jpg",
+      "src": "/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/83e78ad7a831.jpg",
       "alt": "IEC 62471 Photobiological safety of lamps and lamp systems"
     }
   ],
@@ -226,5 +253,6 @@
   "ogImage": "/og/iec-62471-photobiological-safety-of-lamps-and-lamp-systems.jpg",
   "heroAlt": "Lamp aimed at an optical detector for photobiological safety measurement",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Welcome to our latest blog post on IEC 62471 – the standard that sets photobiological safety requirements for lamps and lamp systems.</p>\n<p>Lighting is an essential aspect of our lives, but it’s also crucial to ensure that the light we use is safe for human exposure.</p>\n<p>This standard provides guidance on how much light a person can be exposed to without causing harm or discomfort. In this post, we’ll explore what IEC 62471 entails, why it matters, and how it impacts your daily life.</p>\n<p>Get ready to dive deep into photobiological safety requirements and discover all you need to know about this important topic!</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/c9415c9ffd83.jpg\" alt=\"IEC 62471 Photobiological safety of lamps and lamp systems\" /><figcaption>IEC 62471 Photobiological safety of lamps and lamp systems</figcaption></figure>\n<h2>What is IEC 62471 Photobiological safety of lamps and lamp systems?</h2>\n<p>IEC 62471 is an international safety standard for lamps and lamp systems. It is published by the International Electrotechnical Commission (IEC).</p>\n<p>It aims to provide a uniform method for assessing the photobiological safety of lamps and lamp systems. The standard is divided into two parts:</p>\n<p><strong>Part 1: Assessment of blue light hazard from solid-state lighting sources</strong></p>\n<p>This part of the standard defines methods for measuring the amount of blue light emitted by a lamp or lighting system, as well as methods for calculating the risk of photochemical eye damage (e.g., macular degeneration) from exposure to this light.</p>\n<p><strong>Part 2: Minimum requirements for safe operation</strong></p>\n<p>This part of the standard establishes minimum requirements for the design and operation of lamps and lighting systems in order to minimize the risk of photobiological hazards.</p>\n<p>It includes requirements on things like maximum permitted exposure times, minimum distances between lamps and eyes, appropriate warnings and labels.</p>\n<h2>The Different Types of Lamps Covered Under IEC 62471 Photobiological safety of lamps and lamp systems</h2>\n<p>There are three different types of lamps that are covered under IEC 62471 Photobiological safety of lamps and lamp systems such as:-</p>\n<p>Fluorescent, high-intensity discharge (HID), and incandescent lamps.</p>\n<p>People commonly use fluorescent lamps in both commercial and residential settings. These lamps contain a gas that is excited by an electric current, which then produces visible light. Fluorescent lamps come in a variety of sizes, shapes, and wattages.</p>\n<p>People typically use HID lamps in industrial settings or for outdoor lighting, such as streetlights.These lamps produce a very bright light by using an electrical arc between two electrodes. HID lamps come in different sizes and wattages.</p>\n<p>People have used incandescent lamps as the traditional type of light bulb for many years.These lamps work by heating a filament inside the bulb until it becomes white hot and emits light. Incandescent bulbs come in different sizes, shapes, and wattages.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/171f9db9d5fe.jpg\" alt=\"IEC 62471 Photobiological safety of lamps and lamp systems\" /><figcaption>IEC 62471 Photobiological safety of lamps and lamp systems</figcaption></figure>\n<h2>Why is IEC 62471 Important?</h2>\n<p>As light sources become more efficient, it is important to ensure that they are also safe. IEC 62471 provides a uniform method for measuring the photobiological safety of lamps and lamp systems.</p>\n<p>This allows manufacturers to compare different products and make informed decisions about which ones are safest to use.</p>\n<p>IEC 62471 also provides guidance on how to label products so that consumers can easily see which ones meet the safety standards.</p>\n<p>This helps to ensure that people are not exposed to unsafe levels of light, whether they are using lamps at home or in workplaces.</p>\n<h2>How to Use IEC 62471</h2>\n<p>When it comes to the photobiological safety of lamps and lamp systems, IEC 62471 is the international standard that provides guidance on how to assess the risks.</p>\n<p>This standard is important because it helps manufacturers and users alike to understand the potential hazards of optical radiation emitted by these products, and how to mitigate those risks.</p>\n<p>There are three main parts to IEC 62471 Photobiological safety of lamps and lamp systems</p>\n<p><strong>1) Classification of optical radiation sources:</strong> This part of the standard classifies optical radiation sources according to their emission spectrum and maximum output power. This classification is important because it determines the level of risk associated with each type of source.</p>\n<p><strong>2) Exposure assessment methods:</strong> This part of the standard provides guidance on how to assess exposure to optical radiation emitted by lamps and lamp systems.</p>\n<p>It includes information on measuring both external and internal exposures, as well as assessing risks associated with different exposure scenarios.</p>\n<p><strong>3) Mitigation measures:</strong> The standard’s guidance on mitigation measures that can be used to reduce the risks associated with exposure to optical radiation from lamps and lamp systems is provided in this part.These measures include things like providing adequate eye protection, using filters or enclosures, and limiting exposure time.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-62471-photobiological-safety-of-lamps-and-lamp-systems/83e78ad7a831.jpg\" alt=\"IEC 62471 Photobiological safety of lamps and lamp systems\" /><figcaption>IEC 62471 Photobiological safety of lamps and lamp systems</figcaption></figure>\n<h2>Conclusion</h2>\n<p>The IEC 62471 standard is essential for the photobiological safety of lamps and lamp systems. This standard provides guidance to ensure that all lamps and lamp systems comply with internationally accepted requirements for radiation exposure. Thereby protecting consumers from any potentially hazardous effects of light exposure.</p>\n<p>Manufacturers can create a safe environment for users to enjoy their lighting products without worrying about potential health risks associated with long-term exposure by complying with this standard.</p>"
 }

@@ -12,8 +12,8 @@
     "/images/page-sections/luminaries-led-product-testing-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "0 / 1 | 235 | thin, 2 img no alt, few links | EXPAND – 3,185 backlinks; never change URL",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "luminaries-led-product-testing",
   "path": "/luminaries-led-product-testing/",
   "source": "https://www.itcindia.org/luminaries-led-product-testing/",
@@ -23,50 +23,35 @@
   "description": "Itc India providing Luminaries LED Product Testing on LED-lamps , LED bulb , LED based street ,flood, tube lights , DC or AC supplied electronic control gear for LED modules , Indoor-outdoor LED luminaires & etc..",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC can do Electrical Safety testing against Luminaries/LED equipment for following types of products/standards:",
         "Fixed general purpose luminaries, Luminaries for road and street lighting, Aquarium luminaries, Lighting chains, Emergency lighting.",
         "LED-lamps , LED bulb , LED based street lights ,flood lights , tube lights , DC or AC supplied electronic control gear for LED modules , Indoor-outdoor LED luminaires etc",
-        "Popular standards for LED Product testing are LM 79 ,IS 16106:2012 ,IEC 61347-2-13 ,IEC 62384,IEC62722-2-1,IEC 62031,IS 15885(part2/sec13),IS 16103,IS 16102,IEC 62612,IEC 60969 etc"
+        "Popular standards for LED Product testing are LM 79 ,IS 16106:2012 ,IEC 61347-2-13 ,IEC 62384,IEC62722-2-1,IEC 62031,IS 15885(part2/sec13),IS 16103,IS 16102,IEC 62612,IEC 60969 etc",
+        "General Safety Testing for Luminaries"
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "General Safety Testing for Luminaries",
-      "paragraphs": [],
       "bullets": [
         "Marking",
         "Construction",
-        "External and internal wiring"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Provision for Earthing",
-      "paragraphs": [],
-      "bullets": [
+        "External and internal wiring",
+        "Provision for Earthing",
         "Protection against electric c shock",
         "Resistance to Dust, Solid objective and Moisture",
         "Insulation Resistance and electric Strength.",
         "Creepage and Clearances distances",
         "Endurance and Thermal Test",
-        "Resistance to Heat ,Fire and Tracking"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Screw Terminals",
-      "paragraphs": [],
-      "bullets": [
+        "Resistance to Heat ,Fire and Tracking",
+        "Screw Terminals",
         "Screwless terminals and Electrical Connections"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/luminaries-led-product-testing/a9e710e9a6e0.jpg",
+          "alt": "luminaries-led-product-testing"
+        }
+      ]
     },
     {
       "heading": "List of Major standards under Luminaire",
@@ -103,19 +88,20 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/luminaries-led-product-testing/cbdd8d8145a2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/luminaries-led-product-testing/a9e710e9a6e0.jpg",
+      "alt": "luminaries-led-product-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/luminaries-led-product-testing/cbdd8d8145a2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/luminaries-led-product-testing/a9e710e9a6e0.jpg",
+      "alt": "luminaries-led-product-testing"
     }
   ],
   "relatedLinks": [
@@ -226,5 +212,6 @@
   "datePublished": "2015-03-27T04:16:53+00:00",
   "dateModified": "2020-11-23T08:07:02+00:00",
   "ogImage": "/wp-content/uploads/2015/03/21.jpg",
-  "heroAlt": "Photometric test of an LED luminaire – Luminaires / LED Product Testing"
+  "heroAlt": "Photometric test of an LED luminaire – Luminaires / LED Product Testing",
+  "contentHtml": "<p>ITC can do Electrical Safety testing against <strong>Luminaries/LED</strong> equipment for following types of products/standards:</p>\n<p>Fixed general purpose luminaries, Luminaries for road and street lighting, Aquarium luminaries, Lighting chains, Emergency lighting.</p>\n<p>LED-lamps , LED bulb , LED based street lights ,flood lights , tube lights , DC or AC supplied electronic control gear for LED modules , Indoor-outdoor LED luminaires etc</p>\n<p>Popular standards for LED Product testing are LM 79 ,IS 16106:2012 ,IEC 61347-2-13 ,IEC 62384,IEC62722-2-1,IEC 62031,IS 15885(part2/sec13),IS 16103,IS 16102,IEC 62612,IEC 60969 etc</p>\n<p>General Safety Testing for Luminaries</p>\n<ul><li><strong>Marking</strong></li><li><strong>Construction</strong></li><li><strong>External and internal wiring</strong></li><li><strong>Provision for Earthing</strong></li><li><strong>Protection against electric c shock</strong></li><li><strong>Resistance to Dust, Solid objective and Moisture</strong></li><li><strong>Insulation Resistance and electric Strength.</strong></li><li><strong>Creepage and Clearances distances</strong></li><li><strong>Endurance and Thermal Test</strong></li><li><strong>Resistance to Heat ,Fire and Tracking</strong></li><li><strong>Screw Terminals</strong></li><li><strong>Screwless terminals and Electrical Connections</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/luminaries-led-product-testing/a9e710e9a6e0.jpg\" alt=\"luminaries-led-product-testing\" /><figcaption>luminaries-led-product-testing</figcaption></figure>\n<h3>List of Major standards under Luminaire</h3>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td>Self-ballasted led lamps for general lighting services</td>\n<td>IS 16102 (Part 1)</td>\n<td>IEC 62560</td>\n</tr>\n<tr>\n<td>Led modules for general lighting part 1 safety requirements</td>\n<td>IS 16103 (Part 1)</td>\n<td>IEC 62031</td>\n</tr>\n<tr>\n<td>Safety Of Lamp Controlgear – Part 1: General and safety requirements</td>\n<td>IS 15885 (Part 1)</td>\n<td>IEC 61347-1</td>\n</tr>\n<tr>\n<td>Safety of Lamp Controlgear – part 2 particular requirements – section 13 d.c. or a.c. supplied electronic controlgear for led modules</td>\n<td>IS 15885 (Part 2/sec 13)</td>\n<td>IEC 61347-2-13</td>\n</tr>\n<tr>\n<td>Single-capped /Self-ballasted fluorescent lamps – Safety requirements</td>\n<td>IS 15687 (Part 1)</td>\n<td>IEC 60968</td>\n</tr>\n</tbody>\n</table></div>"
 }

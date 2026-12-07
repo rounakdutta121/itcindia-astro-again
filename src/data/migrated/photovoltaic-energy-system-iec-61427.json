@@ -12,8 +12,8 @@
     "/images/page-sections/photovoltaic-energy-system-iec-61427-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "81 | thin | EXPAND – linked from home product families",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "photovoltaic-energy-system-iec-61427",
   "path": "/photovoltaic-energy-system-iec-61427/",
   "source": "https://www.itcindia.org/photovoltaic-energy-system-iec-61427/",
@@ -23,13 +23,18 @@
   "description": "The International Electrotechnical Commission (IEC) 61427 is a standard for photovoltaic (PV) energy systems. PV testing in lab is used to ensure the safety and quality of PV systems. Thank you for reading this post, don't forget to subscribe! The standard defines the requirements for PV system testing, including: the type of equipment used, the…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "The International Electrotechnical Commission (IEC) 61427 is a standard for photovoltaic (PV) energy systems. PV testing in lab is used to ensure the safety and quality of PV systems."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/photovoltaic-energy-system-iec-61427/c2dfb2ef4b6c.jpg",
+          "alt": "photovoltaic-energy-system-iec-61427"
+        }
+      ]
     },
     {
       "heading": "The standard defines the requirements for PV system testing, including:",
@@ -42,35 +47,44 @@
         "the acceptable limits for PV system performance."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/photovoltaic-energy-system-iec-61427/7567b2ec655e.jpg",
+          "alt": "photovoltaic-energy-system-iec-61427"
+        },
+        {
+          "src": "/images/migrated/photovoltaic-energy-system-iec-61427/7d8b42baf1c3.jpg",
+          "alt": "photovoltaic-energy-system-iec-61427"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/99b26d513e4a.webp",
-      "alt": "Rows of solar panels in a field forming a photovoltaic energy system"
+      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/c2dfb2ef4b6c.jpg",
+      "alt": "photovoltaic-energy-system-iec-61427"
     },
     {
-      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/671e1920dd02.webp",
-      "alt": ""
+      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/7567b2ec655e.jpg",
+      "alt": "photovoltaic-energy-system-iec-61427"
     },
     {
-      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/bcbe0838e302.webp",
-      "alt": ""
+      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/7d8b42baf1c3.jpg",
+      "alt": "photovoltaic-energy-system-iec-61427"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/99b26d513e4a.webp",
-      "alt": "Rows of solar panels in a field forming a photovoltaic energy system"
+      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/c2dfb2ef4b6c.jpg",
+      "alt": "photovoltaic-energy-system-iec-61427"
     },
     {
-      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/671e1920dd02.webp",
-      "alt": ""
+      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/7567b2ec655e.jpg",
+      "alt": "photovoltaic-energy-system-iec-61427"
     },
     {
-      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/bcbe0838e302.webp",
-      "alt": ""
+      "src": "/images/migrated/photovoltaic-energy-system-iec-61427/7d8b42baf1c3.jpg",
+      "alt": "photovoltaic-energy-system-iec-61427"
     }
   ],
   "relatedLinks": [
@@ -181,5 +195,6 @@
   "datePublished": "2022-10-26T07:53:28+00:00",
   "dateModified": "2022-10-26T07:53:29+00:00",
   "ogImage": "/wp-content/uploads/2022/10/Picture2-1.webp",
-  "heroAlt": "Solar PV module test with solar simulator – Photovoltaic Energy System IEC 61427"
+  "heroAlt": "Solar PV module test with solar simulator – Photovoltaic Energy System IEC 61427",
+  "contentHtml": "<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/photovoltaic-energy-system-iec-61427/c2dfb2ef4b6c.jpg\" alt=\"photovoltaic-energy-system-iec-61427\" /><figcaption>photovoltaic-energy-system-iec-61427</figcaption></figure>\n<p>The International Electrotechnical Commission (IEC) 61427 is a standard for photovoltaic (PV) energy systems. PV testing in lab is used to ensure the safety and quality of PV systems.</p>\n<h2>The standard defines the requirements for PV system testing, including:</h2>\n<ul><li><strong>the type of equipment used,</strong></li><li><strong>the test procedures,</strong></li><li><strong>the acceptable limits for PV system performance.</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/photovoltaic-energy-system-iec-61427/7567b2ec655e.jpg\" alt=\"photovoltaic-energy-system-iec-61427\" /><figcaption>photovoltaic-energy-system-iec-61427</figcaption></figure>\n<p>This testing in testing lab defines the requirements for the design, installation and operation of photovoltaic energy systems.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/photovoltaic-energy-system-iec-61427/7d8b42baf1c3.jpg\" alt=\"photovoltaic-energy-system-iec-61427\" /><figcaption>photovoltaic-energy-system-iec-61427</figcaption></figure>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 2 | 369 | 4 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "endoscopic-equipment-testing",
   "path": "/endoscopic-equipment-testing/",
   "source": "https://www.itcindia.org/endoscopic-equipment-testing/",
@@ -23,19 +23,28 @@
   "description": "The international standard that applies to endoscopic equipment testing is IEC 60601-2-18. The list of tests under this standard are -",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Endoscopy is a nonsurgical procedure used to examine a person’s digestive tract. Using an endoscope, a flexible tube with a light and camera attached to it, your doctor can view pictures of your digestive tract on a color TV monitor. During an upper endoscopy, an endoscope is easily passed through the mouth and throat and into the esophagus, allowing the doctor to view the esophagus, stomach, and upper part of the small intestine. Similarly, endoscopes can be passed into the large intestine (colon) through the rectum to examine this area of the intestine. This procedure is called sigmoidoscopy or colonoscopy depending on how far up the colon is examined. A special form of endoscopy called endoscopic retro grade cholangiopancreaticography, or ERCP, allows pictures of the pancreas, gallbladder, and related structures to be taken. ERCP is also used for stent placement and biopsies. Endoscopic ultrasound or EUS combines upper endoscopy and ultrasound examination to obtain images and information about various parts of the digestive tract.",
         "In addition, your doctor may use an endoscope to take a biopsy (removal of tissue) to look for the presence of disease. Endoscopy may also be used to treat a digestive tract problem. For example, the endoscope might not only detect active bleeding from an ulcer, but devices can be passed through the endoscope that can stop the bleeding. In the colon, polyps can be removed through the scope to prevent the development of colon cancer. Also, using ERCP, gallstones that have passed outside the gallbladder and into the bile duct can often be removed."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/endoscopic-equipment-testing/57e2ebc06ccf.jpg",
+          "alt": "endoscopic-equipment-testing"
+        },
+        {
+          "src": "/images/migrated/endoscopic-equipment-testing/fd9f1b85b3c9.jpg",
+          "alt": "endoscopic-equipment-testing"
+        }
+      ]
     },
     {
       "heading": "Electrical safety standard for Endoscopy is IEC 60601-2-18",
       "paragraphs": [
-        "Scope of IEC 60601-2-18",
+        "Scope of IEC 60601-2-18 :",
         "This International Standard applies to the BASIC SAFETY and ESSENTIAL PERFORMANCE of ENDOSCOPIC EQUIPMENT together with its INTERCONNECTION CONDITIONS and INTERFACE CONDITIONS."
       ],
       "bullets": [],
@@ -62,22 +71,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/endoscopic-equipment-testing/99d4e2e75c09.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/endoscopic-equipment-testing/57e2ebc06ccf.jpg",
+      "alt": "endoscopic-equipment-testing"
     },
     {
-      "src": "/images/migrated/endoscopic-equipment-testing/badbeb3f39ee.jpg",
-      "alt": "Doctor viewing through a flexible endoscope during a procedure on a patient"
+      "src": "/images/migrated/endoscopic-equipment-testing/fd9f1b85b3c9.jpg",
+      "alt": "endoscopic-equipment-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/endoscopic-equipment-testing/99d4e2e75c09.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/endoscopic-equipment-testing/57e2ebc06ccf.jpg",
+      "alt": "endoscopic-equipment-testing"
     },
     {
-      "src": "/images/migrated/endoscopic-equipment-testing/badbeb3f39ee.jpg",
-      "alt": "Doctor viewing through a flexible endoscope during a procedure on a patient"
+      "src": "/images/migrated/endoscopic-equipment-testing/fd9f1b85b3c9.jpg",
+      "alt": "endoscopic-equipment-testing"
     }
   ],
   "relatedLinks": [
@@ -188,5 +197,6 @@
   "datePublished": "2021-12-14T06:43:24+00:00",
   "dateModified": "2021-12-14T06:43:26+00:00",
   "ogImage": "/wp-content/uploads/2021/12/endoscopy-equipment.jpg",
-  "heroAlt": "Endoscopic equipment safety test"
+  "heroAlt": "Endoscopic equipment safety test",
+  "contentHtml": "<p>Endoscopy is a nonsurgical procedure used to examine a person’s digestive tract. Using an endoscope, a flexible tube with a light and camera attached to it, your doctor can view pictures of your digestive tract on a color TV monitor. During an upper endoscopy, an endoscope is easily passed through the mouth and throat and into the esophagus, allowing the doctor to view the esophagus, stomach, and upper part of the small intestine. Similarly, endoscopes can be passed into the large intestine (colon) through the rectum to examine this area of the intestine. This procedure is called sigmoidoscopy or colonoscopy depending on how far up the colon is examined. A special form of endoscopy called endoscopic retro grade cholangiopancreaticography, or ERCP, allows pictures of the pancreas, gallbladder, and related structures to be taken. ERCP is also used for stent placement and biopsies. Endoscopic ultrasound or EUS combines upper endoscopy and ultrasound examination to obtain images and information about various parts of the digestive tract.</p>\n<p>In addition, your doctor may use an endoscope to take a biopsy (removal of tissue) to look for the presence of disease. Endoscopy may also be used to treat a digestive tract problem. For example, the endoscope might not only detect active bleeding from an ulcer, but devices can be passed through the endoscope that can stop the bleeding. In the colon, polyps can be removed through the scope to prevent the development of colon cancer. Also, using ERCP, gallstones that have passed outside the gallbladder and into the bile duct can often be removed.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/endoscopic-equipment-testing/57e2ebc06ccf.jpg\" alt=\"endoscopic-equipment-testing\" /><figcaption>endoscopic-equipment-testing</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/endoscopic-equipment-testing/fd9f1b85b3c9.jpg\" alt=\"endoscopic-equipment-testing\" /><figcaption>endoscopic-equipment-testing</figcaption></figure>\n<h2>Electrical safety standard for Endoscopy is IEC 60601-2-18</h2>\n<p><strong><u>S</u></strong><strong><u>cope of IEC 60601-2-18 </u></strong><strong>: </strong></p>\n<p>This International Standard applies to the BASIC SAFETY and ESSENTIAL PERFORMANCE of ENDOSCOPIC EQUIPMENT together with its INTERCONNECTION CONDITIONS and INTERFACE CONDITIONS.</p>\n<h2>List of Critical Tests of IEC 60601-2-18:</h2>\n<ol><li><strong>ME EQUIPMENT identification, marking and documents</strong></li><li><strong>Protection against electrical HAZARDS from ME EQUIPMENT</strong></li><li><strong>Protection against MECHANICAL HAZARDS of ME EQUIPMENT and ME SYSTEMS</strong></li><li><strong>Protection against unwanted and excessive radiation HAZARDS</strong></li><li><strong>Protection against excessive temperatures and other HAZARDS</strong></li><li><strong>Accuracy of controls and instruments and protection against hazardous outputs</strong></li><li><strong>HAZARDOUS SITUATIONS and fault conditions</strong></li><li><strong>Electromagnetic compatibility of ME EQUIPMENT and ME SYSTEMS</strong></li><li><strong>Electromagnetic compatibility</strong> – Requirements and tests</li></ol>"
 }

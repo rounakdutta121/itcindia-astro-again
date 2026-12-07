@@ -13,7 +13,7 @@
   ],
   "category": "ip",
   "action": "ADD",
-  "note": "28 / 25 | 1236 | no H2 | ADD – IP rating chart + CTA, P6",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "ip-testing-procedure",
   "path": "/ip-testing-procedure/",
   "source": "https://www.itcindia.org/ip-testing-procedure/",
@@ -25,8 +25,8 @@
     {
       "heading": "IP Testing Procedure",
       "paragraphs": [
-        "IP testing is generally done on enclosure which can be place indoor or outdoor to calculate the level of protection from water, dust or other solid objects. <a href=\"/\">ITC India pvt ltd</a> is capable to perform Ingress Protection testing in its own premises. ITC has the calibrated nozzles, immersion tanks and dust chamber as demanded by standards.",
-        "ITC had created full facilities to do water and dust testing. All the <a href=\"/ip-testing-laboratory-india/\">IP testing </a>is in its scope. All equipment are calibrated and are accurate to determine results. The Talcum powder used in Dust chamber is also as per IEC 60529 to test accurately.",
+        "IP testing is generally done on enclosure which can be place indoor or outdoor to calculate the level of protection from water, dust or other solid objects. ITC India pvt ltd is capable to perform Ingress Protection testing in its own premises. ITC has the calibrated nozzles, immersion tanks and dust chamber as demanded by standards.",
+        "ITC had created full facilities to do water and dust testing. All the IP testing is in its scope. All equipment are calibrated and are accurate to determine results. The Talcum powder used in Dust chamber is also as per IEC 60529 to test accurately.",
         "We would like to discuss IP testing against water in details.",
         "First of all, we will elaborate the IP against water. For IP X5 and IPX6, the EUT to be tested is placed on the proper stand with a maintained distance of 2.5 – 3 m between nozzles to enclosure as per standard requirement. Then comes the nozzles (12.5mm or 6.3mm), a nozzle as per requirement is being selected. Now we have to apply the pressure. A pressure of 12.5 l/min ±5 % is applied while using 6.3mm nozzle and the pressure of 100 l/min ± 5 % is applied while using 12.5mm nozzle for 3 mins duration. Then a visual inspection is done for the any water present inside the enclosure.",
         "For IP X4, the EUT is placed on the stand. A oscillating tube rotates at an angle of 180° vertically sprays the water on EUT. The nozzles of oscillating tube spray water at 0.07 l/min ± 5 % per hole multiplied by number of holes i.e.10l/min ±5 %. The duration of the test is 10 min. after the test, engineer visually inspect for any water leaks by EUTs.",
@@ -36,7 +36,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "IP codes",
@@ -49,7 +50,13 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/ip-testing-procedure/7ac6c062a4e2.jpg",
+          "alt": "IP Code"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "IP codes and their meanings:",
@@ -315,26 +322,19 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/ip-testing-procedure/c439737c016b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/ip-testing-procedure/f8aefea3e3df.jpg",
+      "src": "/images/migrated/ip-testing-procedure/7ac6c062a4e2.jpg",
       "alt": "IP Code"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/ip-testing-procedure/c439737c016b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/ip-testing-procedure/f8aefea3e3df.jpg",
+      "src": "/images/migrated/ip-testing-procedure/7ac6c062a4e2.jpg",
       "alt": "IP Code"
     }
   ],
@@ -448,5 +448,6 @@
   "ogImage": "/og/ip-testing-procedure.jpg",
   "ogImageWidth": 1200,
   "ogImageHeight": 630,
-  "heroAlt": "IP ingress protection test chamber – IP Testing Procedure"
+  "heroAlt": "IP ingress protection test chamber – IP Testing Procedure",
+  "contentHtml": "<h3>IP Testing Procedure</h3>\n<p>IP testing is generally done on enclosure which can be place indoor or outdoor to calculate the level of protection from water, dust or other solid objects. <a href=\"https://www.itcindia.org/\" target=\"_blank\" rel=\"noopener noreferrer\">ITC India pvt ltd</a> is capable to perform Ingress Protection testing in its own premises. ITC has the calibrated nozzles, immersion tanks and dust chamber as demanded by standards.</p>\n<p>ITC had created full facilities to do water and dust testing. All the <a href=\"https://www.itcindia.org/ip/-testing-laboratory-india/-laboratory-india/\" target=\"_blank\" rel=\"noopener noreferrer\">IP testing </a>is in its scope. All equipment are calibrated and are accurate to determine results. The Talcum powder used in Dust chamber is also as per IEC 60529 to test accurately.</p>\n<p>We would like to discuss IP testing against water in details.</p>\n<p>First of all, we will elaborate the IP against water. For <strong>IP X5 and IPX6</strong>, the EUT to be tested is placed on the proper stand with a maintained distance of 2.5 – 3 m between nozzles to enclosure as per standard requirement. Then comes the nozzles (12.5mm or 6.3mm), a nozzle as per requirement is being selected. Now we have to apply the pressure. A pressure of 12.5 l/min ±5 % is applied while using 6.3mm nozzle and the pressure of 100 l/min ± 5 % is applied while using 12.5mm nozzle for 3 mins duration. Then a visual inspection is done for the any water present inside the enclosure.</p>\n<p><strong>For <a href=\"https://www.youtube.com/watch?v=myf5kv6eo4A\" target=\"_blank\" rel=\"noopener noreferrer\">IP X4</a></strong>, the EUT is placed on the stand. A oscillating tube rotates at an angle of 180° vertically sprays the water on EUT. The nozzles of oscillating tube spray water at 0.07 l/min ± 5 % per hole multiplied by number of holes i.e.10l/min ±5 %. The duration of the test is 10 min. after the test, engineer visually inspect for any water leaks by EUTs.</p>\n<p><strong>For IPX7</strong>, the EUT is fully immersed in water at level of 150 mm excluding the height of the sample. The test is performed for 30 mins.</p>\n<p><strong>For IPX8</strong>, the EUT is immersed in water 1 m above from the bottom of enclosure. The test is performed for 24 hr or as per manufacturer demand.</p>\n<p><strong>IP X1, IP X2 and IP X3</strong> are also performed in the lab.</p>\n<h3>IP codes</h3>\n<p>The degree of protection provided by an enclosure is indicated by IP code in following way:</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ip-testing-procedure/7ac6c062a4e2.jpg\" alt=\"IP Code\" /><figcaption>IP Code</figcaption></figure>\n<p>Where a characteristic numeral is not required to be specified, it shall be replaced by the letter “X” (“XX” if both numerals are omitted.)</p>\n<p>Additional letters and /or supplementary letters may be omitted without replacement.</p>\n<p>Where more than one supplementary letter is used, the alphabetic sequence shall apply.</p>\n<p>If an enclosure provides different degree of protection for different intended mounting arrangements, the relevant degree of protection shall be indicated by the manufacturer in the instructions related to the respective mounting arrangements.</p>\n<h3>IP codes and their meanings:</h3>\n<p>We would like to represent it in a tabular form:</p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td></td>\n<td colspan=\"2\"><strong>Degree of Protection</strong></td>\n</tr>\n<tr>\n<td></td>\n<td><strong>Protected against</strong></td>\n<td><strong>Definition</strong></td>\n</tr>\n<tr>\n<td><strong>IP 0X</strong></td>\n<td>Non –protected</td>\n<td>—</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP 1X</strong></td>\n<td>Access to hazardous parts with the back of a hand.</td>\n<td>An access probe, sphere of 50 mm Ø, shall have adequate clearance from hazardous parts</td>\n</tr>\n<tr>\n<td>Solid foreign objects of 50 mm 2</td>\n<td>An object probe, sphere of 50 mm Ø , shall not fully penetrate</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP XXB</strong></td>\n<td>Access to hazardous parts with finger.</td>\n<td>A jointed test finger of 12 mm Ø , 80 mm length, shall have adequate clearance from hazardous parts</td>\n</tr>\n<tr>\n<td>Solid foreign objects not required.</td>\n<td>—</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP 2X</strong></td>\n<td>Access to hazardous parts with finger</td>\n<td>A jointed test finger of 12 mm Ø , 80 mm length, shall have adequate clearance from hazardous parts</td>\n</tr>\n<tr>\n<td>Solid foreign objects of 12.5 mm Ø .</td>\n<td>An object probe, sphere of 12.5 mm Ø , shall not fully penetrate.</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP 3X</strong></td>\n<td>Access to hazardous parts with a tool.</td>\n<td>An access probe of 2.5 mm Ø shall have adequate clearance.</td>\n</tr>\n<tr>\n<td>Solid foreign objects of 2.5 mm Ø .</td>\n<td>An object probe of 2.5 mm Ø shall not penetrate at all.</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP 3XD</strong></td>\n<td>Access to hazardous parts with a wire</td>\n<td>An access probe of 1 mm Ø shall have adequate clearance.</td>\n</tr>\n<tr>\n<td>Solid foreign objects of 2.5 mm Ø .</td>\n<td>An object probe of 2.5 mm Ø shall not penetrate at all.</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP 4X</strong></td>\n<td>Access to hazardous parts with a wire.</td>\n<td>An access probe of 1.0 mm Ø shall have adequate clearance.</td>\n</tr>\n<tr>\n<td>Solid foreign objects of 1.0 mm Ø.</td>\n<td>An object probe of 1.0 mm Ø shall not penetrate at all</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP 5X</strong></td>\n<td>Access to hazardous parts with a wire.</td>\n<td>An access probe of 1.0 mm Ø shall have adequate clearance.</td>\n</tr>\n<tr>\n<td>Dust (protected).</td>\n<td>Ingress of dust is not totally prevented, but dust shall not penetrate in a sufficient quantity to interfere with satisfactory operation of the apparatus or to impair safety.</td>\n</tr>\n<tr>\n<td rowspan=\"2\"><strong>IP 6X</strong></td>\n<td>Access to hazardous parts with a wire</td>\n<td>&nbsp;An access probe of 1.0 mm Ø shall have adequate clearance.</td>\n</tr>\n<tr>\n<td>Dust (tight).</td>\n<td>No ingress of dust</td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td></td>\n<td colspan=\"2\"><strong>Degree of protection</strong></td>\n</tr>\n<tr>\n<td></td>\n<td><strong>Protected against</strong></td>\n<td><strong>Definition</strong></td>\n</tr>\n<tr>\n<td><strong>IP X0</strong></td>\n<td>Non –protected</td>\n<td>—</td>\n</tr>\n<tr>\n<td><strong>IP X1</strong></td>\n<td>Vertically falling water drops</td>\n<td>Vertically falling drops shall have no harmful effects</td>\n</tr>\n<tr>\n<td><strong>IP X2</strong></td>\n<td>Vertically falling water drops when enclosure tilted up to 15º.</td>\n<td>Vertically falling drops shall have no harmful effects when the enclosure is tilted at any angle up to 15º on either side of the vertical.</td>\n</tr>\n<tr>\n<td><strong>IP X3</strong></td>\n<td>Spraying Water</td>\n<td>Water sprayed at an angle up to 60º on either side of the vertical shall have no harmful effects</td>\n</tr>\n<tr>\n<td><strong>IP X4</strong></td>\n<td>Splashing Water</td>\n<td>Water splashed against the enclosure from any direction shall have no harmful effects</td>\n</tr>\n<tr>\n<td><strong>IP X5</strong></td>\n<td>Water jets</td>\n<td>Water projected in jets against the enclosure from any direction shall have no harmful effects</td>\n</tr>\n<tr>\n<td><strong>IP X6</strong></td>\n<td>Powerful water jets</td>\n<td>Water projected in powerful jets against the enclosure from any direction shall have no harmful effects.</td>\n</tr>\n<tr>\n<td><strong>IP X7</strong></td>\n<td>The effects of temporary immersion in water.</td>\n<td>Ingress of water in quantities causing harmful effects shall be prevented when the enclosure is immersed in 1m of water for 30 minutes.</td>\n</tr>\n<tr>\n<td><strong>IP X8</strong></td>\n<td>The effects of continuous immersion in water</td>\n<td>Ingress of water in quantities causing harmful effects shall be prevented when the enclosure is continuously immersed in water under conditions which shall be agreed between manufacturer and user (&gt;IPX7).</td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>First Characteristic </strong><strong>Numeral</strong></td>\n<td><strong>Test means</strong><strong>(Objects probes and Dust chamber )</strong></td>\n<td><strong>Test force</strong></td>\n</tr>\n<tr>\n<td>0</td>\n<td>No test required</td>\n<td>—</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Rigid sphere without handle or guard( 50 mm dia)</td>\n<td>50N ± 10%</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Rigid sphere without handle or guard( 12.5 mm dia)</td>\n<td>30N ± 10%</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Rigid steel rod 2,5mm diameter with edges free from burrs</td>\n<td>3N ± 10%</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Rigid steel wire 1mm diameter with edges free from burrs</td>\n<td>1N ± 10%</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Dust chamber, with or without underpressure</td>\n<td>—</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Dust chamber, with underpressure</td>\n<td>—</td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>Second Characteristic Numeral</strong></td>\n<td><strong>Test means</strong></td>\n<td><strong>Water flow rate</strong></td>\n<td><strong>Duration of test</strong></td>\n</tr>\n<tr>\n<td>0</td>\n<td>No test required</td>\n<td>–</td>\n<td>–</td>\n</tr>\n<tr>\n<td>1</td>\n<td>Drip Box</td>\n<td>1 mm/min</td>\n<td>10 min</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Drip Box( Enclosure 15 ° tilted)</td>\n<td>3 mm/min.</td>\n<td>10 min</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Oscillating tube: distance max. 200mm / Spray nozzle; Spray ±60° from vert</td>\n<td>10 l/min</td>\n<td>1 min/m2 (≥ 5 min)</td>\n</tr>\n<tr>\n<td>4</td>\n<td>As for 3; Spray ±180° from vert.</td>\n<td>“</td>\n<td>“</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Water jet hoze nozzle 6,3mm; distance 2,5 to 3m</td>\n<td>12.5 l/min</td>\n<td>1 min/m2 (≥ 3 min)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Water jet hoze nozzle 12,5mm; distance 2,5 to 3m</td>\n<td>100 l/min</td>\n<td>–</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Immersion tank; water-level on enclosure 0,15m above top, 1m above bottom</td>\n<td>–</td>\n<td>30 min</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Immersion tank; water-level by agreement</td>\n<td>–</td>\n<td>By agreement</td>\n</tr>\n</tbody>\n</table></div>"
 }

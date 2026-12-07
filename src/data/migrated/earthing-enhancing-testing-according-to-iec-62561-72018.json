@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 7 | 674 | few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "earthing-enhancing-testing-according-to-iec-62561-72018",
   "path": "/earthing-enhancing-testing-according-to-iec-62561-72018/",
   "source": "https://www.itcindia.org/earthing-enhancing-testing-according-to-iec-62561-72018/",
@@ -23,7 +23,7 @@
   "description": "The aim of earthing enhancing testing is to increase the electrical conductivity of the soil surrounding an earthing system, resulting in reduced electrical resistance and improved grounding performance.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Earthing enhancing systems are designed to improve the overall performance of an electrical earthing system. The aim of earthing enhancing testing is to increase the electrical conductivity of the soil surrounding an earthing system, resulting in reduced electrical resistance and improved grounding performance.",
         "However, proper testing is necessary to ensure the efficacy of such systems. The International Electrotechnical Commission (IEC) has established a standard for it, IEC 62561-7:2018, which outlines the requirements for testing and evaluating the effectiveness of earthing enhancing systems.",
@@ -41,7 +41,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/ac3bb18280e9.jpg",
+          "alt": "2 Inch Copper Chemical Earthing Electrode at Rs 5000 in Bengaluru | ID:  9989416830"
+        }
+      ]
     },
     {
       "heading": "Testing Requirements for Earthing Enhancing Systems",
@@ -68,7 +73,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/bb60bf4e54ce.jpg",
+          "alt": "Earth Pit Testing Service in Mumbai, Fort by Creative Energy Solution | ID:  11879246355"
+        }
+      ]
     },
     {
       "heading": "Acceptance Criteria",
@@ -97,14 +107,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/1f941eab897e.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/ac3bb18280e9.jpg",
+      "alt": "2 Inch Copper Chemical Earthing Electrode at Rs 5000 in Bengaluru | ID:  9989416830"
+    },
+    {
+      "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/bb60bf4e54ce.jpg",
+      "alt": "Earth Pit Testing Service in Mumbai, Fort by Creative Energy Solution | ID:  11879246355"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/1f941eab897e.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/ac3bb18280e9.jpg",
+      "alt": "2 Inch Copper Chemical Earthing Electrode at Rs 5000 in Bengaluru | ID:  9989416830"
+    },
+    {
+      "src": "/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/bb60bf4e54ce.jpg",
+      "alt": "Earth Pit Testing Service in Mumbai, Fort by Creative Energy Solution | ID:  11879246355"
     }
   ],
   "relatedLinks": [
@@ -213,5 +231,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "page",
   "datePublished": "2023-05-18T10:46:57+00:00",
-  "heroAlt": "Switchgear panel temperature-rise test – Earthing Enhancing Testing According to IEC 62561-7:2018"
+  "heroAlt": "Switchgear panel temperature-rise test – Earthing Enhancing Testing According to IEC 62561-7:2018",
+  "contentHtml": "<p>Earthing enhancing systems are designed to improve the overall performance of an electrical earthing system. The aim of earthing enhancing testing is to increase the electrical conductivity of the soil surrounding an earthing system, resulting in reduced electrical resistance and improved grounding performance.</p>\n<p>However, proper testing is necessary to ensure the efficacy of such systems. The International Electrotechnical Commission (IEC) has established a standard for it, IEC 62561-7:2018, which outlines the requirements for testing and evaluating the effectiveness of earthing enhancing systems.</p>\n<p>In this article, we will discuss the various aspects of it as per IEC 62561-7:2018, with the following headings:</p>\n<h2>Overview of IEC 62561-7:2018</h2>\n<p>IEC 62561-7:2018 is a standard developed by the International Electrotechnical Commission to provide guidelines for testing earthing enhancing systems. This standard provides a comprehensive framework for testing and evaluating the effectiveness of it.</p>\n<p>The standard outlines the testing requirements, test procedures, and acceptance criteria for earthing enhancing systems. It also provides guidance on the interpretation of test results and the reporting of findings.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/ac3bb18280e9.jpg\" alt=\"2 Inch Copper Chemical Earthing Electrode at Rs 5000 in Bengaluru | ID:  9989416830\" /><figcaption>Earthing</figcaption></figure>\n<h2>Testing Requirements for Earthing Enhancing Systems</h2>\n<p>The testing requirements for earthing enhancing systems are specified in IEC 62561-7:2018. The standard requires that earthing enhancing systems be tested in accordance with the following parameters:</p>\n<p><strong>a) Electrical conductivity of the soil:</strong> The electrical conductivity of the soil surrounding the earthing system must be measured to establish a baseline conductivity level.</p>\n<p><strong>b) Impulse current injection: </strong>Impulse current injection is used to simulate lightning current, which is a major cause of transient overvoltages. The earthing enhancing system is tested to evaluate its effectiveness in reducing overvoltages caused by lightning strikes.</p>\n<p><strong>c) Power frequency current injection:</strong> Power frequency current injection is used to evaluate the effectiveness of the earthing enhancing system in reducing the resistance of the earthing system.</p>\n<h2>Test Procedures</h2>\n<p>The test procedures of Earthing Enhancing Testing specified in IEC 62561-7:2018 involve both laboratory and field tests. The laboratory tests are conducted in a controlled environment to evaluate the performance of the earthing enhancing system under controlled conditions.</p>\n<p>The field tests are conducted on the actual earthing system to evaluate its performance under real-world conditions.</p>\n<p>The test procedures for earthing enhancing systems include the following steps:</p>\n<p><strong>a) Preparation of the test site:</strong> The test site is prepared by removing any surface vegetation, rocks, or other debris that may interfere with the test results.</p>\n<p><strong>b) Measurement of soil resistivity:</strong> The electrical conductivity of the soil surrounding the earthing system is measured using a four-point method to establish a baseline conductivity level.</p>\n<p><strong>c) Impulse current injection:</strong> The earthing enhancing testing is subjected to impulse current injection to simulate lightning current.</p>\n<p><strong>d) Power frequency current injection: </strong>The earthing enhancing system is subjected to power frequency current injection to evaluate its effectiveness in reducing the resistance of the earthing system.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/earthing-enhancing-testing-according-to-iec-62561-72018/bb60bf4e54ce.jpg\" alt=\"Earth Pit Testing Service in Mumbai, Fort by Creative Energy Solution | ID:  11879246355\" /><figcaption>Earthing Enhancing Testing</figcaption></figure>\n<h2>Acceptance Criteria</h2>\n<p>The acceptance criteria for earthing enhancing systems are specified in IEC 62561-7:2018. The standard requires that the earthing enhancing system meet the following criteria:</p>\n<p>a) The electrical resistance of the earthing system must be within the acceptable limits specified in the relevant standards.</p>\n<p>b) The impulse current and power frequency current reduction provided by the earthing enhancing system must be within the acceptable limits specified in the relevant standards.</p>\n<h2>Conclusion</h2>\n<p>In conclusion, earthing enhancing testing as per IEC 62561-7:2018 is essential to ensure the efficacy of it. The standard provides a comprehensive framework for testing and evaluating the performance of earthing enhancing systems, including laboratory tests and field tests.</p>\n<p>The testing requirements specified in the standard cover parameters such as soil resistivity, impulse current injection, and power frequency current injection.</p>\n<p>The acceptance criteria outlined in the standard ensure that earthing enhancing systems meet the required performance standards.</p>\n<p>By conducting proper earthing enhancing testing, the performance of earthing systems can be significantly improved, resulting in improved safety, reduced downtime, and increased system reliability.</p>\n<p>It is therefore essential for all earthing enhancing systems to be tested in accordance with IEC 62561-7:2018 to ensure their effectiveness and compliance with international standards.</p>"
 }

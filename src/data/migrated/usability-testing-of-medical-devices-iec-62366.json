@@ -12,8 +12,8 @@
     "/images/page-sections/usability-testing-of-medical-devices-iec-62366-s6.webp"
   ],
   "category": "medical",
-  "action": "EXPAND",
-  "note": "0 / 37 | 209 | no meta, thin, few links | EXPAND – 37 keywords on 209 words; add process, deliverables, FAQ (~800 words)",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "usability-testing-of-medical-devices-iec-62366",
   "path": "/usability-testing-of-medical-devices-iec-62366/",
   "source": "https://www.itcindia.org/usability-testing-of-medical-devices-iec-62366/",
@@ -23,62 +23,43 @@
   "description": "Usability testing of medical device as per IEC 62366 is now a common requirement for CE marking or USFDA registration.Thank you for reading this post, don't forget to subscribe! The focus of this standard is to analyze the Normal Use and Abnormal use of the medical device. This is done in close association with Risk…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Usability testing of medical device as per IEC 62366 is now a common requirement for CE marking or USFDA registration.",
         "The focus of this standard is to analyze the Normal Use and Abnormal use of the medical device. This is done in close association with Risk Analysis as per ISO 14971.",
-        "A manufacturer is expected to develop and maintain a Usability Engineering process which will start with the identification of list of Use Specifications."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "A Use specification should have the following",
-      "paragraphs": [],
-      "bullets": [
-        "Intended medical Condition"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Intended Patient Population",
-      "paragraphs": [],
-      "bullets": [
-        "Intended part of the body or type of tissue applied to or interacted with",
-        "Intended USER PROFILE",
-        "USE ENVIRONMENT"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "OPERATING PRINCIPLE",
-      "paragraphs": [
+        "A manufacturer is expected to develop and maintain a Usability Engineering process which will start with the identification of list of Use Specifications.",
+        "A Use specification should have the following:",
         "A good starting point could be to start identifying the USER PROFILE which can use the medical Device for Use/Installation/Transportation/Repair/Calibration/Disposal.",
         "Each User scenario is then tested with a mix of user profile through their interaction with user interface( elements of medical device that require manipulation ) SO there exists a close relationship between a Successful USER scenario and USER interface – for Successful operation.",
-        "IEC 62366 usability testing",
         "ITC India is having Training Usability Engineer with experience of Medical Device testing to handle your requirement of usability Testing. We expect a good Risk Analysis from the manufacturer."
       ],
-      "bullets": [],
+      "bullets": [
+        "Intended medical Condition",
+        "Intended Patient Population",
+        "Intended part of the body or type of tissue applied to or interacted with",
+        "Intended USER PROFILE",
+        "USE ENVIRONMENT",
+        "OPERATING PRINCIPLE"
+      ],
       "tables": [],
-      "images": [],
-      "keep": [
-        "IEC 62366 usability testing"
+      "images": [
+        {
+          "src": "/images/migrated/usability-testing-of-medical-devices-iec-62366/7fee85223152.jpg",
+          "alt": "IEC 62366 usability testing"
+        }
       ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/usability-testing-of-medical-devices-iec-62366/8f8c676e56df.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/usability-testing-of-medical-devices-iec-62366/7fee85223152.jpg",
+      "alt": "IEC 62366 usability testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/usability-testing-of-medical-devices-iec-62366/8f8c676e56df.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/usability-testing-of-medical-devices-iec-62366/7fee85223152.jpg",
+      "alt": "IEC 62366 usability testing"
     }
   ],
   "relatedLinks": [
@@ -191,5 +172,6 @@
   "ogImage": "/og/usability-testing-of-medical-devices-iec-62366.jpg",
   "heroAlt": "Medical device software and usability testing – Usability Testing of Medical Devices – IEC 62366",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Usability testing of medical device as per IEC 62366 is now a common requirement for CE marking or USFDA registration.</p>\n<p>The focus of this standard is to analyze the Normal Use and Abnormal use of the medical device. This is done in close association with Risk Analysis as per ISO 14971.</p>\n<p>A manufacturer is expected to develop and maintain a Usability Engineering process which will start with the identification of list of Use Specifications.</p>\n<p>A Use specification should have the following:</p>\n<ul><li><strong>Intended medical Condition</strong></li><li><strong>Intended Patient Population</strong></li><li><strong>Intended part of the body or type of tissue applied to or interacted with</strong></li><li><strong>Intended USER PROFILE</strong></li><li><strong>USE ENVIRONMENT</strong></li><li><strong>OPERATING PRINCIPLE</strong></li></ul>\n<p>A good starting point could be to start identifying the USER PROFILE which can use the medical Device for Use/Installation/Transportation/Repair/Calibration/Disposal.</p>\n<p>Each User scenario is then tested with a mix of user profile through their interaction with user interface( elements of medical device that require manipulation ) SO there exists a close relationship between a Successful USER scenario and USER interface – for Successful operation.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/usability-testing-of-medical-devices-iec-62366/7fee85223152.jpg\" alt=\"IEC 62366 usability testing\" /><figcaption>IEC 62366 usability testing</figcaption></figure>\n<p>ITC India is having Training Usability Engineer with experience of Medical Device testing to handle your requirement of usability Testing. We expect a good Risk Analysis from the manufacturer.</p>"
 }

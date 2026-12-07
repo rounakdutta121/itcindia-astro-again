@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "REWRITE",
-  "note": "136 | thin | REWRITE – Machinery hub (linked from home)",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "machinery-equipment-testing-2",
   "path": "/machinery-equipment-testing-2/",
   "source": "https://www.itcindia.org/machinery-equipment-testing-2/",
@@ -23,16 +23,7 @@
   "description": "ITC Provide Testing on Machinery Equipments like Metalworking machinery, Food machinery, Plastic and rubber machinery, printing paper and board machinery, Wood machinery, Textile machines, laundry machines, footwear machinery, Construction and building material machinery,etc..",
   "sections": [
     {
-      "heading": "Machinery safety testing to IEC 60204-1",
-      "paragraphs": [
-        "ITC India tests the electrical equipment of industrial machines to IEC 60204-1 (Safety of machinery, electrical equipment of machines) at our laboratory in Mohali, Punjab. Machine builders and exporters use the test report as evidence of electrical safety for CE marking, customer approvals and tenders."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC can do Electrical Safety testing against Machinery equipment for following types of products:",
         "Metalworking machinery, Food machinery, Plastic and rubber machinery, printing paper and board machinery, Wood machinery, Textile machines, laundry machines, footwear machinery, Construction and building material machinery,etc..",
@@ -59,89 +50,24 @@
         "Functional tests"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What IEC 60204-1 testing covers",
-      "paragraphs": [
-        "IEC 60204-1 sets out the verification tests for a machine's electrical equipment. They include:"
-      ],
-      "bullets": [
-        "Continuity of the protective bonding circuit",
-        "Fault loop impedance and automatic disconnection of supply",
-        "Insulation resistance test",
-        "Voltage (dielectric) test",
-        "Protection against residual voltages",
-        "Functional tests, including emergency stop and control circuits",
-        "Check of wiring, markings, warning signs and documentation"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "CE marking and the EU machinery rules",
-      "paragraphs": [
-        "Machines sold in the European Union need CE marking. Today this is done under the Machinery Directive 2006/42/EC, which is being replaced by the Machinery Regulation (EU) 2023/1230 from January 2027. IEC 60204-1 (EN 60204-1) is the main standard used to show that the electrical equipment of a machine is safe."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Related machinery and panel testing",
-      "paragraphs": [
-        "Other tests for machine builders and panel makers:"
-      ],
-      "bullets": [
-        "<a href=\"/iec-60204-1-testing/\">IEC 60204-1 testing</a>",
-        "<a href=\"/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/\">Control panels and switchgear assemblies, IEC 61439-1</a>",
-        "<a href=\"/iec-60947-4-1-low-voltage-switchgear-and-controlgear/\">Contactors and motor starters, IEC 60947-4-1</a>",
-        "<a href=\"/electrical-motor-testing-lab/\">Electric motor testing</a>",
-        "<a href=\"/motor-torque-and-speed-testing/\">Motor torque and speed testing</a>",
-        "<a href=\"/emc-emi-testing/\">EMC / EMI testing</a>",
-        "<a href=\"/electrical-testing/\">Electrical testing services</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What is IEC 60204-1?",
-      "paragraphs": [
-        "IEC 60204-1 is the international standard for the electrical equipment of machines. It covers protection against electric shock, protective bonding, control circuits, emergency stop, wiring, marking and the tests that verify them. In Europe it is published as EN 60204-1."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Is IEC 60204-1 testing needed for CE marking of machinery?",
-      "paragraphs": [
-        "For most machines, yes. EN 60204-1 is the standard normally used to show that the electrical equipment meets the EU machinery safety requirements. Your notified body or customer may also ask for other standards."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What information do you need to quote machinery testing?",
-      "paragraphs": [
-        "Send the machine type, supply voltage and power, size and weight, electrical drawings and the target market. For large machines, tell us the size and weight so we can plan how the machine is tested."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/machinery-equipment-testing-2/a57b6b29dcb4.jpg",
+          "alt": "machinery-equipment-testing-2"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/machinery-equipment-testing-2/7ade28410fb8.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/machinery-equipment-testing-2/a57b6b29dcb4.jpg",
+      "alt": "machinery-equipment-testing-2"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/machinery-equipment-testing-2/7ade28410fb8.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/machinery-equipment-testing-2/a57b6b29dcb4.jpg",
+      "alt": "machinery-equipment-testing-2"
     }
   ],
   "relatedLinks": [
@@ -253,5 +179,6 @@
   "dateModified": "2020-11-23T08:08:35+00:00",
   "ogImage": "/wp-content/uploads/2015/03/Machinery-safety-testing-laboratory.jpg",
   "heroAlt": "Machinery electrical safety test – Machinery Equipment Testing",
-  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept."
+  "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept.",
+  "contentHtml": "<p>ITC can do Electrical Safety testing against <strong>Machinery</strong> equipment for following types of products:</p>\n<p>Metalworking machinery, Food machinery, Plastic and rubber machinery, printing paper and board machinery, Wood machinery, Textile machines, laundry machines, footwear machinery, Construction and building material machinery,etc..</p>\n<p><strong>List of tests as per product safety includes:</strong></p>\n<ul><li><strong>Incoming supply conductor terminations and devices for disconnecting and switching off</strong></li><li><strong>Protection against electric shock</strong></li><li><strong>Protection of equipment</strong></li><li><strong>Equipotential bonding</strong></li><li><strong>Control circuits and control functions</strong></li><li><strong>Operator interface and machine-mounted control devices</strong></li><li><strong>Control gear:</strong> location, mounting, and enclosures</li><li><strong>Conductors and cables</strong></li><li><strong>Wiring practices</strong></li><li><strong>Electric motors and associated equipment</strong></li><li><strong>Accessories and lighting</strong></li><li><strong>Marking, warning signs and reference designations</strong></li><li><strong>Technical documentation</strong></li><li><strong>Verification of conditions for protection by automatic disconnection of supply</strong></li><li><strong>Insulation resistance tests</strong></li><li><strong>Voltage tests</strong></li><li><strong>Protection against residual voltages</strong></li><li><strong>Functional tests</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/machinery-equipment-testing-2/a57b6b29dcb4.jpg\" alt=\"machinery-equipment-testing-2\" /><figcaption>machinery-equipment-testing-2</figcaption></figure>"
 }

@@ -12,8 +12,8 @@
     "/images/page-sections/smps-units-and-transformers-for-smps-units-iec-61558-2-16-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "0 / 2 | 165 | no meta, thin, 4 img no alt | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "smps-units-and-transformers-for-smps-units-iec-61558-2-16",
   "path": "/smps-units-and-transformers-for-smps-units-iec-61558-2-16/",
   "source": "https://www.itcindia.org/smps-units-and-transformers-for-smps-units-iec-61558-2-16/",
@@ -39,7 +39,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/f564276a387d.jpg",
+          "alt": "smps-units-and-transformers-for-smps-units-iec-61558-2-16"
+        }
+      ]
     },
     {
       "heading": "Who is intended to use this testing?",
@@ -53,7 +58,7 @@
     {
       "heading": "What test this standard covers in testing lab?",
       "paragraphs": [
-        "The standard covers the following tests",
+        "The standard covers the following tests:",
         "The SMPS units and transformers testing IEC 61558-2-16 standard in testing lab is intended to ensure that SMPS units and transformers meet the minimum performance requirements."
       ],
       "bullets": [
@@ -66,27 +71,32 @@
         "ripple."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/fddfc5fa4a2d.jpg",
+          "alt": "smps-units-and-transformers-for-smps-units-iec-61558-2-16"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/37c957d09ac9.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/f564276a387d.jpg",
+      "alt": "smps-units-and-transformers-for-smps-units-iec-61558-2-16"
     },
     {
-      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/5dbe3d2f80fc.webp",
-      "alt": ""
+      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/fddfc5fa4a2d.jpg",
+      "alt": "smps-units-and-transformers-for-smps-units-iec-61558-2-16"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/37c957d09ac9.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/f564276a387d.jpg",
+      "alt": "smps-units-and-transformers-for-smps-units-iec-61558-2-16"
     },
     {
-      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/5dbe3d2f80fc.webp",
-      "alt": ""
+      "src": "/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/fddfc5fa4a2d.jpg",
+      "alt": "smps-units-and-transformers-for-smps-units-iec-61558-2-16"
     }
   ],
   "relatedLinks": [
@@ -197,5 +207,6 @@
   "datePublished": "2022-10-13T08:18:58+00:00",
   "dateModified": "2022-10-20T07:41:46+00:00",
   "ogImage": "/wp-content/uploads/2022/10/p13.webp",
-  "heroAlt": "Power supply safety test – SMPS Units and Transformers for SMPS Units – IEC 61558-2-16"
+  "heroAlt": "Power supply safety test – SMPS Units and Transformers for SMPS Units – IEC 61558-2-16",
+  "contentHtml": "<h2>Why SMPS testing ?</h2>\n<p>The SMPS units and transformers testing IEC 61558-2-16 standard is a testing specification for switch-mode power supplies (SMPS) units and transformers. Standard IEC 61558-2-16:2021 deals with the safety of SMPS units and transformers.</p>\n<p>This standard defines the minimum requirements for measuring the characteristics of SMPS units and transformers, and provides guidance on how to carry out the tests.</p>\n<h2>Where this standard is applicable?</h2>\n<p>The standard is applicable to all types of SMPS units and transformers, including those used in electronic equipment, appliances, and power supplies.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/f564276a387d.jpg\" alt=\"smps-units-and-transformers-for-smps-units-iec-61558-2-16\" /><figcaption>smps-units-and-transformers-for-smps-units-iec-61558-2-16</figcaption></figure>\n<h2>Who is intended to use this testing?</h2>\n<p>This standard is intended for use by manufacturers, testing laboratories, and certification bodies.</p>\n<h2>What test this standard covers in testing lab?</h2>\n<p>The standard covers the following tests:</p>\n<ul><li><strong>input voltage,</strong></li><li><strong>input current,</strong></li><li><strong>output voltage,</strong></li><li><strong>output current,</strong></li><li><strong>efficiency,</strong></li><li><strong>power factor, and</strong></li><li><strong>ripple.</strong></li></ul>\n<p>The SMPS units and transformers testing IEC 61558-2-16 standard in testing lab is intended to ensure that SMPS units and transformers meet the minimum performance requirements.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/smps-units-and-transformers-for-smps-units-iec-61558-2-16/fddfc5fa4a2d.jpg\" alt=\"smps-units-and-transformers-for-smps-units-iec-61558-2-16\" /><figcaption>smps-units-and-transformers-for-smps-units-iec-61558-2-16</figcaption></figure>"
 }

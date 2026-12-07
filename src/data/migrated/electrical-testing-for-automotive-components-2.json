@@ -12,8 +12,8 @@
     "/images/page-sections/electrical-testing-for-automotive-components-2-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "0 / 2 | 253 | no meta, thin, 2 img no alt, few links | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "electrical-testing-for-automotive-components-2",
   "path": "/electrical-testing-for-automotive-components-2/",
   "source": "https://www.itcindia.org/electrical-testing-for-automotive-components-2/",
@@ -38,19 +38,11 @@
     },
     {
       "heading": "Major Technical Capabilities in automotive testing:",
-      "paragraphs": [
-        "Environmental Testing (Hot/Cold/Humidity/Thermal Shock)"
-      ],
-      "bullets": [
-        "Electrical & Electronics safety Testing"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Vibration Testing",
       "paragraphs": [],
       "bullets": [
+        "Environmental Testing (Hot/Cold/Humidity/Thermal Shock)",
+        "Electrical & Electronics safety Testing",
+        "Vibration Testing",
         "Special purpose testing as per costumer specification or requirements",
         "Corrosive Resistance Test",
         "Battery Testing & Validations",
@@ -64,17 +56,20 @@
         "Electrical Fast Transient (EFT)",
         "Voltage Surge Immunity Test",
         "Conducted RF Immunity Test",
-        "Magnetic Field Immunity Test"
+        "Magnetic Field Immunity Test",
+        "Electrical Testing"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Electrical Testing",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/electrical-testing-for-automotive-components-2/2dd52cd63017.jpg",
+          "alt": "Electrical EMC testing of Automotive components"
+        },
+        {
+          "src": "/images/migrated/electrical-testing-for-automotive-components-2/2ac82b110299.jpg",
+          "alt": "electrical-testing-for-automotive-components-2"
+        }
+      ]
     },
     {
       "heading": "Standards",
@@ -95,22 +90,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/electrical-testing-for-automotive-components-2/d360e82d567c.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/electrical-testing-for-automotive-components-2/2dd52cd63017.jpg",
+      "alt": "Electrical EMC testing of Automotive components"
     },
     {
-      "src": "/images/migrated/electrical-testing-for-automotive-components-2/74b6f769af06.jpg",
-      "alt": ""
+      "src": "/images/migrated/electrical-testing-for-automotive-components-2/2ac82b110299.jpg",
+      "alt": "electrical-testing-for-automotive-components-2"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/electrical-testing-for-automotive-components-2/d360e82d567c.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/electrical-testing-for-automotive-components-2/2dd52cd63017.jpg",
+      "alt": "Electrical EMC testing of Automotive components"
     },
     {
-      "src": "/images/migrated/electrical-testing-for-automotive-components-2/74b6f769af06.jpg",
-      "alt": ""
+      "src": "/images/migrated/electrical-testing-for-automotive-components-2/2ac82b110299.jpg",
+      "alt": "electrical-testing-for-automotive-components-2"
     }
   ],
   "relatedLinks": [
@@ -221,5 +216,6 @@
   "datePublished": "2020-11-20T06:55:57+00:00",
   "dateModified": "2020-12-22T05:01:26+00:00",
   "ogImage": "/wp-content/uploads/2020/04/automobile-parts-photograph.jpg",
-  "heroAlt": "Automotive electronics test – Electrical Testing for Automotive Components"
+  "heroAlt": "Automotive electronics test – Electrical Testing for Automotive Components",
+  "contentHtml": "<h2>WHY AUTOMOTIVE ELECTRONICS TESTING IS IMPORTANT?</h2>\n<p>Following are the key benefits for testing of Electrical &amp; Electronic components in vehicles:</p>\n<ul><li><strong>Providing safety of automotive electrical & electronics Components by demonstrating compliance to applicable standards</strong></li><li>Clarifying market access of electrical &amp; electronic components by meeting relevant country standards (e.g. EU Low Voltage and Machinery Directives and EMC Directives etc)</li><li><strong>Saving time & money as well</strong></li><li><strong>Meeting end-user quality expectations for vehicle electrical & electronics Components.</strong></li></ul>\n<h2>Major Technical Capabilities in automotive testing:</h2>\n<ul><li><strong>Environmental Testing (Hot/Cold/Humidity/Thermal Shock)</strong></li><li><strong>Electrical & Electronics safety Testing</strong></li><li><strong>Vibration Testing</strong></li><li><strong>Special purpose testing as per costumer specification or requirements</strong></li><li><strong>Corrosive Resistance Test</strong></li><li><strong>Battery Testing & Validations</strong></li><li><strong>Load Testing</strong></li><li><strong>Radiated RF Emissions Test</strong></li><li><strong>Conducted RF Emissions Test</strong></li><li><strong>Harmonics Emission and Voltage Fluctuation Test</strong></li><li><strong>Magnetic Field Emissions Test</strong></li><li><strong>Electrostatic Discharge (ESD) Test</strong></li><li><strong>Radiated RF Immunity Test</strong></li><li><strong>Electrical Fast Transient (EFT)</strong></li><li><strong>Voltage Surge Immunity Test</strong></li><li><strong>Conducted RF Immunity Test</strong></li><li><strong>Magnetic Field Immunity Test</strong></li><li><strong>Electrical Testing</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electrical-testing-for-automotive-components-2/2dd52cd63017.jpg\" alt=\"Electrical EMC testing of Automotive components\" /><figcaption>Electrical EMC testing of Automotive components</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electrical-testing-for-automotive-components-2/2ac82b110299.jpg\" alt=\"electrical-testing-for-automotive-components-2\" /><figcaption>electrical-testing-for-automotive-components-2</figcaption></figure>\n<h2>Standards</h2>\n<ul><li><strong><u>AIS : 048/IEC 60254</u></strong>: Lead-acid traction batteries – Part 1: General requirements and methods of tests.</li><li><strong><u>IEC 62969-1:</u></strong> Semiconductor devices – Semiconductor interface for automotive vehicles – Part 1: General requirements of power interface for automotive vehicle sensors.</li><li><strong><u>IEC 60721-3-5:</u></strong> Classification of environmental conditions – Part 3: Classification of groups of environmental parameters and their severities -Section 5: Ground vehicle installations</li><li><strong><u>IEC 60839-3-5: </u></strong>Alarm systems – Part 10: Alarm systems for road vehicles – Section 1: Passenger cars</li><li><strong><u>IEC 60529</u></strong>: Degrees of protection provided by enclosures (IP Code)</li><li><strong><u>IEC 60068</u></strong>: Environmental testing – Part 2: Tests – ALL PARTS</li><li><strong>IEC 61000: </strong>Electromagnetic compatibility (EMC)</li><li><strong><u>IEC 60068-2-11</u></strong>:Basic environmental testing procedures – Part 2-11: Tests – : Salt mist</li></ul>"
 }

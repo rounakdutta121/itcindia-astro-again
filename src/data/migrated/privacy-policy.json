@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "255 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "privacy-policy",
   "path": "/privacy-policy/",
   "source": "https://www.itcindia.org/privacy-policy/",
@@ -27,7 +27,8 @@
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Laboratory policy",
@@ -44,7 +45,8 @@
         "Promote teamwork and use of common language and processes."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "Mission Statement",
@@ -53,7 +55,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "Our Goal:",
@@ -62,7 +65,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     }
   ],
   "images": [],
@@ -174,5 +178,6 @@
   "wpType": "page",
   "datePublished": "2015-03-24T10:43:57+00:00",
   "dateModified": "2020-11-24T05:54:56+00:00",
-  "heroAlt": "Testing laboratory documentation desk – Privacy Policy"
+  "heroAlt": "Testing laboratory documentation desk – Privacy Policy",
+  "contentHtml": "<h3>Policy, Mission & Goal of the Company</h3>\n<h4>Laboratory policy</h4>\n<p>It is our aim to be viewed by our customers as the best providers of reliable testing services in the electrical fields.</p>\n<p>For this purpose, we are committed to operate a business management policy driven by the following principles and behaviors:</p>\n<ul><li><strong>Build a mutually profitable relationship with our customers through the understanding of their needs and the research of their satisfaction.</strong></li><li><strong>Put efficiency and reliability in the heart of our process management and seek continual compliance to applicable standard and regulations.</strong></li><li><strong>Enhance the systematic research of improvement at all levels.</strong></li><li>Develop staff competencies, creativity and accountability through appropriate development programs and show management involvement and commitment.</li><li><strong>Promote teamwork and use of common language and processes.</strong></li></ul>\n<p>We will endeavor to implement and support this policy at all levels through the induction training for all the employees.</p>\n<h4>Mission Statement</h4>\n<p>ITC India has served the Electrical industry since 2002. We are committed to serving the industry with a qualified facility and a staff devoted to the highest standards of quality and excellent customer service. Our continued growth comes as a result of our commitment to working together with our clients to assure mutual success at the most economical rate possible.</p>\n<h4>Our Goal:</h4>\n<p>Provide ITC India clients with a level of confidence and capabilities not available with any other test laboratory. In addition, we are committed to meeting the client’s needs with competitive pricing, reasonable lead-times, thereby satisfying the client’s goals.</p>"
 }

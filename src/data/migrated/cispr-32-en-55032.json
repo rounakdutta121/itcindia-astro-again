@@ -12,8 +12,8 @@
     "/images/page-sections/cispr-32-en-55032-s6.webp"
   ],
   "category": "emc",
-  "action": "EXPAND",
-  "note": "0 / 1 | 237 | thin, 8 img no alt | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "cispr-32-en-55032",
   "path": "/cispr-32-en-55032/",
   "source": "https://www.itcindia.org/cispr-32-en-55032/",
@@ -23,11 +23,16 @@
   "description": "CISPR 32 is a discrete standard formed for Multimedia Equipment having a rated AC or DC supply voltage not exceeding 600 V, but equipment within the scope of CISPR 22 or CISPR 13 is also within the scope of this publication.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/cispr-32-en-55032/e746311b1608.jpg",
+          "alt": "cispr-32-en-55032"
+        }
+      ]
     },
     {
       "heading": "CISPR 32/ EN 55032",
@@ -40,6 +45,14 @@
       "images": []
     },
     {
+      "heading": "Two classes of End-User Terminal Equipment Under Test EUT (Class A and Class B) are considered.",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
       "heading": "The aims of the standard are:",
       "paragraphs": [],
       "bullets": [
@@ -47,7 +60,8 @@
         "To specify procedures to ensure the reproducibility of measurement and the repeatability of results."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "Conducted Emissions from the AC mains power ports",
@@ -61,65 +75,82 @@
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/cispr-32-en-55032/fec0d7d4ea56.jpg",
+          "alt": "cispr-32-en-55032"
+        }
+      ],
+      "level": 3
     },
     {
-      "heading": "Radiated Emission- Test set up: Radiated Emissions below 1 GHz",
+      "heading": "Radiated Emission- Test set up",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
+    },
+    {
+      "heading": "Radiated Emissions below 1 GHz",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/cispr-32-en-55032/2aafaaac7790.jpg",
+          "alt": "cispr-32-en-55032"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "Radiated Emissions above 1 GHz",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Two classes of End-User Terminal Equipment Under Test EUT (Class A and Class B) are considered.",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
+      "images": [
+        {
+          "src": "/images/migrated/cispr-32-en-55032/c8b62988e48d.jpg",
+          "alt": "cispr-32-en-55032"
+        }
+      ],
       "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/cispr-32-en-55032/2a64615f5f18.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/cispr-32-en-55032/e746311b1608.jpg",
+      "alt": "cispr-32-en-55032"
     },
     {
-      "src": "/images/migrated/cispr-32-en-55032/49d4630fca89.webp",
-      "alt": ""
+      "src": "/images/migrated/cispr-32-en-55032/fec0d7d4ea56.jpg",
+      "alt": "cispr-32-en-55032"
     },
     {
-      "src": "/images/migrated/cispr-32-en-55032/6e53d51d63cf.webp",
-      "alt": ""
+      "src": "/images/migrated/cispr-32-en-55032/2aafaaac7790.jpg",
+      "alt": "cispr-32-en-55032"
     },
     {
-      "src": "/images/migrated/cispr-32-en-55032/74dbe3e47e3a.webp",
-      "alt": ""
+      "src": "/images/migrated/cispr-32-en-55032/c8b62988e48d.jpg",
+      "alt": "cispr-32-en-55032"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/cispr-32-en-55032/2a64615f5f18.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/cispr-32-en-55032/e746311b1608.jpg",
+      "alt": "cispr-32-en-55032"
     },
     {
-      "src": "/images/migrated/cispr-32-en-55032/49d4630fca89.webp",
-      "alt": ""
+      "src": "/images/migrated/cispr-32-en-55032/fec0d7d4ea56.jpg",
+      "alt": "cispr-32-en-55032"
     },
     {
-      "src": "/images/migrated/cispr-32-en-55032/6e53d51d63cf.webp",
-      "alt": ""
+      "src": "/images/migrated/cispr-32-en-55032/2aafaaac7790.jpg",
+      "alt": "cispr-32-en-55032"
     },
     {
-      "src": "/images/migrated/cispr-32-en-55032/74dbe3e47e3a.webp",
-      "alt": ""
+      "src": "/images/migrated/cispr-32-en-55032/c8b62988e48d.jpg",
+      "alt": "cispr-32-en-55032"
     }
   ],
   "relatedLinks": [],
@@ -131,5 +162,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2019-10-11T05:53:18+00:00",
-  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – CISPR 32/ EN 55032"
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – CISPR 32/ EN 55032",
+  "contentHtml": "<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/cispr-32-en-55032/e746311b1608.jpg\" alt=\"cispr-32-en-55032\" /><figcaption>cispr-32-en-55032</figcaption></figure>\n<h2>CISPR 32/ EN 55032</h2>\n<p><span style=\"color: #000000;\">CISPR 32 is a discrete standard formed for Multimedia Equipment having a rated AC or DC supply voltage not exceeding 600 V, but equipment within the scope of CISPR 22 or CISPR 13 is also within the scope of this publication. It incorporates a range of functions which include those in ITE (Information technology), broadcasting, audio, and video equipment. It also includes entertainment lighting control equipment.</span></p>\n<p><span style=\"color: #000000;\">In this contemporary world, ITE performs many different functions, features, and capability which were assessed by different compliance standards but now CISPR 32 is a single standard which addresses the case where all different features are integrated instead of having separate compliance standards. This standard is adopted by the European Union.</span></p>\n<h3>Two classes of End-User Terminal Equipment Under Test EUT (Class A and Class B) are considered.</h3>\n<h4>The aims of the standard are:</h4>\n<ul><li><span style=\"color: #000000;\">To establish requirements which provide an adequate level of protection of the radio spectrum allowing radio services to operate as intended in the frequency range 9 kHz to 400 GHz;</span></li><li><strong>To specify procedures to ensure the reproducibility of measurement and the repeatability of results.</strong></li></ul>\n<h2>Conducted Emissions from the AC mains power ports</h2>\n<h3>Test set up</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/cispr-32-en-55032/fec0d7d4ea56.jpg\" alt=\"cispr-32-en-55032\" /><figcaption>cispr-32-en-55032</figcaption></figure>\n<h2>Radiated Emission- Test set up</h2>\n<h3>Radiated Emissions below 1 GHz</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/cispr-32-en-55032/2aafaaac7790.jpg\" alt=\"cispr-32-en-55032\" /><figcaption>cispr-32-en-55032</figcaption></figure>\n<h3>Radiated Emissions above 1 GHz</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/cispr-32-en-55032/c8b62988e48d.jpg\" alt=\"cispr-32-en-55032\" /><figcaption>cispr-32-en-55032</figcaption></figure>"
 }

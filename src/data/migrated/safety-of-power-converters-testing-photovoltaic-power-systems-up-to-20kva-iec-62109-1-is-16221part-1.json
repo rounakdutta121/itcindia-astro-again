@@ -12,8 +12,8 @@
     "/images/page-sections/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "0 / 1 | 108 | no meta, long title, thin, 2 img no alt, few links | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1",
   "path": "/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/",
   "source": "https://www.itcindia.org/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/",
@@ -28,35 +28,32 @@
         "IEC 62109-1/IS 16221(Part 1) testing is a type of safety testing that is conducted on electrical equipment. This type of testing is required in order to ensure that the equipment meets all safety standards.",
         "IEC 62109-1/IS 16221(Part 1) testing can be conducted on a variety of different types of electrical equipment, including:",
         "– Circuit breakers",
-        "– Fuses"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "– Circuit breakers"
-      ]
-    },
-    {
-      "heading": "– Switches",
-      "paragraphs": [
+        "– Fuses",
+        "– Relays",
+        "– Transformers",
+        "– Switches",
         "The cost of IEC 62109-1/IS 16221(Part 1) testing will vary depending on the type of equipment being tested, the size of the equipment, and the location of the testing."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/1df79acff7c8.jpg",
+          "alt": "safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/56e48afdbf5c.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/1df79acff7c8.jpg",
+      "alt": "safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/56e48afdbf5c.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/1df79acff7c8.jpg",
+      "alt": "safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1"
     }
   ],
   "relatedLinks": [
@@ -167,5 +164,6 @@
   "datePublished": "2022-10-26T09:25:36+00:00",
   "dateModified": "2022-10-26T09:25:37+00:00",
   "ogImage": "/wp-content/uploads/2022/10/Picture5-1.webp",
-  "heroAlt": "UPS and inverter performance test"
+  "heroAlt": "UPS and inverter performance test",
+  "contentHtml": "<h2>What is IEC 62109-1/IS 16221(Part 1) testing?</h2>\n<p>IEC 62109-1/IS 16221(Part 1) testing is a type of safety testing that is conducted on electrical equipment. This type of testing is required in order to ensure that the equipment meets all safety standards.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1/1df79acff7c8.jpg\" alt=\"safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1\" /><figcaption>safety-of-power-converters-testing-photovoltaic-power-systems-up-to-20kva-iec-62109-1-is-16221part-1</figcaption></figure>\n<p><strong>IEC 62109-1/IS 16221(Part 1) testing can be conducted on a variety of different types of electrical equipment, including:</strong></p>\n<p>– Circuit breakers</p>\n<p>– Fuses</p>\n<p>– Relays</p>\n<p>– Transformers</p>\n<p>– Switches</p>\n<p>The cost of IEC 62109-1/IS 16221(Part 1) testing will vary depending on the type of equipment being tested, the size of the equipment, and the location of the testing.</p>"
 }

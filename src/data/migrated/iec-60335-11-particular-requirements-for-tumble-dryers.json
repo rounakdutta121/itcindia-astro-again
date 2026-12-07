@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "812 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60335-11-particular-requirements-for-tumble-dryers",
   "path": "/iec-60335-11-particular-requirements-for-tumble-dryers/",
   "source": "https://www.itcindia.org/iec-60335-11-particular-requirements-for-tumble-dryers/",
@@ -23,7 +23,7 @@
   "description": "IEC 60335-11 Particular requirements for tumble dryers provides guidelines for various aspects of tumble dryer safety including electrical components.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "IEC 60335-11 and its particular requirements for tumble dryers. We will discuss into everything you need to know about these handy appliances, including the different types available, as well as important safety guidelines for usage."
       ],
@@ -35,34 +35,64 @@
       "heading": "What is IEC 60335-11?",
       "paragraphs": [
         "What is IEC 60335-11? It may sound like a complex code, but it’s actually an important standard set by the International Electrotechnical Commission (IEC) that specifically focuses on the safety requirements for tumble dryers.",
-        "This standard ensures that these appliances are designed and manufactured in such a way that they minimize any potential risks to users. The IEC 60335-11 provides guidelines for various aspects of tumble dryer safety, including electrical components, mechanical construction, temperature controls, and even the materials used in their manufacturing. These standards help manufacturers ensure that their products meet specific criteria to guarantee safe operation. By complying with IEC 60335-11, manufacturers can give consumers peace of mind knowing that the tumble dryers they purchase have undergone rigorous testing and adhere to strict safety protocols. This not only protects users from potential hazards but also helps prevent accidents such as electrical fires or mechanical failures."
+        "This standard ensures that these appliances are designed and manufactured in such a way that they minimize any potential risks to users.",
+        "The IEC 60335-11 provides guidelines for various aspects of tumble dryer safety, including electrical components, mechanical construction, temperature controls, and even the materials used in their manufacturing. These standards help manufacturers ensure that their products meet specific criteria to guarantee safe operation.",
+        "By complying with IEC 60335-11, manufacturers can give consumers peace of mind knowing that the tumble dryers they purchase have undergone rigorous testing and adhere to strict safety protocols. This not only protects users from potential hazards but also helps prevent accidents such as electrical fires or mechanical failures."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/438ff0f862cf.jpg",
+          "alt": "IEC 60335-11 Particular requirements for tumble dryers"
+        }
+      ]
     },
     {
       "heading": "The Different Types of Tumble Dryers",
       "paragraphs": [
-        "When it comes to IEC 60335-11 tumble dryers, there are several different types available on the market. Each type offers its own unique set of features and benefits, catering to various needs and preferences. One popular type is the vented tumble dryer. These dryers work by expelling the hot air from the drum through a hose or vent that leads outside. They can be more affordable than other options but require proper ventilation for optimal performance. Another option is a condenser tumble dryer. These models collect moisture from your clothes into a removable container or drain away system, eliminating the need for external venting. Condenser dryers offer greater flexibility in terms of placement within your home. Heat pump tumble dryers have gained popularity in recent years due to their energy efficiency. They use heat pump technology to recycle and reuse hot air, resulting in lower energy consumption and reduced running costs over time. Gas-powered tumble dryers utilize natural gas or propane as their fuel source. While less common than electric models, they can provide faster drying times and may be more cost-effective depending on local utility rates."
+        "When it comes to IEC 60335-11 tumble dryers, there are several different types available on the market. Each type offers its own unique set of features and benefits, catering to various needs and preferences.",
+        "One popular type is the vented tumble dryer. These dryers work by expelling the hot air from the drum through a hose or vent that leads outside. They can be more affordable than other options but require proper ventilation for optimal performance.",
+        "Another option is a condenser tumble dryer. These models collect moisture from your clothes into a removable container or drain away system, eliminating the need for external venting. Condenser dryers offer greater flexibility in terms of placement within your home.",
+        "Heat pump tumble dryers have gained popularity in recent years due to their energy efficiency. They use heat pump technology to recycle and reuse hot air, resulting in lower energy consumption and reduced running costs over time.",
+        "Gas-powered tumble dryers utilize natural gas or propane as their fuel source. While less common than electric models, they can provide faster drying times and may be more cost-effective depending on local utility rates."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/2feb93351932.jpg",
+          "alt": "IEC 60335-11 Particular requirements for tumble dryers"
+        }
+      ]
     },
     {
       "heading": "What are the Particular Requirements for Tumble Dryers?",
       "paragraphs": [
-        "When it comes to tumble dryers, there are certain requirements that they must meet in order to ensure safety and efficiency. These particular requirements are set out by the International Electrotechnical Commission (IEC) in their standard IEC 60335-11. One of the key requirements is that tumble dryers must have a thermal protection device. This device helps to prevent overheating and ensures that the dryer shuts off if temperatures become too high. This is important for preventing fires and other potential hazards. Tumble dryers must include an automatic shut-off feature that activates when the user opens the door during operation. This helps to prevent accidents and injuries by stopping the machine from spinning or heating up when someone accesses the drum. In addition, tumble dryers must also have proper ventilation systems in place. Adequate airflow is important for allowing moisture and hot air to escape effectively. Improper ventilation can lead to poor drying performance or even a build-up of condensation inside the machine. Furthermore, tumble dryers should be designed with child safety in mind. They should have child-proof controls or features such as lockable doors, ensuring that young children cannot accidentally start or access the dryer. Manufacturers of tumble dryers need to provide clear instructions on how to safely use and maintain their products. These instructions should include information on loading capacities, recommended fabrics, cleaning procedures, and any specific precautions users need to take. By adhering to these particular requirements outlined by IEC 60335-11. Manufacturers can produce safer and more reliable tumble dryers for consumers around the world. It’s essential for both manufacturers and users alike to understand these requirements in order to promote safe usage practices."
+        "When it comes to tumble dryers, there are certain requirements that they must meet in order to ensure safety and efficiency. These particular requirements are set out by the International Electrotechnical Commission (IEC) in their standard IEC 60335-11.",
+        "One of the key requirements is that tumble dryers must have a thermal protection device. This device helps to prevent overheating and ensures that the dryer shuts off if temperatures become too high. This is important for preventing fires and other potential hazards.",
+        "Tumble dryers must include an automatic shut-off feature that activates when the user opens the door during operation. This helps to prevent accidents and injuries by stopping the machine from spinning or heating up when someone accesses the drum.",
+        "In addition, tumble dryers must also have proper ventilation systems in place. Adequate airflow is important for allowing moisture and hot air to escape effectively. Improper ventilation can lead to poor drying performance or even a build-up of condensation inside the machine.",
+        "Furthermore, tumble dryers should be designed with child safety in mind. They should have child-proof controls or features such as lockable doors, ensuring that young children cannot accidentally start or access the dryer.",
+        "Manufacturers of tumble dryers need to provide clear instructions on how to safely use and maintain their products. These instructions should include information on loading capacities, recommended fabrics, cleaning procedures, and any specific precautions users need to take.",
+        "By adhering to these particular requirements outlined by IEC 60335-11. Manufacturers can produce safer and more reliable tumble dryers for consumers around the world. It’s essential for both manufacturers and users alike to understand these requirements in order to promote safe usage practices."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/f7f29a34a0e7.jpg",
+          "alt": "IEC 60335-11 Particular requirements for tumble dryers"
+        }
+      ]
     },
     {
       "heading": "Conclusion",
       "paragraphs": [
-        "The IEC 60335-11 sets forth specific requirements for tumble dryers to ensure their safety and efficiency. With different types of tumble dryers available in the market. Tumble dryers offer numerous benefits, such as saving time and energy compared to traditional air-drying methods. They also provide convenience by allowing you to dry clothes regardless of weather conditions. However, it’s essential to be aware of potential drawbacks like increased utility costs or possible damage to delicate fabrics. To ensure safe usage of tumble dryers, always follow the manufacturer’s instructions regarding load capacity and drying times. Regularly clean lint filters and vents to prevent fire hazards caused by built-up lint. Additionally, never overload the machine or leave it unattended while operating. By adhering to these particular requirements and practicing safe usage guidelines, you can enjoy the convenience of a tumble dryer without compromising on safety or performance."
+        "The IEC 60335-11 sets forth specific requirements for tumble dryers to ensure their safety and efficiency. With different types of tumble dryers available in the market.",
+        "Tumble dryers offer numerous benefits, such as saving time and energy compared to traditional air-drying methods. They also provide convenience by allowing you to dry clothes regardless of weather conditions. However, it’s essential to be aware of potential drawbacks like increased utility costs or possible damage to delicate fabrics.",
+        "To ensure safe usage of tumble dryers, always follow the manufacturer’s instructions regarding load capacity and drying times. Regularly clean lint filters and vents to prevent fire hazards caused by built-up lint. Additionally, never overload the machine or leave it unattended while operating.",
+        "By adhering to these particular requirements and practicing safe usage guidelines, you can enjoy the convenience of a tumble dryer without compromising on safety or performance."
       ],
       "bullets": [],
       "tables": [],
@@ -71,30 +101,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/586e526b358f.webp",
-      "alt": "Front-loading washing machine and tumble dryer side by side, appliances covered by IEC 60335-2-11"
+      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/438ff0f862cf.jpg",
+      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
     },
     {
-      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/a249b9c40a0a.webp",
-      "alt": "Hand removing the lint filter from the door of a household tumble dryer"
+      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/2feb93351932.jpg",
+      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
     },
     {
-      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/9e819d6005e0.jpg",
-      "alt": "Row of commercial drum tumble dryers in a laundromat"
+      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/f7f29a34a0e7.jpg",
+      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/586e526b358f.webp",
-      "alt": "Front-loading washing machine and tumble dryer side by side, appliances covered by IEC 60335-2-11"
+      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/438ff0f862cf.jpg",
+      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
     },
     {
-      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/a249b9c40a0a.webp",
-      "alt": "Hand removing the lint filter from the door of a household tumble dryer"
+      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/2feb93351932.jpg",
+      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
     },
     {
-      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/9e819d6005e0.jpg",
-      "alt": "Row of commercial drum tumble dryers in a laundromat"
+      "src": "/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/f7f29a34a0e7.jpg",
+      "alt": "IEC 60335-11 Particular requirements for tumble dryers"
     }
   ],
   "relatedLinks": [
@@ -205,5 +235,6 @@
   "datePublished": "2023-08-29T10:34:21+00:00",
   "dateModified": "2023-08-29T10:34:27+00:00",
   "ogImage": "/wp-content/uploads/2023/08/td-2.webp",
-  "heroAlt": "Washing machine safety test – IEC 60335-2-11 Particular Requirements for Tumble Dryers"
+  "heroAlt": "Washing machine safety test – IEC 60335-2-11 Particular Requirements for Tumble Dryers",
+  "contentHtml": "<p>IEC 60335-11 and its particular requirements for tumble dryers. We will discuss into everything you need to know about these handy appliances, including the different types available, as well as important safety guidelines for usage.</p>\n<h2>What is IEC 60335-11?</h2>\n<p>What is IEC 60335-11? It may sound like a complex code, but it’s actually an important standard set by the International Electrotechnical Commission (IEC) that specifically focuses on the safety requirements for tumble dryers.</p>\n<p>This standard ensures that these appliances are designed and manufactured in such a way that they minimize any potential risks to users.</p>\n<p>The IEC 60335-11 provides guidelines for various aspects of tumble dryer safety, including electrical components, mechanical construction, temperature controls, and even the materials used in their manufacturing. These standards help manufacturers ensure that their products meet specific criteria to guarantee safe operation.</p>\n<p>By complying with IEC 60335-11, manufacturers can give consumers peace of mind knowing that the tumble dryers they purchase have undergone rigorous testing and adhere to strict safety protocols. This not only protects users from potential hazards but also helps prevent accidents such as electrical fires or mechanical failures.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/438ff0f862cf.jpg\" alt=\"IEC 60335-11 Particular requirements for tumble dryers\" /><figcaption>IEC 60335-11 Particular requirements for tumble dryers</figcaption></figure>\n<h2>The Different Types of Tumble Dryers</h2>\n<p>When it comes to IEC 60335-11 <a href=\"https://en.wikipedia.org/wiki/Clothes_dryer\">tumble dryers</a>, there are several different types available on the market. Each type offers its own unique set of features and benefits, catering to various needs and preferences.</p>\n<p>One popular type is the <strong>vented tumble dryer</strong>. These dryers work by expelling the hot air from the drum through a hose or vent that leads outside. They can be more affordable than other options but require proper ventilation for optimal performance.</p>\n<p>Another option is a <strong>condenser tumble dryer</strong>. These models collect moisture from your clothes into a removable container or drain away system, eliminating the need for external venting. Condenser dryers offer greater flexibility in terms of placement within your home.</p>\n<p><strong>Heat pump tumble dryers</strong> have gained popularity in recent years due to their energy efficiency. They use heat pump technology to recycle and reuse hot air, resulting in lower energy consumption and reduced running costs over time.</p>\n<p><strong>Gas-powered tumble dryers</strong> utilize natural gas or propane as their fuel source. While less common than electric models, they can provide faster drying times and may be more cost-effective depending on local utility rates.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/2feb93351932.jpg\" alt=\"IEC 60335-11 Particular requirements for tumble dryers\" /><figcaption>tumble dryers</figcaption></figure>\n<h2>What are the Particular Requirements for Tumble Dryers?</h2>\n<p>When it comes to tumble dryers, there are certain requirements that they must meet in order to ensure safety and efficiency. These particular requirements are set out by the International Electrotechnical Commission (IEC) in their standard IEC 60335-11.</p>\n<p>One of the key requirements is that tumble dryers must have a thermal protection device. This device helps to prevent overheating and ensures that the dryer shuts off if temperatures become too high. This is important for preventing fires and other potential hazards.</p>\n<p>Tumble dryers must include an automatic shut-off feature that activates when the user opens the door during operation. This helps to prevent accidents and injuries by stopping the machine from spinning or heating up when someone accesses the drum.</p>\n<p>In addition, tumble dryers must also have proper ventilation systems in place. Adequate airflow is important for allowing moisture and hot air to escape effectively. Improper ventilation can lead to poor drying performance or even a build-up of condensation inside the machine.</p>\n<p>Furthermore, tumble dryers should be designed with child safety in mind. They should have child-proof controls or features such as lockable doors, ensuring that young children cannot accidentally start or access the dryer.</p>\n<p>Manufacturers of tumble dryers need to provide clear instructions on how to safely use and maintain their products. These instructions should include information on loading capacities, recommended fabrics, cleaning procedures, and any specific precautions users need to take.</p>\n<p>By adhering to these particular requirements outlined by IEC 60335-11. Manufacturers can produce safer and more reliable tumble dryers for consumers around the world. It’s essential for both manufacturers and users alike to understand these requirements in order to promote safe usage practices.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60335-11-particular-requirements-for-tumble-dryers/f7f29a34a0e7.jpg\" alt=\"IEC 60335-11 Particular requirements for tumble dryers\" /><figcaption>IEC 60335-11 Particular requirements for tumble dryers</figcaption></figure>\n<h2>Conclusion</h2>\n<p>The IEC 60335-11 sets forth specific requirements for tumble dryers to ensure their safety and efficiency. With different types of tumble dryers available in the market.</p>\n<p>Tumble dryers offer numerous benefits, such as saving time and energy compared to traditional air-drying methods. They also provide convenience by allowing you to dry clothes regardless of weather conditions. However, it’s essential to be aware of potential drawbacks like increased utility costs or possible damage to delicate fabrics.</p>\n<p>To ensure safe usage of tumble dryers, always follow the manufacturer’s instructions regarding load capacity and drying times. Regularly clean lint filters and vents to prevent fire hazards caused by built-up lint. Additionally, never overload the machine or leave it unattended while operating.</p>\n<p>By adhering to these particular requirements and practicing safe usage guidelines, you can enjoy the convenience of a tumble dryer without compromising on safety or performance.</p>"
 }

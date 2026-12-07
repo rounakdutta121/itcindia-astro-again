@@ -13,7 +13,7 @@
   ],
   "category": "emc",
   "action": "LOW",
-  "note": "340 | – | LOW: link to /emc-emi-testing/",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "how-can-you-avoid-emc-failure",
   "path": "/how-can-you-avoid-emc-failure/",
   "source": "https://www.itcindia.org/how-can-you-avoid-emc-failure/",
@@ -25,7 +25,7 @@
     {
       "heading": "Avoid EMC Failure",
       "paragraphs": [
-        "When Product reaches the final stage of <a href=\"/emc-emi-testing/\">EMC testing</a> and fails, this is a too frightening situation. To avoid such situation, compliance testing should be introduced in the projects from day one. Examining emissions from the product during each major development stages is the ultimate method to elude costly retesting and high failure rates.",
+        "When Product reaches the final stage of EMC testing and fails, this is a too frightening situation. To avoid such situation, compliance testing should be introduced in the projects from day one. Examining emissions from the product during each major development stages is the ultimate method to elude costly retesting and high failure rates.",
         "If Flaws are detected in the early stage then these can be resolved sooner during the development stage and we can eliminate it easily. From design to finished product we must treat it like baking of cake, we check the batter at every stage so that we can have the best taste of the cake. So, from designing part to electronics analysis of the product, our examining of the product will help to detect the defects that can be resolved in an early stage. We can add EMI shields or EMS foam can be added to avoid any leakage or gaps in enclosures. Setting pre-compliance as a milestone a project can be healthy and nutritious."
       ],
       "bullets": [],
@@ -35,7 +35,7 @@
     {
       "heading": "EMC pre-compliance testing helps you to control general failure that occur while testing.",
       "paragraphs": [
-        "In this electronics world, we all are too much dependent on such gadgets and devices. EMC testing is becoming mandatory to maintain quality. Europe, US, China, Korea, Australia, Newzealand made EMC testing mandatory to improve product performance, to meet the regulatory requirement. ITC India Pvt Ltd is offering EMC testing and certification. With a team of Experts, your project will go smoothly. So, for any kind of EMC testing please feel free to contact us at info@itcindia.org URL <a href=\"/\">www.itcindia.org</a>"
+        "In this electronics world, we all are too much dependent on such gadgets and devices. EMC testing is becoming mandatory to maintain quality. Europe, US, China, Korea, Australia, Newzealand made EMC testing mandatory to improve product performance, to meet the regulatory requirement. ITC India Pvt Ltd is offering EMC testing and certification. With a team of Experts, your project will go smoothly. So, for any kind of EMC testing please feel free to contact us at info@itcindia.org URL www.itcindia.org"
       ],
       "bullets": [
         "Minimize RF noise",
@@ -49,7 +49,8 @@
         "Safeguard sensitive analog and RF circuitry"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -64,5 +65,6 @@
   "wpType": "post",
   "datePublished": "2019-01-09T04:41:24+00:00",
   "dateModified": "2019-05-29T04:51:31+00:00",
-  "heroAlt": "EMC test chamber at ITC India – How can you avoid EMC Failure?"
+  "heroAlt": "EMC test chamber at ITC India – How can you avoid EMC Failure?",
+  "contentHtml": "<h2>Avoid EMC Failure</h2>\n<p><span style=\"color: #000000;\">When Product reaches the final stage of <strong><a style=\"color: #000000;\" href=\"https://www.itcindia.org/emc-emi-testing/\">EMC testing</a> </strong>and fails, this is a too frightening situation. To avoid such situation, compliance testing should be introduced in the projects from day one. Examining emissions from the product during each major development stages is the ultimate method to elude costly retesting and high failure rates.</span></p>\n<p><span style=\"color: #000000;\">If Flaws are detected in the early stage then these can be resolved sooner during the development stage and we can eliminate it easily. From design to finished product we must treat it like baking of cake, we check the batter at every stage so that we can have the best taste of the cake. So, from designing part to electronics analysis of the product, our examining of the product will help to detect the defects that can be resolved in an early stage. We can add EMI shields or EMS foam can be added to avoid any leakage or gaps in enclosures. Setting pre-compliance as a milestone a project can be healthy and nutritious.</span></p>\n<h3>EMC pre-compliance testing helps you to control general failure that occur while testing.</h3>\n<ul><li><strong>Minimize RF noise</strong></li><li><strong>Assuming power, ground, and static input /output signals are clean</strong></li><li><strong>Recognizing and monitoring ESD testing locations</strong></li><li><strong>Calculating ESD levels</strong></li><li><strong>Choosing and testing the appropriate power adapter</strong></li><li><strong>Optimizing functional equipment, such as LCDs</strong></li><li><strong>Inspecting auxiliary equipment for compliance, a step that is often overlooked</strong></li><li><strong>Selecting and cohering to the appropriate protection rating</strong></li><li><strong>Safeguard sensitive analog and RF circuitry</strong></li></ul>\n<p><span style=\"color: #000000;\">In this electronics world, we all are too much dependent on such gadgets and devices. EMC testing is becoming mandatory to maintain quality. Europe, US, China, Korea, Australia, Newzealand made EMC testing mandatory to improve product performance, to meet the regulatory requirement. ITC India Pvt Ltd is offering EMC testing and certification. With a team of Experts, your project will go smoothly. So, for any kind of EMC testing please feel free to contact us at <a style=\"color: #000000;\" href=\"mailto:info@itcindia.org\"><u>info@itcindia.org</u></a> URL <a style=\"color: #000000;\" href=\"https://www.itcindia.org\"><u>www.itcindia.org</u></a></span></p>"
 }

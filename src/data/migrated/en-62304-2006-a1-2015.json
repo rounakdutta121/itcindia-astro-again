@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "0 / 2 | 441 | no meta, no H2, few links | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "en-62304-2006-a1-2015",
   "path": "/en-62304-2006-a1-2015/",
   "source": "https://www.itcindia.org/en-62304-2006-a1-2015/",
@@ -33,7 +33,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "SOFTWARE DEVELOPMENT PROCESSES AND ACTIVITIES",
@@ -42,7 +43,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "SOFTWARE MAINTENANCE PROCESSES AND ACTIVITIES",
@@ -51,7 +53,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -160,7 +163,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
-  "contentHtml": "<h3 class=\"wp-block-heading\" id=\"h-medical-device-software-software-life-cycle-processes\">MEDICAL DEVICE SOFTWARE- SOFTWARE LIFE CYCLE PROCESSES</h3>\n\n<p class=\"wp-block-paragraph\">Software is regularly an indispensable piece of medical devices innovation. Building up the security and viability of a medical devices containing software requires information on what the product is expected to do and exhibit that the utilisation of software satisfies those aims without containing any inadmissible risk. This standard furnishes a system of lifecycle processes with exercises and undertakings essential for the protected plan and upkeep of medical devices software.</p>\n\n<p class=\"wp-block-paragraph\"><br>This standard gives prerequisites to every life cycle process. every lifecycle process comprises of set of exercises , with most exercises comprising of a bunch of errands .</p>\n\n<p class=\"wp-block-paragraph\"><br>As a fundamental establishment it is accepted that medical devices software is created and kept up with inside a quality management system and risk management process. The risk management process is very well addressed by the international standard ISO 14971 . Along these lines IEC 62304 utilises this benefit essentially by a regulating reference to ISO 14971. So minor extra risks the board prerequisites are required for software ,particularly in the space of ID of contributing software factors identified with risks. these necessities are summed up and caught in clause 7 as the software risk management process .&nbsp; Whether software is a contributing factor to a hazardous situation, it is determined during the hazard identification activity of the risk management process.</p>\n\n<p class=\"wp-block-paragraph\"><br>Hazardous situations that could be indirectly caused by software need to be considered when determining whether software is a contributing factor . The decision to utilise software to control risk is implemented during the risk control activity of the risk management/assessment process. The software risk assessment process required in this standard has to be embedded in&nbsp;the device risk assessment/ management process as per ISO 14971.&nbsp; The product improvement process comprises of various exercises. </p>\n\n<p class=\"wp-block-paragraph\">Since numerous episodes in the field are identified with administration or upkeep of medical devices frameworks including unseemly software updates and overhauls, the product support process is viewed as significant as the product advancement process. The software upkeep process is basically the same as the product improvement process.</p>\n\n<h3 class=\"wp-block-heading\" id=\"h-software-development-processes-and-activities\">SOFTWARE DEVELOPMENT PROCESSES AND ACTIVITIES</h3>\n\n<p class=\"wp-block-paragraph\">1 – Software development planning<br>2 – Software requirements analysis<br>3 – Software architectural design<br>4 – Software detailed design<br>5 – Software unit implementation and verification<br>6 – Software integration and integration testing<br>7 – Software user acceptance testing<br>8 – Releasing of software</p>\n\n<h3 class=\"wp-block-heading\" id=\"h-software-maintenance-processes-and-activities\">SOFTWARE MAINTENANCE PROCESSES AND ACTIVITIES</h3>\n\n<p class=\"wp-block-paragraph\">1 – Establishment software maintenance<br>2 – Problem and modification analysis<br>3 – Software architectural design<br>4 – Software detailed design<br>5 – Software unit implementation testing<br>6 – Software integration and integration testing<br>7 – Software system design<br>8 – Software release</p>",
+  "contentHtml": "<h3>MEDICAL DEVICE SOFTWARE- SOFTWARE LIFE CYCLE PROCESSES</h3>\n<p>Software is regularly an indispensable piece of medical devices innovation. Building up the security and viability of a medical devices containing software requires information on what the product is expected to do and exhibit that the utilisation of software satisfies those aims without containing any inadmissible risk. This standard furnishes a system of lifecycle processes with exercises and undertakings essential for the protected plan and upkeep of medical devices software.</p>\n<p>This standard gives prerequisites to every life cycle process. every lifecycle process comprises of set of exercises , with most exercises comprising of a bunch of errands .</p>\n<p>As a fundamental establishment it is accepted that medical devices software is created and kept up with inside a quality management system and risk management process. The risk management process is very well addressed by the international standard ISO 14971 . Along these lines IEC 62304 utilises this benefit essentially by a regulating reference to ISO 14971. So minor extra risks the board prerequisites are required for software ,particularly in the space of ID of contributing software factors identified with risks. these necessities are summed up and caught in clause 7 as the software risk management process . Whether software is a contributing factor to a hazardous situation, it is determined during the hazard identification activity of the risk management process.</p>\n<p>Hazardous situations that could be indirectly caused by software need to be considered when determining whether software is a contributing factor . The decision to utilise software to control risk is implemented during the risk control activity of the risk management/assessment process. The software risk assessment process required in this standard has to be embedded in the device risk assessment/ management process as per ISO 14971. The product improvement process comprises of various exercises.</p>\n<p>Since numerous episodes in the field are identified with administration or upkeep of medical devices frameworks including unseemly software updates and overhauls, the product support process is viewed as significant as the product advancement process. The software upkeep process is basically the same as the product improvement process.</p>\n<h3>SOFTWARE DEVELOPMENT PROCESSES AND ACTIVITIES</h3>\n<p>1 – Software development planning 2 – Software requirements analysis 3 – Software architectural design 4 – Software detailed design 5 – Software unit implementation and verification 6 – Software integration and integration testing 7 – Software user acceptance testing 8 – Releasing of software</p>\n<h3>SOFTWARE MAINTENANCE PROCESSES AND ACTIVITIES</h3>\n<p>1 – Establishment software maintenance 2 – Problem and modification analysis 3 – Software architectural design 4 – Software detailed design 5 – Software unit implementation testing 6 – Software integration and integration testing 7 – Software system design 8 – Software release</p>",
   "contentSource": "https://www.itcindia.org/en-62304-2006-a1-2015/",
   "contentImportedAt": "2026-11-29T05:46:56.808Z",
   "wpType": "page",

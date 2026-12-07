@@ -20,7 +20,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "834 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "solar-radiation-testing",
   "path": "/solar-radiation-testing/",
   "source": "https://www.itcindia.org/solar-radiation-testing/",
@@ -30,20 +30,25 @@
   "description": "Solar radiation testing in India as per MIL-STD-810H Method 505.7 & IEC 60068-2-5. Evaluate solar heat,sunlight exposure & material durability with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC India provides solar radiation testing services for products, components and materials that may be exposed to direct sunlight during outdoor use, storage or transportation. The test uses controlled simulated solar radiation to assess the effects of solar heat and light on product performance, materials and surface finishes.",
         "Solar radiation can raise the temperature of an enclosure well above the surrounding ambient temperature. Long-term exposure may also contribute to fading, cracking, warping, loss of mechanical strength, deterioration of coatings, seal damage and changes in electrical or electronic performance. Laboratory testing helps manufacturers identify these risks before equipment is released for field use."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/solar-radiation-testing/0c4da1bac452.jpg",
+          "alt": "solar-radiation-testing"
+        }
+      ]
     },
     {
       "heading": "What Is Solar Radiation Testing?",
       "paragraphs": [
         "Solar radiation testing exposes a specimen to defined solar-spectrum radiation under controlled environmental conditions. Depending on the applicable specification, the objective may be to evaluate thermal effects, photochemical or actinic effects, or both.",
-        "Products intended for outdoor or high-sunlight environments can be evaluated as part of a broader environmental qualification programme. ITC India also provides <a href=\"/environmental-testing-services/\">environmental testing services</a> for temperature, humidity, vibration, shock, dust, rain and ingress protection."
+        "Products intended for outdoor or high-sunlight environments can be evaluated as part of a broader environmental qualification programme. ITC India also provides environmental testing services for temperature, humidity, vibration, shock, dust, rain and ingress protection."
       ],
       "bullets": [],
       "tables": [],
@@ -54,7 +59,7 @@
       "paragraphs": [
         "MIL-STD-810H Method 505.7 addresses Solar Radiation (Sunshine) for equipment that may experience direct solar exposure during its service life. Testing can be used to determine whether solar loading causes unacceptable temperature rise, functional degradation or deterioration of exposed materials.",
         "Depending on the test plan and product requirement, evaluation may include operation during exposure, monitoring of critical temperatures, visual examination and functional checks before, during or after testing.",
-        "For defence and ruggedized products, solar radiation testing is often considered together with other environmental qualification tests. ITC India also supports <a href=\"/mil-std-810h-vibration-shock-testing/\">MIL-STD-810H vibration and shock testing</a> and <a href=\"/jss-55555-testing/\">JSS 55555 environmental testing</a> for relevant qualification programmes."
+        "For defence and ruggedized products, solar radiation testing is often considered together with other environmental qualification tests. ITC India also supports MIL-STD-810H vibration and shock testing and JSS 55555 environmental testing for relevant qualification programmes."
       ],
       "bullets": [],
       "tables": [],
@@ -63,7 +68,7 @@
     {
       "heading": "IEC 60068-2-5 Solar Radiation Testing",
       "paragraphs": [
-        "IEC 60068-2-5 provides methods for evaluating equipment and components under simulated solar radiation at ground level. It is part of the broader <a href=\"/iec-60068-environmental-conditioning/\">IEC 60068 environmental testing</a> series and can be used to assess thermal effects and weathering-related effects where applicable.",
+        "IEC 60068-2-5 provides methods for evaluating equipment and components under simulated solar radiation at ground level. It is part of the broader IEC 60068 environmental testing series and can be used to assess thermal effects and weathering-related effects where applicable.",
         "Manufacturers working with electrical and electronic products can combine IEC 60068-2-5 with other IEC 60068 environmental tests when the product specification calls for multiple environmental stresses."
       ],
       "bullets": [],
@@ -84,7 +89,7 @@
       "heading": "Products That May Require Solar Radiation Testing",
       "paragraphs": [
         "Solar radiation testing may be relevant for outdoor electrical and electronic equipment, defence systems, communication equipment, control panels, automotive and transport electronics, sensors, monitoring equipment, outdoor enclosures, industrial products and other equipment expected to operate or remain stored in high-sunlight environments.",
-        "Because sunlight exposure often occurs together with other environmental stresses, manufacturers may also need <a href=\"/vibration-testing/\">vibration testing</a>, <a href=\"/ip-testing-laboratory-india/\">IP testing</a> or <a href=\"/rain-test-services-india/\">rain testing</a> depending on the intended installation and product specification."
+        "Because sunlight exposure often occurs together with other environmental stresses, manufacturers may also need vibration testing, IP testing or rain testing depending on the intended installation and product specification."
       ],
       "bullets": [],
       "tables": [],
@@ -113,8 +118,15 @@
     {
       "heading": "Request a Solar Radiation Testing Quote",
       "paragraphs": [
-        "For solar radiation testing as per MIL-STD-810H Method 505.7, IEC 60068-2-5 or a customer-specific requirement, <a href=\"/inquiry/\">send ITC India your testing requirement</a> with the product details, applicable standard, test conditions and acceptance criteria. Our technical team can review the requirement and advise on the appropriate testing programme."
+        "For solar radiation testing as per MIL-STD-810H Method 505.7, IEC 60068-2-5 or a customer-specific requirement, send ITC India your testing requirement with the product details, applicable standard, test conditions and acceptance criteria. Our technical team can review the requirement and advise on the appropriate testing programme."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -126,7 +138,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which standards are commonly used for solar radiation testing?",
@@ -135,7 +148,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is solar radiation testing the same as UV testing?",
@@ -144,7 +158,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can solar radiation testing be combined with other environmental tests?",
@@ -153,19 +168,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/solar-radiation-testing/497be4957c46.webp",
-      "alt": "ITC India solar radiation testing banner with a panel under simulated sunlight per MIL-STD-810H and IEC 60068"
+      "src": "/images/migrated/solar-radiation-testing/0c4da1bac452.jpg",
+      "alt": "solar-radiation-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/solar-radiation-testing/497be4957c46.webp",
-      "alt": "ITC India solar radiation testing banner with a panel under simulated sunlight per MIL-STD-810H and IEC 60068"
+      "src": "/images/migrated/solar-radiation-testing/0c4da1bac452.jpg",
+      "alt": "solar-radiation-testing"
     }
   ],
   "relatedLinks": [
@@ -278,5 +294,6 @@
   "ogImage": "/og/solar-radiation-testing.jpg",
   "heroAlt": "Solar simulator lamps shining on an outdoor electronics sample",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>ITC India provides <strong>solar radiation testing services</strong> for products, components and materials that may be exposed to direct sunlight during outdoor use, storage or transportation. The test uses controlled simulated solar radiation to assess the effects of solar heat and light on product performance, materials and surface finishes.</p>\n<p>Solar radiation can raise the temperature of an enclosure well above the surrounding ambient temperature. Long-term exposure may also contribute to fading, cracking, warping, loss of mechanical strength, deterioration of coatings, seal damage and changes in electrical or electronic performance. Laboratory testing helps manufacturers identify these risks before equipment is released for field use.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/solar-radiation-testing/0c4da1bac452.jpg\" alt=\"solar-radiation-testing\" /><figcaption>solar-radiation-testing</figcaption></figure>\n<h2>What Is Solar Radiation Testing?</h2>\n<p>Solar radiation testing exposes a specimen to defined solar-spectrum radiation under controlled environmental conditions. Depending on the applicable specification, the objective may be to evaluate thermal effects, photochemical or actinic effects, or both.</p>\n<p>Products intended for outdoor or high-sunlight environments can be evaluated as part of a broader environmental qualification programme. ITC India also provides <a href=\"https://www.itcindia.org/environmental-testing-services/\">environmental testing services</a> for temperature, humidity, vibration, shock, dust, rain and ingress protection.</p>\n<h2>Solar Radiation Testing as per MIL-STD-810H Method 505.7</h2>\n<p><strong>MIL-STD-810H Method 505.7</strong> addresses Solar Radiation (Sunshine) for equipment that may experience direct solar exposure during its service life. Testing can be used to determine whether solar loading causes unacceptable temperature rise, functional degradation or deterioration of exposed materials.</p>\n<p>Depending on the test plan and product requirement, evaluation may include operation during exposure, monitoring of critical temperatures, visual examination and functional checks before, during or after testing.</p>\n<p>For defence and ruggedized products, solar radiation testing is often considered together with other environmental qualification tests. ITC India also supports <a href=\"https://www.itcindia.org/mil-std-810h-vibration-shock-testing/\">MIL-STD-810H vibration and shock testing</a> and <a href=\"https://www.itcindia.org/jss-55555-testing/\">JSS 55555 environmental testing</a> for relevant qualification programmes.</p>\n<h2>IEC 60068-2-5 Solar Radiation Testing</h2>\n<p><strong>IEC 60068-2-5</strong> provides methods for evaluating equipment and components under simulated solar radiation at ground level. It is part of the broader <a href=\"https://www.itcindia.org/iec-60068-environmental-conditioning/\">IEC 60068 environmental testing</a> series and can be used to assess thermal effects and weathering-related effects where applicable.</p>\n<p>Manufacturers working with electrical and electronic products can combine IEC 60068-2-5 with other IEC 60068 environmental tests when the product specification calls for multiple environmental stresses.</p>\n<h2>What Problems Can a Solar Radiation Test Identify?</h2>\n<p>A controlled solar radiation test can help reveal excessive surface or internal temperature rise, overheating of electronic components, deformation or softening of plastics, fading and discoloration, cracking or embrittlement, coating deterioration, adhesive degradation, seal and gasket damage, dimensional changes and reduced product performance.</p>\n<p>Finding these issues during design validation can support improvements in thermal management, material selection, coatings, enclosure design and component protection.</p>\n<h2>Products That May Require Solar Radiation Testing</h2>\n<p>Solar radiation testing may be relevant for outdoor electrical and electronic equipment, defence systems, communication equipment, control panels, automotive and transport electronics, sensors, monitoring equipment, outdoor enclosures, industrial products and other equipment expected to operate or remain stored in high-sunlight environments.</p>\n<p>Because sunlight exposure often occurs together with other environmental stresses, manufacturers may also need <a href=\"https://www.itcindia.org/vibration-testing/\">vibration testing</a>, <a href=\"https://www.itcindia.org/ip-testing-laboratory-india/\">IP testing</a> or <a href=\"https://www.itcindia.org/rain-test-services-india/\">rain testing</a> depending on the intended installation and product specification.</p>\n<h2>Information Required for Solar Radiation Testing</h2>\n<p>To plan the test, provide the product name and model, dimensions and weight, applicable standard and edition, required method or procedure, exposure duration or cycle, operating condition, power requirements, monitoring parameters and acceptance criteria.</p>\n<p>Customer, defence, procurement or product specifications should also be shared when they define special solar-radiation conditions or pass/fail requirements.</p>\n<h2>Why Choose ITC India?</h2>\n<p>ITC India supports manufacturers with coordinated environmental testing for electrical, electronic, industrial and defence-related products. Our technical team can review your specification and help identify the applicable solar radiation test method and related environmental tests required for the qualification programme.</p>\n<p>For products exposed to several environmental stresses during their operating life, solar radiation testing can be coordinated with temperature, humidity, vibration, shock, rain, dust and ingress-protection testing.</p>\n<h2>Request a Solar Radiation Testing Quote</h2>\n<p>For <strong>solar radiation testing as per MIL-STD-810H Method 505.7, IEC 60068-2-5</strong> or a customer-specific requirement, <a href=\"https://www.itcindia.org/inquiry/\">send ITC India your testing requirement</a> with the product details, applicable standard, test conditions and acceptance criteria. Our technical team can review the requirement and advise on the appropriate testing programme.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is the purpose of solar radiation testing?</h3>\n<p>Solar radiation testing evaluates how simulated sunlight and solar heating can affect a product’s temperature, materials, appearance, durability and functional performance.</p>\n<h3>Which standards are commonly used for solar radiation testing?</h3>\n<p>Common references include <strong>MIL-STD-810H Method 505.7</strong> and <strong>IEC 60068-2-5</strong>. The applicable method should be selected according to the product, customer, defence or procurement specification.</p>\n<h3>Is solar radiation testing the same as UV testing?</h3>\n<p>Not exactly. Solar radiation testing is intended to simulate a broader solar spectrum and associated heating effects, while UV testing typically concentrates on ultraviolet exposure and material degradation.</p>\n<h3>Can solar radiation testing be combined with other environmental tests?</h3>\n<p>Yes. Depending on the qualification requirement, solar radiation testing may be part of a programme that also includes temperature, humidity, vibration, shock, dust, rain and ingress-protection testing.</p>"
 }

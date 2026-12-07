@@ -12,8 +12,8 @@
     "/images/page-sections/calibration-of-lux-meter-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "0 / 2 | 225 | thin | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "calibration-of-lux-meter",
   "path": "/calibration-of-lux-meter/",
   "source": "https://www.itcindia.org/calibration-of-lux-meter/",
@@ -38,7 +38,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Why ITC?",
@@ -47,7 +48,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -62,5 +64,6 @@
   "wpType": "post",
   "datePublished": "2017-10-24T09:42:27+00:00",
   "dateModified": "2017-10-25T10:30:29+00:00",
-  "heroAlt": "Lux meter calibration on an optical bench – Calibration of Lux Meter"
+  "heroAlt": "Lux meter calibration on an optical bench – Calibration of Lux Meter",
+  "contentHtml": "<h2>Why light or Lux meter?</h2>\n<p><strong>Illuminance meter or Lux meter is used to measure the amount of light. It can be digital or analog. It consists of a silicon or selenium detector, an amplifier and a display screen. It is demanded in industries like photography, health and safety, lightning industries to measure the luminance level inside and outside the workplace, so that the required level can be achieved. This can greatly reduce the energy burden of the building by remarkably increasing the coherence of its lighting system. It is therefore nominated to use light meters in lighting systems, especially in rooms where one cannot expect users to pay attention to manually switching off the lights.</strong></p>\n<h3>Why calibrate a Lux meter?</h3>\n<p><strong>It needs to be calibrated to ensure that it reads accurate and consistence. It should be calibrated after a defined period to ensure that it has not being drifted from reference. The two factors that need to be calibrated are luminance and spectral responsibilities.</strong></p>\n<h3>Why ITC?</h3>\n<p><strong>ITC is a photometric calibration lab which owns a number of reference detectors which are traceable to International standard systems of units. We have a team of trained technical experts. We offer calibration services at affordable costs.</strong></p>"
 }

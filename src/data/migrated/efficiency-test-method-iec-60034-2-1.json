@@ -12,8 +12,8 @@
     "/images/page-sections/efficiency-test-method-iec-60034-2-1-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "0 / 1 | 285 | thin | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "efficiency-test-method-iec-60034-2-1",
   "path": "/efficiency-test-method-iec-60034-2-1/",
   "source": "https://www.itcindia.org/efficiency-test-method-iec-60034-2-1/",
@@ -23,7 +23,16 @@
   "description": "Efficiency test method  IEC 60034-2-1 / IS 15999 (Part 2/Sec 1) Rotating Electric Machine: IEC 60034 is introducing to establish methods of determining",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
+      "paragraphs": [
+        "Efficiency Test Method IEC 60034-2-1"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Efficiency test method IEC 60034-2-1 / IS 15999 (Part 2/Sec 1)",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
@@ -32,35 +41,19 @@
     {
       "heading": "Applicable to:",
       "paragraphs": [
-        "Rotating Electric Machine: IEC 60034 is introducing to establish methods of determining efficiencies from tests and also to specify methods of obtaining specific losses.",
-        "C. Machine"
+        "Rotating Electric Machine: IEC 60034 is introducing to establish methods of determining efficiencies from tests and also to specify methods of obtaining specific losses."
       ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "C. Machine"
-      ]
-    },
-    {
-      "heading": "C. Synchronous",
-      "paragraphs": [],
       "bullets": [
+        "C. Machine",
+        "C. Synchronous",
         "Induction Machine (All Size in scope IEC 60034)",
         "Rotary Converters",
         "AC Commutator Motors",
         "Single Phase Induction Motor"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Determination of loss components must be performed in the following order",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
       "images": [],
-      "level": 4
+      "level": 3
     },
     {
       "heading": "Why high efficient Motors?",
@@ -71,7 +64,8 @@
         "Reduce harmful greenhouse gases"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Order of tests IEC 60034-2-1",
@@ -142,21 +136,12 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/efficiency-test-method-iec-60034-2-1/83e2d357a1ff.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/efficiency-test-method-iec-60034-2-1/83e2d357a1ff.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "IEC 60034-2-1 / IS 15999 Motor Efficiency Test | ITC India",
   "metaDescription": "IEC 60034-2-1 / IS 15999 (Part 2/Sec 1) methods for determining losses and efficiency of rotating electrical machines. Motor testing at ITC India.",
@@ -167,5 +152,6 @@
   "wpType": "post",
   "datePublished": "2019-07-04T07:29:59+00:00",
   "ogImage": "/wp-content/uploads/2019/07/Efficiency-Test-Method-IEC-60034-2-1.webp",
-  "heroAlt": "Electric motor test on a dynamometer – Efficiency Test Method IEC 60034-2-1"
+  "heroAlt": "Electric motor test on a dynamometer – Efficiency Test Method IEC 60034-2-1",
+  "contentHtml": "<p>Efficiency Test Method IEC 60034-2-1</p>\n<h2>Efficiency test method IEC 60034-2-1 / IS 15999 (Part 2/Sec 1)</h2>\n<h3>Applicable to:</h3>\n<p><strong><b>Rotating Electric Machine: IEC 60034 is introducing to establish methods of determining efficiencies from tests and also to specify methods of obtaining specific losses.</b></strong></p>\n<ol><li><strong>C. Machine</strong></li><li><strong>C. Synchronous</strong></li><li><strong>Induction Machine (All Size in scope IEC 60034)</strong></li><li><strong>Rotary Converters</strong></li><li><strong>AC Commutator Motors</strong></li><li><strong>Single Phase Induction Motor</strong></li></ol>\n<h3>Why high efficient Motors?</h3>\n<ul><li><strong>Save energy</strong></li><li><strong>Reduce operation cost</strong></li><li><strong>Reduce harmful greenhouse gases</strong></li></ul>\n<h3>Order of tests IEC 60034-2-1</h3>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong><b>Step No. </b></strong></td>\n<td><strong><b>Description</b></strong></td>\n</tr>\n<tr>\n<td>1</td>\n<td>First stator winding resistance measurement at ambient temperature</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Remove accessible drive end sealing elements (without dismantling the motor)</td>\n</tr>\n<tr>\n<td>3</td>\n<td>Clause 6.4.4.1 &nbsp;Rated load temperature test</td>\n</tr>\n<tr>\n<td>4</td>\n<td>Second stator winding resistance measurement (immediately after 6.4.4.1)</td>\n</tr>\n<tr>\n<td>5</td>\n<td>Clause 6.4.4.2 and 6.4.5.3 &nbsp;Load curve test with torque measurement (immediately after 6.4.4.1)</td>\n</tr>\n<tr>\n<td>6</td>\n<td>Third stator winding resistance measurement (immediately after 6.4.4.2 and 6.4.5.3)</td>\n</tr>\n<tr>\n<td>7</td>\n<td>Clause 6.4.2 &nbsp;No load test (immediately after third stator winding resistance measurement)</td>\n</tr>\n<tr>\n<td>8</td>\n<td>Fourth stator winding resistance measurement (immediately after 6.4.2)</td>\n</tr>\n<tr>\n<td colspan=\"2\">\n<h4><strong><b>Determination of loss components must be performed in the following order</b></strong></h4>\n</td>\n</tr>\n<tr>\n<td>9</td>\n<td>Clause 8.2.2.3 Constant losses (8.2.2.3.1, 8.2.2.3.2 and 8.2.2.3.3)<p></p>\n<p>Constant losses to Clause 8.2.2.3.1</p>\n<p>(Friction and windage losses: 8.2.2.3.2)</p>\n<p>(Iron losses: 8.2.2.3.3)</p></td>\n</tr>\n<tr>\n<td>10</td>\n<td>Clause 8.2.2.4 Load losses (8.2.2.4.1.2 and 8.2.2.4.1.3)<p></p>\n<p>Load losses to Clause 8.2.2.4.1:</p>\n<p>(Stator and rotor winding losses</p>\n<p>s, including temp. correction)</p>\n<p>(8.2.2.4.1.2 and 8.2.2.4.1.3)</p></td>\n</tr>\n<tr>\n<td>11</td>\n<td>Clause 8.2.2.5 Additional load losses (8.2.2.5.1 From a load test with torque measurement)<p></p>\n<p>Additional load losses to Clause 8.2.2.5.1</p>\n<p>(Residual losses)</p></td>\n</tr>\n<tr>\n<td>12</td>\n<td>Clause&nbsp;8.2.2.2 &nbsp;Calculate total losses</td>\n</tr>\n<tr>\n<td>13</td>\n<td>Clause 8.2.2.1 Calculate the efficiency</td>\n</tr>\n</tbody>\n</table></div>"
 }

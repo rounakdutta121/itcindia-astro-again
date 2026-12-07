@@ -22,7 +22,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "1013 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-61010-2-101-testing-services",
   "path": "/iec-61010-2-101-testing-services/",
   "source": "https://www.itcindia.org/iec-61010-2-101-testing-services/",
@@ -32,15 +32,20 @@
   "description": "IEC 61010-2-101 testing in India for in vitro diagnostic medical equipment. Evaluate electrical, mechanical and thermal safety of IVD equipment with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "In vitro diagnostic medical equipment is used to examine specimens obtained from the human body and can combine electrical circuits, motors, heaters, optical systems, fluid-handling components and software-controlled functions. Because this equipment is used in medical and laboratory environments, appropriate safety evaluation is essential to reduce electrical, mechanical, thermal and other foreseeable hazards.",
         "ITC India provides IEC 61010-2-101 testing in India for manufacturers and developers of in vitro diagnostic medical equipment. The standard contains particular safety requirements for IVD equipment and is applied together with the general laboratory-equipment safety requirements of IEC 61010-1.",
-        "Manufacturers should therefore also review ITC India’s <a href=\"/iec-61010-1-testing/\">IEC 61010-1 safety testing services</a> when planning a complete IVD equipment compliance programme."
+        "Manufacturers should therefore also review ITC India’s IEC 61010-1 safety testing services when planning a complete IVD equipment compliance programme."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-61010-2-101-testing-services/bc602492a831.jpg",
+          "alt": "iec-61010-2-101-testing-services"
+        }
+      ]
     },
     {
       "heading": "What Does IEC 61010-2-101 Cover?",
@@ -49,7 +54,7 @@
         "IVD equipment is generally used to examine specimens such as blood, tissue or other materials derived from the human body to obtain information relevant to diagnosis, monitoring or medical decision-making.",
         "Depending on design and intended use, applicable equipment can include:",
         "The correct applicable standards should be identified from the equipment’s intended use, construction and functions before formal testing.",
-        "Manufacturers working with multiple laboratory-equipment categories can also review ITC India’s broader <a href=\"/iec-61010-testing-lab/\">IEC 61010 Testing Laboratory services</a>."
+        "Manufacturers working with multiple laboratory-equipment categories can also review ITC India’s broader IEC 61010 Testing Laboratory services."
       ],
       "bullets": [
         "Automated laboratory analysers",
@@ -66,17 +71,10 @@
     {
       "heading": "Major IEC 61010-2-101 Safety Evaluations",
       "paragraphs": [
-        "The actual test programme depends on the equipment design, electrical rating, specimen-handling system, moving parts, heating functions and intended operating environment."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Typical safety evaluations may include",
-      "paragraphs": [
+        "The actual test programme depends on the equipment design, electrical rating, specimen-handling system, moving parts, heating functions and intended operating environment.",
+        "Typical safety evaluations may include:",
         "Testing helps identify safety-related design issues before certification or commercial production.",
-        "For broader product electrical-safety evaluations, manufacturers can also review ITC India’s <a href=\"/electrical-safety-testing-for-medical-device/\">Electrical Safety Testing for Medical Devices</a> services."
+        "For broader product electrical-safety evaluations, manufacturers can also review ITC India’s Electrical Safety Testing for Medical Devices services."
       ],
       "bullets": [
         "Marking and accompanying documentation",
@@ -129,7 +127,7 @@
       "paragraphs": [
         "IEC 61010-2-101 primarily covers product safety. IVD analysers containing processors, sensors, switching power supplies, motors and digital communication circuits may also require separate electromagnetic compatibility testing.",
         "Applicable EMC requirements for relevant measurement, control and laboratory equipment are addressed through the IEC 61326 series.",
-        "Manufacturers can therefore combine safety assessment with ITC India’s <a href=\"/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/\">IEC 61326 EMC testing services</a> when electromagnetic compatibility requirements apply to the product."
+        "Manufacturers can therefore combine safety assessment with ITC India’s IEC 61326 EMC testing services when electromagnetic compatibility requirements apply to the product."
       ],
       "bullets": [],
       "tables": [],
@@ -139,7 +137,7 @@
       "heading": "Software-Controlled IVD Equipment",
       "paragraphs": [
         "Modern IVD systems often use embedded software to control measurement processes, alarms, calculations, user interfaces and data handling.",
-        "Where software forms part of a medical device or contributes to safety-related functions, additional software lifecycle requirements may also need to be considered. Manufacturers developing software-controlled IVD products can review ITC India’s <a href=\"/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software testing</a> services.",
+        "Where software forms part of a medical device or contributes to safety-related functions, additional software lifecycle requirements may also need to be considered. Manufacturers developing software-controlled IVD products can review ITC India’s IEC 62304 medical device software testing services.",
         "Software requirements do not replace IEC 61010 electrical and equipment-safety testing; they form part of the wider compliance programme where applicable."
       ],
       "bullets": [],
@@ -160,8 +158,15 @@
       "heading": "IEC 61010-2-101 Testing with ITC India",
       "paragraphs": [
         "ITC India supports manufacturers with safety evaluation of IVD and laboratory equipment against applicable IEC 61010 requirements. Early testing can help identify problems involving electrical insulation, earthing, temperature, fluid systems, moving components and protective devices before final certification.",
-        "For IEC 61010-2-101 IVD equipment testing in India, submit your product specifications, intended use and technical documentation through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>."
+        "For IEC 61010-2-101 IVD equipment testing in India, submit your product specifications, intended use and technical documentation through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -173,7 +178,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IEC 61010-1 also required?",
@@ -182,7 +188,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Which products can require IEC 61010-2-101 testing?",
@@ -191,7 +198,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does IEC 61010-2-101 include EMC testing?",
@@ -200,7 +208,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IEC 60601-1 applicable to IVD equipment?",
@@ -209,7 +218,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can ITC India test IVD medical equipment?",
@@ -218,19 +228,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-61010-2-101-testing-services/1bf16f0d6e2e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61010-2-101-testing-services/bc602492a831.jpg",
+      "alt": "iec-61010-2-101-testing-services"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-61010-2-101-testing-services/1bf16f0d6e2e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61010-2-101-testing-services/bc602492a831.jpg",
+      "alt": "iec-61010-2-101-testing-services"
     }
   ],
   "relatedLinks": [
@@ -341,5 +352,6 @@
   "datePublished": "2026-07-09T09:50:21+00:00",
   "dateModified": "2026-10-14T04:24:34+00:00",
   "ogImage": "/wp-content/uploads/2026/10/IEC-61010-2-101-IVD-Testing-Guide-1024x578.webp",
-  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-101 Testing for In Vitro Diagnostic (IVD) Equipment"
+  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-101 Testing for In Vitro Diagnostic (IVD) Equipment",
+  "contentHtml": "<p>In vitro diagnostic medical equipment is used to examine specimens obtained from the human body and can combine electrical circuits, motors, heaters, optical systems, fluid-handling components and software-controlled functions. Because this equipment is used in medical and laboratory environments, appropriate safety evaluation is essential to reduce electrical, mechanical, thermal and other foreseeable hazards.</p>\n<p>ITC India provides <strong>IEC 61010-2-101 testing in India</strong> for manufacturers and developers of in vitro diagnostic medical equipment. The standard contains particular safety requirements for IVD equipment and is applied together with the general laboratory-equipment safety requirements of IEC 61010-1.</p>\n<p>Manufacturers should therefore also review ITC India’s <a href=\"https://www.itcindia.org/iec-61010-1-testing/\">IEC 61010-1 safety testing services</a> when planning a complete IVD equipment compliance programme.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-61010-2-101-testing-services/bc602492a831.jpg\" alt=\"iec-61010-2-101-testing-services\" /><figcaption>iec-61010-2-101-testing-services</figcaption></figure>\n<h2>What Does IEC 61010-2-101 Cover?</h2>\n<p>IEC 61010-2-101 applies to electrical equipment intended for <strong>in vitro diagnostic medical purposes</strong>, including equipment intended for self-testing.</p>\n<p>IVD equipment is generally used to examine specimens such as blood, tissue or other materials derived from the human body to obtain information relevant to diagnosis, monitoring or medical decision-making.</p>\n<p>Depending on design and intended use, applicable equipment can include:</p>\n<ul><li><strong>Automated laboratory analysers</strong></li><li><strong>Clinical diagnostic analysers</strong></li><li><strong>Specimen-processing equipment</strong></li><li><strong>IVD measurement systems</strong></li><li><strong>Diagnostic laboratory instruments</strong></li><li><strong>Self-test IVD equipment</strong></li><li><strong>Other electrically operated equipment intended specifically for in vitro diagnostic purposes</strong></li></ul>\n<p>The correct applicable standards should be identified from the equipment’s intended use, construction and functions before formal testing.</p>\n<p>Manufacturers working with multiple laboratory-equipment categories can also review ITC India’s broader <a href=\"https://www.itcindia.org/iec-61010-testing-lab/\">IEC 61010 Testing Laboratory services</a>.</p>\n<h2>Major IEC 61010-2-101 Safety Evaluations</h2>\n<p>The actual test programme depends on the equipment design, electrical rating, specimen-handling system, moving parts, heating functions and intended operating environment.</p>\n<p>Typical safety evaluations may include:</p>\n<ul><li><strong>Marking and accompanying documentation</strong></li><li><strong>Protection against electric shock</strong></li><li><strong>Accessibility of hazardous live parts</strong></li><li><strong>Protective earthing and bonding</strong></li><li><strong>Dielectric strength</strong></li><li><strong>Creepage and clearance distances</strong></li><li><strong>Temperature-rise evaluation</strong></li><li><strong>Protection against excessive heat</strong></li><li><strong>Mechanical strength and stability</strong></li><li><strong>Protection against moving parts</strong></li><li><strong>Protection against spread of fire</strong></li><li><strong>Abnormal and single-fault conditions</strong></li><li><strong>Fluid-related hazards</strong></li><li><strong>Components and protective devices</strong></li><li><strong>Safety interlocks</strong></li><li><strong>Cleaning and decontamination considerations</strong></li><li><strong>Biological-hazard markings and instructions</strong></li><li><strong>Evaluation of foreseeable misuse</strong></li></ul>\n<p>Testing helps identify safety-related design issues before certification or commercial production.</p>\n<p>For broader product electrical-safety evaluations, manufacturers can also review ITC India’s <a href=\"https://www.itcindia.org/electrical-safety-testing-for-medical-device/\">Electrical Safety Testing for Medical Devices</a> services.</p>\n<h2>IEC 61010-2-101 and IEC 61010-1</h2>\n<p>IEC 61010-2-101 is a particular product standard and should not normally be used independently.</p>\n<p>IEC 61010-1 establishes the general safety requirements for electrical measurement, control and laboratory equipment. IEC 61010-2-101 modifies or supplements those requirements for equipment intended for IVD medical purposes.</p>\n<p>The applicable requirements from both standards therefore need to be considered when establishing the test plan.</p>\n<p>It is also important not to automatically apply IEC 60601-1 simply because a product is used in healthcare. Medical electrical equipment and in vitro diagnostic laboratory equipment can fall under different safety-standard frameworks. Product classification and intended use should be confirmed before formal compliance testing begins.</p>\n<h2>Biological and Specimen-Handling Considerations</h2>\n<p>IVD equipment may handle human-derived specimens and other potentially hazardous materials. Product design and instructions should therefore address relevant risks associated with specimen loading, fluid leakage, contamination and cleaning.</p>\n<p>Depending on the equipment, evaluation can include accessible areas, sample containers, waste systems, fluid pathways, protective covers and instructions relating to biological hazards.</p>\n<p>Manufacturers should clearly describe intended specimens, reagents, consumables, cleaning procedures and operator interactions when submitting equipment for safety evaluation.</p>\n<h2>IEC 61010-2-101 and EMC Testing</h2>\n<p>IEC 61010-2-101 primarily covers product safety. IVD analysers containing processors, sensors, switching power supplies, motors and digital communication circuits may also require separate electromagnetic compatibility testing.</p>\n<p>Applicable EMC requirements for relevant measurement, control and laboratory equipment are addressed through the IEC 61326 series.</p>\n<p>Manufacturers can therefore combine safety assessment with ITC India’s <a href=\"https://www.itcindia.org/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/\">IEC 61326 EMC testing services</a> when electromagnetic compatibility requirements apply to the product.</p>\n<h2>Software-Controlled IVD Equipment</h2>\n<p>Modern IVD systems often use embedded software to control measurement processes, alarms, calculations, user interfaces and data handling.</p>\n<p>Where software forms part of a medical device or contributes to safety-related functions, additional software lifecycle requirements may also need to be considered. Manufacturers developing software-controlled IVD products can review ITC India’s <a href=\"https://www.itcindia.org/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software testing</a> services.</p>\n<p>Software requirements do not replace IEC 61010 electrical and equipment-safety testing; they form part of the wider compliance programme where applicable.</p>\n<h2>Documents Required for IEC 61010-2-101 Testing</h2>\n<p>Manufacturers should provide sufficient technical information to establish the correct test scope. Useful documentation includes product specifications, intended-use description, rated voltage and frequency, circuit diagrams, critical component lists, insulation details, mechanical drawings, specimen-handling details, safety interlocks, product labels and user instructions.</p>\n<p>Information about reagents, consumables, cleaning methods and software-controlled safety functions may also be relevant.</p>\n<h2>IEC 61010-2-101 Testing with ITC India</h2>\n<p>ITC India supports manufacturers with safety evaluation of IVD and laboratory equipment against applicable IEC 61010 requirements. Early testing can help identify problems involving electrical insulation, earthing, temperature, fluid systems, moving components and protective devices before final certification.</p>\n<p>For <strong>IEC 61010-2-101 IVD equipment testing in India</strong>, submit your product specifications, intended use and technical documentation through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is IEC 61010-2-101?</h3>\n<p>IEC 61010-2-101 specifies particular safety requirements for electrical equipment intended for in vitro diagnostic medical purposes, including self-test IVD equipment.</p>\n<h3>Is IEC 61010-1 also required?</h3>\n<p>Yes. IEC 61010-2-101 is intended to be used together with IEC 61010-1, which provides the general safety requirements for measurement, control and laboratory equipment.</p>\n<h3>Which products can require IEC 61010-2-101 testing?</h3>\n<p>Relevant products can include automated IVD analysers, diagnostic laboratory instruments, specimen-processing systems and self-test IVD equipment within the standard’s scope.</p>\n<h3>Does IEC 61010-2-101 include EMC testing?</h3>\n<p>No. IEC 61010-2-101 primarily addresses equipment safety. Applicable EMC requirements may need separate evaluation under the IEC 61326 series.</p>\n<h3>Is IEC 60601-1 applicable to IVD equipment?</h3>\n<p>Not automatically. IEC 61010-2-101 specifically addresses IVD medical equipment. The applicable safety-standard framework should be determined from the product’s intended use and construction.</p>\n<h3>Can ITC India test IVD medical equipment?</h3>\n<p>ITC India supports safety testing of applicable in vitro diagnostic equipment against IEC 61010 requirements. The final testing scope depends on the equipment design, functions, intended use and destination-market requirements.</p>"
 }

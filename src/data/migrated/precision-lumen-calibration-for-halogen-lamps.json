@@ -4,8 +4,59 @@
   "ok": false,
   "seoOnly": true,
   "source": "https://www.itcindia.org/precision-lumen-calibration-for-halogen-lamps/",
-  "sections": [],
-  "images": [],
+  "sections": [
+    {
+      "heading": "",
+      "paragraphs": [
+        "Calibrating the luminous flux of a halogen lamp requires precision and consistency. Proper calibration ensures accurate light measurements, essential for photometry, research, and industrial applications. Below is a structured guide to achieving reliable lumen calibration.",
+        "🔧 Essential Calibration Equipment",
+        "To ensure accurate results, gather the following:",
+        "🔬 Calibration Methods",
+        "🟢 Method 1: Integrating Sphere (Most Precise)",
+        "Why? Provides the most accurate lumen measurements by capturing light from all angles.",
+        "Steps: 🔹 Warm-Up Period – Operate the halogen lamp for 15–20 minutes to stabilize output. 🔹Precise Placement – Mount the lamp correctly inside the sphere. 🔹 Power Regulation – Maintain a constant voltage using a high-precision power supply. 🔹 Measurement – The photometer inside the sphere records total luminous flux. 🔹 Verification – Cross-check readings with a standard calibration lamp.",
+        "🟡Method 2: Distance-Based Lux Measurement (Alternative)",
+        "Why? A practical method when an integrating sphere is unavailable.",
+        "Steps: 🔹 Dark Room Setup – Eliminate external light interference. 🔹 Position the Lux Meter – Place at a fixed distance (e.g., 1 meter). 🔹 Measure Illuminance (Lux) – Record the lux reading. 🔹 Convert to Lumens – Use the inverse square law:",
+        "Lumens=Lux×4πr2\\text{Lumens} = \\text{Lux} \\times 4\\pi r^2Lumens=Lux×4πr2",
+        "(where rrr is the measurement distance in meters)",
+        "🔹 Adjust for Accuracy – Consider environmental factors, temperature, and spectral response.",
+        "✔ Best For: Quick field tests, lighting inspections, and practical assessments.",
+        "Need Professional Calibration Services?",
+        "Email: info@itcindia.org Call: +91 9316473033",
+        "Get expert assistance for accurate and certified calibration today! 🚀"
+      ],
+      "bullets": [
+        "✅ Reference Standard Lamp – NIST-traceable for accuracy",
+        "✅ Integrating Sphere – Measures total luminous flux",
+        "✅ Photometer/Spectroradiometer – Analyzes intensity and spectrum",
+        "✅ Regulated DC Power Supply – Ensures stable voltage and current",
+        "✅ Lux Meter – For alternative field measurements",
+        "✅ Temperature-Controlled Environment – Minimizes filament fluctuations"
+      ],
+      "tables": [],
+      "images": [
+        {
+          "src": "/images/migrated/precision-lumen-calibration-for-halogen-lamps/746a3005428a.jpg",
+          "alt": "precision-lumen-calibration-for-halogen-lamps"
+        },
+        {
+          "src": "/images/migrated/precision-lumen-calibration-for-halogen-lamps/73b86ef791f2.jpg",
+          "alt": "precision-lumen-calibration-for-halogen-lamps"
+        }
+      ]
+    }
+  ],
+  "images": [
+    {
+      "src": "/images/migrated/precision-lumen-calibration-for-halogen-lamps/746a3005428a.jpg",
+      "alt": "precision-lumen-calibration-for-halogen-lamps"
+    },
+    {
+      "src": "/images/migrated/precision-lumen-calibration-for-halogen-lamps/73b86ef791f2.jpg",
+      "alt": "precision-lumen-calibration-for-halogen-lamps"
+    }
+  ],
   "hero": null,
   "seoTitle": "Lumen Calibration for Halogen Lamps | ITC India",
   "metaDescription": "Precision lumen (luminous flux) calibration of halogen reference lamps in an integrating sphere, with traceable certificates from ITC India.",
@@ -14,12 +65,23 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "IMPORT FROM WORDPRESS – page missing on staging (\"Coming soon\").",
-  "contentHtml": "<p class=\"wp-block-paragraph\">Calibrating the luminous flux of a <strong>halogen lamp</strong> requires precision and consistency. Proper calibration ensures accurate light measurements, essential for photometry, research, and industrial applications. Below is a structured guide to achieving reliable lumen calibration.</p>\n\n<figure class=\"wp-block-image size-large is-resized\"><a href=\"/wp-content/uploads/2025/04/halogen.webp\"><img decoding=\"async\" src=\"/wp-content/uploads/2025/04/halogen.webp\" alt=\"Clear halogen capsule lamp with coiled filament and bi-pin base, the type used in precision lumen calibration\" class=\"wp-image-6416\" width=\"265\" height=\"176\" srcset=\"/wp-content/uploads/2025/04/halogen.webp 967w, /wp-content/uploads/2025/04/halogen-300x200.webp 300w, /wp-content/uploads/2025/04/halogen-768x512.webp 768w, /wp-content/uploads/2025/04/halogen-380x254.webp 380w, /wp-content/uploads/2025/04/halogen-272x182.webp 272w\" sizes=\"(max-width: 265px) 100vw, 265px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><strong>🔧</strong><strong> Essential Calibration Equipment</strong></p>\n\n<p class=\"wp-block-paragraph\">To ensure accurate results, gather the following:</p>\n\n<ul class=\"wp-block-list\"><li>✅ <strong>Reference Standard Lamp</strong> – NIST-traceable for accuracy</li><li>✅ <strong>Integrating Sphere</strong> – Measures total luminous flux</li><li>✅ <strong>Photometer/Spectroradiometer</strong> – Analyzes intensity and spectrum</li><li>✅ <strong>Regulated DC Power Supply</strong> – Ensures stable voltage and current</li><li>✅ <strong>Lux Meter</strong> – For alternative field measurements</li><li>✅ <strong>Temperature-Controlled Environment</strong> – Minimizes filament fluctuations</li></ul>\n\n<p class=\"wp-block-paragraph\"><strong>🔬</strong><strong> Calibration Methods</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>🟢</strong><strong> Method 1: Integrating Sphere (Most Precise)</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Why?</strong> Provides the most accurate lumen measurements by capturing light from all angles.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Steps:</strong><br>🔹 <strong>Warm-Up Period</strong> – Operate the halogen lamp for 15–20 minutes to stabilize output.<br>🔹<strong>Precise Placement</strong> – Mount the lamp correctly inside the sphere.<br>🔹 <strong>Power Regulation</strong> – Maintain a <strong>constant</strong> voltage using a high-precision power supply.<br>🔹 <strong>Measurement</strong> – The photometer inside the sphere records total luminous flux.<br>🔹 <strong>Verification</strong> – Cross-check readings with a <strong>standard calibration lamp</strong>.</p>\n\n<figure class=\"wp-block-image size-large is-resized\"><a href=\"/wp-content/uploads/2025/04/Picture3.jpg\"><img decoding=\"async\" src=\"/wp-content/uploads/2025/04/Picture3-1024x682.jpg\" alt=\"Halogen lamp powered by a bench supply set to 12.0 V and 0.50 A during precision lumen calibration\" class=\"wp-image-6417\" width=\"329\" height=\"219\" srcset=\"/wp-content/uploads/2025/04/Picture3-1024x682.jpg 1024w, /wp-content/uploads/2025/04/Picture3-300x200.jpg 300w, /wp-content/uploads/2025/04/Picture3-768x512.jpg 768w, /wp-content/uploads/2025/04/Picture3-380x254.jpg 380w, /wp-content/uploads/2025/04/Picture3-272x182.jpg 272w, /wp-content/uploads/2025/04/Picture3.jpg 1121w\" sizes=\"(max-width: 329px) 100vw, 329px\"></a></figure>\n\n<p class=\"wp-block-paragraph\"><strong>🟡</strong><strong>Method 2: Distance-Based Lux Measurement (Alternative)</strong></p>\n\n<p class=\"wp-block-paragraph\"><strong>Why?</strong> A practical method when an integrating sphere is unavailable.</p>\n\n<p class=\"wp-block-paragraph\"><strong>Steps:</strong><br>🔹 <strong>Dark Room Setup</strong> – Eliminate external light interference.<br>🔹 <strong>Position the Lux Meter</strong> – Place at a <strong>fixed distance</strong> (e.g., 1 meter).<br>🔹 <strong>Measure Illuminance (Lux)</strong> – Record the lux reading.<br>🔹 <strong>Convert to Lumens</strong> – Use the inverse square law:</p>\n\n<p class=\"wp-block-paragraph\">Lumens=Lux×4πr2\\text{Lumens} = \\text{Lux} \\times 4\\pi r^2Lumens=Lux×4πr2</p>\n\n<p class=\"wp-block-paragraph\"><em>(where rrr is the measurement distance in meters)</em></p>\n\n<p class=\"wp-block-paragraph\">🔹 <strong>Adjust for Accuracy</strong> – Consider environmental factors, temperature, and spectral response.</p>\n\n<p class=\"wp-block-paragraph\">✔ <strong>Best For:</strong> Quick field tests, lighting inspections, and practical assessments.</p>\n\n<p class=\"wp-block-paragraph\"><strong>📞</strong><strong> Need Professional Calibration Services?</strong></p>\n\n<p class=\"wp-block-paragraph\">📧 <strong>Email:</strong> info@itcindia.org<br>📞 <strong>Call:</strong> +91 9316473033</p>\n\n<p class=\"wp-block-paragraph\">Get expert assistance for accurate and certified calibration today! 🚀</p>",
+  "contentHtml": "<p>Calibrating the luminous flux of a <strong>halogen lamp</strong> requires precision and consistency. Proper calibration ensures accurate light measurements, essential for photometry, research, and industrial applications. Below is a structured guide to achieving reliable lumen calibration.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/precision-lumen-calibration-for-halogen-lamps/746a3005428a.jpg\" alt=\"precision-lumen-calibration-for-halogen-lamps\" /><figcaption>precision-lumen-calibration-for-halogen-lamps</figcaption></figure>\n<p><strong>🔧</strong><strong> Essential Calibration Equipment</strong></p>\n<p>To ensure accurate results, gather the following:</p>\n<ul><li>✅ <strong>Reference Standard Lamp</strong> – NIST-traceable for accuracy</li><li>✅ <strong>Integrating Sphere</strong> – Measures total luminous flux</li><li>✅ <strong>Photometer/Spectroradiometer</strong> – Analyzes intensity and spectrum</li><li>✅ <strong>Regulated DC Power Supply</strong> – Ensures stable voltage and current</li><li>✅ <strong>Lux Meter</strong> – For alternative field measurements</li><li>✅ <strong>Temperature-Controlled Environment</strong> – Minimizes filament fluctuations</li></ul>\n<p><strong>🔬</strong><strong> Calibration Methods</strong></p>\n<p><strong>🟢</strong><strong> Method 1: Integrating Sphere (Most Precise)</strong></p>\n<p><strong>Why?</strong> Provides the most accurate lumen measurements by capturing light from all angles.</p>\n<p><strong>Steps:</strong> 🔹 <strong>Warm-Up Period</strong> – Operate the halogen lamp for 15–20 minutes to stabilize output. 🔹<strong>Precise Placement</strong> – Mount the lamp correctly inside the sphere. 🔹 <strong>Power Regulation</strong> – Maintain a <strong>constant</strong> voltage using a high-precision power supply. 🔹 <strong>Measurement</strong> – The photometer inside the sphere records total luminous flux. 🔹 <strong>Verification</strong> – Cross-check readings with a <strong>standard calibration lamp</strong>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/precision-lumen-calibration-for-halogen-lamps/73b86ef791f2.jpg\" alt=\"precision-lumen-calibration-for-halogen-lamps\" /><figcaption>precision-lumen-calibration-for-halogen-lamps</figcaption></figure>\n<p><strong>🟡</strong><strong>Method 2: Distance-Based Lux Measurement (Alternative)</strong></p>\n<p><strong>Why?</strong> A practical method when an integrating sphere is unavailable.</p>\n<p><strong>Steps:</strong> 🔹 <strong>Dark Room Setup</strong> – Eliminate external light interference. 🔹 <strong>Position the Lux Meter</strong> – Place at a <strong>fixed distance</strong> (e.g., 1 meter). 🔹 <strong>Measure Illuminance (Lux)</strong> – Record the lux reading. 🔹 <strong>Convert to Lumens</strong> – Use the inverse square law:</p>\n<p>Lumens=Lux×4πr2\\text{Lumens} = \\text{Lux} \\times 4\\pi r^2Lumens=Lux×4πr2</p>\n<p><em>(where rrr is the measurement distance in meters)</em></p>\n<p>🔹 <strong>Adjust for Accuracy</strong> – Consider environmental factors, temperature, and spectral response.</p>\n<p>✔ <strong>Best For:</strong> Quick field tests, lighting inspections, and practical assessments.</p>\n<p><strong></strong><strong> Need Professional Calibration Services?</strong></p>\n<p><strong>Email:</strong> info@itcindia.org <strong>Call:</strong> +91 9316473033</p>\n<p>Get expert assistance for accurate and certified calibration today! 🚀</p>",
   "contentSource": "https://www.itcindia.org/precision-lumen-calibration-for-halogen-lamps/",
   "contentImportedAt": "2026-11-29T05:46:49.045Z",
   "wpType": "post",
   "datePublished": "2025-04-15T04:44:47+00:00",
   "dateModified": "2025-04-15T04:48:00+00:00",
   "ogImage": "/wp-content/uploads/2025/04/halogen.webp",
-  "heroAlt": "Standard lamp calibration with an integrating sphere – Precision Lumen Calibration for Halogen Lamps"
+  "heroAlt": "Standard lamp calibration with an integrating sphere – Precision Lumen Calibration for Halogen Lamps",
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/precision-lumen-calibration-for-halogen-lamps/746a3005428a.jpg",
+      "alt": "precision-lumen-calibration-for-halogen-lamps"
+    },
+    {
+      "src": "/images/migrated/precision-lumen-calibration-for-halogen-lamps/73b86ef791f2.jpg",
+      "alt": "precision-lumen-calibration-for-halogen-lamps"
+    }
+  ],
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org"
 }

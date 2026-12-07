@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 1 | 491 | – | KEEP – its image has 66 referring domains",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "cable-tray-safe-working-load-test-swl",
   "path": "/cable-tray-safe-working-load-test-swl/",
   "source": "https://www.itcindia.org/cable-tray-safe-working-load-test-swl/",
@@ -22,6 +22,13 @@
   "h1": "Cable tray Safe Working Load Test (SWL)",
   "description": "Cable tray Safe Working Load Test (SWL) Cable tray/ Protective castings must be designed to the below said ambient temperatures",
   "sections": [
+    {
+      "heading": "Cable tray Safe Working Load Test (SWL)",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
     {
       "heading": "Cable tray/ Protective castings must be designed to the below said ambient temperatures",
       "paragraphs": [
@@ -32,7 +39,8 @@
         "+5 ºC to 90 ºC for indoor use."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "The criteria that a cable tray must satisfy are:",
@@ -42,7 +50,8 @@
         "No mechanical defects or failure are observed when tested at 1.7 * SWL."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "How to place the Loads :",
@@ -61,15 +70,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Note:",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
       "images": [],
-      "level": 5
+      "level": 4
     },
     {
       "heading": "Why ITC?",
@@ -78,7 +80,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -94,5 +97,6 @@
   "datePublished": "2018-01-30T06:20:30+00:00",
   "dateModified": "2018-01-31T09:57:58+00:00",
   "ogImage": "/wp-content/uploads/2018/01/Cable-tray-Safe-Working-Load-Test-SWL-300x188.webp",
-  "heroAlt": "Cable tray safe working load test"
+  "heroAlt": "Cable tray safe working load test",
+  "contentHtml": "<h2>Cable tray Safe Working Load Test (SWL)</h2>\n<h3>Cable tray/ Protective castings must be designed to the below said ambient temperatures</h3>\n<ul><li><strong>-25 ºC to 90 ºC for outdoor use</strong></li><li><strong>+5 ºC to 90 ºC for indoor use.</strong></li></ul>\n<p><strong>Safe working load is one of the mechanical requirements assigned to meet by the cable tray/ protective castings. Another mechanical requirement is the Impact resistance Test. But in this article we are focusing on Safe Working Load. Testing must be performed at the above declared temperatures.</strong></p>\n<h4>The criteria that a cable tray must satisfy are:</h4>\n<ol><li><strong>The maximum deflection should not exceed L/100 where L is the distance between the supports.</strong></li><li><strong>No mechanical defects or failure are observed when tested at 1.7 * SWL.</strong></li></ol>\n<h4>How to place the Loads :</h4>\n<p><strong>All the loads must be uniformly distributed (UDL) over the length and width of the sample. The loads have to be applied in a way that uniform distribution is ensured even in case of extreme deformation of the sample. For settlement of the samples, a pre load of 10 % of the test load unless otherwise specified, should be calibrated to zero.</strong></p>\n<p>Cable tray Safe Working Load Test (SWL)</p>\n<p><strong>The gradually increase the load longitudinally and transversely up to the test load continuously or in increments. These increments should not exceed about a quarter of the SWL.</strong></p>\n<p><strong>After loading, the deflection should be taken at the points specified to give a practical mid-span deflection.</strong></p>\n<p><strong>The samples should be left and the deflection measured every 5 min until the difference between two consecutive set of readings is less than 2 % with regard to the first set of 2 consecutive readings. The first set of readings calculated at this point is the set of deflection measured at the test load.</strong></p>\n<p><strong>After this treatment, the test load samples, their joints and internal fixing devices, should show no damage or cracks visible to normal view or corrected vision without magnification.</strong></p>\n<p><strong>After this, load is increased to 1.7 times the test load. </strong></p>\n<p><strong>The samples should be left and the deflections measured every 5 min until the difference between two consecutive sets of readings is less than 2 % with regard to the first set of the two consecutive sets of readings. The samples should sustain the increased loading without collapsing. Buckling and deformation of the samples is permissible at this loading.</strong></p>\n<h5>Note:</h5>\n<p><strong>Tests should be carried out for the smallest and largest sizes of cable</strong></p>\n<p><strong>Trays lengths or cable ladder lengths, having the same material, joint and</strong></p>\n<p><strong>Topological shape.</strong></p>\n<h3>Why ITC?</h3>\n<p><strong>ITC is a photometric calibration lab which owns a number of reference detectors which are traceable to International standard systems of units. We have a team of trained technical experts. We offer calibration services at affordable costs.</strong></p>"
 }

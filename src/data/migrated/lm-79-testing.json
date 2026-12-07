@@ -12,8 +12,8 @@
     "/images/page-sections/lm-79-testing-s6.webp"
   ],
   "category": "photometry",
-  "action": "EXPAND",
-  "note": "0 / 6 | 1404 | no H2 | EXPAND – main LM-79 page; receives content from 2 merged LM-79 pages",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "lm-79-testing",
   "path": "/lm-79-testing/",
   "source": "https://www.itcindia.org/lm-79-testing/",
@@ -33,16 +33,18 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Why to go for LM-79 Testing?",
       "paragraphs": [
-        "If You are a manufacturer or vendor and want to sell your product in the market. Then you must be needed a test report of your product which will give all the parameters electrical and photometric measurement issued by an NABL accredited laboratory <a href=\"/\">www.itcindia.org</a>. LM 79 testing will give you a chance to improve your product by amendment in it if required. So, Testing LED luminaries are a necessary task to be performed in this competitive world."
+        "If You are a manufacturer or vendor and want to sell your product in the market. Then you must be needed a test report of your product which will give all the parameters electrical and photometric measurement issued by an NABL accredited laboratory www.itcindia.org. LM 79 testing will give you a chance to improve your product by amendment in it if required. So, Testing LED luminaries are a necessary task to be performed in this competitive world."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is it Compulsory to go for LM 79 Testing for Luminaries?",
@@ -52,7 +54,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Scope of LM-79 Testing",
@@ -63,36 +66,24 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Who can perform LM 79 testing and what does it provides?",
       "paragraphs": [
         "LM-79 Testing can be performed by laboratories ( www.itcindia.org ) which are accredited through NABL and having their scope in testing because only issued report from such labs is relevant .",
         "LM-79 Testing provides us with the following parameters:",
-        "1. Electric parameters: Input Voltage , power, current , power factor, frequency"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "2. Photometry parameters: Luminous flux, Luminous Efficacy, Radiant power",
-      "paragraphs": [
-        "3. CIE colorimetric parameters: chromaticity coordinates(x), chromaticity coordinates(y), chromaticity coordinates(u’), chromaticity coordinates(v), chromaticity coordinates(v’), Correlated color temperature(Tc), DUV Value, color rendering Index(Ra)"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "4. Light Intensity Distribution",
-      "paragraphs": [
+        "1. Electric parameters: Input Voltage , power, current , power factor, frequency",
+        "2. Photometry parameters: Luminous flux, Luminous Efficacy, Radiant power",
+        "3. CIE colorimetric parameters: chromaticity coordinates(x), chromaticity coordinates(y), chromaticity coordinates(u’), chromaticity coordinates(v), chromaticity coordinates(v’), Correlated color temperature(Tc), DUV Value, color rendering Index(Ra)",
+        "4. Light Intensity Distribution",
         "It will be interesting to know about the approved method of LM-79 Testing. For photometric parameters Integrating sphere is required and for Light intensity distribution Goniophotometer is needed. A lab having both the machines and valid accreditation with full scope has authority to issue Test reports presenting all the parameters present in the report discussed above."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Approved Method to do LM 79 testing:",
@@ -106,7 +97,7 @@
         "The software generates the Lm-79 Testing report providing all the parameters: total luminous flux, CCT, CRI, color coordinates discussed above except the light intensity distribution (LID).",
         "LM-79 Testing with Goniophotometer system: Now ,For LID measurements goniophotometer is required, which is generally used for relatively large size SSL products. It also provides the total luminous flux in lumen as well. Dark room is required for installation of Goniophotometer with temperature control. Working on goniophotometer is time consuming as compared to Integrating sphere.",
         "The LM-79 Testing report generated in Goniophotometer will provides all parameters including LID.",
-        "For reference a full report with all the parameters issued by ITC India Pvt Ltd is attached. Kindly have a look for clarity. <a href=\"/wp-content/uploads/2015/05/Sample-LM-79-Test-Report-Wid-LID.pdf\">Download LM-79 Testing Report.</a>"
+        "For reference a full report with all the parameters issued by ITC India Pvt Ltd is attached. Kindly have a look for clarity. Download LM-79 Testing Report."
       ],
       "bullets": [
         "Procedure and conditions.",
@@ -119,107 +110,12 @@
         "Instrumentation"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Absolute vs Relative Photometry in LM-79",
-      "paragraphs": [
-        "LM-79 uses absolute photometry, because in most LED products the light source cannot be separated from the luminaire."
-      ],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "",
-            "Absolute photometry",
-            "Relative photometry"
-          ],
-          "rows": [
-            [
-              "What is measured",
-              "The complete product (LED luminaire or integrated lamp) in calibrated units",
-              "The bare lamp separately; luminaire data is scaled to the lamp's rated lumens"
-            ],
-            [
-              "Typical use",
-              "Solid-state lighting (SSL) — LM-79",
-              "Conventional lamps and luminaires"
-            ],
-            [
-              "Result",
-              "Total luminous flux and efficacy of the whole product",
-              "Luminaire efficiency relative to the lamp"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "What an LM-79 Test Report Includes",
-      "paragraphs": [
-        "An LM-79 test report includes the parameters below and is issued with a spectral test report. See a <a href=\"/wp-content/uploads/2015/05/Sample-LM-79-Test-Report-Wid-LID.pdf\">sample LM-79 test report</a>."
-      ],
-      "bullets": [
-        "CIE colorimetric parameters: chromaticity coordinates (x, y and u′, v′), correlated colour temperature (CCT), Duv and colour rendering index (CRI, Ra)",
-        "Photometric parameters: luminous flux (lm), luminous efficacy (lm/W), radiant power and luminous intensity distribution",
-        "Electrical parameters: input voltage, current, power, power factor and frequency",
-        "Test information: ambient temperature, stabilisation time, total operating time, integrating sphere diameter, photometric method or instrument used, and the spectroradiometer wavelength range"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "LED Products We Test to LM-79",
-      "paragraphs": [
-        "LED lamps, tube lights, street lights, flood lights, solar street lights, downlights and other LED luminaires."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Limitations of LM-79",
-      "paragraphs": [],
-      "bullets": [
-        "Chips, packages and modules that need an external heat sink or driver are not covered.",
-        "The method does not set a sample size.",
-        "It does not define pass/fail limits for CCT, CRI or lumens; these come from the product specification or the programme the report is used for."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What does an LM-79 test report contain?",
-      "paragraphs": [
-        "Colorimetric data (CCT, CRI, chromaticity, Duv), photometric data (luminous flux, efficacy, intensity distribution) and electrical data (voltage, current, power, power factor), with the test conditions and a spectral report."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What is the difference between LM-79-19 and LM-79-08?",
-      "paragraphs": [
-        "LM-79-19 is the current edition and replaced LM-79-08 with updated measurement and reporting requirements. See our <a href=\"/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/\">comparison of LM-79-19 and LM-79-08</a>."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/lm-79-testing/fb32775bd162.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/lm-79-testing/fb32775bd162.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [
     {
       "href": "/control-panel-training-program/",
@@ -330,5 +226,6 @@
   "ogImage": "/wp-content/uploads/2015/05/LM-79-Testing.jpg",
   "ogImageWidth": 2000,
   "ogImageHeight": 647,
-  "heroAlt": "Photometric test of an LED luminaire – LM-79 Testing Laboratory in India"
+  "heroAlt": "Photometric test of an LED luminaire – LM-79 Testing Laboratory in India",
+  "contentHtml": "<h3>LM-79 Testing Laboratory in India</h3>\n<p>ITC India Pvt ltd Panchkula (Haryana ) is a accredited laboratory through NABL under photometry testing providing LM-79 Testing. It has a scope to test Solid state lightning luminaries for total luminous flux, efficacy, CCT, CRI, color coordinates and LID.</p>\n<p>LED’s are boon to this contemporary epoch. It is widely used because of its innumerable merits. Let us have a brief look at LED’s expediency to move further to discuss about the Testing of luminaries as per LM 79.</p>\n<p>We can do the testing of your LED product against the different standard like LM 79 testing, IS 16106, IEC 60598-1, IEC 61347-2-13, IEC 62384, IEC62722-2-1, IEC 62031, IS 15885(part2/sec13), IS 16103, IS 16102, IEC 62612, and IEC 60969 etc</p>\n<p>First and foremost reason is its lastingness that is approximately 7 years for continuous use at day and night. Another reason is the energy efficiency. LED is efficient to convert 90 % of electrical energy to light energy with a little wastage in the form of heat energy produced during operation. These are pocket friendly and give you relief while paying your electricity bill. Apart from it, is the durability. The use of Semiconductors in LED make it more durable as compared to Filament or neon gas lights .LED have the ability to resist high temp, jolt. Besides, LED are environment friendly and safe to use. Because they are free from toxic chemicals and can be totally recycled.</p>\n<p>In future LED is going to substitute incandescent lamp totally due to its list of benefits. All industry and residential lightning is convinced to this technology and are implementing it by replacing incandescent lamp with the LED. So, LED has a excellent future ahead.</p>\n<h3>Why to go for LM-79 Testing?</h3>\n<p>If You are a manufacturer or vendor and want to sell your product in the market. Then you must be needed a test report of your product which will give all the parameters electrical and photometric measurement issued by an NABL accredited laboratory <a href=\"https://www.itcindia.org/\">www.itcindia.org</a>. LM 79 testing will give you a chance to improve your product by amendment in it if required. So, Testing LED luminaries are a necessary task to be performed in this competitive world.</p>\n<h3>Is it Compulsory to go for LM 79 Testing for Luminaries?</h3>\n<p>Of course Yes! You have to Go for LM 79 Testing, even on the usage of Tested LED in your luminary. The LED’s are tested according to LM 80 which is a standard to test only LED’s. But in Luminaries , LED is one of the components used in luminaries. The other components of luminary are electrical, some connections, LED’s, optical, thermal and mechanical that make it a new product and requires testing as per LM-79 Testing which is a standard to test SSL and test the LED luminaries for measurements. To be competitive and for good business, you need to test your product as per LM 79, as most of the purchaser requires a test report and prefer to purchase Tested luminaries only.</p>\n<p>Now, it is clear LM 79 testing has a positive impact on the product. In brief, improvement can be expected, quality enhancement, real picture performance criteria of the product, help in enhancing business.</p>\n<h3>Scope of LM-79 Testing</h3>\n<p><strong>What does it cover and what it does not cover?</strong></p>\n<p>It covers the LED based Solid state lighting (SSL) goods with control electronics and heat sinks incorporated, that is, those devices that requires only AC main power or a DC voltage power supply to operate. SSL products in the form of luminaries (fixtures incorporated light source) are covered in LM-79 Testing. This standard describes the test methods for individual SSL products.</p>\n<p>It does not cover SSL products that require external operating circuits and external heat sinks such as LED chips, LED packages and LED module. Even this document does not cover the fixtures designed for SSL products sold without a light source and the performance rating of the product.</p>\n<h3>Who can perform LM 79 testing and what does it provides?</h3>\n<p>LM-79 Testing can be performed by laboratories ( www.itcindia.org ) which are accredited through NABL and having their scope in testing because only issued report from such labs is relevant .</p>\n<p><strong>LM-79 Testing provides us with the following parameters:</strong></p>\n<p>1. Electric parameters: Input Voltage , power, current , power factor, frequency</p>\n<p>2. Photometry parameters: Luminous flux, Luminous Efficacy, Radiant power</p>\n<p>3. CIE colorimetric parameters: chromaticity coordinates(x), chromaticity coordinates(y), chromaticity coordinates(u’), chromaticity coordinates(v), chromaticity coordinates(v’), Correlated color temperature(Tc), DUV Value, color rendering Index(Ra)</p>\n<p>4. Light Intensity Distribution</p>\n<p>It will be interesting to know about the approved method of LM-79 Testing. For photometric parameters Integrating sphere is required and for Light intensity distribution Goniophotometer is needed. A lab having both the machines and valid accreditation with full scope has authority to issue Test reports presenting all the parameters present in the report discussed above.</p>\n<h3>Approved Method to do LM 79 testing:</h3>\n<ol><li><strong>Procedure and conditions.</strong></li><li><strong>Maintained ambient temperature is 25°±1 °C with limited air flow.</strong></li><li><strong>Power supply AC waveshape limit to harmonic RMS of 3%.</strong></li><li><strong>Voltage regulation to ±2 %.</strong></li><li><strong>Seasoning and stabilization (discussed below).</strong></li><li><strong>Testing orientation.</strong></li><li><strong>Electrical setting.</strong></li><li><strong>Instrumentation</strong></li></ol>\n<p><strong>All above are discussed below in detail.</strong></p>\n<p>The total luminous flux (lumen) of SSL products shall be measured using an Integrating sphere or a goniophotometer. The method may be chosen depends upon what is needed to be measured.</p>\n<p>For Small sized LED luminaries the total flux and color measurements can be measured in Integrating Sphere. There is no need of the dark room for installing Integrated sphere.</p>\n<p>The method of mounting can be the primary path for heat flow away from the device and can affect measurements results significantly. The SSL under test must be mounted in integrating sphere so that heat conditions through supporting objects causes negligible cooling effect. Te product may be held by support materials that has low heat conductivity like Teflon. Even the supporting device does not disturb the air flow around the product. If any support is provided with the SSL, then the product shall be tested with support structure attached.</p>\n<p>The SSL product under test shall be operated at rated voltage (AC/DC) according to the specification of SSL. If the product has dimmable capability, measurements shall be performed at maximum input power condition. If the product has multiple modes of operations including variable CCT, measurement may be made at different mode of operation if necessary, and such setting conditions shall be clearly reported. The integrated sphere owned by the ITC India pvt is having a spectro-radiometer.</p>\n<p>LM-79 Testing with integrating sphere system: First of all the size of integrating sphere should be large enough to ensure that the measurements errors due to the effect of baffle and self absorption. ITC has Integrating sphere with dia 2 m. The integrating sphere shall be equipped with auxiliary lamp (quartz halogen lamp) for self absorption factor. Before operating the integrating sphere must be calibrated against the reference standard lamp calibrated for total spectral radiant flux. No seasoning is required for new SSL products. Before measurements are taken, the SSL product under test shall be operated long enough to reach stabilization and temperature equilibrium. The time required for stabilization depends on the type of SSL product under test. The time ranges from 30 min to 2 or more hours for large SSL. The ambient temperature is maintained. The stabilization is judged when variation ( max- min) of at least 3 reading of the light output and electrical power over a period of 30 min, taken 15 min apart, is less than 0.5 %. Even the stabilization time used for each SSL must be reported.</p>\n<p>The software generates the Lm-79 Testing report providing all the parameters: total luminous flux, CCT, CRI, color coordinates discussed above except the light intensity distribution (LID).</p>\n<p>LM-79 Testing with Goniophotometer system: Now ,For LID measurements goniophotometer is required, which is generally used for relatively large size SSL products. It also provides the total luminous flux in lumen as well. Dark room is required for installation of Goniophotometer with temperature control. Working on goniophotometer is time consuming as compared to Integrating sphere.</p>\n<p>The LM-79 Testing report generated in Goniophotometer will provides all parameters including LID.</p>\n<p>For reference a full report with all the parameters issued by ITC India Pvt Ltd is attached. Kindly have a look for clarity. <strong><a title=\"Click Here to download LM-79 Test Report\" href=\"https://www.itcindia.org/wp-content/uploads/2015/05/Sample-LM-79-Test-Report-Wid-LID.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"><span style=\"color: #0000ff;\">Download LM-79 Testing Report.</span></a></strong></p>"
 }

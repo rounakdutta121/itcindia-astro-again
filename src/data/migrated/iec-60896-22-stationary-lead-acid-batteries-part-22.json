@@ -13,7 +13,7 @@
   ],
   "category": "battery",
   "action": "LOW",
-  "note": "417 | 2 H1s | LOW: one H1; link to /battery-testing/",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60896-22-stationary-lead-acid-batteries-part-22",
   "path": "/iec-60896-22-stationary-lead-acid-batteries-part-22/",
   "source": "https://www.itcindia.org/iec-60896-22-stationary-lead-acid-batteries-part-22/",
@@ -42,10 +42,19 @@
         "general purpose applications (IEC 61056 series)"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
-      "heading": "Functional test as per clause 6: – Clause 6: Safe operation characteristics",
+      "heading": "Functional test as per clause 6:",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Clause 6: Safe operation characteristics",
       "paragraphs": [],
       "bullets": [],
       "tables": [
@@ -154,7 +163,8 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 4
     }
   ],
   "images": [],
@@ -168,5 +178,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2018-07-23T08:54:31+00:00",
-  "heroAlt": "Lead-acid battery capacity test setup – IEC 60896-22 Stationary lead-acid batteries – Part 22"
+  "heroAlt": "Lead-acid battery capacity test setup – IEC 60896-22 Stationary lead-acid batteries – Part 22",
+  "contentHtml": "<h2>Valve regulated types – Requirements</h2>\n<p><span style=\"color: #000000;\">ITC India Pvt Ltd is India’s leading inspection, verification, testing and certification company.ITC is known world wide benchmark for quality and integrity. We believe in providing our customers best services and better guidance. ITC have an ability to turn client needs into comprehensive solutions with consistent service delivery. Please visit us at www.itcindia.org</span></p>\n<p><span style=\"color: #000000;\"><strong>Scope </strong>: This part of IEC 60896 bear to all stationary lead-acid cells and monobloc batteries of the valve regulated type for float charge applications, (i.e. permanently connected to a load and to a d.c. power supply), in a static location. These batteries are not generally intended to be moved from place to place and incorporated into stationary equipment or installed in battery rooms for use in telecom, UPS or similar applications.</span></p>\n<p><span style=\"color: #000000;\"><strong>Objective</strong>: The objective of this part of IEC 60896 is to guide the specifier in the understanding of the purpose of each test contained within IEC 60896-21 and provide instructions on a suitable requirement that will result in the battery meeting the needs of a particular industry application and operational condition. This standard is used in conjunction with the common test methods described in IEC 60896-21 and is associated with all types and construction of valve regulated stationary lead-acid cells and monoblocs used in standby power applications.</span></p>\n<h3>This standard does not applies to</h3>\n<ul><li><strong>Lead acid cells & batteries used for vehicle engine starting applications</strong></li><li><strong>solar photovoltaic applications</strong></li><li><strong>general purpose applications (IEC 61056 series)</strong></li></ul>\n<h3>Functional test as per clause 6:</h3>\n<h4>Clause 6: Safe operation characteristics</h4>\n<div class=\"table-wrap\"><table id=\"t669494\">\n<tbody>\n<tr>\n<td id=\"t669494_row_0col_0\" colspan=\"1\"><span>Clause 6</span></td>\n<td id=\"t669494_row_0col_1\" colspan=\"1\"></td>\n</tr>\n<tr>\n<td id=\"t669494_row_1col_0\" colspan=\"1\"><span>SAFE OPERATION CHARACTERSTICS</span></td>\n<td id=\"t669494_row_1col_1\" colspan=\"1\"></td>\n</tr>\n<tr>\n<td id=\"t669494_row_2col_0\" colspan=\"1\"><span>6.1</span></td>\n<td id=\"t669494_row_2col_1\" colspan=\"1\"><span>Gas Emission</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_3col_0\" colspan=\"1\"><span>6.2</span></td>\n<td id=\"t669494_row_3col_1\" colspan=\"1\"><span>High current tolerance</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_4col_0\" colspan=\"1\"><span>6.3</span></td>\n<td id=\"t669494_row_4col_1\" colspan=\"1\"><span>Short Circuit Current and d.c Internal resistance</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_5col_0\" colspan=\"1\"><span>6.4</span></td>\n<td id=\"t669494_row_5col_1\" colspan=\"1\"><span>Protection against internal ignition from external spark shocks</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_6col_0\" colspan=\"1\"><span>6.5</span></td>\n<td id=\"t669494_row_6col_1\" colspan=\"1\"><span>Protection against ground short propensity</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_7col_0\" colspan=\"1\"><span>6.6</span></td>\n<td id=\"t669494_row_7col_1\" colspan=\"1\"><span>Content and durability of required marking</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_8col_0\" colspan=\"1\"><span>6.7</span></td>\n<td id=\"t669494_row_8col_1\" colspan=\"1\"><span>Material identification</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_9col_0\" colspan=\"1\"><span>6.8</span></td>\n<td id=\"t669494_row_9col_1\" colspan=\"1\"><span>Valve operation</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_10col_0\" colspan=\"1\"><span>6.9</span></td>\n<td id=\"t669494_row_10col_1\" colspan=\"1\"><span>Flammability rating of material</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_11col_0\" colspan=\"1\"><span>6.10</span></td>\n<td id=\"t669494_row_11col_1\" colspan=\"1\"><span>Intercell connector performance</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_12col_0\" colspan=\"1\"><span>PRODUCT PERFORMANCE IN SERVICE</span></td>\n<td id=\"t669494_row_12col_1\" colspan=\"1\"></td>\n</tr>\n<tr>\n<td id=\"t669494_row_13col_0\" colspan=\"1\"><span>6.11</span></td>\n<td id=\"t669494_row_13col_1\" colspan=\"1\"><span>Charge retention during storage</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_14col_0\" colspan=\"1\"><span>6.12</span></td>\n<td id=\"t669494_row_14col_1\" colspan=\"1\"><span>Discharge capacity</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_15col_0\" colspan=\"1\"><span>6.13</span></td>\n<td id=\"t669494_row_15col_1\" colspan=\"1\"><span>Float service with daily discharge</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_16col_0\" colspan=\"1\"><span>6.14</span></td>\n<td id=\"t669494_row_16col_1\" colspan=\"1\"><span>Recharge behavior</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_17col_0\" colspan=\"1\"><span>PRODUCT DURABILITY IN SERVICE</span></td>\n<td id=\"t669494_row_17col_1\" colspan=\"1\"></td>\n</tr>\n<tr>\n<td id=\"t669494_row_18col_0\" colspan=\"1\"><span>6.15</span></td>\n<td id=\"t669494_row_18col_1\" colspan=\"1\"><span>Service life at an operation temp of 40 °C</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_19col_0\" colspan=\"1\"><span>6.16</span></td>\n<td id=\"t669494_row_19col_1\" colspan=\"1\"><span>Impact of a stress temperature of 55°C or 60 °C</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_20col_0\" colspan=\"1\"><span>6.17</span></td>\n<td id=\"t669494_row_20col_1\" colspan=\"1\"><span>Abusive over discharge</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_21col_0\" colspan=\"1\"><span>6.18</span></td>\n<td id=\"t669494_row_21col_1\" colspan=\"1\"><span>Thermal runaway sensitivity</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_22col_0\" colspan=\"1\"><span>6.19</span></td>\n<td id=\"t669494_row_22col_1\" colspan=\"1\"><span>Low temperature sensitivity</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_23col_0\" colspan=\"1\"><span>6.20</span></td>\n<td id=\"t669494_row_23col_1\" colspan=\"1\"><span>Dimensional stability at elevated internal pressure and temperature</span></td>\n</tr>\n<tr>\n<td id=\"t669494_row_24col_0\" colspan=\"1\"><span>6.21</span></td>\n<td id=\"t669494_row_24col_1\" colspan=\"1\"><span>Stability against mechanical abuse of units during installation</span></td>\n</tr>\n</tbody>\n</table></div>"
 }

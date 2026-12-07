@@ -12,8 +12,8 @@
     "/images/page-sections/testing-of-packing-for-transportations-lithium-ion-batteries-s6.webp"
   ],
   "category": "battery",
-  "action": "EXPAND",
-  "note": "0 / 32 | 203 | no meta, thin, few links | EXPAND – 32 keywords on 203 words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "testing-of-packing-for-transportations-lithium-ion-batteries",
   "path": "/testing-of-packing-for-transportations-lithium-ion-batteries/",
   "source": "https://www.itcindia.org/testing-of-packing-for-transportations-lithium-ion-batteries/",
@@ -23,7 +23,7 @@
   "description": "Lithium batteries are dangerous goods & require special packaging for transportation.Thank you for reading this post, don't forget to subscribe! All domestic and international shipments containing lithium batteries are subject to transport regulations on hazardous goods according to ADR RID, ADN, IMDG, ICAO/IATA Regulations. Standard for Transportation of Lithium ion Batteries UN3480 – Lithium ion…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Lithium batteries are dangerous goods & require special packaging for transportation.",
         "All domestic and international shipments containing lithium batteries are subject to transport regulations on hazardous goods according to ADR RID, ADN, IMDG, ICAO/IATA Regulations."
@@ -49,7 +49,8 @@
         "Mode of transport."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Benefits of Testing",
@@ -64,17 +65,19 @@
         "Easy to use, with quick loading and unloading."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Our Accreditation",
       "paragraphs": [
         "ITC India Electrical Safety testing laboratory Accredited by NABL/TEC/BIS.",
-        "For More Information visit us on : <a href=\"/\">www.itcindia.org</a>."
+        "For More Information visit us on : www.itcindia.org."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -189,5 +192,6 @@
   "heroAlt": "Lithium cells packed in foam inside a fibreboard carton for transport packaging tests",
   "ogImage": "/og/testing-of-packing-for-transportations-lithium-ion-batteries.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Lithium batteries are dangerous goods &amp; require special packaging for transportation.</p>\n<p>All domestic and international shipments containing lithium batteries are subject to transport regulations on hazardous goods according to ADR RID, ADN, IMDG, ICAO/IATA Regulations.</p>\n<h3>Standard for Transportation of Lithium ion Batteries</h3>\n<p><strong>UN3480</strong> – Lithium ion battery (RECHARGABLE BATTERIES)</p>\n<p><strong>UN3482</strong> – Lithium Ion battery (RECHARGABLE BATTERIES) contained in equipment or Lithium Ion batteries packed with equipment.</p>\n<p><strong>UN3090</strong> – Lithium metal battery (NON-RECHARGEABLE BATTERIES)</p>\n<p><strong>UN3091 </strong>– Lithium metal battery (NON -RECHARGABLE BATTERIES) contained in equipment or Lithium metal batteries packed with equipment.</p>\n<p><strong><u>For each model of battery, there are different requirements to be verified:</u></strong></p>\n<ul><li><strong>Type of battery.</strong></li><li><strong>Weight of the battery.</strong></li><li><strong>Dimensions of the battery.</strong></li><li><strong>Capacity of the battery.</strong></li><li><strong>Mode of transport.</strong></li></ul>\n<h3>Benefits of Testing</h3>\n<ul><li><strong>Approved for transportation for lithium batteries by road, air and sea.</strong></li><li><strong>Also supplied with flame resistant foam inserts to also provide enhanced impact protection.</strong></li><li><strong>Easily re-sealable allowing for flexibility.</strong></li><li><strong>Successfully fire tested.</strong></li><li><strong>Exterior case temperature at the container surface remains below 100°C.</strong></li><li><strong>Tested and meets UN3481, UN3480 and UN3090 class 9 goods requirements.</strong></li><li><strong>Easy to use, with quick loading and unloading.</strong></li></ul>\n<h3>Our Accreditation</h3>\n<p>ITC India Electrical Safety testing laboratory Accredited by NABL/TEC/BIS.</p>\n<p>For More Information visit us on : <a href=\"https://www.itcindia.org\"><strong>www.itcindia.org</strong></a><strong>.</strong></p>"
 }

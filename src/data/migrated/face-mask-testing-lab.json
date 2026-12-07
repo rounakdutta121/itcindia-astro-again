@@ -17,7 +17,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "1 / 2 | 1176 | 20 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "face-mask-testing-lab",
   "path": "/face-mask-testing-lab/",
   "source": "https://www.itcindia.org/face-mask-testing-lab/",
@@ -27,36 +27,21 @@
   "description": "ITC india is a laboratory providing face mask testing as per 14683:2019, ASTM F2100 and EN 149. It has complete testing facility for particle filtration testing and Bacterial filtration testing",
   "sections": [
     {
-      "heading": "ITC India is capable of testing N95 Respirator Masks for safety in accordance with the following standards:",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
       "heading": "How is Facemask testing done in a Lab?",
       "paragraphs": [
         "In the United States, respirator production is regulated by NIOSH. These devices take the place of N95 disposable respirators and are typically reserved for medical and professional personnel.",
         "In Europe, respirators must be of the same mind following EN 149, which outlines the requirements for three types of particle-filtering respirators: FFP1, FFP2 and FFP3, with China and India also having respirator standards and study requirements in place.",
-        "EN 149 N95 Facemask Testing in Lab",
-        "Face mask are tested typically for <a href=\"/face-mask-testing-lab/#bfetestinglab\">Bacterial Filter Efficiency</a>"
+        "Face mask are tested typically for Bacterial Filter Efficiency"
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "EN 149 N95 Facemask Testing in Lab"
-      ]
-    },
-    {
-      "heading": "EN 149 N95 Face Mask Testing in Lab",
-      "paragraphs": [
-        "ITC India tests N95 respirators and face masks to EN 149 and related standards. The differences below explain which tests apply to each type."
+      "images": [
+        {
+          "src": "/images/migrated/face-mask-testing-lab/0284654e2118.jpg",
+          "alt": "EN 149 N95 Facemask Testing in Lab"
+        }
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "level": 3
     },
     {
       "heading": "Difference Between a Respirator and Face mask",
@@ -66,42 +51,39 @@
         "This gives pleasing breathability to use as the tendency part doesn’t fall out after the entryway to the mouth.",
         "It is intended to obtain the entire near-facial fit and not examine the efficient filtration of airborne particles, dust particles, and infectious agents.",
         "Particulate respirator is most commonly used for COVID-19 prevention as it intends to filter out airborne particles.",
-        "Similar to medical masks, respirators that are meant to prevent transmission of disease or topic to strict regulatory standards in oscillate countries by now best made commercially understandable.",
-        "N 95 Face mask",
-        "A Particulate respirator"
+        "Similar to medical masks, respirators that are meant to prevent transmission of disease or topic to strict regulatory standards in oscillate countries by now best made commercially understandable."
       ],
-      "bullets": [
-        "ANSI Z 87.1,"
-      ],
+      "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "N 95 Face mask",
-        "A Particulate respirator"
+      "images": [
+        {
+          "src": "/images/migrated/face-mask-testing-lab/0220ea0db3a9.jpg",
+          "alt": "N 95 Face mask"
+        },
+        {
+          "src": "/images/migrated/face-mask-testing-lab/16b1277dcd98.jpg",
+          "alt": "A Particulate respirator"
+        }
       ]
     },
     {
-      "heading": "ASTM 1862,",
+      "heading": "ITC India is capable of testing N95 Respirator Masks for safety in accordance with the following standards:",
       "paragraphs": [],
       "bullets": [
+        "ANSI Z 87.1,",
+        "ASTM 1862,",
         "CPSC-CS-191-53",
         "MIL-STD 36954C",
         "29 CFR 1910.134",
         "IS 9473/EN 149",
         "NIOSH TEB-APR-STP-059",
-        "NIOSH TEB-APR-STP-007"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "NIOSH TEB-APR-STP-003",
-      "paragraphs": [],
-      "bullets": [
+        "NIOSH TEB-APR-STP-007",
+        "NIOSH TEB-APR-STP-003",
         "NIOSH TEB-APR-STP-004 etc."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Mask Varieties",
@@ -110,42 +92,42 @@
         "These are the numerous kinds of masks and respirators, as described by the Centres for Disease Control and Prevention for Medical Systems.",
         "Cloth: Cloth masks may be crafted from loads of fabric. Lots of other kinds of material masks are available.",
         "Surgical or Procedure Masks: Disposable technique masks are broadly possible. They are, every now and then, known as surgical masks or clinical technique masks.",
-        "KN95 Respirators (and identical alternatives): A few respirators are supposed to be examined to fulfil global requirements. The most commonly acquired mask assemblies globally are the KN95 respirators.",
-        "KN 95 Respirator mask Testing"
+        "KN95 Respirators (and identical alternatives): A few respirators are supposed to be examined to fulfil global requirements. The most commonly acquired mask assemblies globally are the KN95 respirators."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "KN 95 Respirator mask Testing"
-      ]
-    },
-    {
-      "heading": "KN95 Respirator Mask Testing",
-      "paragraphs": [
-        "KN95 respirators and their N95 equivalents are tested for filtration efficiency, breathing resistance and fit, as described below."
+      "images": [
+        {
+          "src": "/images/migrated/face-mask-testing-lab/c9270908ad6c.jpg",
+          "alt": "Cloth Masks"
+        },
+        {
+          "src": "/images/migrated/face-mask-testing-lab/c420a9cd2e1a.jpg",
+          "alt": "Surgical or procedure Masks"
+        },
+        {
+          "src": "/images/migrated/face-mask-testing-lab/41c466c481a4.jpg",
+          "alt": "KN 95 Respirator mask Testing"
+        }
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "level": 3
     },
     {
       "heading": "The N95 respirator is one of the most distinguished respirators assigned by the NIOSH.",
       "paragraphs": [
-        "Other identical alternatives: N99, N100, P95, P99, P100, R95, R99, and R100."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Other Masks",
-      "paragraphs": [
+        "Other identical alternatives: N99, N100, P95, P99, P100, R95, R99, and R100.",
+        "Other Masks:",
         "A few masks are supposed to be examined to make sure they produce an impact at a constant level. There are numerous requirements which have been issued via the National Institute for Occupational Safety and Health and the masks are categorised primarily based on the acquisition they meet."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/face-mask-testing-lab/0a8bdb3c052d.jpg",
+          "alt": "face-mask-testing-lab"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "The Respiratory Certification Test",
@@ -154,40 +136,38 @@
         "And it may also require an inhalation/breath test.",
         "These tests can be performed by the manufacturer or a third-party laboratory and must follow the NIOSH Standardized Test Procedure (STP) and use the appropriate equipment.",
         "The Sodium Chloride (NaCl) Aerosol Challenge uses a widely accepted method for assessing the particle penetration and airflow resistance properties of various filter materials. Other materials such as B. Respiratory system filters, face masks, etc. are tested to determine filtration efficiency for marketing purposes.",
-        "The Dioctyl phthalate (DOP) test is used to evaluate the particle penetration and aeration resistance properties of various filter materials, including HEPA filters and NIOSH. Respiratory and filter media tests are performed according to 42 CFR Part 84 and NIOSH procedure numbers RC-APR-STP-0057, 0058, and 0059 prior to submitting for NIOSH certification for respiratory organs. More about <a href=\"/face-mask-testing-lab/\">Quality of Face Mask</a>"
+        "The Dioctyl phthalate (DOP) test is used to evaluate the particle penetration and aeration resistance properties of various filter materials, including HEPA filters and NIOSH. Respiratory and filter media tests are performed according to 42 CFR Part 84 and NIOSH procedure numbers RC-APR-STP-0057, 0058, and 0059 prior to submitting for NIOSH certification for respiratory organs. More about Quality of Face Mask"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "(BFE & PFE) filtration testing for Face mask",
       "paragraphs": [
         "Bacterial Filtration Efficiency (BFE) and Particle Filtration Efficiency (PFE)",
-        "Bacterial Filtration Efficiency and Particle Filtration Efficiency are likely the most critical checks to be performed on clinical fabric merchandise, which includes surgical masks, robes, or caps, in addition to on air filters.",
-        "Bacterial filter efficiency(BFE) testing"
+        "Bacterial Filtration Efficiency and Particle Filtration Efficiency are likely the most critical checks to be performed on clinical fabric merchandise, which includes surgical masks, robes, or caps, in addition to on air filters."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/face-mask-testing-lab/a613a824dc89.jpg",
+          "alt": "Bacterial filter efficiency(BFE) testing"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "Bacterial Filtration Efficiency (BFE) Testing Lab",
       "paragraphs": [
         "The BFE check is supposed to determine the resistance of the substances and additives of the above-defined clinical gadgets to micro-organism penetration.",
         "Reported as percentage performance, the better the wide variety, the extra powerful the barrier.",
-        "ITC INDIA offers complete and approved BFE services, strictly following the relevant requirements as per EN 14683 for merchandise to be advertised in Europe & other Standards are ASTM F2100 and ASTM F2101 for the US and other countries."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Bacterial Filtration Efficiency (BFE) Testing Methods for Face Mask",
-      "paragraphs": [
+        "ITC INDIA offers complete and approved BFE services, strictly following the relevant requirements as per EN 14683 for merchandise to be advertised in Europe & other Standards are ASTM F2100 and ASTM F2101 for the US and other countries.",
+        "Bacterial Filtration Efficiency (BFE) Testing Methods for Face Mask",
         "According to Annex B of EN 14683:2019, BFE is examined as follows:",
-        "1. A specimen of the masks fabric is clamped among a six-degree cascade impactor and an aerosol chamber.",
-        "Bacterial Filter Efficiency(BFE) as per EN 14683"
+        "1. A specimen of the masks fabric is clamped among a six-degree cascade impactor and an aerosol chamber."
       ],
       "bullets": [
         "An aerosol of staphylococcus aureus is added into the aerosol chamber and drawn thru the masks fabric and the impactor beneathneath vacuum.",
@@ -196,7 +176,13 @@
         "In merchandise which includes mask, often such as or extra additives –generally with special composition-, every layer is examined separately. The lowest appearing layer is the only figuring out the BFE fee for the entire product comprehensively"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/face-mask-testing-lab/b5f59d52a1f3.jpg",
+          "alt": "Bacterial Filter Efficiency(BFE) as per EN 14683"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "Face masks Particle Filtration Efficiency (PFE) Testing",
@@ -204,103 +190,115 @@
         "The Particle Filtration Efficiency (PFE) check evaluates the non-viable particle retention or filtration performance of clear out out media and different filtration gadgets at sub-micron levels. This check is done on face mask and all clear out out fabric that lets in for filtration at one cubic foot in step with minute (1 cfm) flow.",
         "Particle Filtration Efficiency (PFE) is aimed to decide the up-or downstream performance of clear out out substances and gadgets to maintain sub-micron stage debris.",
         "Also known as the Latex Particle Challenge, this check is done on substances permitting one cubic meter in step with minute (1 cfm) flow.",
-        "The check is done in line with ASTM F2100, for which it’s miles required, and it follows the primary ideas defined in ASTM F2299.",
-        "particle filter efficiency testing of face mask"
+        "The check is done in line with ASTM F2100, for which it’s miles required, and it follows the primary ideas defined in ASTM F2299."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/face-mask-testing-lab/2f36ec46f3af.jpg",
+          "alt": "particle filter efficiency testing of face mask"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "ASTM F2100 Face mask Testing method",
       "paragraphs": [
         "Filtration performance of the clear out media towards sub-micron debris entails the advent of a particle aerosol. Particles are then detected and counted with a sub-micron particle counter.",
         "While the ASTM F2100 well known specifies a particle length of zero.1 µm, ITC INDIA have the functionality to check at zero.1 µm, zero.three µm, zero.five µm and 1.zero µm, three µm and five µm",
-        "Applicable Standards"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "Applicable Standards"
-      ]
-    },
-    {
-      "heading": "ASTM F2100",
-      "paragraphs": [
+        "Applicable Standards",
+        "ASTM F2100",
         "ASTM F2299: Standard Test Method for Determining the Initial Efficiency of Materials Used in Medical Face Masks to Penetration by Particulates Using Latex Spheres"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/face-mask-testing-lab/12b27f02e48e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/face-mask-testing-lab/0284654e2118.jpg",
+      "alt": "EN 149 N95 Facemask Testing in Lab"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/61d5761e15df.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/0220ea0db3a9.jpg",
+      "alt": "N 95 Face mask"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/e9e1f87ae648.webp",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/16b1277dcd98.jpg",
+      "alt": "A Particulate respirator"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/1baa502e6d90.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/c9270908ad6c.jpg",
+      "alt": "Cloth Masks"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/0d864facb09f.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/c420a9cd2e1a.jpg",
+      "alt": "Surgical or procedure Masks"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/2908d92a1416.webp",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/41c466c481a4.jpg",
+      "alt": "KN 95 Respirator mask Testing"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/384d6f6bcdd0.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/0a8bdb3c052d.jpg",
+      "alt": "face-mask-testing-lab"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/d4b2ab6a23e1.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/a613a824dc89.jpg",
+      "alt": "Bacterial filter efficiency(BFE) testing"
+    },
+    {
+      "src": "/images/migrated/face-mask-testing-lab/b5f59d52a1f3.jpg",
+      "alt": "Bacterial Filter Efficiency(BFE) as per EN 14683"
+    },
+    {
+      "src": "/images/migrated/face-mask-testing-lab/2f36ec46f3af.jpg",
+      "alt": "particle filter efficiency testing of face mask"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/face-mask-testing-lab/12b27f02e48e.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/face-mask-testing-lab/0284654e2118.jpg",
+      "alt": "EN 149 N95 Facemask Testing in Lab"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/61d5761e15df.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/0220ea0db3a9.jpg",
+      "alt": "N 95 Face mask"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/e9e1f87ae648.webp",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/16b1277dcd98.jpg",
+      "alt": "A Particulate respirator"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/1baa502e6d90.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/c9270908ad6c.jpg",
+      "alt": "Cloth Masks"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/0d864facb09f.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/c420a9cd2e1a.jpg",
+      "alt": "Surgical or procedure Masks"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/2908d92a1416.webp",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/41c466c481a4.jpg",
+      "alt": "KN 95 Respirator mask Testing"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/384d6f6bcdd0.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/0a8bdb3c052d.jpg",
+      "alt": "face-mask-testing-lab"
     },
     {
-      "src": "/images/migrated/face-mask-testing-lab/d4b2ab6a23e1.jpg",
-      "alt": ""
+      "src": "/images/migrated/face-mask-testing-lab/a613a824dc89.jpg",
+      "alt": "Bacterial filter efficiency(BFE) testing"
+    },
+    {
+      "src": "/images/migrated/face-mask-testing-lab/b5f59d52a1f3.jpg",
+      "alt": "Bacterial Filter Efficiency(BFE) as per EN 14683"
+    },
+    {
+      "src": "/images/migrated/face-mask-testing-lab/2f36ec46f3af.jpg",
+      "alt": "particle filter efficiency testing of face mask"
     }
   ],
   "relatedLinks": [
@@ -413,5 +411,6 @@
   "ogImage": "/og/face-mask-testing-lab.jpg",
   "heroAlt": "Respirator on a head-form connected to a filtration test instrument",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h3>How is Facemask testing done in a Lab?</h3>\n<p>In the United States, respirator production is regulated by NIOSH. These devices take the place of N95 disposable respirators and are typically reserved for medical and professional personnel.</p>\n<p>In Europe, respirators must be of the same mind following EN 149, which outlines the requirements for three types of particle-filtering respirators: FFP1, FFP2 and FFP3, with China and India also having respirator standards and study requirements in place.</p>\n<p>Face mask are tested typically for <a href=\"https://www.itcindia.org/face-mask-testing-lab#bfetestinglab\">Bacterial Filter Efficiency</a></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/0284654e2118.jpg\" alt=\"EN 149 N95 Facemask Testing in Lab\" /><figcaption>EN 149 N95 Facemask Testing in Lab</figcaption></figure>\n<h2>Difference Between a Respirator and Face mask</h2>\n<p>A respirator is a tight-fitting filtering slope-fragment.</p>\n<p>The wearer’s nose and mouth will be at least covered by the edges of the respirator in a tight seal.</p>\n<p>This gives pleasing breathability to use as the tendency part doesn’t fall out after the entryway to the mouth.</p>\n<p>It is intended to obtain the entire near-facial fit and not examine the efficient filtration of airborne particles, dust particles, and infectious agents.</p>\n<p>Particulate respirator is most commonly used for COVID-19 prevention as it intends to filter out airborne particles.</p>\n<p>Similar to medical masks, respirators that are meant to prevent transmission of disease or topic to strict regulatory standards in oscillate countries by now best made commercially understandable.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/0220ea0db3a9.jpg\" alt=\"N 95 Face mask\" /><figcaption>N 95 Face mask</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/16b1277dcd98.jpg\" alt=\"A Particulate respirator\" /><figcaption>A Particulate respirator</figcaption></figure>\n<h3>ITC India is capable of testing N95 Respirator Masks for safety in accordance with the following standards:</h3>\n<ul><li><strong>ANSI Z 87.1,</strong></li><li><strong>ASTM 1862,</strong></li><li><strong>CPSC-CS-191-53</strong></li><li><strong>MIL-STD 36954C</strong></li><li><strong>29 CFR 1910.134</strong></li><li><strong>IS 9473/EN 149</strong></li><li><strong>NIOSH TEB-APR-STP-059</strong></li><li><strong>NIOSH TEB-APR-STP-007</strong></li><li><strong>NIOSH TEB-APR-STP-003</strong></li><li><strong>NIOSH TEB-APR-STP-004 etc.</strong></li></ul>\n<h3>Mask Varieties</h3>\n<p>There are numerous alternatives to wearing a mask at some point during the corona-virus pandemic, including in the medical field.</p>\n<p>These are the numerous kinds of masks and respirators, as described by the Centres for Disease Control and Prevention for Medical Systems.</p>\n<p><strong>Cloth:</strong> Cloth masks may be crafted from loads of fabric. Lots of other kinds of material masks are available.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/c9270908ad6c.jpg\" alt=\"Cloth Masks\" /><figcaption>Cloth Masks</figcaption></figure>\n<p><strong>Surgical or Procedure Masks: </strong>Disposable technique masks are broadly possible. They are, every now and then, known as surgical masks or clinical technique masks.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/c420a9cd2e1a.jpg\" alt=\"Surgical or procedure Masks\" /><figcaption>Surgical or procedure Masks</figcaption></figure>\n<p><strong>KN95 Respirators (and identical alternatives):</strong> A few respirators are supposed to be examined to fulfil global requirements. The most commonly acquired mask assemblies globally are the KN95 respirators.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/41c466c481a4.jpg\" alt=\"KN 95 Respirator mask Testing\" /><figcaption>KN 95 Respirator mask Testing</figcaption></figure>\n<h3>The N95 respirator is one of the most distinguished respirators assigned by the NIOSH.</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/0a8bdb3c052d.jpg\" alt=\"face-mask-testing-lab\" /><figcaption>face-mask-testing-lab</figcaption></figure>\n<p><strong>Other identical alternatives:</strong> N99, N100, P95, P99, P100, R95, R99, and R100.</p>\n<p><strong>Other Masks:</strong></p>\n<p>A few masks are supposed to be examined to make sure they produce an impact at a constant level. There are numerous requirements which have been issued via the National Institute for Occupational Safety and Health and the masks are categorised primarily based on the acquisition they meet.</p>\n<h3>The Respiratory Certification Test</h3>\n<p>The respiratory system is intended for submission to NIOSH, NaCl, DOP, and Valve Leak, to ensure that the respiratory system meets the minimum performance requirements.</p>\n<p>And it may also require an inhalation/breath test.</p>\n<p>These tests can be performed by the manufacturer or a third-party laboratory and must follow the NIOSH Standardized Test Procedure (STP) and use the appropriate equipment.</p>\n<p>The Sodium Chloride (NaCl) Aerosol Challenge uses a widely accepted method for assessing the particle penetration and airflow resistance properties of various filter materials. Other materials such as B. Respiratory system filters, face masks, etc. are tested to determine filtration efficiency for marketing purposes.</p>\n<p>The Dioctyl phthalate (DOP) test is used to evaluate the particle penetration and aeration resistance properties of various filter materials, including HEPA filters and NIOSH. Respiratory and filter media tests are performed according to 42 CFR Part 84 and NIOSH procedure numbers RC-APR-STP-0057, 0058, and 0059 prior to submitting for NIOSH certification for respiratory organs. More about <a href=\"https://www.itcindia.org/understanding-quality-of-masks/\">Quality of Face Mask</a></p>\n<h3>(BFE & PFE) filtration testing for Face mask</h3>\n<p>Bacterial Filtration Efficiency (BFE) and Particle Filtration Efficiency (PFE)</p>\n<p>Bacterial Filtration Efficiency and Particle Filtration Efficiency are likely the most critical checks to be performed on clinical fabric merchandise, which includes surgical masks, robes, or caps, in addition to on air filters.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/a613a824dc89.jpg\" alt=\"Bacterial filter efficiency(BFE) testing\" /><figcaption>Bacterial filter efficiency(BFE) testing</figcaption></figure>\n<h3>Bacterial Filtration Efficiency (BFE) Testing Lab</h3>\n<p>The BFE check is supposed to determine the resistance of the substances and additives of the above-defined clinical gadgets to micro-organism penetration.</p>\n<p>Reported as percentage performance, the better the wide variety, the extra powerful the barrier.</p>\n<p>ITC INDIA offers complete and approved BFE services, strictly following the relevant requirements as per EN 14683 for merchandise to be advertised in Europe &amp; other Standards are ASTM F2100 and ASTM F2101 for the US and other countries.</p>\n<p><strong>Bacterial Filtration Efficiency (BFE)</strong> <strong>Testing Methods</strong> <strong>for Face Mask</strong></p>\n<p>According to <strong>Annex B of EN 14683:2019</strong>, BFE is examined as follows:</p>\n<p>1. A specimen of the masks fabric is clamped among a six-degree cascade impactor and an aerosol chamber.</p>\n<ul><li><strong>An aerosol of staphylococcus aureus is added into the aerosol chamber and drawn thru the masks fabric and the impactor beneathneath vacuum.</strong></li><li>The bacterial filtration performance (BFE) of the masks is decided with the aid of using the wide variety of colony forming gadgets that by skip thru the clinical face masks fabric, which can be expressed as a percent of the wide variety of colony forming gadgets gift with inside the undertaking aerosol.</li><li><strong>The BFE of the clinical face masks shall comply with the minimal fee given for the applicable form of masks.</strong></li><li>In merchandise which includes mask, often such as or extra additives –generally with special composition-, every layer is examined separately. The lowest appearing layer is the only figuring out the BFE fee for the entire product comprehensively</li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/b5f59d52a1f3.jpg\" alt=\"Bacterial Filter Efficiency(BFE) as per EN 14683\" /><figcaption>Bacterial Filter Efficiency(BFE) as per EN 14683</figcaption></figure>\n<h3>Face masks Particle Filtration Efficiency (PFE) Testing</h3>\n<p>The Particle Filtration Efficiency (PFE) check evaluates the non-viable particle retention or filtration performance of clear out out media and different filtration gadgets at sub-micron levels. This check is done on face mask and all clear out out fabric that lets in for filtration at one cubic foot in step with minute (1 cfm) flow.</p>\n<p>Particle Filtration Efficiency (PFE) is aimed to decide the up-or downstream performance of clear out out substances and gadgets to maintain sub-micron stage debris.</p>\n<p>Also known as the Latex Particle Challenge, this check is done on substances permitting one cubic meter in step with minute (1 cfm) flow.</p>\n<p>The check is done in line with ASTM F2100, for which it’s miles required, and it follows the primary ideas defined in ASTM F2299.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/face-mask-testing-lab/2f36ec46f3af.jpg\" alt=\"particle filter efficiency testing of face mask\" /><figcaption>particle filter efficiency testing of face mask</figcaption></figure>\n<h3>ASTM F2100 Face mask Testing method</h3>\n<p>Filtration performance of the clear out media towards sub-micron debris entails the advent of a particle aerosol. Particles are then detected and counted with a sub-micron particle counter.</p>\n<p>While the ASTM F2100 well known specifies a particle length of zero.1 µm, ITC INDIA have the functionality to check at zero.1 µm, zero.three µm, zero.five µm and 1.zero µm, three µm and five µm</p>\n<p>Applicable Standards</p>\n<p><a href=\"https://www.astm.org/f2100-21.html\">ASTM F2100</a></p>\n<p><a href=\"https://www.astm.org/f2299_f2299m-03r17.html\">ASTM F2299</a>: <strong>Standard Test Method for Determining the Initial Efficiency of Materials Used in Medical Face Masks to Penetration by Particulates Using Latex Spheres</strong></p>"
 }

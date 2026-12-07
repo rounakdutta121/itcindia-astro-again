@@ -13,7 +13,7 @@
   ],
   "category": "photometry",
   "action": "KEEP",
-  "note": "0 / 3 | 322 | no H2, few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "led-driver-and-lamp-control-gear-testing",
   "path": "/led-driver-and-lamp-control-gear-testing/",
   "source": "https://www.itcindia.org/led-driver-and-lamp-control-gear-testing/",
@@ -23,7 +23,7 @@
   "description": "ITCIndia Can do LED Driver and Lamp control Gear Testing as per IEC 61347 -2-13, IS 15885-2-13 Standards",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC India can do LED Driver and Lamp control Gear testing as per IEC 61347 -2-13, IS 15885-2-13 Standards.",
         "If you are looking for LED Driver and Lamp control Gear Testing Laboratory for LED Driver and Lamp control Gear In India, Mumbai, Chennai, Ahmedabad, New Delhi, Pune, Kolkata, Bangalore, Hyderabad, Surat, Visakhapatnam and other city, ITCINDIA NABL Approved Electrical Safety testing Lab Can Help You! ITC India one of the best LED Driver and Lamp control Gear testing Laboratory in India.",
@@ -32,6 +32,17 @@
       "bullets": [],
       "tables": [],
       "images": []
+    },
+    {
+      "heading": "Applicable Standards:",
+      "paragraphs": [],
+      "bullets": [
+        "IEC 61347 -2-13",
+        "IS 15885-2-13"
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Essential Tests:",
@@ -49,13 +60,12 @@
         "Resistance to corrosion"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Some important table of the issued report.",
-      "paragraphs": [
-        "For your better understanding, we are going to show you the <a href=\"/wp-content/uploads/2016/12/LED-Driver-Test-Report-IEC-61347-2-13-36C.pdf\">LED Driver and Lamp control Gear Test report</a> of latest LED."
-      ],
+      "paragraphs": [],
       "bullets": [],
       "tables": [
         {
@@ -124,7 +134,18 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "",
+      "paragraphs": [
+        "For your better understanding, we are going to show you the LED Driver and Lamp control Gear Test report of latest LED."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
     }
   ],
   "images": [],
@@ -233,7 +254,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
-  "contentHtml": "<p><strong>ITC India </strong><strong>can do LED Driver and Lamp control Gear testing as per IEC 61347 -2-13, IS 15885-2-13 Standards.</strong></p>\n<p>If you are looking for LED Driver and Lamp control Gear Testing Laboratory for LED Driver and Lamp control Gear In India, Mumbai, Chennai, Ahmedabad, New Delhi, Pune, Kolkata, Bangalore, Hyderabad, Surat, Visakhapatnam and other city, ITCINDIA NABL Approved Electrical Safety testing Lab Can Help You! ITC India one of the best LED Driver and Lamp control Gear testing Laboratory in India.</p>\n<p>ITCIndia “Institute of Testing and Certification India Pvt. Ltd” are a leading testing company/laboratory having a NABL accreditation under ELECTRICAL, ELECTRONICS and PHOTOMETRY testing with certificate no. T-3509, T-3570 and T-1811.&nbsp; The Laboratory is following the procedure as required by International Standard IEC 17025 and is already certified for ISO/IEC 17025.</p>\n<h3><strong>Applicable Standards:</strong></h3>\n<ol>\n<li>IEC 61347 -2-13</li>\n<li>IS 15885-2-13</li>\n</ol>\n<h3>Essential Tests:</h3>\n<ol>\n<li>Protection against accidental contact with live parts</li>\n<li>Protective earthing</li>\n<li>Moisture resistance and insulation</li>\n<li>Electric strength</li>\n<li>Endurance test</li>\n<li>Fault condition</li>\n<li>Abnormal conditions</li>\n<li>Creep age and clearance</li>\n<li>Resistance to Heat, fire and tracking</li>\n<li>Resistance to corrosion</li>\n</ol>\n<h3>Some important table of the issued report.</h3>\n<table width=\"539\">\n<tbody>\n<tr>\n<td colspan=\"4\" width=\"852\"><strong>Table 1</strong></td>\n</tr>\n<tr>\n<td colspan=\"4\" width=\"852\"><strong>Clearances</strong></td>\n</tr>\n<tr>\n<td width=\"172\"><strong>RMS working voltage not exceeding 250V</strong></td>\n<td width=\"338\"><strong>Minimum Value (mm)</strong></td>\n<td width=\"248\"><strong>Measured Value (mm)</strong></td>\n<td width=\"94\"><strong>Verdict</strong></td>\n</tr>\n<tr>\n<td width=\"172\">– Basic insulation</td>\n<td width=\"338\">&gt;1.7mm</td>\n<td width=\"248\">&gt;1.7mm</td>\n<td width=\"94\">P</td>\n</tr>\n<tr>\n<td colspan=\"4\" width=\"852\"><strong>Creepage</strong></td>\n</tr>\n<tr>\n<td width=\"172\"><strong>RMS working voltage not exceeding 250V</strong></td>\n<td width=\"338\"><strong>Minimum Value (mm)</strong></td>\n<td width=\"248\"><strong>Measured Value (mm)</strong></td>\n<td width=\"94\"><strong>Verdict</strong></td>\n</tr>\n<tr>\n<td width=\"172\">– Basic insulation PTI ≥ 600</td>\n<td width=\"338\">1.7mm</td>\n<td width=\"248\">&gt;1.7mm</td>\n<td width=\"94\">P</td>\n</tr>\n</tbody>\n</table>\n<table width=\"540\">\n<tbody>\n<tr>\n<td colspan=\"5\" width=\"855\">\n<p><strong>Table 2</strong></p>\n</td>\n</tr>\n<tr>\n<td width=\"82\"><strong>Sr. No.</strong></td>\n<td width=\"180\"><strong>Conducted Test</strong></td>\n<td width=\"225\"><strong>Test Conditions</strong></td>\n<td width=\"247\"><strong>Test requirements</strong></td>\n<td width=\"120\"><strong>Result</strong></td>\n</tr>\n<tr>\n<td width=\"82\">1</td>\n<td width=\"180\">Insulation Resistance Test</td>\n<td width=\"225\">Test Voltage: 500V D.C Time : 1 minTest part: Between live part and metal covered</td>\n<td width=\"247\">Shall not be Less than 2 MΩ</td>\n<td width=\"120\">P (&gt;9900mΩ)</td>\n</tr>\n<tr>\n<td width=\"82\">2</td>\n<td width=\"180\">Dielectric Strength test</td>\n<td width=\"225\">Test voltage:1480V Test Duration: 1 min. Ramp time: 10secTest Part: Between live part and metal covered</td>\n<td width=\"247\">Shall&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; withstand without breakdown</td>\n<td width=\"120\">P</td>\n</tr>\n</tbody>\n</table>\n\n<p><strong>For your better understanding, we are going to show you the <a title=\"LED Driver and Lamp control Gear Testing as per IEC 61347 -2-13, IS 15885-2-13 \" href=\"/wp-content/uploads/2016/12/LED-Driver-Test-Report-IEC-61347-2-13-36C.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"><span>LED Driver and Lamp control Gear&nbsp;Test&nbsp;report</span></a> of latest LED.</strong></p>\n\n<p class=\"wp-block-paragraph\"></p>",
+  "contentHtml": "<p><strong>ITC India </strong><strong>can do LED Driver and Lamp control Gear testing as per IEC 61347 -2-13, IS 15885-2-13 Standards.</strong></p>\n<p>If you are looking for LED Driver and Lamp control Gear Testing Laboratory for LED Driver and Lamp control Gear In India, Mumbai, Chennai, Ahmedabad, New Delhi, Pune, Kolkata, Bangalore, Hyderabad, Surat, Visakhapatnam and other city, ITCINDIA NABL Approved Electrical Safety testing Lab Can Help You! ITC India one of the best LED Driver and Lamp control Gear testing Laboratory in India.</p>\n<p>ITCIndia “Institute of Testing and Certification India Pvt. Ltd” are a leading testing company/laboratory having a NABL accreditation under ELECTRICAL, ELECTRONICS and PHOTOMETRY testing with certificate no. T-3509, T-3570 and T-1811. The Laboratory is following the procedure as required by International Standard IEC 17025 and is already certified for ISO/IEC 17025.</p>\n<h3>Applicable Standards:</h3>\n<ol><li><strong>IEC 61347 -2-13</strong></li><li><strong>IS 15885-2-13</strong></li></ol>\n<h3>Essential Tests:</h3>\n<ol><li><strong>Protection against accidental contact with live parts</strong></li><li><strong>Protective earthing</strong></li><li><strong>Moisture resistance and insulation</strong></li><li><strong>Electric strength</strong></li><li><strong>Endurance test</strong></li><li><strong>Fault condition</strong></li><li><strong>Abnormal conditions</strong></li><li><strong>Creep age and clearance</strong></li><li><strong>Resistance to Heat, fire and tracking</strong></li><li><strong>Resistance to corrosion</strong></li></ol>\n<h3>Some important table of the issued report.</h3>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"4\"><strong>Table 1</strong></td>\n</tr>\n<tr>\n<td colspan=\"4\"><strong>Clearances</strong></td>\n</tr>\n<tr>\n<td><strong>RMS working voltage not exceeding 250V</strong></td>\n<td><strong>Minimum Value (mm)</strong></td>\n<td><strong>Measured Value (mm)</strong></td>\n<td><strong>Verdict</strong></td>\n</tr>\n<tr>\n<td>– Basic insulation</td>\n<td>&gt;1.7mm</td>\n<td>&gt;1.7mm</td>\n<td>P</td>\n</tr>\n<tr>\n<td colspan=\"4\"><strong>Creepage</strong></td>\n</tr>\n<tr>\n<td><strong>RMS working voltage not exceeding 250V</strong></td>\n<td><strong>Minimum Value (mm)</strong></td>\n<td><strong>Measured Value (mm)</strong></td>\n<td><strong>Verdict</strong></td>\n</tr>\n<tr>\n<td>– Basic insulation PTI ≥ 600</td>\n<td>1.7mm</td>\n<td>&gt;1.7mm</td>\n<td>P</td>\n</tr>\n</tbody>\n</table></div>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"5\">\n<p><strong>Table 2</strong></p>\n</td>\n</tr>\n<tr>\n<td><strong>Sr. No.</strong></td>\n<td><strong>Conducted Test</strong></td>\n<td><strong>Test Conditions</strong></td>\n<td><strong>Test requirements</strong></td>\n<td><strong>Result</strong></td>\n</tr>\n<tr>\n<td>1</td>\n<td>Insulation Resistance Test</td>\n<td>Test Voltage: 500V D.C Time : 1 minTest part: Between live part and metal covered</td>\n<td>Shall not be Less than 2 MΩ</td>\n<td>P (&gt;9900mΩ)</td>\n</tr>\n<tr>\n<td>2</td>\n<td>Dielectric Strength test</td>\n<td>Test voltage:1480V Test Duration: 1 min. Ramp time: 10secTest Part: Between live part and metal covered</td>\n<td>Shall&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; withstand without breakdown</td>\n<td>P</td>\n</tr>\n</tbody>\n</table></div>\n<h3></h3>\n<p><strong>For your better understanding, we are going to show you the <a title=\"LED Driver and Lamp control Gear Testing as per IEC 61347 -2-13, IS 15885-2-13 \" href=\"https://www.itcindia.org/wp-content/uploads/2016/12/LED-Driver-Test-Report-IEC-61347-2-13-36C.pdf\" target=\"_blank\" rel=\"noopener noreferrer\"><span style=\"color: #0000ff;\">LED Driver and Lamp control Gear Test report</span></a> of latest LED.</strong></p>",
   "contentSource": "https://www.itcindia.org/led-driver-and-lamp-control-gear-testing/",
   "contentImportedAt": "2026-11-29T05:46:58.938Z",
   "wpType": "page",

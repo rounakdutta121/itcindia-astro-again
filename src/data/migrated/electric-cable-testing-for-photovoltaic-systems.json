@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "0 / 2 | 348 | no meta, 6 img no alt | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "electric-cable-testing-for-photovoltaic-systems",
   "path": "/electric-cable-testing-for-photovoltaic-systems/",
   "source": "https://www.itcindia.org/electric-cable-testing-for-photovoltaic-systems/",
@@ -43,23 +43,29 @@
     },
     {
       "heading": "Type of Electric cables for photovoltaic systems",
-      "paragraphs": [
-        "DC Solar Cable Types"
-      ],
+      "paragraphs": [],
       "bullets": [
+        "DC Solar Cable Types",
         "Module cables",
         "String cables",
-        "Photovoltaic system with DC link Box"
+        "Photovoltaic system with DC link Box",
+        "AC Connection Cable"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "AC Connection Cable",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/12e77bd1c5f5.jpg",
+          "alt": "electric-cable-testing-for-photovoltaic-systems"
+        },
+        {
+          "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/4e75d8b88c7d.jpg",
+          "alt": "electric-cable-testing-for-photovoltaic-systems"
+        },
+        {
+          "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/9cc1267f922e.jpg",
+          "alt": "electric-cable-testing-for-photovoltaic-systems"
+        }
+      ]
     },
     {
       "heading": "Why Chose ITC?",
@@ -120,22 +126,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/a371362c65db.jpg",
-      "alt": ""
+      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/12e77bd1c5f5.jpg",
+      "alt": "electric-cable-testing-for-photovoltaic-systems"
     },
     {
-      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/f80e92b74a9c.jpg",
-      "alt": ""
+      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/4e75d8b88c7d.jpg",
+      "alt": "electric-cable-testing-for-photovoltaic-systems"
+    },
+    {
+      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/9cc1267f922e.jpg",
+      "alt": "electric-cable-testing-for-photovoltaic-systems"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/a371362c65db.jpg",
-      "alt": ""
+      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/12e77bd1c5f5.jpg",
+      "alt": "electric-cable-testing-for-photovoltaic-systems"
     },
     {
-      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/f80e92b74a9c.jpg",
-      "alt": ""
+      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/4e75d8b88c7d.jpg",
+      "alt": "electric-cable-testing-for-photovoltaic-systems"
+    },
+    {
+      "src": "/images/migrated/electric-cable-testing-for-photovoltaic-systems/9cc1267f922e.jpg",
+      "alt": "electric-cable-testing-for-photovoltaic-systems"
     }
   ],
   "relatedLinks": [
@@ -248,5 +262,6 @@
   "ogImage": "/og/electric-cable-testing-for-photovoltaic-systems.jpg",
   "heroAlt": "Photovoltaic cable and tester on a bench with a solar panel",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h2>Testing for Electric cables for photovoltaic systems with a voltage rating of 1,5 kV DC as per EN 50618 & IEC 62930</h2>\n<p><strong>ITC INDIA is the best maintained and Managed Electrical &amp; Electronic laboratory.</strong></p>\n<p><strong>ITC is accredited by NABL, TEC &amp; BIS.</strong></p>\n<h2>EN 50618 & IEC 62930 Covers:</h2>\n<p>This document applies to single-core cross-linked insulated power cables with cross-linked sheath. These cables are for use at the direct current (DC) side of photovoltaic systems, with a rated DC voltage up to 1,5 kV between conductors and between conductor and earth. This document includes halogen free low smoke cables and cables that can contain halogens. The cables are suitable to be used with Class II equipment as defined in IEC 61140. The cables are designed to operate at a normal continuous maximum conductor temperature of 90 °C. The permissible period of use at a maximum conductor temperature of 120 °C is limited to 20 000 h.</p>\n<h2>Type of Electric cables for photovoltaic systems</h2>\n<ul><li><strong>DC Solar Cable Types</strong></li><li><strong>Module cables</strong></li><li><strong>String cables</strong></li><li><strong>Photovoltaic system with DC link Box</strong></li><li><strong>AC Connection Cable</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electric-cable-testing-for-photovoltaic-systems/12e77bd1c5f5.jpg\" alt=\"electric-cable-testing-for-photovoltaic-systems\" /><figcaption>electric-cable-testing-for-photovoltaic-systems</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electric-cable-testing-for-photovoltaic-systems/4e75d8b88c7d.jpg\" alt=\"electric-cable-testing-for-photovoltaic-systems\" /><figcaption>electric-cable-testing-for-photovoltaic-systems</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/electric-cable-testing-for-photovoltaic-systems/9cc1267f922e.jpg\" alt=\"electric-cable-testing-for-photovoltaic-systems\" /><figcaption>electric-cable-testing-for-photovoltaic-systems</figcaption></figure>\n<h2>Why Chose ITC?</h2>\n<ul><li><strong>ITC India Pvt Ltd </strong>is an NABL accredited laboratory to test <strong>Electric cables for photovoltaic systems</strong> as per <strong>EN 50618 &amp; IEC 62930</strong> .</li><li><strong>All the testing is done with the highly accurate and calibrated machines.</strong></li><li><strong>Qualified engineers are appointed to do the testing of High-voltage fuse .</strong></li><li><strong>We are customer driven and responsive and always update the client of failed tests with photographs and videos for support.</strong></li><li><strong>We continuously improve our quality of testing without any compromise on integrity.</strong></li></ul>\n<h2>General Safety Testing for Electric Cables for Photovoltaic Systems as per EN 50618 & IEC 62930</h2>\n<ul><li><strong>Requirements for the construction of cables</strong></li><li><strong>Conductors</strong></li><li><strong>Material</strong></li><li><strong>Construction</strong></li><li><strong>Separator between conductor and insulation</strong></li><li><strong>Check of construction</strong></li><li><strong>Insulation</strong></li><li><strong>Material</strong></li><li><strong>Application to the conductor</strong></li><li><strong>Thickness</strong></li><li><strong>Sheath</strong></li><li><strong>Material</strong></li><li><strong>Application</strong></li><li><strong>Thickness</strong></li><li><strong>Multi-core cables and additional elements</strong></li><li><strong>Marking</strong></li><li><strong>Durability</strong></li><li><strong>Legibility</strong></li><li><strong>Requirements for completed cables</strong></li><li><strong>Electrical tests</strong> – check for absence of faults on the insulation</li><li><strong>Non electrical tests</strong></li><li><strong>Cold impact test</strong></li><li><strong>Weathering/UV resistance test</strong></li></ul>\n<h2>What are the Benefits of Testing?</h2>\n<ul><li>Increase the life of the <strong>Electric cables for photovoltaic systems</strong></li><li><strong>Save money & save energy as well</strong></li><li><strong>Provide faith in the product</strong></li><li>Improve the safety of the product<strong></strong></li></ul>"
 }

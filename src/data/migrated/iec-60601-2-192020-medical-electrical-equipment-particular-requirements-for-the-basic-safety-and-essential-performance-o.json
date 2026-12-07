@@ -18,7 +18,7 @@
   ],
   "category": "medical",
   "action": "KEEP",
-  "note": "0 / 3 | – | KEEP – headings + image positions matched to live itcindia.org",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators",
   "path": "/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/",
   "source": "https://www.itcindia.org/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/",
@@ -28,21 +28,29 @@
   "description": "IEC 60601-2-19:2020 is a medical electrical standard issued by the International Electrotechnical Commission that provides guidelines for infant incubators and other related equipment.",
   "sections": [
     {
-      "heading": "Scope",
+      "heading": "",
       "paragraphs": [
         "As technology continues to progress at an ever increasing rate, the medical sector is not exempt from the need of up-to-date standards and regulations. IEC 60601-2-19:2020 is a medical electrical standard issued by the International Electrotechnical Commission that provides guidelines for infant incubators and other related equipment.",
-        "This blog post will explore the requirements of this standard, and discuss how it affects manufacturers who are producing infant incubators. We will look at various aspects of the standard, such as design, safety features, essential performance criteria, and more. Read on to gain a deeper understanding of IEC 60601-2-19:2020 and its impact on the medical equipment industry.",
-        "In this first part of the series we will focus on medical electrical equipment used in infant incubators. This will include an overview of the IEC 60601-2-19:2020 standards that apply, as well as a look at some of the particular requirements for these devices.",
-        "We will also consider how to ensure that your devices comply with these standards."
+        "This blog post will explore the requirements of this standard, and discuss how it affects manufacturers who are producing infant incubators. We will look at various aspects of the standard, such as design, safety features, essential performance criteria, and more. Read on to gain a deeper understanding of IEC 60601-2-19:2020 and its impact on the medical equipment industry."
       ],
       "bullets": [],
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/80f6405254cf.jpg",
-          "alt": "IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators"
+          "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/5eb5935ba48c.jpg",
+          "alt": "IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators"
         }
       ]
+    },
+    {
+      "heading": "Scope",
+      "paragraphs": [
+        "In this first part of the series we will focus on medical electrical equipment used in infant incubators. This will include an overview of the IEC 60601-2-19:2020 standards that apply, as well as a look at some of the particular requirements for these devices.",
+        "We will also consider how to ensure that your devices comply with these standards."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
     },
     {
       "heading": "Normative references",
@@ -75,13 +83,11 @@
       "heading": "General requirements",
       "paragraphs": [
         "1.1 This standard applies to infant incubators intended for the basic care of premature and full-term neonates with a body weight up to 7 kg.",
-        "1.2 Classification Infant incubators are classified according to the following:"
+        "1.2 Classification",
+        "Infant incubators are classified according to the following:",
+        "a) Construction type; b) Clinical function; c) Mode of operation."
       ],
-      "bullets": [
-        "Construction type;",
-        "Clinical function;",
-        "Mode of operation."
-      ],
+      "bullets": [],
       "tables": [],
       "images": []
     },
@@ -99,23 +105,19 @@
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/27afd2511715.jpg",
-          "alt": "infant incubators"
+          "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/00732d82cf87.jpg",
+          "alt": "Baby Incubators at best price in New Delhi by Rudraksh Exports | ID:  13356411988"
         }
       ]
     },
     {
       "heading": "Test methods",
       "paragraphs": [
-        "There are three main types of tests that are conducted on infant incubators:",
+        "There are three main types of tests that are conducted on infant incubators: 1. Functional testing – to ensure the equipment is safe and fit for purpose 2. Environmental testing – to check how the equipment will perform in different temperature and humidity conditions 3. Electrical safety testing – to make sure the equipment meets all electrical safety standards",
         "Functional testing includes checks such as making sure the heating elements work properly, that doors open and close correctly, and that alarms sound when they should.",
         "Environmental testing ensures the incubator can maintain a stable temperature in various conditions, while electrical safety testing looks at things like insulation and electromagnetic compatibility."
       ],
-      "bullets": [
-        "Functional testing – to ensure the equipment is safe and fit for purpose",
-        "Environmental testing – to check how the equipment will perform in different temperature and humidity conditions",
-        "Electrical safety testing – to make sure the equipment meets all electrical safety standards"
-      ],
+      "bullets": [],
       "tables": [],
       "images": []
     },
@@ -130,8 +132,8 @@
       "tables": [],
       "images": [
         {
-          "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/08580b8227a8.jpg",
-          "alt": "IEC 60601-2-19:2020"
+          "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/ff01a3511f0e.jpg",
+          "alt": "Infant Incubator, Hospital at Rs 150000 in Hyderabad | ID: 17434363655"
         }
       ]
     },
@@ -144,11 +146,21 @@
         "ClassII:- incubators have limited patient contact and provide moderate protection against electrical shock.",
         "ClassIII:- incubators have direct patient contact and provide maximum protection against electrical shock.",
         "The following table summarizes the features of each class of infant incubator:",
-        "Class I: -No patient contact -Minimal protection against electrical shock -Ideal for low-risk patients",
-        "Class II: -Limited patient contact -Moderate protection against electricalshock -Ideal for moderate-risk patients",
-        "Class III: -Direct patient contact -Maximum protection against electrical shock -Ideal for high-risk patients"
+        "Class I:",
+        "Class II:",
+        "Class III:"
       ],
-      "bullets": [],
+      "bullets": [
+        "No patient contact",
+        "Minimal protection against electrical shock",
+        "Ideal for low-risk patients",
+        "Limited patient contact",
+        "Moderate protection against electricalshock",
+        "Ideal for moderate-risk patients",
+        "Direct patient contact",
+        "Maximum protection against electrical shock",
+        "Ideal for high-risk patients"
+      ],
       "tables": [],
       "images": []
     },
@@ -168,9 +180,12 @@
       "heading": "Annex C ( normative) Additional test methods for self-contained infant incubators",
       "paragraphs": [
         "1. Annex C (normative) Additional test methods for self-contained infant incubators",
-        "1.1 General In addition to the general test methods specified in IEC 60601-1, the following specific tests shall be performed on self-contained infant incubators.",
-        "1.2 Tests on complete systems The incubator shall be tested as a complete system with all accessories fitted and all control functions operational. The following tests shall be performed:",
-        "1.2.1 Thermal performance tests (Clause 5 of IEC 60601-2-13) The thermal performance of the incubator shall be verified in accordance with Clause 5 of IEC 60601-2-13. This test shall be conducted with the heater turned off and the patient chamber empty. The following parameters shall be measured and recorded:"
+        "1.1 General",
+        "In addition to the general test methods specified in IEC 60601-1, the following specific tests shall be performed on self-contained infant incubators.",
+        "1.2 Tests on complete systems",
+        "The incubator shall be tested as a complete system with all accessories fitted and all control functions operational. The following tests shall be performed:",
+        "1.2.1 Thermal performance tests (Clause 5 of IEC 60601-2-13)",
+        "The thermal performance of the incubator shall be verified in accordance with Clause 5 of IEC 60601-2-13. This test shall be conducted with the heater turned off and the patient chamber empty. The following parameters shall be measured and recorded:"
       ],
       "bullets": [
         "Room temperature",
@@ -183,30 +198,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/80f6405254cf.jpg",
-      "alt": "IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators"
+      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/5eb5935ba48c.jpg",
+      "alt": "IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators"
     },
     {
-      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/27afd2511715.jpg",
-      "alt": "infant incubators"
+      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/00732d82cf87.jpg",
+      "alt": "Baby Incubators at best price in New Delhi by Rudraksh Exports | ID:  13356411988"
     },
     {
-      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/08580b8227a8.jpg",
-      "alt": "IEC 60601-2-19:2020"
+      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/ff01a3511f0e.jpg",
+      "alt": "Infant Incubator, Hospital at Rs 150000 in Hyderabad | ID: 17434363655"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/80f6405254cf.jpg",
-      "alt": "IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators"
+      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/5eb5935ba48c.jpg",
+      "alt": "IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators"
     },
     {
-      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/27afd2511715.jpg",
-      "alt": "infant incubators"
+      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/00732d82cf87.jpg",
+      "alt": "Baby Incubators at best price in New Delhi by Rudraksh Exports | ID:  13356411988"
     },
     {
-      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/08580b8227a8.jpg",
-      "alt": "IEC 60601-2-19:2020"
+      "src": "/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/ff01a3511f0e.jpg",
+      "alt": "Infant Incubator, Hospital at Rs 150000 in Hyderabad | ID: 17434363655"
     }
   ],
   "relatedLinks": [
@@ -318,5 +333,5 @@
   "dateModified": "2023-01-16T07:10:27+00:00",
   "ogImage": "/wp-content/uploads/2023/01/alexander-grey-74-7j5t4sG0-unsplash-1024x683.jpg",
   "heroAlt": "Infant incubator under electrical safety test",
-  "contentHtml": "<p>As technology continues to progress at an ever increasing rate, the medical sector is not exempt from the need of up-to-date standards and regulations. IEC 60601-2-19:2020 is a medical electrical standard issued by the International Electrotechnical Commission that provides guidelines for infant incubators and other related equipment.</p>\n<p>This blog post will explore the requirements of this standard, and discuss how it affects manufacturers who are producing infant incubators. We will look at various aspects of the standard, such as design, safety features, essential performance criteria, and more. Read on to gain a deeper understanding of IEC 60601-2-19:2020 and its impact on the medical equipment industry.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/80f6405254cf.jpg\" alt=\"IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators\" width=\"1024\" height=\"683\" /><figcaption>IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators</figcaption></figure>\n<h2>Scope</h2>\n<p>In this first part of the series we will focus on medical electrical equipment used in infant incubators. This will include an overview of the IEC 60601-2-19:2020 standards that apply, as well as a look at some of the particular requirements for these devices.</p>\n<p>We will also consider how to ensure that your devices comply with these standards.</p>\n<h2>Normative references</h2>\n<p><strong>1.1</strong> This part of IEC 60601 applies to infant incubators intended for use in the medical environment, as defined in IEC 60601-1, for the care of infants up to approximately 8 weeks old, with a body weight not exceeding 5 kg.</p>\n<p><strong>1.2</strong> This part of IEC 60601 does not apply to:</p>\n<ul><li><strong>infant incubators intended for home use;</strong></li><li><strong>infant radiant warmers;</strong></li><li>products which, although incorporating an infant incubator, are primarily designed for some other purpose, e.g. transport of neonates.</li></ul>\n<h2>Terms and definitions</h2>\n<p><strong>1.1</strong> Terms and definitions For the purposes of this document, the following terms and definitions apply.</p>\n<p><strong>1.1.1</strong> Infant incubator A medical electrical equipment intended for providing a controlled environment for the care of premature or critically ill infants, by means of temperature control, humidity control and exchange of gases. It can also be used to provide phototherapy, supplementary oxygen or other medical gases, and suctioning.</p>\n<p><strong>1.1.2</strong> <a href=\"/iec%e2%80%8260601-2-212020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-radiant-warmers/\">Radiant warmer</a> A medical electrical equipment intended to provide warmth to an infant by means of radiant heat instead of convective heating, often used in combination with an infant incubator.</p>\n<p><strong>1.1.3</strong> Open crib A type of infant incubator that does not have a closed top or sides, allowing easy access to the infant for assessment and nursing procedures.</p>\n<p><strong>1.1.4</strong> Closed crib A type of infant incubator that has a closed top and sides, providing a more controlled environment than an open crib but with less access to the infant.</p>\n<h2>General requirements</h2>\n<p><strong>1.1</strong> This standard applies to infant incubators intended for the basic care of premature and full-term neonates with a body weight up to 7 kg.</p>\n<p><strong>1.2</strong> Classification Infant incubators are classified according to the following:</p>\n<ul><li><strong>Construction type;</strong></li><li><strong>Clinical function;</strong></li><li><strong>Mode of operation.</strong></li></ul>\n<h2>Particular requirements for infant incubators</h2>\n<p>1. Particular requirements for infant incubators</p>\n<p>IEC 60601-2-19:2020 Infant incubators are medical devices that are used to provide a controlled and protective environment for premature or sick infants. They are designed to maintain the infant’s body temperature, humidity, and oxygen level within a normal range while providing access for medical staff to monitor and treat the infant.</p>\n<p>There are several different types of infant incubators, each with its own set of features and capabilities. The most common type of incubator is the open-bed incubator, which provides easy access to the infant for medical procedures and monitoring.</p>\n<p>Closed-bed incubators are used when more isolation is needed, such as for infants with highly contagious diseases. Portable incubators are used when transport of the infant is necessary, such as when transferring them to another facility for further care.</p>\n<p>The basic safety and essential performance requirements for all types of infant incubators are specified in IEC 60601-2-19:2020. This standard covers aspects such as electrical safety, thermal safety, mechanical safety, construction, materials, labelling, and user instructions. In addition, there are special requirements for closed-bed incubators that take into account the increased risks associated with these types of devices.</p>\n<p>When selecting an infant incubator, it is important to consider the specific needs of the patient as well as the features offered by various manufacturers. Some factors that should be considered include the type of illness or injury being treated, length of stay in the incubator,</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/27afd2511715.jpg\" alt=\"infant incubators\" width=\"1024\" height=\"683\" /><figcaption>infant incubators</figcaption></figure>\n<h2>Test methods</h2>\n<p><strong>There are three main types of tests that are conducted on infant incubators:</strong></p>\n<ul><li><strong>Functional testing</strong> – to ensure the equipment is safe and fit for purpose</li><li><strong>Environmental testing</strong> – to check how the equipment will perform in different temperature and humidity conditions</li><li><strong>Electrical safety testing</strong> – to make sure the equipment meets all electrical safety standards</li></ul>\n<p>Functional testing includes checks such as making sure the heating elements work properly, that doors open and close correctly, and that alarms sound when they should.</p>\n<p>Environmental testing ensures the incubator can maintain a stable temperature in various conditions, while electrical safety testing looks at things like insulation and electromagnetic compatibility.</p>\n<h2>Labelling, instructions and documentation</h2>\n<p>In order to ensure the basic safety and essential performance of infant incubators, medical electrical equipment must be properly labelled, instructions must be provided, and documentation must be kept up to date.</p>\n<p>Labeling should include all pertinent information about the equipment, such as manufacturer, model number, serial number, and date of manufacture. Instructions should be clear and concise, covering all aspects of proper use and maintenance of the equipment.</p>\n<p>Documentation should be kept in a central location and should include a copy of the user manual, as well as any updates or changes that have been made to the equipment.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-incubators/08580b8227a8.jpg\" alt=\"IEC 60601-2-19:2020\" width=\"1024\" height=\"683\" /><figcaption>IEC 60601-2-19:2020</figcaption></figure>\n<h2>Annex A (informative) Infant incubator safety classification</h2>\n<p>Annex A (informative) of the blog article “IEC –: Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators IEC 60601-2-19:2020 ” provides guidance on the safety classification of infant incubators.</p>\n<p>There are three classes of infant incubators, Class I, Class II, and Class III, which are based on the type of patient contact and the level of protection against electrical shock.</p>\n<p><strong>ClassI</strong>:- incubators provide minimal protection against electrical shock and have no patient contact</p>\n<p><strong>ClassII</strong>:- incubators have limited patient contact and provide moderate protection against electrical shock.</p>\n<p><strong>ClassIII</strong>:- incubators have direct patient contact and provide maximum protection against electrical shock.</p>\n<p>The following table summarizes the features of each class of infant incubator:</p>\n<p><strong>Class I:</strong> -No patient contact -Minimal protection against electrical shock -Ideal for low-risk patients</p>\n<p><strong>Class II:</strong> -Limited patient contact -Moderate protection against electricalshock -Ideal for moderate-risk patients</p>\n<p><strong>Class III:</strong> -Direct patient contact -Maximum protection against electrical shock -Ideal for high-risk patients</p>\n<h2>Annex B (normative) General test methods for infant incubators</h2>\n<p>Annex B of the IEC 60601-2-12 standard specifies general test methods for infant incubators. These tests are designed to ensure that the basic safety and essential performance of infant incubators are met.</p>\n<p><strong>The first test</strong> is a visual inspection. This inspection is used to check the overall condition of the incubator and to identify any obvious defects.</p>\n<p><strong>The second test</strong> is an electrical safety test. This test is used to ensure that the incubator meets all applicable safety standards for electrical equipment.</p>\n<p><strong>The third test</strong> is a performance test. This test is used to ensure that the incubator performs as intended. The performance tests include tests for temperature control, oxygen concentration, and humidity control.</p>\n<h2>Annex C ( normative) Additional test methods for self-contained infant incubators</h2>\n<p>1. Annex C (normative) Additional test methods for self-contained infant incubators</p>\n<p><strong>1.1 General</strong> In addition to the general test methods specified in IEC 60601-1, the following specific tests shall be performed on self-contained infant incubators.</p>\n<p><strong>1.2 Tests on complete systems</strong> The incubator shall be tested as a complete system with all accessories fitted and all control functions operational. The following tests shall be performed:</p>\n<p><strong>1.2.1 Thermal performance tests (Clause 5 of IEC 60601-2-13)</strong> The thermal performance of the incubator shall be verified in accordance with Clause 5 of IEC 60601-2-13. This test shall be conducted with the heater turned off and the patient chamber empty. The following parameters shall be measured and recorded:</p>\n<ul><li><strong>Room temperature</strong></li><li><strong>Air temperature at three different positions within the patient chamber</strong></li><li><strong>Heat losses from the patient chamber</strong></li></ul>"
+  "contentHtml": "<p>As technology continues to progress at an ever increasing rate, the medical sector is not exempt from the need of up-to-date standards and regulations. IEC 60601-2-19:2020 is a medical electrical standard issued by the International Electrotechnical Commission that provides guidelines for infant incubators and other related equipment.</p>\n<p>This blog post will explore the requirements of this standard, and discuss how it affects manufacturers who are producing infant incubators. We will look at various aspects of the standard, such as design, safety features, essential performance criteria, and more. Read on to gain a deeper understanding of IEC 60601-2-19:2020 and its impact on the medical equipment industry.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/5eb5935ba48c.jpg\" alt=\"IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators\" /><figcaption>IEC 60601-2-19:2020 Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators</figcaption></figure>\n<h2>Scope</h2>\n<p>In this first part of the series we will focus on medical electrical equipment used in infant incubators. This will include an overview of the IEC 60601-2-19:2020 standards that apply, as well as a look at some of the particular requirements for these devices.</p>\n<p>We will also consider how to ensure that your devices comply with these standards.</p>\n<h2>Normative references</h2>\n<p><strong>1.1</strong> This part of IEC 60601 applies to infant incubators intended for use in the medical environment, as defined in IEC 60601-1, for the care of infants up to approximately 8 weeks old, with a body weight not exceeding 5 kg.</p>\n<p><strong>1.2</strong> This part of IEC 60601 does not apply to:</p>\n<ul><li><strong>infant incubators intended for home use;</strong></li><li><strong>infant radiant warmers;</strong></li><li><strong>products which, although incorporating an infant incubator, are primarily designed for some other purpose, e.g. transport of neonates.</strong></li></ul>\n<h2>Terms and definitions</h2>\n<p><strong>1.1</strong> Terms and definitions For the purposes of this document, the following terms and definitions apply.</p>\n<p><strong>1.1.1</strong> Infant incubator A medical electrical equipment intended for providing a controlled environment for the care of premature or critically ill infants, by means of temperature control, humidity control and exchange of gases. It can also be used to provide phototherapy, supplementary oxygen or other medical gases, and suctioning.</p>\n<p><strong>1.1.2</strong> <a href=\"https://www.itcindia.org/iec%e2%80%8260601-2-212020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-of-infant-radiant-warmers/\">Radiant warmer</a> A medical electrical equipment intended to provide warmth to an infant by means of radiant heat instead of convective heating, often used in combination with an infant incubator.</p>\n<p><strong>1.1.3</strong> Open crib A type of infant incubator that does not have a closed top or sides, allowing easy access to the infant for assessment and nursing procedures.</p>\n<p><strong>1.1.4</strong> Closed crib A type of infant incubator that has a closed top and sides, providing a more controlled environment than an open crib but with less access to the infant.</p>\n<h2>General requirements</h2>\n<p><strong>1.1</strong> This standard applies to infant incubators intended for the basic care of premature and full-term neonates with a body weight up to 7 kg.</p>\n<p><strong>1.2</strong> Classification</p>\n<p>Infant incubators are classified according to the following:</p>\n<p>a) Construction type; b) Clinical function; c) Mode of operation.</p>\n<h2>Particular requirements for infant incubators</h2>\n<p>1. Particular requirements for infant incubators</p>\n<p>IEC 60601-2-19:2020 Infant incubators are medical devices that are used to provide a controlled and protective environment for premature or sick infants. They are designed to maintain the infant’s body temperature, humidity, and oxygen level within a normal range while providing access for medical staff to monitor and treat the infant.</p>\n<p>There are several different types of infant incubators, each with its own set of features and capabilities. The most common type of incubator is the open-bed incubator, which provides easy access to the infant for medical procedures and monitoring.</p>\n<p>Closed-bed incubators are used when more isolation is needed, such as for infants with highly contagious diseases. Portable incubators are used when transport of the infant is necessary, such as when transferring them to another facility for further care.</p>\n<p>The basic safety and essential performance requirements for all types of infant incubators are specified in IEC 60601-2-19:2020. This standard covers aspects such as electrical safety, thermal safety, mechanical safety, construction, materials, labelling, and user instructions. In addition, there are special requirements for closed-bed incubators that take into account the increased risks associated with these types of devices.</p>\n<p>When selecting an infant incubator, it is important to consider the specific needs of the patient as well as the features offered by various manufacturers. Some factors that should be considered include the type of illness or injury being treated, length of stay in the incubator,</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/00732d82cf87.jpg\" alt=\"Baby Incubators at best price in New Delhi by Rudraksh Exports | ID:  13356411988\" /><figcaption>infant incubators</figcaption></figure>\n<h2>Test methods</h2>\n<p>There are three main types of tests that are conducted on infant incubators: <strong>1. Functional testing </strong>– to ensure the equipment is safe and fit for purpose <strong>2. Environmental testing</strong> – to check how the equipment will perform in different temperature and humidity conditions <strong>3. Electrical safety testing</strong> – to make sure the equipment meets all electrical safety standards</p>\n<p>Functional testing includes checks such as making sure the heating elements work properly, that doors open and close correctly, and that alarms sound when they should.</p>\n<p>Environmental testing ensures the incubator can maintain a stable temperature in various conditions, while electrical safety testing looks at things like insulation and electromagnetic compatibility.</p>\n<h2>Labelling, instructions and documentation</h2>\n<p>In order to ensure the basic safety and essential performance of infant incubators, medical electrical equipment must be properly labelled, instructions must be provided, and documentation must be kept up to date.</p>\n<p>Labeling should include all pertinent information about the equipment, such as manufacturer, model number, serial number, and date of manufacture. Instructions should be clear and concise, covering all aspects of proper use and maintenance of the equipment.</p>\n<p>Documentation should be kept in a central location and should include a copy of the user manual, as well as any updates or changes that have been made to the equipment.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60601-2-192020-medical-electrical-equipment-particular-requirements-for-the-basic-safety-and-essential-performance-o/ff01a3511f0e.jpg\" alt=\"Infant Incubator, Hospital at Rs 150000 in Hyderabad | ID: 17434363655\" /><figcaption>IEC 60601-2-19:2020</figcaption></figure>\n<h2>Annex A (informative) Infant incubator safety classification</h2>\n<p>Annex A (informative) of the blog article “IEC –: Medical electrical equipment Particular requirements for the basic safety and essential performance of infant incubators IEC 60601-2-19:2020 ” provides guidance on the safety classification of infant incubators.</p>\n<p>There are three classes of infant incubators, Class I, Class II, and Class III, which are based on the type of patient contact and the level of protection against electrical shock.</p>\n<p><strong>ClassI</strong>:- incubators provide minimal protection against electrical shock and have no patient contact</p>\n<p><strong>ClassII</strong>:- incubators have limited patient contact and provide moderate protection against electrical shock.</p>\n<p><strong>ClassIII</strong>:- incubators have direct patient contact and provide maximum protection against electrical shock.</p>\n<p>The following table summarizes the features of each class of infant incubator:</p>\n<p><strong>Class I:</strong></p>\n<ul><li><strong>No patient contact</strong></li><li><strong>Minimal protection against electrical shock</strong></li><li><strong>Ideal for low-risk patients</strong></li></ul>\n<p><strong>Class II:</strong></p>\n<ul><li><strong>Limited patient contact</strong></li><li><strong>Moderate protection against electricalshock</strong></li><li><strong>Ideal for moderate-risk patients</strong></li></ul>\n<p><strong>Class III:</strong></p>\n<ul><li><strong>Direct patient contact</strong></li><li><strong>Maximum protection against electrical shock</strong></li><li><strong>Ideal for high-risk patients</strong></li></ul>\n<h2>Annex B (normative) General test methods for infant incubators</h2>\n<p>Annex B of the <a href=\"https://www.evs.ee/en/iec-60601-2-19-2020\">IEC 60601-2-12 standard</a> specifies general test methods for infant incubators. These tests are designed to ensure that the basic safety and essential performance of infant incubators are met.</p>\n<p><strong>The first test</strong> is a visual inspection. This inspection is used to check the overall condition of the incubator and to identify any obvious defects.</p>\n<p><strong>The second test</strong> is an electrical safety test. This test is used to ensure that the incubator meets all applicable safety standards for electrical equipment.</p>\n<p><strong>The third test </strong>is a performance test. This test is used to ensure that the incubator performs as intended. The performance tests include tests for temperature control, oxygen concentration, and humidity control.</p>\n<h2>Annex C ( normative) Additional test methods for self-contained infant incubators</h2>\n<p>1. Annex C (normative) Additional test methods for self-contained infant incubators</p>\n<p><strong>1.1 General</strong></p>\n<p>In addition to the general test methods specified in IEC 60601-1, the following specific tests shall be performed on self-contained infant incubators.</p>\n<p><strong>1.2 Tests on complete systems</strong></p>\n<p>The incubator shall be tested as a complete system with all accessories fitted and all control functions operational. The following tests shall be performed:</p>\n<p><strong>1.2.1 Thermal performance tests (Clause 5 of IEC 60601-2-13)</strong></p>\n<p>The thermal performance of the incubator shall be verified in accordance with Clause 5 of IEC 60601-2-13. This test shall be conducted with the heater turned off and the patient chamber empty. The following parameters shall be measured and recorded:</p>\n<ul><li><strong>Room temperature</strong></li></ul>\n<ul><li><strong>Air temperature at three different positions within the patient chamber</strong></li></ul>\n<ul><li><strong>Heat losses from the patient chamber</strong></li></ul>"
 }

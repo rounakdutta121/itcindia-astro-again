@@ -12,8 +12,8 @@
     "/images/page-sections/valve-regulated-lead-acid-batteries-vrla-s6.webp"
   ],
   "category": "battery",
-  "action": "EXPAND",
-  "note": "0 / 16 | 363 | no meta, no H2 | EXPAND – \"vrla battery\" 3,600/mo (pos 64)",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "valve-regulated-lead-acid-batteries-vrla",
   "path": "/valve-regulated-lead-acid-batteries-vrla/",
   "source": "https://www.itcindia.org/valve-regulated-lead-acid-batteries-vrla/",
@@ -23,15 +23,19 @@
   "description": "Valve regulated Lead Acid Batteries (VRLA) or Sealed Lead Acid (SLA)Thank you for reading this post, don't forget to subscribe! ITC India pvt ltd is a NABL / BIS approved test lab and is testing all kinds of batteries as per IEC/ IS and EN standards. Get your batteries tested and enhance your business by getting…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Valve regulated Lead Acid Batteries (VRLA) or Sealed Lead Acid (SLA)",
-        "ITC India pvt ltd is a NABL / BIS approved test lab and is testing all kinds of batteries as per IEC/ IS and EN standards. Get your batteries tested and enhance your business by getting a valid test report IS 15549. As the use of VRLA batteries is increasing in application like SLI, Motive power, Electric vehicle, they are definitely going to dominate others. For more information email info@itcindia.org.",
         "VRLA batteries are designed for UPS and for backup of telecommunication systems. This construction is designed to prevent electrolyte evaporation, spillage and gassing. Due to these features it has good life and is easy to maintain. The emission of hydrogen gas is used internally. These batteries are designed to retain and recombine these gases. The excess pressure is releases by a valve installed in VRLA battery."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/valve-regulated-lead-acid-batteries-vrla/280674175d20.jpg",
+          "alt": "VRLA"
+        }
+      ]
     },
     {
       "heading": "Features and advantages of LEAD ACID batteries",
@@ -47,7 +51,8 @@
         "Better than conventional lead acid batteries."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "Short coming",
@@ -114,26 +119,20 @@
           ]
         }
       ],
-      "images": []
-    },
-    {
-      "heading": "Type tests & acceptance test on VRLA batteries or sealed Lead acid batteries",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/valve-regulated-lead-acid-batteries-vrla/76f28b524049.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/valve-regulated-lead-acid-batteries-vrla/280674175d20.jpg",
+      "alt": "VRLA"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/valve-regulated-lead-acid-batteries-vrla/76f28b524049.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/valve-regulated-lead-acid-batteries-vrla/280674175d20.jpg",
+      "alt": "VRLA"
     }
   ],
   "relatedLinks": [],
@@ -147,5 +146,6 @@
   "datePublished": "2019-01-18T10:10:47+00:00",
   "dateModified": "2019-05-24T08:47:20+00:00",
   "ogImage": "/wp-content/uploads/2019/01/VRLA.webp",
-  "heroAlt": "Lead-acid battery capacity test setup – Valve Regulated Lead Acid Batteries (VRLA)"
+  "heroAlt": "Lead-acid battery capacity test setup – Valve Regulated Lead Acid Batteries (VRLA)",
+  "contentHtml": "<p><strong>Valve regulated Lead Acid Batteries (VRLA) or Sealed </strong><strong>Lead Acid (SLA)</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/valve-regulated-lead-acid-batteries-vrla/280674175d20.jpg\" alt=\"VRLA\" /><figcaption>VRLA</figcaption></figure>\n<p>VRLA batteries are designed for UPS and for backup of telecommunication systems. This construction is designed to prevent electrolyte evaporation, spillage and gassing. Due to these features it has good life and is easy to maintain. The emission of hydrogen gas is used internally. These batteries are designed to retain and recombine these gases. The excess pressure is releases by a valve installed in VRLA battery.</p>\n<h4>Features and advantages of LEAD ACID batteries</h4>\n<ol><li><strong>Low cost</strong></li><li><strong>Can be recycled, reliable, robust</strong></li><li><strong>Low self discharge</strong></li><li><strong>As sealed no spillage of electrolyte</strong></li><li><strong>No periodic topping of electrolyte</strong></li><li><strong>Can be used vertically or horizontally.</strong></li><li><strong>They occupy less space as can be placed over other battery in stack able steel racks.</strong></li><li><strong>Better than conventional lead acid batteries.</strong></li></ol>\n<h4>Short coming</h4>\n<ol><li><strong>Bulky</strong></li><li><strong>Danger of overheating while charging</strong></li><li><strong>Cannot be charged quickly</strong></li><li><strong>Cycle life 300 to 500 cycles</strong></li></ol>\n<p><strong>IS 15549</strong> is a IS Standard for Sealed lead acid batteries and are tested in <strong>ITC India Pvt Ltd</strong>. Here is a list of tests that are performed on such batteries.</p>\n<h5>Type tests & acceptance test on VRLA batteries or sealed Lead acid batteries</h5>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td>\n<p><strong>Clause No </strong></p>\n</td>\n<td>\n<p><strong>Name of test</strong></p>\n</td>\n</tr>\n<tr>\n<td>\n<p>4.1 to 4.9 , 8.1</p>\n</td>\n<td>\n<p>Visual examination</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>As per manufacturer drawing</p>\n</td>\n<td>\n<p>Checking of dimensions</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.1</p>\n</td>\n<td>\n<p>Test for C 10 capacity and voltage during discharge.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.2</p>\n</td>\n<td>\n<p>Test for C 1 capacity and voltage during discharge.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.4, 12.5</p>\n</td>\n<td>\n<p>Ampere hour and watt hour efficiency test</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.6</p>\n</td>\n<td>\n<p>Retention of charge test</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.7</p>\n</td>\n<td>\n<p>Acid retention capability test on separator.</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.7</p>\n</td>\n<td>\n<p>Wicking test on separators</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.8</p>\n</td>\n<td>\n<p>Test on Vent seal operation</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.9</p>\n</td>\n<td>\n<p>Test of oxygen recombination efficiency</p>\n</td>\n</tr>\n<tr>\n<td>\n<p>12.10</p>\n</td>\n<td>\n<p>Endurance life cycle test</p>\n</td>\n</tr>\n</tbody>\n</table></div>"
 }

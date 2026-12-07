@@ -17,7 +17,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "0 / 6 | 437 | no meta, 8 img no alt | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "usability-file",
   "path": "/usability-file/",
   "source": "https://www.itcindia.org/usability-file/",
@@ -26,30 +26,6 @@
   "h1": "Usability File",
   "description": "What is Usability File? Term ‘usability` is “a multi-dimensional quality that refers to the ability of a human to interact easily and relatively error-free with a system or product.” Therefore, throughout time, terms such as ‘user-friendly’ or ‘intuitive’ have become connected to the concept of usability. It also indicates that a system should work the…Read More+",
   "sections": [
-    {
-      "heading": "Design Input",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
-      "heading": "Design Verification:",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
-    {
-      "heading": "Design Validation:",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
-    },
     {
       "heading": "What is Usability File?",
       "paragraphs": [
@@ -64,15 +40,9 @@
       "paragraphs": [
         "What are human factors & usability?",
         "Human factors: “…the application of knowledge about human capabilities (physical, sensory, emotional, and intellectual) and limitations to the design and development of tools, devices, systems, environments, and organizations….”",
-        "Usability: “Characteristic of the USER INTERFACE that establishes EFFECTIVENESS, EFFICIENCY, ease of USER learning and USER satisfaction” (ISO/IEC 62366:2007)."
+        "Usability: “Characteristic of the USER INTERFACE that establishes EFFECTIVENESS, EFFICIENCY, ease of USER learning and USER satisfaction” (ISO/IEC 62366:2007).",
+        "Why is FDA Concerned about HF?"
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Why is FDA Concerned about HF?",
-      "paragraphs": [],
       "bullets": [
         "Device safety",
         "Device effectiveness"
@@ -85,51 +55,71 @@
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/usability-file/285d66cde54d.jpg",
+          "alt": "usability-file"
+        }
+      ]
     },
     {
       "heading": "Device-User Interface",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/usability-file/7af895e9c638.jpg",
+          "alt": "usability-file"
+        }
+      ]
     },
     {
       "heading": "Device use Errors",
       "paragraphs": [
-        "For Example"
+        "For Example",
+        "Transdermal Patch Products:"
       ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Transdermal Patch Products",
-      "paragraphs": [],
       "bullets": [
         "Original user instructions: where to apply patch",
         "Revised user instructions: where to apply patch"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/usability-file/158072004b68.jpg",
+          "alt": "usability-file"
+        },
+        {
+          "src": "/images/migrated/usability-file/b93b926e46d4.jpg",
+          "alt": "usability-file"
+        }
+      ]
     },
     {
-      "heading": "FDA Regulations Relevant to HF: Quality System regulation:",
-      "paragraphs": [
-        "Did I make the product right?",
-        "Did I make the right product?"
-      ],
-      "bullets": [
-        "Design Controls -The need for human factors is implied:",
-        "Design verification – performance criteria met",
-        "Design validation – “… devices conform to defined user needs and intended uses and shall include testing of production units under actual or simulated use conditions. Design validation shall include software validation and risk analysis….” [incl. use‐related risks]."
-      ],
+      "heading": "FDA Regulations Relevant to HF",
+      "paragraphs": [],
+      "bullets": [],
       "tables": [],
       "images": []
     },
     {
-      "heading": "User and Patient Needs",
+      "heading": "Quality System regulation:",
+      "paragraphs": [],
+      "bullets": [
+        "Design Controls -The need for human factors is implied:",
+        "Design input – includes “needs of the user and patient”",
+        "Design verification – performance criteria met",
+        "Design validation – “… devices conform to defined user needs and intended uses and shall include testing of production units under actual or simulated use conditions. Design validation shall include software validation and risk analysis….” [incl. use‐related risks]."
+      ],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Design Input",
       "paragraphs": [
+        "User and Patient Needs",
         "Users can operate the device without injury or negative clinical consequences to either the user or the patient",
         "Relative to device effectiveness",
         "Users can operate the device successfully for the intended uses"
@@ -139,12 +129,37 @@
       ],
       "tables": [],
       "images": [],
-      "keep": [
-        "Relative to device effectiveness"
-      ]
+      "level": 3
     },
     {
-      "heading": "Human Factors Standards: AAMI/ANSI HE75:2009",
+      "heading": "Design Verification:",
+      "paragraphs": [
+        "Did I make the product right?"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Design Validation:",
+      "paragraphs": [
+        "Did I make the right product?"
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": [],
+      "level": 3
+    },
+    {
+      "heading": "Human Factors Standards",
+      "paragraphs": [],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "AAMI/ANSI HE75:2009",
       "paragraphs": [
         "General considerations and principles",
         "Design elements",
@@ -159,7 +174,8 @@
         "Home health care"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "ISO/IEC 62366:2007",
@@ -174,9 +190,7 @@
       ],
       "tables": [],
       "images": [],
-      "keep": [
-        "Note: Currently undergoing revision"
-      ]
+      "level": 3
     },
     {
       "heading": "ANSI/AAMI/ISO 14971:2007",
@@ -190,43 +204,44 @@
         "Evaluation of overall residual risk acceptability"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/usability-file/8fb9a912931a.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/usability-file/285d66cde54d.jpg",
+      "alt": "usability-file"
     },
     {
-      "src": "/images/migrated/usability-file/526347427c84.webp",
-      "alt": "Human-machine interface diagram linking human perception, processing and control actions to machine input and output"
+      "src": "/images/migrated/usability-file/7af895e9c638.jpg",
+      "alt": "usability-file"
     },
     {
-      "src": "/images/migrated/usability-file/330f03ff7ad6.webp",
-      "alt": ""
+      "src": "/images/migrated/usability-file/158072004b68.jpg",
+      "alt": "usability-file"
     },
     {
-      "src": "/images/migrated/usability-file/3c048e811c6c.webp",
-      "alt": ""
+      "src": "/images/migrated/usability-file/b93b926e46d4.jpg",
+      "alt": "usability-file"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/usability-file/8fb9a912931a.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/usability-file/285d66cde54d.jpg",
+      "alt": "usability-file"
     },
     {
-      "src": "/images/migrated/usability-file/526347427c84.webp",
-      "alt": "Human-machine interface diagram linking human perception, processing and control actions to machine input and output"
+      "src": "/images/migrated/usability-file/7af895e9c638.jpg",
+      "alt": "usability-file"
     },
     {
-      "src": "/images/migrated/usability-file/330f03ff7ad6.webp",
-      "alt": ""
+      "src": "/images/migrated/usability-file/158072004b68.jpg",
+      "alt": "usability-file"
     },
     {
-      "src": "/images/migrated/usability-file/3c048e811c6c.webp",
-      "alt": ""
+      "src": "/images/migrated/usability-file/b93b926e46d4.jpg",
+      "alt": "usability-file"
     }
   ],
   "relatedLinks": [
@@ -337,5 +352,6 @@
   "datePublished": "2021-07-02T08:29:33+00:00",
   "dateModified": "2021-07-02T08:29:34+00:00",
   "ogImage": "/wp-content/uploads/2021/07/Ergonomics-and-Hedonomics.webp",
-  "heroAlt": "Medical device software and usability testing – Usability File"
+  "heroAlt": "Medical device software and usability testing – Usability File",
+  "contentHtml": "<h2>What is Usability File?</h2>\n<p>Term ‘usability` is “a multi-dimensional quality that refers to the ability of a human to interact easily and relatively error-free with a system or product.” Therefore, throughout time, terms such as ‘user-friendly’ or ‘intuitive’ have become connected to the concept of usability. It also indicates that a system should work the way users expect it to. When it comes to healthcare and medical devices, usability has a great impact on it. If a medical device is lacking usability, there is a higher possibility that errors occur, or the use of the device might be slower, i.e. not as intended. Consequently, delivery of therapy may suffer or lack completely and patient safety may be in danger.</p>\n<h2>Understanding Regulatory Requirements for Human Factors Usability Testing</h2>\n<p><strong>What are human factors &amp; usability?</strong></p>\n<p>Human factors: “…the application of knowledge about human capabilities (physical, sensory, emotional, and intellectual) and limitations to the design and development of tools, devices, systems, environments, and organizations….”</p>\n<p><strong>Usability:</strong> “Characteristic of the USER INTERFACE that establishes EFFECTIVENESS, EFFICIENCY, ease of USER learning and USER satisfaction” (ISO/IEC 62366:2007).</p>\n<p><strong>Why is FDA Concerned about HF?</strong></p>\n<ul><li><strong>Device safety</strong></li><li><strong>Device effectiveness</strong></li></ul>\n<h2>Ergonomics and “Hedonomics”</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/usability-file/285d66cde54d.jpg\" alt=\"usability-file\" /><figcaption>usability-file</figcaption></figure>\n<h2>Device-User Interface</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/usability-file/7af895e9c638.jpg\" alt=\"usability-file\" /><figcaption>usability-file</figcaption></figure>\n<h2>Device use Errors</h2>\n<p><strong>For Example</strong></p>\n<p><strong>Transdermal Patch Products:</strong></p>\n<ul><li><strong>Original user instructions:</strong> where to apply patch</li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/usability-file/158072004b68.jpg\" alt=\"usability-file\" /><figcaption>usability-file</figcaption></figure>\n<ul><li><strong>Revised user instructions:</strong> where to apply patch</li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/usability-file/b93b926e46d4.jpg\" alt=\"usability-file\" /><figcaption>usability-file</figcaption></figure>\n<h2>FDA Regulations Relevant to HF</h2>\n<h3>Quality System regulation:</h3>\n<ul><li><strong>Design Controls</strong> -The need for human factors is implied:</li><li><strong> Design input </strong>– includes “needs of the user and patient”</li><li><strong>Design verification</strong> – performance criteria met</li><li><strong>Design validation</strong> – “… devices conform to defined user needs and intended uses and shall include testing of production units under actual or simulated use conditions. Design validation shall include software validation and risk analysis….” [incl. use‐related risks].</li></ul>\n<h3>Design Input</h3>\n<p><strong>User and Patient Needs</strong></p>\n<p>Users can operate the device without injury or negative clinical consequences to either the user or the patient</p>\n<p><strong>Relative to device effectiveness</strong></p>\n<p>Users can operate the device successfully for the intended uses</p>\n<ul><li>Potential use errors and failures have been eliminated or limited to the extent possible through appropriate application of human factors methods</li></ul>\n<h3>Design Verification:</h3>\n<p>Did I make the product right?</p>\n<h3>Design Validation:</h3>\n<p>Did I make the right product?</p>\n<h2>Human Factors Standards</h2>\n<h3>AAMI/ANSI HE75:2009</h3>\n<p><strong>General considerations and principles</strong></p>\n<ul><li><strong>Managing the risk of use error</strong></li><li><strong>Usability testing</strong></li></ul>\n<p><strong>Design elements</strong></p>\n<ul><li><strong>Controls</strong></li><li><strong>Software</strong></li></ul>\n<p><strong>Integrated solutions</strong></p>\n<ul><li><strong>Mobile medical devices</strong></li><li><strong>Home health care</strong></li></ul>\n<h3>ISO/IEC 62366:2007</h3>\n<p>Medical devices – Application of usability engineering to medical devices</p>\n<ul><li><strong>Usability engineering process</strong></li><li><strong>Accompanying document</strong></li><li><strong>Training</strong></li></ul>\n<p>Note: Currently undergoing revision</p>\n<h3>ANSI/AAMI/ISO 14971:2007</h3>\n<p>Medical devices – Application of risk management to medical devices</p>\n<ul><li><strong>Risk management</strong></li><li><strong>Risk analysis</strong></li><li><strong>Risk evaluation</strong></li><li><strong>Evaluation of overall residual risk acceptability</strong></li></ul>"
 }

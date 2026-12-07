@@ -14,7 +14,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 9 | 452 | 4 img no alt, few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "non-destructive-testing-ndt",
   "path": "/non-destructive-testing-ndt/",
   "source": "https://www.itcindia.org/non-destructive-testing-ndt/",
@@ -24,7 +24,7 @@
   "description": "NDT allows inspectors touse inspection methods to evaluate & collect data about a material/system/component without permanently altering it...",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC INDIA is ISO 17025 Accredited lab for All type of Testing & Calibration services.",
         "ITC is recognized by NABL, TEC & BIS."
@@ -40,7 +40,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/non-destructive-testing-ndt/ba425346f289.jpg",
+          "alt": "non-destructive-testing-ndt"
+        }
+      ]
     },
     {
       "heading": "NDT also Known as:",
@@ -81,18 +86,8 @@
         "These industries include:"
       ],
       "bullets": [
-        "Oil & Gas"
-      ],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "These industries include:"
-      ]
-    },
-    {
-      "heading": "Power Generation",
-      "paragraphs": [],
-      "bullets": [
+        "Oil & Gas",
+        "Power Generation",
         "Chemicals",
         "Mining",
         "Aerospace",
@@ -131,22 +126,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/non-destructive-testing-ndt/baee9f71ec23.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/non-destructive-testing-ndt/5dfa3eea6672.jpg",
-      "alt": ""
+      "src": "/images/migrated/non-destructive-testing-ndt/ba425346f289.jpg",
+      "alt": "non-destructive-testing-ndt"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/non-destructive-testing-ndt/baee9f71ec23.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/non-destructive-testing-ndt/5dfa3eea6672.jpg",
-      "alt": ""
+      "src": "/images/migrated/non-destructive-testing-ndt/ba425346f289.jpg",
+      "alt": "non-destructive-testing-ndt"
     }
   ],
   "relatedLinks": [
@@ -257,5 +244,6 @@
   "datePublished": "2021-12-06T04:32:27+00:00",
   "dateModified": "2021-12-06T04:32:28+00:00",
   "ogImage": "/wp-content/uploads/2021/12/NDT.jpg",
-  "heroAlt": "Mechanical and NDT testing – Non-Destructive Testing (NDT)"
+  "heroAlt": "Mechanical and NDT testing – Non-Destructive Testing (NDT)",
+  "contentHtml": "<p><strong>ITC INDIA is ISO 17025 Accredited lab for All type of Testing &amp; Calibration services</strong>.</p>\n<p><strong>ITC is </strong><strong>recognized </strong><strong>by NABL, TEC &amp; BIS.</strong></p>\n<h2>NDT Means:</h2>\n<p>NDT stands for Non-Destructive Testing. It’s allow to inspection methods that inspectors to evaluate and collect data about a material, system, or component without permanently altering it. NDT may also be called: NDE (non-destructive examination or evaluation).</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/non-destructive-testing-ndt/ba425346f289.jpg\" alt=\"non-destructive-testing-ndt\" /><figcaption>non-destructive-testing-ndt</figcaption></figure>\n<h2>NDT also Known as:</h2>\n<ul><li><strong>NDE (non-destructive evaluation)</strong></li><li><strong>NDI (non-destructive inspection)</strong></li></ul>\n<p><strong>I</strong><strong>n the field, NDT </strong>it is used as an umbrella term for non-destructive inspection methods, inspection tools, or even the wide field of non-destructive inspection.</p>\n<p><strong>For commercial applications</strong>—the primary focus of this content, and of our work at Flammability—the scope of NDT is to ensure that critical infrastructure is properly maintained in order to avoid accidents.</p>\n<p>While NDT methods are associated with industrial use cases, like inspecting weak points in a boiler used at an oil refinery, uses in medicine are actually some of the most common. Eg, an expecting mother getting an ultrasound to check on the health of her baby would be considered an NDT use case, as would getting an X-ray or MRI to learn more about an injury.</p>\n<p>But it’s important to note that NDT does not necessarily require the use of special tools, or any tools at all.</p>\n<p>For instance, when inspectors in industrial settings review the outside of a pressure vessel with their naked eye, that would fall under the NDT designation, since they are collecting data on the status of the boiler without damaging it. On the other hand, using a sophisticated tool like an ultrasonic sensor to look for defects in a certain material or asset would also be called NDT</p>\n<h2>Worldwide NDT standards & codes:</h2>\n<ul><li><strong>API (American Petroleum Institute)</strong></li><li><strong>ASME (American Society for Mechanical Engineers)</strong></li><li><strong>ASTM (American Society for Testing and Materials)</strong></li><li><strong>ASNT (American Society For Nondestructive Testing)</strong></li><li><strong>COFREND (French Committee for Non-destructive Testing Studies)</strong></li><li><strong>CSA Group (Canadian Standards Association)</strong></li><li><strong>CGSB (Canadian General Standards Board</strong></li></ul>\n<h2>Major Industries for Non-Destructive Testing</h2>\n<p>Depending on how broadly you define NDT you could say that it’s used in almost every industry in the world, since visual inspections (whether formalized or casual) take place in almost every workplace in some form or other.</p>\n<p>That being said, there are specific industries that require NDT and have formalized processes for its use, as codified by those organizations we listed above like API and ASME.</p>\n<p><strong>These industries include:</strong></p>\n<ul><li><strong>Oil & Gas</strong></li><li><strong>Power Generation</strong></li><li><strong>Chemicals</strong></li><li><strong>Mining</strong></li><li><strong>Aerospace</strong></li><li><strong>Automotive</strong></li><li><strong>Maritime</strong></li><li><strong>Mining</strong></li></ul>\n<h2>Benefits of NDT test</h2>\n<ul><li><strong>Less Waste.</strong></li><li><strong>Less Downtime.</strong></li><li><strong>Accident Prevention.</strong></li><li><strong>Identify Areas of Concern Before Failure.</strong></li><li><strong>Comprehensive Testing.</strong></li><li><strong>Increased Product Reliability</strong></li></ul>\n<h2>What are the benefits of Testing by ITC INDIA ?</h2>\n<ul><li><strong>Save money & save energy as well</strong></li><li><strong>Provide faith in the product</strong></li><li><strong>Improve the safety of the product</strong></li></ul>"
 }

@@ -12,8 +12,8 @@
     "/images/page-sections/iec-60034-5-electrical-machines-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "10 / 1 | 265 | long title, thin, 6 img no alt | EXPAND – 265 words, ranks #1/#15",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60034-5-electrical-machines",
   "path": "/iec-60034-5-electrical-machines/",
   "source": "https://www.itcindia.org/iec-60034-5-electrical-machines/",
@@ -24,17 +24,21 @@
   "sections": [
     {
       "heading": "IEC 60034-5 is a key international standard for rotating electrical machines, focusing on insulation, protection, and operational safety. Compliance ensures motors and generators operate reliably and safely in industrial, commercial, and energy applications.",
-      "paragraphs": [],
+      "paragraphs": [
+        "Get IEC Compliance Guidance"
+      ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Get IEC Compliance Guidance",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60034-5-electrical-machines/3c9f378d71a3.jpg",
+          "alt": "iec-60034-5-electrical-machines"
+        },
+        {
+          "src": "/images/migrated/iec-60034-5-electrical-machines/33f4ec7496ec.jpg",
+          "alt": "iec-60034-5-electrical-machines"
+        }
+      ]
     },
     {
       "heading": "What is IEC 60034-5?",
@@ -44,17 +48,16 @@
       "bullets": [
         "IEC 60034-1 – General Requirements",
         "Regulatory Consulting Services",
-        "IEC Official Standards"
+        "IEC Official Standards",
+        "IEEE Standards on Electrical Machines"
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "IEEE Standards on Electrical Machines",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60034-5-electrical-machines/e2f9293054df.jpg",
+          "alt": "iec-60034-5-electrical-machines"
+        }
+      ]
     },
     {
       "heading": "Key Features of IEC 60034-5",
@@ -105,38 +108,35 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Contact ITC India Today"
-      ]
+      "images": []
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60034-5-electrical-machines/10bacac50aae.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60034-5-electrical-machines/3c9f378d71a3.jpg",
+      "alt": "iec-60034-5-electrical-machines"
     },
     {
-      "src": "/images/migrated/iec-60034-5-electrical-machines/4fc705217a0c.jpg",
-      "alt": ""
+      "src": "/images/migrated/iec-60034-5-electrical-machines/33f4ec7496ec.jpg",
+      "alt": "iec-60034-5-electrical-machines"
     },
     {
-      "src": "/images/migrated/iec-60034-5-electrical-machines/1c353952312a.jpg",
-      "alt": ""
+      "src": "/images/migrated/iec-60034-5-electrical-machines/e2f9293054df.jpg",
+      "alt": "iec-60034-5-electrical-machines"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60034-5-electrical-machines/10bacac50aae.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60034-5-electrical-machines/3c9f378d71a3.jpg",
+      "alt": "iec-60034-5-electrical-machines"
     },
     {
-      "src": "/images/migrated/iec-60034-5-electrical-machines/4fc705217a0c.jpg",
-      "alt": ""
+      "src": "/images/migrated/iec-60034-5-electrical-machines/33f4ec7496ec.jpg",
+      "alt": "iec-60034-5-electrical-machines"
     },
     {
-      "src": "/images/migrated/iec-60034-5-electrical-machines/1c353952312a.jpg",
-      "alt": ""
+      "src": "/images/migrated/iec-60034-5-electrical-machines/e2f9293054df.jpg",
+      "alt": "iec-60034-5-electrical-machines"
     }
   ],
   "relatedLinks": [
@@ -249,5 +249,6 @@
   "ogImage": "/og/iec-60034-5-electrical-machines.jpg",
   "heroAlt": "Electric motor under a water spray for an ingress protection test",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h2>IEC 60034-5 is a key international standard for rotating electrical machines, focusing on insulation, protection, and operational safety. Compliance ensures motors and generators operate reliably and safely in industrial, commercial, and energy applications.</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60034-5-electrical-machines/3c9f378d71a3.jpg\" alt=\"iec-60034-5-electrical-machines\" /><figcaption>iec-60034-5-electrical-machines</figcaption></figure>\n<p><strong><a>Get IEC Compliance Guidance</a></strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60034-5-electrical-machines/33f4ec7496ec.jpg\" alt=\"iec-60034-5-electrical-machines\" /><figcaption>iec-60034-5-electrical-machines</figcaption></figure>\n<h2>What is IEC 60034-5?</h2>\n<p>Part of the <strong>IEC 60034 series</strong>, IEC 60034-5 defines <strong>thermal insulation classes</strong>, <strong>temperature limits</strong>, and <strong>protection measures</strong> for electrical machines. Following this standard is crucial for <strong>safety, longevity, and regulatory approval</strong>.</p>\n<ul><li><strong>IEC 60034-1</strong> – General Requirements</li><li><strong>Regulatory Consulting Services</strong></li></ul>\n<ul><li><strong>IEC Official Standards</strong></li><li><strong>IEEE Standards on Electrical Machines</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60034-5-electrical-machines/e2f9293054df.jpg\" alt=\"iec-60034-5-electrical-machines\" /><figcaption>iec-60034-5-electrical-machines</figcaption></figure>\n<h2>Key Features of IEC 60034-5</h2>\n<ul><li><strong>Insulation Classes:</strong> Defines A, B, F, H for safe operating temperatures.</li><li><strong>Temperature Limits:</strong> Specifies allowable temperature rises for stator, rotor, and bearings.</li><li><strong>Protection Measures:</strong> Guidelines against moisture, dust, and electrical overloads.</li><li><strong>Application Scope:</strong> Applies to AC &amp; DC motors, generators, and industrial rotating machines.</li></ul>\n<h2>Benefits of Compliance</h2>\n<ul><li>Enhanced <strong>safety</strong> against fire and electrical hazards</li><li><strong>Extended equipment life</strong> and reduced maintenance costs</li><li><strong>Global regulatory approval</strong> for international markets</li><li><strong>Improved operational efficiency</strong> and reduced downtime</li></ul>\n<ul><li><strong>Electrical Machine Testing Services</strong></li><li><strong>IEC Compliance Consultancy</strong></li></ul>\n<p><strong><a href=\"https://www.itcindia.org/electrical-testing\">Learn About Testing Services</a></strong></p>\n<h2>IEC 60034-5 Implementation Guide</h2>\n<ol><li>Identify the <strong>insulation class</strong> suitable for your application.</li><li>Measure <strong>temperature rises</strong> during operation.</li><li>Apply <strong>protective measures</strong> such as thermal sensors, enclosures, or overload protection.</li><li>Document compliance for <strong>regulatory audits</strong>.</li><li><strong>Consult IEC 60034-1 and IEC 60034-30 for motor efficiency guidance.</strong></li></ol>\n<h3></h3>\n<h2>Conclusion</h2>\n<p>Compliance with <strong>IEC 60034-5</strong> ensures <strong>safety, reliability, and longevity</strong> of rotating electrical machines. At <strong>ITC India</strong>, we provide <a>consultancy and compliance services</a> to help manufacturers and engineers meet <strong>international standards efficiently</strong>.</p>\n<p><strong><a href=\"https://www.itcindia.org/contact-us\">Contact ITC India Today</a></strong></p>"
 }

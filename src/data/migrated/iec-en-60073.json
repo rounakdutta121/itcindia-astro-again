@@ -12,8 +12,8 @@
     "/images/page-sections/iec-en-60073-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "314 | no H2 | LOW: expand – GSC: \"iec 60073\" 217 impressions at pos 4.4",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-en-60073",
   "path": "/iec-en-60073/",
   "source": "https://www.itcindia.org/iec-en-60073/",
@@ -23,230 +23,157 @@
   "description": "IEC/ EN 60073 lays out general rules for allocating particular meaning to visual acoustic and tactile indications so that safety of person can be enhanced.",
   "sections": [
     {
-      "heading": "IEC/EN 60073: What the Standard Covers",
+      "heading": "",
       "paragraphs": [
-        "IEC 60073 lays out general rules for allocating particular meaning to visual, acoustic and tactile indications so that the safety of persons and property can be enhanced. It also encourages proper monitoring, control and maintenance of equipment. EN 60073 is the European adoption of the same standard, so the colour code is the same in both."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Where IEC 60073 Applies",
-      "paragraphs": [
-        "This standard is applied to:"
+        "IEC/ EN 60073",
+        "IEC 60073 lays out general rules for allocating particular meaning to visual acoustic and tactile indications so that safety of person/property can be enhanced. Apart from it, proper monitoring, control and maintenance of the equipment can be encouraged.",
+        "This standard is applied to:",
+        "Meaning of color, shape & acoustic – general principal",
+        "There are 3 indication modes",
+        "For any details please mail at info@itcindia.org",
+        "How can you reach us call 9316473033"
       ],
       "bullets": [
-        "Single indicator lights",
+        "Single indicator light",
         "Push buttons",
         "Mechanical indicators",
-        "LEDs and video display screens",
-        "Equipment where the safety of persons or property is involved, and where codes are used for proper monitoring and control",
-        "Cases where a technical committee assigns a particular kind of coding for a special function"
+        "LED’s or video display screens",
+        "Safety of person, property is evolved and also where codes are used to facilitate the proper monitoring and controlling of equipment",
+        "Where particular kind of coding is to be assigned by technical committee for a special function.",
+        "Alerting",
+        "Indication",
+        "Confirmation"
       ],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "This standard is applied to:"
-      ]
-    },
-    {
-      "heading": "IEC 60073 Color Code: Meaning of Colour, Shape and Acoustic Signals",
-      "paragraphs": [
-        "The general principle links each colour to a meaning for the safety of persons or the environment, the condition of the process and the state of the equipment."
-      ],
-      "bullets": [],
       "tables": [
         {
           "headers": [
-            "Colour",
-            "Acoustic signal",
-            "Safety of persons / environment",
-            "Condition of process",
-            "State of equipment"
+            "Color",
+            "Shape",
+            "Acoustic",
+            "Meaning"
           ],
           "rows": [
             [
+              "Safety of person/ Environment",
+              "Condition of Process",
+              "State of equipment"
+            ],
+            [
               "Red",
-              "Sweeping sound; bursts of sound",
+              "",
+              "-Sweeping sound -Bursts of sounds",
               "Danger",
               "Emergency",
               "Faulty"
             ],
             [
               "Yellow",
-              "Pattern of segments at a constant level",
-              "Warning / caution",
+              "",
+              "Pattern of segments with constant level",
+              "Warning/caution",
               "Abnormal",
               "Abnormal"
             ],
             [
               "Green",
-              "Continuous sound at a constant level",
+              "",
+              "Continuous sound with constant level",
               "Safe",
               "Normal",
               "Normal"
             ],
             [
               "Blue",
-              "Alternating sound pitch",
-              "Mandatory significance",
-              "Mandatory significance",
-              "Mandatory significance"
+              "",
+              "Alternate sound pitch",
+              "Mandatory Significance"
             ],
             [
-              "White / grey / black",
+              "White/grey/Black",
+              "",
               "Other sounds",
-              "No specific meaning assigned",
-              "No specific meaning assigned",
               "No specific meaning assigned"
             ]
           ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "The 3 Indication Modes in IEC 60073",
-      "paragraphs": [
-        "IEC 60073 defines 3 indication modes for indicator lights:"
-      ],
-      "bullets": [
-        "Alerting: draws attention to a condition that needs a response",
-        "Indication: shows the current state or condition",
-        "Confirmation: confirms that a command or change of state has taken place"
-      ],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "IEC 60073 defines 3 indication modes for indicator lights:"
-      ]
-    },
-    {
-      "heading": "Push Button Colour Code (Non-Illuminated Actuators)",
-      "paragraphs": [
-        "IEC 60073 assigns these colours to push buttons that do not light up."
-      ],
-      "bullets": [],
-      "tables": [
+        },
         {
           "headers": [
-            "Actuator function",
-            "Colour",
-            "Exceptions"
+            "Acuator type",
+            "Identified by colour",
+            "exception"
           ],
           "rows": [
             [
-              "Emergency stop / off",
+              "Non illuminating acuators",
+              "",
+              ""
+            ],
+            [
+              "Emergency /normal (stop/off)",
               "Red",
-              "Exceptions are allowed when red is not available"
+              "Exceptions are allowed when red color is not available."
             ],
             [
-              "STOP / OFF",
-              "White, grey, black",
-              "Red can be used, but green is not permitted"
+              "STOP/OFF",
+              "White, grey black",
+              "Red can be used but green is not permitted"
             ],
             [
-              "START / ON",
+              "START/ON",
               "White, grey, black",
-              "Green can be used, but red is not permitted"
+              "Green can be used but red is not permitted"
             ],
             [
               "RESET",
-              "Blue, white, black, grey",
-              "—"
+              "Blue, white black ,grey",
+              ""
             ],
             [
-              "Black and white with a specific meaning",
+              "Use of black and white specific meaning",
               "White, black",
-              "White = start / on; black = stop / off"
-            ]
-          ]
-        }
-      ],
-      "images": []
-    },
-    {
-      "heading": "Illuminated Push Buttons: Type a, b and c",
-      "paragraphs": [
-        "Illuminated push buttons are grouped by how their colour behaves when lit."
-      ],
-      "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Type",
-            "Colour behaviour",
-            "Used for"
-          ],
-          "rows": [
+              "White –start/on Black- stop/off"
+            ],
+            [
+              "Illuminating Acuators",
+              "",
+              ""
+            ],
             [
               "Type a",
-              "Same colour whether or not they are lit",
-              "Indication"
+              "Have the same colour wheather or not they are lit",
+              "For indication"
             ],
             [
               "Type b",
-              "A single colour when lit that is different from the colour when not lit; both colours have a meaning",
-              "Confirmation"
+              "Have a single colour when lit that is different from the colour when not lit and both colour have meaning",
+              "For confirmation"
             ],
             [
               "Type c",
-              "More than one possible colour of lighting",
-              "—"
+              "Have more than one possible colour of lightning",
+              ""
             ]
           ]
         }
       ],
-      "images": []
-    },
-    {
-      "heading": "IEC 60073 Checks at ITC India",
-      "paragraphs": [
-        "ITC India checks indicator lights, push buttons and displays against the IEC 60073 colour and coding rules as part of electrical safety testing, for example for machinery to <a href=\"/iec-60204-1-testing/\">IEC 60204-1</a> and for household appliances to <a href=\"/household/\">IEC 60335</a>. Share the product, its indicators and controls, and the target market to get a test plan."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What is the IEC 60073 color code?",
-      "paragraphs": [
-        "Red means danger, emergency or a fault; yellow means warning or an abnormal condition; green means safe or normal; blue means a mandatory action; white, grey and black have no specific meaning assigned."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "What does a blue indicator light mean under IEC 60073?",
-      "paragraphs": [
-        "Blue has a mandatory significance: it indicates that an action is required by the operator."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Is IEC 60073 the same as EN 60073?",
-      "paragraphs": [
-        "Yes. EN 60073 is the European adoption of IEC 60073 and uses the same coding principles."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-en-60073/513a798ea565.jpg",
+          "alt": "iec-en-60073"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-en-60073/5715417cdb43.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-en-60073/513a798ea565.jpg",
+      "alt": "iec-en-60073"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-en-60073/5715417cdb43.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-en-60073/513a798ea565.jpg",
+      "alt": "iec-en-60073"
     }
   ],
   "relatedLinks": [],
@@ -259,5 +186,6 @@
   "wpType": "post",
   "datePublished": "2017-08-11T11:19:40+00:00",
   "ogImage": "/wp-content/uploads/2017/08/IEC-EN-60073.webp",
-  "heroAlt": "Switchgear panel temperature-rise test – IEC/ EN 60073"
+  "heroAlt": "Switchgear panel temperature-rise test – IEC/ EN 60073",
+  "contentHtml": "<p>IEC/ EN 60073</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-en-60073/513a798ea565.jpg\" alt=\"iec-en-60073\" /><figcaption>iec-en-60073</figcaption></figure>\n<p>IEC 60073 lays out general rules for allocating particular meaning to visual acoustic and tactile indications so that safety of person/property can be enhanced. Apart from it, proper monitoring, control and maintenance of the equipment can be encouraged.</p>\n<p>This standard is applied to:</p>\n<ol><li><strong>Single indicator light</strong></li><li><strong>Push buttons</strong></li><li><strong>Mechanical indicators</strong></li><li><strong>LED’s or video display screens</strong></li><li><strong>Safety of person, property is evolved and also where codes are used to facilitate the proper monitoring and controlling of equipment</strong></li><li><strong>Where particular kind of coding is to be assigned by technical committee for a special function.</strong></li></ol>\n<p>Meaning of color, shape &amp; acoustic – general principal</p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td rowspan=\"2\">&nbsp;<p></p>\n<p>Color</p></td>\n<td rowspan=\"2\">&nbsp;<p></p>\n<p>Shape</p></td>\n<td rowspan=\"2\">&nbsp;<p></p>\n<p>Acoustic</p></td>\n<td colspan=\"3\">Meaning</td>\n</tr>\n<tr>\n<td>Safety of person/ Environment</td>\n<td>Condition of Process</td>\n<td>State of equipment</td>\n</tr>\n<tr>\n<td>Red</td>\n<td></td>\n<td>-Sweeping sound<p></p>\n<p>-Bursts of sounds</p></td>\n<td>&nbsp;<p></p>\n<p>Danger</p></td>\n<td>&nbsp;<p></p>\n<p>Emergency</p></td>\n<td>&nbsp;<p></p>\n<p>Faulty</p></td>\n</tr>\n<tr>\n<td>Yellow</td>\n<td></td>\n<td>Pattern of segments with constant level</td>\n<td>&nbsp;<p></p>\n<p>Warning/caution</p></td>\n<td>&nbsp;<p></p>\n<p>Abnormal</p></td>\n<td>&nbsp;<p></p>\n<p>Abnormal</p></td>\n</tr>\n<tr>\n<td>Green</td>\n<td></td>\n<td>Continuous sound with constant level</td>\n<td>&nbsp;<p></p>\n<p>Safe</p></td>\n<td>&nbsp;<p></p>\n<p>Normal</p></td>\n<td>&nbsp;<p></p>\n<p>Normal</p></td>\n</tr>\n<tr>\n<td>Blue</td>\n<td></td>\n<td>Alternate sound pitch</td>\n<td colspan=\"3\">Mandatory Significance</td>\n</tr>\n<tr>\n<td>White/grey/Black</td>\n<td></td>\n<td>Other sounds</td>\n<td colspan=\"3\">No specific meaning assigned</td>\n</tr>\n</tbody>\n</table></div>\n<p>There are 3 indication modes</p>\n<ul><li><strong>Alerting</strong></li><li><strong>Indication</strong></li><li><strong>Confirmation</strong></li></ul>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td><strong>Acuator type</strong></td>\n<td>&nbsp;<p></p>\n<p>Identified by colour</p></td>\n<td>&nbsp;<p></p>\n<p>exception</p></td>\n</tr>\n<tr>\n<td><strong>Non illuminating acuators </strong></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Emergency /normal (stop/off)</td>\n<td>Red</td>\n<td>Exceptions are allowed when red color is not available.</td>\n</tr>\n<tr>\n<td>STOP/OFF</td>\n<td>White,&nbsp; grey black</td>\n<td>Red can be used but <strong>green</strong> is not permitted</td>\n</tr>\n<tr>\n<td>START/ON</td>\n<td>White, grey, black</td>\n<td>Green&nbsp; can be used but <strong>red</strong> is not permitted</td>\n</tr>\n<tr>\n<td>RESET</td>\n<td>Blue,&nbsp; white black ,grey</td>\n<td></td>\n</tr>\n<tr>\n<td>Use of black and white specific meaning</td>\n<td>White, black</td>\n<td>White –start/on<p></p>\n<p>Black- stop/off</p></td>\n</tr>\n<tr>\n<td><strong>Illuminating Acuators </strong></td>\n<td></td>\n<td></td>\n</tr>\n<tr>\n<td>Type a</td>\n<td>Have the same colour wheather or not they are lit</td>\n<td>For indication</td>\n</tr>\n<tr>\n<td>Type b</td>\n<td>Have a single colour when lit that is different from the colour when not lit and both colour have meaning</td>\n<td>For confirmation</td>\n</tr>\n<tr>\n<td>Type c</td>\n<td>Have more than one possible colour of lightning</td>\n<td></td>\n</tr>\n</tbody>\n</table></div>\n<p>For any details please mail at <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></p>\n<p>How can you reach us call 9316473033</p>"
 }

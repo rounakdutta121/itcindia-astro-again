@@ -16,7 +16,7 @@
   ],
   "category": "ip",
   "action": "KEEP",
-  "note": "0 / 2 | 981 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iso-10218-1-industrial-robots",
   "path": "/iso-10218-1-industrial-robots/",
   "source": "https://www.itcindia.org/iso-10218-1-industrial-robots/",
@@ -32,14 +32,23 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-10218-1-industrial-robots/ad08a2dbb021.jpg",
+          "alt": "ISO 10218-1 INDUSTRIAL ROBOTS"
+        }
+      ]
     },
     {
       "heading": "Scope",
       "paragraphs": [
-        "This International Standard applies to industrial robots and robot systems intended to function in an industrial environment which includes the following: – robots that are used as stand-alone units; – robots that are integrated into systems; – robot cells or workstations consisting of one or more robots and their ancillary equipment."
+        "This International Standard applies to industrial robots and robot systems intended to function in an industrial environment which includes the following:"
       ],
-      "bullets": [],
+      "bullets": [
+        "robots that are used as stand-alone units;",
+        "robots that are integrated into systems;",
+        "robot cells or workstations consisting of one or more robots and their ancillary equipment."
+      ],
       "tables": [],
       "images": []
     },
@@ -47,19 +56,31 @@
       "heading": "Normative references",
       "paragraphs": [
         "In order to ensure that industrial robots are designed and operated in a manner that is safe for both people and property, international standards have been developed.",
-        "ISO 10218-1 INDUSTRIAL ROBOTS standards provide guidance on the design, performance, safety and integration of industrial robots. The following normative references are used throughout this blog article: – ISO 10218-1:2011, Robots and robotic devices – Safety requirements for industrial robots – Part 1: Robots This standard provides requirements and guidelines for the design, manufacture, installation, programming, operation, maintenance and decommissioning of industrial robots. It applies to all types of robots regardless of their size or complexity. – ISO 10218-2:2011, Robots and robotic devices – Safety requirements for industrial robots – Part 2: Robot systems and integration This standard provides requirements and guidelines for the design, manufacture, installation, commissioning, operation and maintenance of robot systems. It applies to robot systems where one or more robot(s) are integrated with other machinery or equipment."
+        "ISO 10218-1 INDUSTRIAL ROBOTS standards provide guidance on the design, performance, safety and integration of industrial robots.",
+        "The following normative references are used throughout this blog article:",
+        "This standard provides requirements and guidelines for the design, manufacture, installation, programming, operation, maintenance and decommissioning of industrial robots. It applies to all types of robots regardless of their size or complexity.",
+        "This standard provides requirements and guidelines for the design, manufacture, installation, commissioning, operation and maintenance of robot systems. It applies to robot systems where one or more robot(s) are integrated with other machinery or equipment."
       ],
-      "bullets": [],
+      "bullets": [
+        "ISO 10218-1:2011, Robots and robotic devices – Safety requirements for industrial robots – Part 1: Robots",
+        "ISO 10218-2:2011, Robots and robotic devices – Safety requirements for industrial robots – Part 2: Robot systems and integration"
+      ],
       "tables": [],
       "images": []
     },
     {
       "heading": "Terms, definitions and abbreviated terms",
       "paragraphs": [
-        "1. Terms, definitions and abbreviated terms Robot: A reprogrammable multifunctional designed to move material, parts, tools or specialized devices through variable programmed motions for the performance of a variety of tasks such as:-",
-        "–Manipulator: Any device that can be used to manipulate an object. –End effector: The device at the end of the manipulator that is used to interact with the workpiece or environment. –Work envelope: The maximum working space accessible to the robot, defined by its mechanical limits. –Payload: The maximum weight that can be handled by the robot, including the weight of the end effector and any tools or payloads attached to it. –Controller: The unit that houses the electronic circuitry responsible for controlling the motion of the robot."
+        "1. Terms, definitions and abbreviated terms",
+        "Robot: A reprogrammable multifunctional designed to move material, parts, tools or specialized devices through variable programmed motions for the performance of a variety of tasks such as:-"
       ],
-      "bullets": [],
+      "bullets": [
+        "Manipulator: Any device that can be used to manipulate an object.",
+        "End effector: The device at the end of the manipulator that is used to interact with the workpiece or environment.",
+        "Work envelope: The maximum working space accessible to the robot, defined by its mechanical limits.",
+        "Payload: The maximum weight that can be handled by the robot, including the weight of the end effector and any tools or payloads attached to it.",
+        "Controller: The unit that houses the electronic circuitry responsible for controlling the motion of the robot."
+      ],
       "tables": [],
       "images": []
     },
@@ -83,27 +104,13 @@
         "-DoF: Degrees Of Freedom",
         "-ECR: Engineering Change Request",
         "-EDM: Electrical Discharge Machining",
-        "-EOD: End Of Day -EOL: End Of Life –"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "-ERP: Enterprise Resource Planning",
-      "paragraphs": [],
-      "bullets": [
+        "-EOD: End Of Day -EOL: End Of Life –",
+        "-ERP: Enterprise Resource Planning",
         "-FAI or FPQA : First Article Inspection or Final Product Quality Assurance -FHSS : Frequency Hopping Spread Spectrum",
         "-Gantt Chart : A bar chart that shows planned versus actual progress over time",
         "-HCM : Human Collaborative Motion",
-        "-I/O : Input/Output"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "-ISO : International Organization for Standardization",
-      "paragraphs": [],
-      "bullets": [
+        "-I/O : Input/Output",
+        "-ISO : International Organization for Standardization",
         "-JIG : Fixture used to constrain movement in manufacture"
       ],
       "tables": [],
@@ -112,37 +119,59 @@
     {
       "heading": "Classification of industrial robots",
       "paragraphs": [
-        "There are four different ISO 10218-1 standard classifications for industrial robots. The first two, collaborative and non-collaborative, robots are defined by their ability to work safely with humans in the same workspace. Collaborative robots are designed to operate while in physical contact with humans, while non-collaborative robots are not. The other two robot classifications, mobile and fixed, refer to the robot’s mounting position.",
+        "There are four different ISO 10218-1 standard classifications for industrial robots. The first two, collaborative and non-collaborative, robots are defined by their ability to work safely with humans in the same workspace. Collaborative robots are designed to operate while in physical contact with humans, while non-collaborative robots are not.",
+        "The other two robot classifications, mobile and fixed, refer to the robot’s mounting position.",
         "Mobile industrial robots are those that can move around freely, while fixed industrial robots are those that are mounted in a specific position."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-10218-1-industrial-robots/5bfc80cd5928.jpg",
+          "alt": "black and yellow corded power tool"
+        }
+      ]
     },
     {
       "heading": "Requirements for performance, safety and reliability",
       "paragraphs": [
-        "In order for an industrial robot to perform its intended functions safely and reliably, it must meet certain requirements. These requirements are specified in ISO 10218-1, which is the international standard for industrial robots. The standard covers six main areas: design specifications, safety requirements, test methods, performance requirements, marking and labelling, and information for use. Design specifications: The standard defines the minimum requirements for the design of an industrial robot, including its mechanical structure, control system, power system, software and safety devices. Safety requirements: The standard sets out the safety requirements for the operation of an industrial robot, including risk assessment, hazard identification and risk mitigation. It also includes provisions for emergency stop, safeguarding and human-robot interaction."
+        "In order for an industrial robot to perform its intended functions safely and reliably, it must meet certain requirements. These requirements are specified in ISO 10218-1, which is the international standard for industrial robots.",
+        "The standard covers six main areas: design specifications, safety requirements, test methods, performance requirements, marking and labelling, and information for use.",
+        "Design specifications: The standard defines the minimum requirements for the design of an industrial robot, including its mechanical structure, control system, power system, software and safety devices.",
+        "Safety requirements: The standard sets out the safety requirements for the operation of an industrial robot, including risk assessment, hazard identification and risk mitigation. It also includes provisions for emergency stop, safeguarding and human-robot interaction."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-10218-1-industrial-robots/9cb5bc06c81e.jpg",
+          "alt": "black and white industrial machine"
+        }
+      ]
     },
     {
       "heading": "Test methods",
       "paragraphs": [
-        "Test methods: The standard specifies the methods to be used for testing the safety and performance of an industrial robot. These tests include those for mechanical strength, electrical safety, functional safety and reliability. Performance requirements: The standard requires that an industrial robot be capable of performing its intended functions safely and reliably under specified conditions of use. It also sets out specific performance requirements for accuracy, repeatability and cycle time. Marking and labelling: The standard requires that an industrial robot be marked with certain information such as its manufacturer’s name or trademark, model designation and serial number.",
+        "Test methods: The standard specifies the methods to be used for testing the safety and performance of an industrial robot. These tests include those for mechanical strength, electrical safety, functional safety and reliability.",
+        "Performance requirements: The standard requires that an industrial robot be capable of performing its intended functions safely and reliably under specified conditions of use. It also sets out specific performance requirements for accuracy, repeatability and cycle time.",
+        "Marking and labelling: The standard requires that an industrial robot be marked with certain information such as its manufacturer’s name or trademark, model designation and serial number.",
         "It also specifies what label information must be affixed to the robot in order to identify its hazards.",
         "There are various ways to test the performance of an industrial robot. One common method is to use a sensor to measure the position of the robot’s arm and compare it to the expected position. Other ways to test performance include measuring the speed and accuracy of the robot’s movements, as well as its ability to repeat tasks accurately."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-10218-1-industrial-robots/573463ee9243.jpg",
+          "alt": "two red power tools inside room"
+        }
+      ]
     },
     {
       "heading": "Additional information for the user",
       "paragraphs": [
-        "When it comes to industrial robots, the ISO 10218-1 standard is very important. This standard defines the requirements for the design and integration of industrial robots. It covers aspects such as safety, performance, operation and control. The standard is important for both manufacturers and users of industrial robots. Manufacturers need to ensure that their products meet the requirements set out in the standard, while users need to be aware of the potential risks involved in using industrial robots."
+        "When it comes to industrial robots, the ISO 10218-1 standard is very important. This standard defines the requirements for the design and integration of industrial robots. It covers aspects such as safety, performance, operation and control.",
+        "The standard is important for both manufacturers and users of industrial robots. Manufacturers need to ensure that their products meet the requirements set out in the standard, while users need to be aware of the potential risks involved in using industrial robots."
       ],
       "bullets": [],
       "tables": [],
@@ -151,37 +180,37 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/1ee0c90635de.jpg",
-      "alt": "Orange industrial robot arms on an automated production line, covered by ISO 10218-1"
+      "src": "/images/migrated/iso-10218-1-industrial-robots/ad08a2dbb021.jpg",
+      "alt": "ISO 10218-1 INDUSTRIAL ROBOTS"
     },
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/8d3cbcc6d104.jpg",
-      "alt": "Yellow and black multi-joint robotic arm with gripper"
+      "src": "/images/migrated/iso-10218-1-industrial-robots/5bfc80cd5928.jpg",
+      "alt": "black and yellow corded power tool"
     },
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/8ca64f2dcd6c.jpg",
-      "alt": "Collaborative robot arms with grippers picking items at a conveyor station"
+      "src": "/images/migrated/iso-10218-1-industrial-robots/9cb5bc06c81e.jpg",
+      "alt": "black and white industrial machine"
     },
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/5df8d5ff9fa1.jpg",
+      "src": "/images/migrated/iso-10218-1-industrial-robots/573463ee9243.jpg",
       "alt": "two red power tools inside room"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/1ee0c90635de.jpg",
-      "alt": "Orange industrial robot arms on an automated production line, covered by ISO 10218-1"
+      "src": "/images/migrated/iso-10218-1-industrial-robots/ad08a2dbb021.jpg",
+      "alt": "ISO 10218-1 INDUSTRIAL ROBOTS"
     },
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/8d3cbcc6d104.jpg",
-      "alt": "Yellow and black multi-joint robotic arm with gripper"
+      "src": "/images/migrated/iso-10218-1-industrial-robots/5bfc80cd5928.jpg",
+      "alt": "black and yellow corded power tool"
     },
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/8ca64f2dcd6c.jpg",
-      "alt": "Collaborative robot arms with grippers picking items at a conveyor station"
+      "src": "/images/migrated/iso-10218-1-industrial-robots/9cb5bc06c81e.jpg",
+      "alt": "black and white industrial machine"
     },
     {
-      "src": "/images/migrated/iso-10218-1-industrial-robots/5df8d5ff9fa1.jpg",
+      "src": "/images/migrated/iso-10218-1-industrial-robots/573463ee9243.jpg",
       "alt": "two red power tools inside room"
     }
   ],
@@ -293,5 +322,6 @@
   "datePublished": "2022-12-13T08:17:15+00:00",
   "dateModified": "2022-12-13T10:50:26+00:00",
   "ogImage": "/wp-content/uploads/2022/12/8gr6bobqloi-1024x683.jpg",
-  "heroAlt": "Industrial robot safety test cell – ISO 10218-1 Industrial Robots"
+  "heroAlt": "Industrial robot safety test cell – ISO 10218-1 Industrial Robots",
+  "contentHtml": "<h2>Introduction</h2>\n<p>The ISO 10218-1 INDUSTRIAL ROBOTS is an automatically controlled, reprogrammable, multipurpose programmable in three or more axes. The industrial robot is an automatically controlled, reprogrammable multipurpose programmable in three or more axes.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-10218-1-industrial-robots/ad08a2dbb021.jpg\" alt=\"ISO 10218-1 INDUSTRIAL ROBOTS\" /><figcaption>ISO 10218-1 INDUSTRIAL ROBOTS</figcaption></figure>\n<h2>Scope</h2>\n<p>This International Standard applies to industrial robots and robot systems intended to function in an industrial environment which includes the following:</p>\n<ul><li><strong>robots that are used as stand-alone units;</strong></li></ul>\n<ul><li><strong>robots that are integrated into systems;</strong></li></ul>\n<ul><li><strong>robot cells or workstations consisting of one or more robots and their ancillary equipment.</strong></li></ul>\n<h2>Normative references</h2>\n<p>In order to ensure that industrial robots are designed and operated in a manner that is safe for both people and property, international standards have been developed.</p>\n<p>ISO 10218-1 INDUSTRIAL ROBOTS standards provide guidance on the design, performance, safety and integration of industrial robots.</p>\n<p>The following normative references are used throughout this blog article:</p>\n<ul><li><strong>ISO 10218-1:2011, Robots and robotic devices – Safety requirements for industrial robots – Part 1: Robots</strong></li></ul>\n<p>This standard provides requirements and guidelines for the design, manufacture, installation, programming, operation, maintenance and decommissioning of industrial robots. It applies to all types of robots regardless of their size or complexity.</p>\n<ul><li><strong>ISO 10218-2:2011, Robots and robotic devices – Safety requirements for industrial robots – Part 2: Robot systems and integration</strong></li></ul>\n<p>This standard provides requirements and guidelines for the design, manufacture, installation, commissioning, operation and maintenance of robot systems. It applies to robot systems where one or more robot(s) are integrated with other machinery or equipment.</p>\n<h2>Terms, definitions and abbreviated terms</h2>\n<p>1. Terms, definitions and abbreviated terms</p>\n<p>Robot: A reprogrammable multifunctional designed to move material, parts, tools or specialized devices through variable programmed motions for the performance of a variety of tasks such as:-</p>\n<ul><li><strong>Manipulator: Any device that can be used to manipulate an object.</strong></li><li><strong>End effector: The device at the end of the manipulator that is used to interact with the workpiece or environment.</strong></li><li><strong>Work envelope: The maximum working space accessible to the robot, defined by its mechanical limits.</strong></li><li><strong>Payload: The maximum weight that can be handled by the robot, including the weight of the end effector and any tools or payloads attached to it.</strong></li><li><strong>Controller: The unit that houses the electronic circuitry responsible for controlling the motion of the robot.</strong></li></ul>\n<h2>Symbols and abbreviated terms</h2>\n<p>There are many standard symbols and abbreviated terms used in industrial robotics. Below is a list of some of the most common ones:</p>\n<ul><li><strong>-AOI:</strong> Airborne Obstacle Identification</li><li><strong>-AP:</strong> Approach Point</li><li><strong>-BOT:</strong> Back-Of-The-Envelope Tradeoff</li><li><strong>-CAD:</strong> Computer Aided Design</li><li><strong>-CAM:</strong> Computer Aided Manufacturing</li><li><strong>-CAPEX:</strong> Capital Expenditure</li><li><strong>-CCD:</strong> Charge Coupled Device</li><li><strong>-CEO:</strong> Chief Executive Officer</li><li><strong>-CFRP:</strong> Carbon Fiber Reinforced Polymer</li><li><strong>-CNC:</strong> Computer Numerical Control</li><li><strong>-CTO:</strong> Chief Technology Officer</li><li><strong>-DoF:</strong> Degrees Of Freedom</li><li><strong>-ECR:</strong> Engineering Change Request</li><li><strong>-EDM:</strong> Electrical Discharge Machining</li></ul>\n<ul><li><strong>-EOD:</strong> End Of Day -EOL: End Of Life –</li><li><strong>-ERP:</strong> Enterprise Resource Planning</li><li><strong>-FAI or FPQA :</strong> First Article Inspection or Final Product Quality Assurance -FHSS : Frequency Hopping Spread Spectrum</li><li><strong>-Gantt Chart :</strong> A bar chart that shows planned versus actual progress over time</li><li><strong>-HCM :</strong> Human Collaborative Motion</li><li><strong>-I/O :</strong> Input/Output</li><li><strong>-ISO :</strong> International Organization for Standardization</li><li><strong>-JIG :</strong> Fixture used to constrain movement in manufacture</li></ul>\n<h2>Classification of industrial robots</h2>\n<p>There are four different ISO 10218-1 standard classifications for industrial robots. The first two, collaborative and non-collaborative, robots are defined by their ability to work safely with humans in the same workspace. Collaborative robots are designed to operate while in physical contact with humans, while non-collaborative robots are not.</p>\n<p>The other two robot classifications, mobile and fixed, refer to the robot’s mounting position.</p>\n<p>Mobile industrial robots are those that can move around freely, while fixed industrial robots are those that are mounted in a specific position.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-10218-1-industrial-robots/5bfc80cd5928.jpg\" alt=\"black and yellow corded power tool\" /><figcaption>industrial robot</figcaption></figure>\n<h2>Requirements for performance, safety and reliability</h2>\n<p>In order for an industrial robot to perform its intended functions safely and reliably, it must meet certain requirements. These requirements are specified in ISO 10218-1, which is the international standard for industrial robots.</p>\n<p>The standard covers six main areas: design specifications, safety requirements, test methods, performance requirements, marking and labelling, and information for use.</p>\n<p>Design specifications: The standard defines the minimum requirements for the design of an industrial robot, including its mechanical structure, control system, power system, software and safety devices.</p>\n<p>Safety requirements: The standard sets out the safety requirements for the operation of an industrial robot, including risk assessment, hazard identification and risk mitigation. It also includes provisions for emergency stop, safeguarding and human-robot interaction.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-10218-1-industrial-robots/9cb5bc06c81e.jpg\" alt=\"black and white industrial machine\" /><figcaption>ISO 10218-1 INDUSTRIAL ROBOTS</figcaption></figure>\n<h2>Test methods</h2>\n<p>Test methods: The standard specifies the methods to be used for testing the safety and performance of an industrial robot. These tests include those for mechanical strength, electrical safety, functional safety and reliability.</p>\n<p>Performance requirements: The standard requires that an industrial robot be capable of performing its intended functions safely and reliably under specified conditions of use. It also sets out specific performance requirements for accuracy, repeatability and cycle time.</p>\n<p>Marking and labelling: The standard requires that an industrial robot be marked with certain information such as its manufacturer’s name or trademark, model designation and serial number.</p>\n<p>It also specifies what label information must be affixed to the robot in order to identify its hazards.</p>\n<p>There are various ways to test the performance of an industrial robot. One common method is to use a sensor to measure the position of the robot’s arm and compare it to the expected position. Other ways to test performance include measuring the speed and accuracy of the robot’s movements, as well as its ability to repeat tasks accurately.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-10218-1-industrial-robots/573463ee9243.jpg\" alt=\"two red power tools inside room\" /><figcaption>ISO 10218-1 INDUSTRIAL ROBOTS</figcaption></figure>\n<h2>Additional information for the user</h2>\n<p>When it comes to industrial robots, the ISO 10218-1 standard is very important. This standard defines the requirements for the design and integration of industrial robots. It covers aspects such as safety, performance, operation and control.</p>\n<p>The standard is important for both manufacturers and users of industrial robots. Manufacturers need to ensure that their products meet the requirements set out in the standard, while users need to be aware of the potential risks involved in using industrial robots.</p>"
 }

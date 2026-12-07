@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 2 | 305 | no H2, 2 img no alt, few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "safety-testing-for-face-shield-mask-respirators-mask",
   "path": "/safety-testing-for-face-shield-mask-respirators-mask/",
   "source": "https://www.itcindia.org/safety-testing-for-face-shield-mask-respirators-mask/",
@@ -23,7 +23,7 @@
   "description": "ITC INDIA is doing the Safety Testing for Mask/Face Shield/ respirator ANSI Z 87.1, ASTM 1862, CPSC-CS-191-53 and MIL-STD 36954C",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC INDIA is Capable of Testing all type of Surgical Mask/Face Shield / N95 respirator Mask for the safety as per ANSI Z 87.1, ASTM 1862, CPSC-CS-191-53 and MIL-STD 36954C etc. N 95 Mask: N95 mask or N95 respirator is used for filtration that meets the requirement of (NIOSH) N95 standard of air filtration, meaning that it filters at least 95% of airborne particles. Face Shield: Is a mask, generally made of plastic material that protects the tissue which secretes mucus of the eyes, nose, and mouth during the patient-care. Surgical Mask: Medical mask is intended by health professionals during surgery and during nursing to catch the bacteria shed in liquid droplets and aerosols from the wearer’s mouth and nose."
       ],
@@ -41,7 +41,13 @@
         "It’s help to improve the Quality of the product."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/safety-testing-for-face-shield-mask-respirators-mask/cfe7cdcf1ee8.jpg",
+          "alt": "safety-testing-for-face-shield-mask-respirators-mask"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "Benefits of Tested Medical ventilators",
@@ -58,19 +64,20 @@
         "Improve Safety as well as life of the product."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/safety-testing-for-face-shield-mask-respirators-mask/f7aca84d34d0.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/safety-testing-for-face-shield-mask-respirators-mask/cfe7cdcf1ee8.jpg",
+      "alt": "safety-testing-for-face-shield-mask-respirators-mask"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/safety-testing-for-face-shield-mask-respirators-mask/f7aca84d34d0.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/safety-testing-for-face-shield-mask-respirators-mask/cfe7cdcf1ee8.jpg",
+      "alt": "safety-testing-for-face-shield-mask-respirators-mask"
     }
   ],
   "relatedLinks": [
@@ -180,5 +187,6 @@
   "wpType": "page",
   "datePublished": "2020-11-24T07:06:53+00:00",
   "ogImage": "/wp-content/uploads/2020/04/Comfort-Masks.webp",
-  "heroAlt": "PIR sensor test – Safety Testing for Face Shield/Mask/Respirators Mask"
+  "heroAlt": "PIR sensor test – Safety Testing for Face Shield/Mask/Respirators Mask",
+  "contentHtml": "<p>ITC INDIA is Capable of Testing all type of Surgical Mask/Face Shield / N95 respirator Mask for the safety as per ANSI Z 87.1, ASTM 1862, CPSC-CS-191-53 and MIL-STD 36954C etc. <strong>N 95 Mask:</strong> N95 mask or N95 respirator is used for filtration that meets the requirement of (NIOSH) N95 standard of air filtration, meaning that it filters at least 95% of airborne particles. <strong>Face Shield: </strong>Is a mask, generally made of plastic material that protects the tissue which secretes mucus of the eyes, nose, and mouth during the patient-care. <strong>Surgical Mask:</strong> Medical mask is intended by health professionals during surgery and during nursing to catch the bacteria shed in liquid droplets and aerosols from the wearer’s mouth and nose.</p>\n<h3>Why Tested Mask Must used?</h3>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/safety-testing-for-face-shield-mask-respirators-mask/cfe7cdcf1ee8.jpg\" alt=\"safety-testing-for-face-shield-mask-respirators-mask\" /><figcaption>safety-testing-for-face-shield-mask-respirators-mask</figcaption></figure>\n<ul><li>Today heavy demand of Mask/Face Shield/ respirator etc. everybody knows it’s across the globe. So a Tested Mask/Shield Should be use for someone life.</li><li>Due to shortage of Mask/Face Shield/ respirator etc. Manufacturing or exporting the Mask/Face Shield/ respirator etc. Without seeing the safety expects as per ANSI Z 87.1, ASTM 1862, CPSC-CS-191-53 and MIL-STD 36954C.</li><li><strong>ANSI Z 87.1, ASTM 1862, CPSC-CS-191-53 and MIL-STD 36954C standards is required for Particular requirements for basic safety.</strong></li><li><strong>It’s help to improve the Quality of the product.</strong></li></ul>\n<h3>Benefits of Tested Medical ventilators</h3>\n<ul><li><strong>A worldwide safety for Mask/Face Shield/ respirator etc.</strong></li><li><strong>Compliance/approved as per ANSI Z 87.1, ASTM 1862, CPSC-CS-191-53 and MIL-STD 36954C.</strong></li><li><strong>Represent your product worldwide with an independent Third party Test Report.</strong></li><li><strong>Reduces risk of company for document as safety standards.</strong></li><li><strong>Saves money for after sale for a bad product.</strong></li><li><strong>Improve Safety as well as life of the product.</strong></li></ul>\n<p>ITC INDIA is an NABL Approved Testing laboratory.</p>\n<p>ITC INDIA is doing the Safety Testing for Mask/Face Shield/ respirator etc, Medical Ventilator or Electro-medical Equipment on Urgent basis to give our best services to the World.</p>"
 }

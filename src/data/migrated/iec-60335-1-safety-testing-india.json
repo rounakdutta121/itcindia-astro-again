@@ -23,7 +23,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "1061 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60335-1-safety-testing-india",
   "path": "/iec-60335-1-safety-testing-india/",
   "source": "https://www.itcindia.org/iec-60335-1-safety-testing-india/",
@@ -33,15 +33,20 @@
   "description": "IEC 60335-1 safety testing in India for household electrical appliances. Evaluate electric shock, heating,moisture, fire and mechanical hazards with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "ITC India provides IEC 60335-1 safety testing for household and similar electrical appliances to help manufacturers evaluate electrical, thermal, mechanical and fire-related hazards before certification or market release.",
         "IEC 60335-1 establishes the general safety requirements used across the IEC 60335 family of appliance standards. The base standard is combined with the applicable product-specific Part 2 standard for appliances such as washing machines, electric irons, shavers, kitchen machines, warming plates, refrigerators and other household products.",
-        "ITC India also provides broader <a href=\"/household/\">household equipment testing</a> for electrical products covered by the IEC 60335 series."
+        "ITC India also provides broader household equipment testing for electrical products covered by the IEC 60335 series."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60335-1-safety-testing-india/da198c17ce59.jpg",
+          "alt": "iec-60335-1-safety-testing-india"
+        }
+      ]
     },
     {
       "heading": "What Is IEC 60335-1?",
@@ -59,7 +64,7 @@
       "paragraphs": [
         "Protection against electric shock is one of the most important areas of appliance safety.",
         "Testing and inspection can evaluate accessibility of live parts, insulation systems, protective earthing, supply connections, electrical separation and other construction measures intended to prevent users from contacting hazardous voltages.",
-        "ITC India’s <a href=\"/electrical-testing/\">electrical testing services</a> support safety evaluation of household and other electrical equipment."
+        "ITC India’s electrical testing services support safety evaluation of household and other electrical equipment."
       ],
       "bullets": [],
       "tables": [],
@@ -92,7 +97,7 @@
       "paragraphs": [
         "Many household appliances operate in kitchens, bathrooms or other locations where water, humidity and spills can occur.",
         "IEC 60335-1 includes requirements intended to ensure that foreseeable moisture exposure does not reduce insulation or create an electric-shock hazard.",
-        "The applicable test conditions depend on the appliance type. Product-specific standards can add additional requirements for appliances that routinely use water, such as <a href=\"/washing-machine-safety-testing/\">IEC 60335-2-7 washing machine safety testing</a>."
+        "The applicable test conditions depend on the appliance type. Product-specific standards can add additional requirements for appliances that routinely use water, such as IEC 60335-2-7 washing machine safety testing."
       ],
       "bullets": [],
       "tables": [],
@@ -115,7 +120,7 @@
       "paragraphs": [
         "Electrical safety also depends on the mechanical integrity of the appliance.",
         "Tests may evaluate enclosures, handles, controls, covers and other accessible components for mechanical strength. Stability requirements help reduce the risk of appliances overturning during normal use.",
-        "Products containing moving blades or rotating components can require additional mechanical safety requirements. For example, ITC India provides dedicated <a href=\"/electrical-kitchen-machine-testing/\">IEC 60335-2-14 electrical kitchen machine testing</a> for mixers, blenders, food processors, grinders and similar products."
+        "Products containing moving blades or rotating components can require additional mechanical safety requirements. For example, ITC India provides dedicated IEC 60335-2-14 electrical kitchen machine testing for mixers, blenders, food processors, grinders and similar products."
       ],
       "bullets": [],
       "tables": [],
@@ -136,7 +141,7 @@
       "heading": "IEC 60335 Part 2 Product Standards",
       "paragraphs": [
         "Different appliance categories use IEC 60335-1 together with their applicable Part 2 standard.",
-        "ITC India provides dedicated testing services for products including <a href=\"/iec-60335-2-3-safety-testing-india/\">IEC 60335-2-3 electric irons</a>, <a href=\"/electric-shaver-safety-testing/\">IEC 60335-2-8 electric shavers</a>, <a href=\"/iec-60335-2-12-warming-plate-testing-india/\">IEC 60335-2-12 warming plates</a> and other household appliances.",
+        "ITC India provides dedicated testing services for products including IEC 60335-2-3 electric irons, IEC 60335-2-8 electric shavers, IEC 60335-2-12 warming plates and other household appliances.",
         "Using dedicated product pages for each Part 2 standard helps manufacturers identify the additional safety requirements relevant to their specific appliance."
       ],
       "bullets": [],
@@ -147,7 +152,7 @@
       "heading": "EMC Testing for Modern Household Appliances",
       "paragraphs": [
         "Modern appliances increasingly contain microcontrollers, electronic displays, variable-speed drives, switching power supplies and wireless functions.",
-        "Electromagnetic compatibility is generally assessed separately from IEC 60335-1 product-safety testing. ITC India provides <a href=\"/emc-emi-testing/\">EMC/EMI testing services</a> where emissions or immunity testing is required for the target market."
+        "Electromagnetic compatibility is generally assessed separately from IEC 60335-1 product-safety testing. ITC India provides EMC/EMI testing services where emissions or immunity testing is required for the target market."
       ],
       "bullets": [],
       "tables": [],
@@ -176,8 +181,15 @@
     {
       "heading": "Request IEC 60335-1 Testing",
       "paragraphs": [
-        "For IEC 60335-1 or IS 302 Part 1 appliance safety testing, <a href=\"/inquiry/\">send your testing requirement to ITC India</a> with the product specifications, electrical ratings, construction details and applicable product-specific standard."
+        "For IEC 60335-1 or IS 302 Part 1 appliance safety testing, send your testing requirement to ITC India with the product specifications, electrical ratings, construction details and applicable product-specific standard."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -189,7 +201,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current IEC 60335-1 standard?",
@@ -198,7 +211,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IEC 60335-1 used alone?",
@@ -207,7 +221,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What tests are performed under IEC 60335-1?",
@@ -216,7 +231,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the Indian equivalent of IEC 60335-1?",
@@ -225,19 +241,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60335-1-safety-testing-india/2707c76cc73c.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60335-1-safety-testing-india/da198c17ce59.jpg",
+      "alt": "iec-60335-1-safety-testing-india"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60335-1-safety-testing-india/2707c76cc73c.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60335-1-safety-testing-india/da198c17ce59.jpg",
+      "alt": "iec-60335-1-safety-testing-india"
     }
   ],
   "relatedLinks": [
@@ -350,5 +367,6 @@
   "ogImage": "/og/iec-60335-1-safety-testing-india.jpg",
   "heroAlt": "Kettle, toaster and fan connected for household appliance safety testing",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>ITC India provides <strong>IEC 60335-1 safety testing for household and similar electrical appliances</strong> to help manufacturers evaluate electrical, thermal, mechanical and fire-related hazards before certification or market release.</p>\n<p>IEC 60335-1 establishes the general safety requirements used across the IEC 60335 family of appliance standards. The base standard is combined with the applicable product-specific Part 2 standard for appliances such as washing machines, electric irons, shavers, kitchen machines, warming plates, refrigerators and other household products.</p>\n<p>ITC India also provides broader <a href=\"https://www.itcindia.org/household-equipment-testing/\">household equipment testing</a> for electrical products covered by the IEC 60335 series.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60335-1-safety-testing-india/da198c17ce59.jpg\" alt=\"iec-60335-1-safety-testing-india\" /><figcaption>iec-60335-1-safety-testing-india</figcaption></figure>\n<h2>What Is IEC 60335-1?</h2>\n<p>IEC 60335-1, <em>Household and similar electrical appliances – Safety – Part 1: General requirements</em>, provides the foundation for assessing the safety of household and similar electrical appliances.</p>\n<p>The current base publication is IEC 60335-1:2020, with Amendment 1 published in 2025. In India, IS 302 (Part 1):2024 is aligned with IEC 60335-1:2020.</p>\n<p>IEC 60335-1 is generally not used alone where a product-specific Part 2 standard exists. The general requirements and the applicable Part 2 requirements are evaluated together to determine the complete safety test programme.</p>\n<h2>Protection Against Electric Shock</h2>\n<p>Protection against electric shock is one of the most important areas of appliance safety.</p>\n<p>Testing and inspection can evaluate accessibility of live parts, insulation systems, protective earthing, supply connections, electrical separation and other construction measures intended to prevent users from contacting hazardous voltages.</p>\n<p>ITC India’s <a href=\"https://www.itcindia.org/electrical-testing/\">electrical testing services</a> support safety evaluation of household and other electrical equipment.</p>\n<h2>Power Input, Heating and Temperature Rise</h2>\n<p>Electrical appliances contain motors, heaters, transformers, electronic circuits and other components that can generate heat during operation.</p>\n<p>Heating tests assess temperatures at critical locations under specified operating conditions. Measurements can include motor windings, internal wiring, terminals, insulation systems, handles and accessible surfaces.</p>\n<p>The objective is to verify that temperature rise does not create a burn, fire or insulation-deterioration hazard.</p>\n<h2>Leakage Current and Electric Strength Testing</h2>\n<p>Electrical insulation must remain effective during normal operation and after applicable conditioning.</p>\n<p>Leakage-current testing evaluates whether current accessible to the user remains within specified limits. Electric-strength testing assesses whether insulation can withstand the required test voltage without flashover or breakdown.</p>\n<p>These tests are important for both Class I and Class II appliances, although the exact requirements depend on the appliance construction and applicable IEC 60335 clauses.</p>\n<h2>Moisture Resistance</h2>\n<p>Many household appliances operate in kitchens, bathrooms or other locations where water, humidity and spills can occur.</p>\n<p>IEC 60335-1 includes requirements intended to ensure that foreseeable moisture exposure does not reduce insulation or create an electric-shock hazard.</p>\n<p>The applicable test conditions depend on the appliance type. Product-specific standards can add additional requirements for appliances that routinely use water, such as <a href=\"https://www.itcindia.org/washing-machine-safety-testing/\">IEC 60335-2-7 washing machine safety testing</a>.</p>\n<h2>Abnormal Operation</h2>\n<p>An appliance must remain acceptably safe not only during normal operation but also under specified abnormal conditions.</p>\n<p>Testing may simulate stalled motors, restricted ventilation, control failures, abnormal loading or other foreseeable fault conditions depending on the appliance.</p>\n<p>The purpose is to identify whether a fault can cause dangerous overheating, fire, electric shock or another unacceptable hazard.</p>\n<p>Protective components such as thermal cut-outs, fuses and electronic protective circuits should perform their intended functions where applicable.</p>\n<h2>Mechanical Strength and Stability</h2>\n<p>Electrical safety also depends on the mechanical integrity of the appliance.</p>\n<p>Tests may evaluate enclosures, handles, controls, covers and other accessible components for mechanical strength. Stability requirements help reduce the risk of appliances overturning during normal use.</p>\n<p>Products containing moving blades or rotating components can require additional mechanical safety requirements. For example, ITC India provides dedicated <a href=\"https://www.itcindia.org/electrical-kitchen-machine-testing/\">IEC 60335-2-14 electrical kitchen machine testing</a> for mixers, blenders, food processors, grinders and similar products.</p>\n<h2>Internal Wiring, Components and Construction</h2>\n<p>IEC 60335-1 evaluates the complete appliance construction, including internal wiring, switches, terminals, supply cords, protective earthing, screws, electrical connections and safety-critical components.</p>\n<p>Creepage distances and clearances are assessed to help maintain adequate electrical separation. Insulating materials and components located near heat-producing or electrically stressed parts must also be suitable for their intended conditions.</p>\n<p>Resistance to heat and fire is evaluated where required to reduce the possibility that a component fault could result in ignition or propagation of fire.</p>\n<h2>IEC 60335 Part 2 Product Standards</h2>\n<p>Different appliance categories use IEC 60335-1 together with their applicable Part 2 standard.</p>\n<p>ITC India provides dedicated testing services for products including <a href=\"https://www.itcindia.org/iec-60335-2-3-safety-testing-india/\">IEC 60335-2-3 electric irons</a>, <a href=\"https://www.itcindia.org/electric-shaver-safety-testing/\">IEC 60335-2-8 electric shavers</a>, <a href=\"https://www.itcindia.org/iec-60335-2-12-warming-plate-testing-india/\">IEC 60335-2-12 warming plates</a> and other household appliances.</p>\n<p>Using dedicated product pages for each Part 2 standard helps manufacturers identify the additional safety requirements relevant to their specific appliance.</p>\n<h2>EMC Testing for Modern Household Appliances</h2>\n<p>Modern appliances increasingly contain microcontrollers, electronic displays, variable-speed drives, switching power supplies and wireless functions.</p>\n<p>Electromagnetic compatibility is generally assessed separately from IEC 60335-1 product-safety testing. ITC India provides <a href=\"https://www.itcindia.org/emc-emi-testing/\">EMC/EMI testing services</a> where emissions or immunity testing is required for the target market.</p>\n<h2>Information Required for IEC 60335-1 Testing</h2>\n<p>Manufacturers should provide the appliance model, rated voltage and frequency, rated power or current, appliance class, circuit diagram, construction drawings, critical component list, user manual and applicable Part 2 standard.</p>\n<p>Battery information, external power supplies, software-controlled safety functions and remote-operation features should also be identified where applicable.</p>\n<h2>Why Choose ITC India?</h2>\n<p>ITC India supports household appliance manufacturers with electrical-safety, EMC and product-specific IEC 60335 testing capabilities.</p>\n<p>Reviewing the product construction and applicable Part 2 standard before testing helps establish the correct sample configuration, required test programme and supporting technical documentation.</p>\n<h2>Request IEC 60335-1 Testing</h2>\n<p>For <strong>IEC 60335-1 or IS 302 Part 1 appliance safety testing</strong>, <a href=\"https://www.itcindia.org/inquiry/\">send your testing requirement to ITC India</a> with the product specifications, electrical ratings, construction details and applicable product-specific standard.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is IEC 60335-1?</h3>\n<p>IEC 60335-1 contains general safety requirements for household and similar electrical appliances and forms the basis of the IEC 60335 appliance-safety series.</p>\n<h3>What is the current IEC 60335-1 standard?</h3>\n<p>The current base edition is <strong>IEC 60335-1:2020, Edition 6.0</strong>, with Amendment 1 published in 2025.</p>\n<h3>Is IEC 60335-1 used alone?</h3>\n<p>Normally, IEC 60335-1 is used together with the applicable product-specific IEC 60335 Part 2 standard.</p>\n<h3>What tests are performed under IEC 60335-1?</h3>\n<p>Key areas include protection against electric shock, heating, leakage current, electric strength, moisture resistance, abnormal operation, mechanical strength, construction, wiring and resistance to heat and fire.</p>\n<h3>What is the Indian equivalent of IEC 60335-1?</h3>\n<p>For India, <strong>IS 302 (Part 1):2024</strong> is aligned with IEC 60335-1:2020 for household and similar electrical appliances.</p>"
 }

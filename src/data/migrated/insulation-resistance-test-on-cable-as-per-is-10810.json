@@ -12,8 +12,8 @@
     "/images/page-sections/insulation-resistance-test-on-cable-as-per-is-10810-s6.webp"
   ],
   "category": "mechanical",
-  "action": "EXPAND",
-  "note": "13 / 22 | 350 | few links | EXPAND + CTR FIX – 350 words, ranks #6",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "insulation-resistance-test-on-cable-as-per-is-10810",
   "path": "/insulation-resistance-test-on-cable-as-per-is-10810/",
   "source": "https://www.itcindia.org/insulation-resistance-test-on-cable-as-per-is-10810/",
@@ -23,32 +23,13 @@
   "description": "Insulation Resistance Test on Cable as per IS 10810 is an important way to ensure the safety of electrical systems.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Insulation Resistance Testing is an all-purpose electrical safety test, which has been created to protect all kinds of cables. Follow the installer guide in this article to determine if your wires have insulation that should be replaced or repaired."
       ],
       "bullets": [],
       "tables": [],
       "images": []
-    },
-    {
-      "heading": "Introduction to IS 10810",
-      "paragraphs": [
-        "IS 10810 is a multi-part Indian standard that sets out the methods of test for electric cables. Part 43 covers the insulation resistance test, which measures the resistance between conductors, and between each conductor and the armour or earth, at a specified DC test voltage."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Purpose of the Standard",
-      "paragraphs": [
-        "The purpose of IS 10810 is to standardise test methods and procedures, so that cable test results from different manufacturers and laboratories are consistent and comparable, and can be checked against the limits in the relevant cable product standard."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
     },
     {
       "heading": "What is Insulation Resistance?",
@@ -76,11 +57,7 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Introduction of IS 10810 standard",
-        "Purpose of the standard"
-      ]
+      "images": []
     }
   ],
   "images": [],
@@ -195,5 +172,6 @@
   "heroAlt": "Insulation resistance test on a coiled power cable as per IS 10810",
   "ogImage": "/og/insulation-resistance-test-on-cable-as-per-is-10810.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Insulation Resistance Testing is an all-purpose electrical safety test, which has been created to protect all kinds of cables. Follow the installer guide in this article to determine if your wires have insulation that should be replaced or repaired.</p>\n<h2>What is Insulation Resistance?</h2>\n<p>1. Insulation Resistance is the resistance of the insulation to the flow of current. The higher the insulation resistance, the better the insulation.</p>\n<p>2. The insulation resistance test is used to determine the quality of the insulation on electrical cables. This test is usually performed with a portable device called an insulation tester.</p>\n<p>3. The insulation tester sends a small amount of current through the cable insulation. The level of current flow is then measured.</p>\n<p>4. The results of the test are used to calculate the insulation resistance of the cable. The insulation resistance is usually expressed in Ohms.</p>\n<p>5. The insulation resistance test is an important tool for quality control in the manufacture of electrical cables</p>\n<h2>Insulation Resistance test on cable</h2>\n<p>Insulation Resistance Test on Cable as per IS 10810 is an important way to ensure the safety of electrical systems. This test measures the resistance of the insulation around a cable to an electric current. The insulation resistance test is usually performed with a device called a megger.</p>\n<p>If the insulation resistance of a cable is too low, it means that there is a risk of the cable shorting out or causing an electrical shock. That’s why it’s important to make sure that the insulation around cables is in a good condition and has a high resistance.</p>\n<p>There are many factors that can affect the results of an insulation resistance test. That’s why it’s important to follow the instructions in the standard (IS) when performing this test.</p>\n<p>Overall, the insulation resistance test is a valuable tool for ensuring the safety of electrical systems. It helps to identify cables that may be at risk of shorting out or causing an electrical shock.</p>\n<p>Introduction of IS 10810 standard</p>\n<p>Purpose of the standard</p>\n<p>Standardization of the test and procedures</p>"
 }

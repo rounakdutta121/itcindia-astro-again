@@ -12,8 +12,8 @@
     "/images/page-sections/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "159 | thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose",
   "path": "/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/",
   "source": "https://www.itcindia.org/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/",
@@ -23,7 +23,7 @@
   "description": "ITC India is doing Plug and socket testing as per IEC 60884-1",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "IEC 60884 applies to plugs and fixed or portable socket-outlets for a.c. only, with or without earthing contact, with a rated voltage greater than 50 V but not exceeding 440 V and a rated current not exceeding 32A, intended for household and similar purposes, either indoors or outdoors. The rated current is limited to 16A maximum for fixed socket-outlets provided with screw-less terminals.",
         "This standard does not cover requirements for flush mounting boxes: however, it covers only those requirements for surface-type mounting boxes which are necessary for the tests on the socket-outlet.",
@@ -31,56 +31,44 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/3d83fcb3b426.jpg",
+          "alt": "iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose"
+        }
+      ]
     },
     {
-      "heading": "Dimension Check",
+      "heading": "Main Tests:",
       "paragraphs": [],
       "bullets": [
-        "Protection from electric shock"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Constructional Test",
-      "paragraphs": [],
-      "bullets": [
-        "Resistance to aging, to harmful ingress of water and to humidity"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Temperature Rise Test",
-      "paragraphs": [],
-      "bullets": [
+        "Dimension Check",
+        "Protection from electric shock",
+        "Provision for Earthing",
+        "Constructional Test",
+        "Resistance to aging, to harmful ingress of water and to humidity",
+        "Insulation and Electric Strength",
+        "Temperature Rise Test",
         "Making and breaking capacity",
-        "Normal operation test"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Mechanical Operation",
-      "paragraphs": [],
-      "bullets": [
+        "Normal operation test",
+        "Mechanical Operation",
         "Resistance to heat"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/dba6ef24edd5.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/3d83fcb3b426.jpg",
+      "alt": "iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/dba6ef24edd5.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/3d83fcb3b426.jpg",
+      "alt": "iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose"
     }
   ],
   "relatedLinks": [
@@ -187,7 +175,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 60%).",
-  "contentHtml": "<p class=\"has-normal-font-size wp-block-paragraph\">IEC 60884 applies to plugs and fixed or portable socket-outlets for a.c. only, with or without earthing contact, with a rated voltage greater than 50 V but not exceeding 440 V and a rated current not exceeding 32A, intended for household and similar purposes, either indoors or outdoors. The rated current is limited to 16A maximum for fixed socket-outlets provided with screw-less terminals.</p>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">This standard does not cover requirements for flush mounting boxes: however, it covers only those requirements for surface-type mounting boxes which are necessary for the tests on the socket-outlet.</p>\n\n<div class=\"wp-block-image\"><figure class=\"alignright size-large is-resized\"><img decoding=\"async\" src=\"/wp-content/uploads/2020/04/plug-and-socket-testing-e1606114611107.webp\" alt=\"\" class=\"wp-image-1438\" width=\"267\" height=\"139\" srcset=\"/wp-content/uploads/2020/04/plug-and-socket-testing-e1606114611107.webp 328w, /wp-content/uploads/2020/04/plug-and-socket-testing-e1606114611107-300x156.webp 300w\" sizes=\"(max-width: 267px) 100vw, 267px\"></figure></div>\n\n<p class=\"has-normal-font-size wp-block-paragraph\">This standard does not apply to – plugs, socket-outlets and couplers for industrial purposes; – appliance couplers; – plugs, fixed and portable socket-outlets for ELV</p>\n\n<h3 class=\"has-medium-font-size wp-block-heading\"><u>Main Tests:</u></h3>\n\n<ul class=\"wp-block-list\"><li>Dimension Check</li><li>Protection from electric shock</li><li>Provision for Earthing</li><li>Constructional Test</li><li>Resistance to aging, to harmful ingress of water and to humidity</li><li>Insulation and Electric Strength</li><li>Temperature Rise Test</li><li>Making and breaking capacity</li><li>Normal operation test</li><li>Mechanical&nbsp;Operation</li><li>Resistance to heat</li></ul>",
+  "contentHtml": "<p>IEC 60884 applies to plugs and fixed or portable socket-outlets for a.c. only, with or without earthing contact, with a rated voltage greater than 50 V but not exceeding 440 V and a rated current not exceeding 32A, intended for household and similar purposes, either indoors or outdoors. The rated current is limited to 16A maximum for fixed socket-outlets provided with screw-less terminals.</p>\n<p>This standard does not cover requirements for flush mounting boxes: however, it covers only those requirements for surface-type mounting boxes which are necessary for the tests on the socket-outlet.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/3d83fcb3b426.jpg\" alt=\"iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose\" /><figcaption>iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose</figcaption></figure>\n<p>This standard does not apply to – plugs, socket-outlets and couplers for industrial purposes; – appliance couplers; – plugs, fixed and portable socket-outlets for ELV</p>\n<h3>Main Tests:</h3>\n<ul><li><strong>Dimension Check</strong></li><li><strong>Protection from electric shock</strong></li><li><strong>Provision for Earthing</strong></li><li><strong>Constructional Test</strong></li><li><strong>Resistance to aging, to harmful ingress of water and to humidity</strong></li><li><strong>Insulation and Electric Strength</strong></li><li><strong>Temperature Rise Test</strong></li><li><strong>Making and breaking capacity</strong></li><li><strong>Normal operation test</strong></li><li><strong>Mechanical Operation</strong></li><li><strong>Resistance to heat</strong></li></ul>",
   "contentSource": "https://www.itcindia.org/iec-60884-1-plugs-and-socket-outlets-for-household-and-similar-purpose/",
   "contentImportedAt": "2026-11-29T05:47:07.945Z",
   "wpType": "page",

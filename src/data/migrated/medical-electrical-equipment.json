@@ -13,7 +13,7 @@
   ],
   "category": "medical",
   "action": "KEEP",
-  "note": "1 / 16 | 564 | 14 img no alt | KEEP – link to /iec-60601-testing/",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "medical-electrical-equipment",
   "path": "/medical-electrical-equipment/",
   "source": "https://www.itcindia.org/medical-electrical-equipment/",
@@ -22,14 +22,6 @@
   "h1": "What is Medical Electrical Equipment?",
   "description": "Medical Electrical Equipment is defined in the standard as electrical equipment having an applied part or transferring energy to or from the patient or detecting such energy transfer to or from the patient and which is",
   "sections": [
-    {
-      "heading": "High Frequency Surgical Equipment",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 4
-    },
     {
       "heading": "What is Medical Electrical Equipment?",
       "paragraphs": [
@@ -45,60 +37,57 @@
     {
       "heading": "This includes a wide range of medical devices, for example:",
       "paragraphs": [],
-      "bullets": [],
+      "bullets": [
+        "High Frequency Surgical Equipment",
+        "Cardiac Defibrillators",
+        "Therapeutic and Diagnostic Ultrasound Equipment",
+        "Medical Lasers",
+        "Patient Ventilators",
+        "Infant Incubators and Warmers",
+        "Medical Beds"
+      ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Cardiac Defibrillators",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Therapeutic and Diagnostic Ultrasound Equipment",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Medical Lasers",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Patient Ventilators",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Infant Incubators and Warmers",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Medical Beds",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/medical-electrical-equipment/ee144b47a30d.jpg",
+          "alt": "medical-electrical-equipment"
+        },
+        {
+          "src": "/images/migrated/medical-electrical-equipment/5d79b787bb46.jpg",
+          "alt": "medical-electrical-equipment"
+        },
+        {
+          "src": "/images/migrated/medical-electrical-equipment/c2e416f5dbe0.jpg",
+          "alt": "medical-electrical-equipment"
+        },
+        {
+          "src": "/images/migrated/medical-electrical-equipment/4cca3d601b90.jpg",
+          "alt": "medical-electrical-equipment"
+        },
+        {
+          "src": "/images/migrated/medical-electrical-equipment/fbb0d17a381a.jpg",
+          "alt": "medical-electrical-equipment"
+        },
+        {
+          "src": "/images/migrated/medical-electrical-equipment/54cff0ffe26b.jpg",
+          "alt": "medical-electrical-equipment"
+        },
+        {
+          "src": "/images/migrated/medical-electrical-equipment/f42c37b33fe5.jpg",
+          "alt": "medical-electrical-equipment"
+        }
+      ],
+      "level": 3
     },
     {
       "heading": "Applicable Standard to Medical Devices & Medical Systems:",
       "paragraphs": [
-        "IEC 60601 is a family of standards whose scope covers the safety, essential performance and electromagnetic compatibility of Medical Electrical Equipment and Systems. The “Part 1” of standard, IEC 60601-1 covers basic safety and essential performance for all Medical Electrical Equipment and the “Part 2” or “Particular” standards cover requirements for specific product groups (e.g IEC 60601-2-2 )."
+        "IEC 60601 is a family of standards whose scope covers the safety, essential performance and electromagnetic compatibility of Medical Electrical Equipment and Systems. The “Part 1” of standard, IEC 60601-1 covers basic safety and essential performance for all Medical Electrical Equipment and the “Part 2” or “Particular” standards cover requirements for specific product groups (e.g IEC 60601-2-2 High Frequency Surgical Equipment)."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Hazards of Electro Medical Equipment:",
@@ -120,78 +109,80 @@
         "Muscle crampsdue to electric shock."
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Benefits of compliance with IEC 60601during designing of product:",
       "paragraphs": [
         "It is important to understand these and related IEC 60601 requirements early in your device design process to help you choose appropriate components and build in construction that complies with the standard. If you do not follow specific aspects contained in IEC 60601 when designing your product, it can result in costly design modifications later.",
         "ITC India has a quality management system as per ISO 17025. It has been accredited by IABCBL, the UK and its results have been recognized by most of the Notified bodies in European ITC India’s lab have been witnessed by 3 notified bodies from Europe and has been approved.",
-        "ITC India can help you to get your product compliance with IEC 60601and guide you with product Designing, Marking &amp; Labeling and we can assists you to prepare the necessary Documentation required to get CE, UL and CSA marking. You can go through our Sample test report here. ITC India Pvt Ltd is NABL, For more information log on to <a href=\"/\">www.itcindia.org</a> , if any query than mail us at info@itcindia.org or call on +91 9316473033"
+        "ITC India can help you to get your product compliance with IEC 60601and guide you with product Designing, Marking & Labeling and we can assists you to prepare the necessary Documentation required to get CE, UL and CSA marking. You can go through our Sample test report here. ITC India Pvt Ltd is NABL, For more information log on to www.itcindia.org , if any query than mail us at info@itcindia.org or call on +91 9316473033"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/medical-electrical-equipment/88b4935ed76b.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/medical-electrical-equipment/ee144b47a30d.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/6c35c44ee2c9.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/5d79b787bb46.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/6225579da3fa.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/c2e416f5dbe0.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/a2e9cf6ee836.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/4cca3d601b90.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/bdfe3e568bd0.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/fbb0d17a381a.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/df1d4a3b8240.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/54cff0ffe26b.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/a5ec9ead7bfd.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/f42c37b33fe5.jpg",
+      "alt": "medical-electrical-equipment"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/medical-electrical-equipment/88b4935ed76b.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/medical-electrical-equipment/ee144b47a30d.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/6c35c44ee2c9.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/5d79b787bb46.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/6225579da3fa.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/c2e416f5dbe0.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/a2e9cf6ee836.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/4cca3d601b90.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/bdfe3e568bd0.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/fbb0d17a381a.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/df1d4a3b8240.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/54cff0ffe26b.jpg",
+      "alt": "medical-electrical-equipment"
     },
     {
-      "src": "/images/migrated/medical-electrical-equipment/a5ec9ead7bfd.webp",
-      "alt": ""
+      "src": "/images/migrated/medical-electrical-equipment/f42c37b33fe5.jpg",
+      "alt": "medical-electrical-equipment"
     }
   ],
   "relatedLinks": [],
@@ -207,5 +198,6 @@
   "ogImage": "/og/medical-electrical-equipment.jpg",
   "heroAlt": "Medical device electrical safety test – What is Medical Electrical Equipment?",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h2>What is Medical Electrical Equipment?</h2>\n<p><span style=\"color: #000000;\">Medical Electrical Equipment is defined in the standard as electrical equipment having an applied part or transferring energy to or from the patient or detecting such energy transfer to or from the patient and which is:</span></p>\n<ul><li><strong>Provided with not more than one connection to a particular supply mains; and</strong></li><li><strong>Intended by its manufacturer to be used:</strong> in the diagnosis, treatment, or monitoring of a patient; or for compensation or alleviation of disease, injury or disability.</li></ul>\n<h3>This includes a wide range of medical devices, for example:</h3>\n<ol><li><strong>High Frequency Surgical Equipment</strong></li></ol>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/medical-electrical-equipment/ee144b47a30d.jpg\" alt=\"medical-electrical-equipment\" /><figcaption>medical-electrical-equipment</figcaption></figure>\n<ol><li><strong>Cardiac Defibrillators</strong></li></ol>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/medical-electrical-equipment/5d79b787bb46.jpg\" alt=\"medical-electrical-equipment\" /><figcaption>medical-electrical-equipment</figcaption></figure>\n<ol><li><strong>Therapeutic and Diagnostic Ultrasound Equipment</strong></li></ol>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/medical-electrical-equipment/c2e416f5dbe0.jpg\" alt=\"medical-electrical-equipment\" /><figcaption>medical-electrical-equipment</figcaption></figure>\n<ol><li><strong>Medical Lasers</strong></li></ol>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/medical-electrical-equipment/4cca3d601b90.jpg\" alt=\"medical-electrical-equipment\" /><figcaption>medical-electrical-equipment</figcaption></figure>\n<ol><li><strong>Patient Ventilators</strong></li></ol>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/medical-electrical-equipment/fbb0d17a381a.jpg\" alt=\"medical-electrical-equipment\" /><figcaption>medical-electrical-equipment</figcaption></figure>\n<ol><li><strong>Infant Incubators and Warmers</strong></li></ol>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/medical-electrical-equipment/54cff0ffe26b.jpg\" alt=\"medical-electrical-equipment\" /><figcaption>medical-electrical-equipment</figcaption></figure>\n<ol><li><strong>Medical Beds</strong></li></ol>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/medical-electrical-equipment/f42c37b33fe5.jpg\" alt=\"medical-electrical-equipment\" /><figcaption>medical-electrical-equipment</figcaption></figure>\n<h3>Applicable Standard to Medical Devices & Medical Systems:</h3>\n<p><span style=\"color: #000000;\">IEC 60601 is a family of standards whose scope covers the safety, essential performance and electromagnetic compatibility of Medical Electrical Equipment and Systems. The “Part 1” of standard, IEC 60601-1 covers basic safety and essential performance for all Medical Electrical Equipment and the “Part 2” or “Particular” standards cover requirements for specific product groups (e.g IEC 60601-2-2 High Frequency Surgical Equipment).</span></p>\n<h3>Hazards of Electro Medical Equipment:</h3>\n<p><span style=\"color: #000000;\">Medical electrical equipment can present a range of hazards to the patient, the user, or to service personnel. Some of hazards are as follows:</span></p>\n<ol><li><strong>High Touch Leakage current in High Frequency surgical equipment.</strong></li><li><strong>High Frequency leakage current in HF Surgical Equipment during surgery.</strong></li><li><strong>Protection against Electric Shock from accessible live parts.</strong></li><li><strong>Hazard from Defibrillationon Surgical Equipment.</strong></li><li><strong>Mechanical Hazard from insecure fittings of controls to loose fixings of wheels on equipment trolleys</strong></li><li><strong>Risk of fire in medical equipment due to short circuit or fault condition.</strong></li><li><strong>Absence of Function in fault condition would not be merely inconvenient, but could be life threatening.</strong></li><li><strong>Burn due to excess output from Medical electrical equipment.</strong></li><li><strong>Risk of infection to patients, nursing staff and service personnel due to inadequately decontaminated after use.</strong></li><li><strong>Effect of frequency on neuro-muscular stimulation</strong></li><li><strong>Muscle crampsdue to electric shock.</strong></li></ol>\n<p><span style=\"color: #000000;\">Equipment shall be so designed to prevent such hazard to patient, the user, or to service personnel during use or during service, so this is important that you get your product compliance with IEC 60601.</span></p>\n<h3>Benefits of compliance with IEC 60601during designing of product:</h3>\n<p><span style=\"color: #000000;\">It is important to understand these and related IEC 60601 requirements early in your device design process to help you choose appropriate components and build in construction that complies with the standard. If you do not follow specific aspects contained in IEC 60601 when designing your product, it can result in costly design modifications later.</span></p>\n<p><span style=\"color: #000000;\">ITC India has a quality management system as per ISO 17025. It has been accredited by IABCBL, the UK and its results have been recognized by most of the Notified bodies in European ITC India’s lab have been witnessed by 3 notified bodies from Europe and has been approved.</span></p>\n<p><span style=\"color: #000000;\">ITC India can help you to get your product compliance with IEC 60601and guide you with product Designing, Marking &amp; Labeling and we can assists you to prepare the necessary Documentation required to get CE, UL and CSA marking. You can go through our Sample test report <u>here</u>. ITC India Pvt Ltd is NABL, For more information log on to <a style=\"color: #000000;\" href=\"https://www.itcindia.org\"><u>www.itcindia.org</u></a> , if any query than mail us at <a style=\"color: #000000;\" href=\"mailto:info@itcindia.org\"><u>info@itcindia.org</u></a> or call on +91 9316473033</span></p>"
 }

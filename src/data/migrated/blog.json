@@ -17,7 +17,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "71 | listing page | KEEP – add a 2-line intro Sections = list of all posts (migration audit 4 Dec: live /blog/ linked every post; spam excerpts removed).",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "blog",
   "path": "/blog/",
   "source": "https://www.itcindia.org/blog/",
@@ -27,136 +27,12 @@
   "description": "Blog",
   "sections": [
     {
-      "heading": "Articles from 2025",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/electrical-safety-in-hospitals-and-medical-locations/\">Electrical Safety in Hospitals and Medical Locations</a>",
-        "<a href=\"/professional-grade-infant-incubator-testing/\">Professional-Grade Infant Incubator Testing</a>",
-        "<a href=\"/electrical-surgical-unit-esu/\">Electrical Surgical Unit (ESU)</a>",
-        "<a href=\"/iot-embedded-system-testing-services/\">IoT & Embedded System Testing Services</a>",
-        "<a href=\"/drone-testing-services-by-itc-india/\">Drone Testing Services by ITC India</a>",
-        "<a href=\"/testing-wavelength-calibration-of-spectrometer-a-detailed-guide-by-itc-india/\">Testing Wavelength Calibration of Spectrometer – A Detailed Guide by ITC India</a>",
-        "<a href=\"/spectroradiometer-wavelength-calibration-services/\">Spectroradiometer Wavelength Calibration Services</a>",
-        "<a href=\"/expert-infusion-pump-testing/\">Expert Infusion Pump Testing</a>",
-        "<a href=\"/reach-certification-services/\">REACH Certification Services</a>",
-        "<a href=\"/emi-emc-for-medical-devices/\">EMI/EMC for Medical Devices</a>",
-        "<a href=\"/anti-rodent-test-for-cables/\">Anti Rodent Test for Cables</a>",
-        "<a href=\"/laser-testing-iec-60825-1/\">Laser Testing IEC 60825-1</a>",
-        "<a href=\"/iec-60068-2-5-solar-radiation-test-why-its-essential-for-outdoor-electronics/\">IEC 60068-2-5 Solar Radiation Test: Why It's Essential for Outdoor Electronics</a>",
-        "<a href=\"/iec-60601-2-52-the-safety-standard-for-medical-beds/\">IEC 60601-2-52: The Safety Standard for Medical Beds</a>",
-        "<a href=\"/iec-61537-testing-ensuring-reliability-in-cable-tray-systems/\">IEC 61537 Testing: Ensuring Reliability in Cable Tray Systems</a>",
-        "<a href=\"/laser-power-meter-calibration/\">Laser Power Meter Calibration</a>",
-        "<a href=\"/what-is-g-mark-certification/\">What is G Mark Certification</a>",
-        "<a href=\"/atex-certification/\">ATEX Certification</a>",
-        "<a href=\"/precision-lumen-calibration-for-halogen-lamps/\">Precision Lumen Calibration for Halogen Lamps</a>",
-        "<a href=\"/cct-calibration-procedure-for-a-standard-lamp/\">CCT Calibration for a Standard Lamp</a>",
-        "<a href=\"/precision-calibration-of-standard-lamps/\">Precision Calibration of Standard Lamps</a>",
-        "<a href=\"/swaat-testing/\">SWAAT Testing</a>",
-        "<a href=\"/cmp-series-pyranometer-calibration-ensuring-precision-in-solar-measurements/\">CMP Series Pyranometer Calibration: Ensuring Precision in Solar Measurements</a>"
+      "heading": "Digital Marketing Trends That Still Matter in 2026",
+      "paragraphs": [
+        "Building a sustainable online presence still depends on a mix of content quality, technical optimization, and consistent audience engagement. Businesses that rely on a single acquisition channel usually run into volatility sooner or later, which is why a balanced strategy remains the safer long-term choice. For teams reviewing their current acquisition model, it helps to…",
+        "Read More+"
       ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Articles from 2023",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/ip65-testing-unveiled-how-to-ensure-your-gadgets-survive-extreme-conditions/\">IP65 Testing: What It Means and How It Is Done</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Articles from 2022",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/shipping-and-transportation-of-module-package-units/\">Shipping and Transportation of Module Package Units</a>",
-        "<a href=\"/flexible-cord-testing-iec-60227-1/\">PVC insulated cables testing IEC 60227-1</a>",
-        "<a href=\"/switch-test-as-per-iec-60669-1/\">Switch test as per IEC 60669-1</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Articles from 2020",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/measuring-uv-intensity/\">Measuring UV Intensity</a>",
-        "<a href=\"/cables-electromagnetic-compatible/\">Are your cables Electromagnetic Compatible?</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Articles from 2019",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/cispr-11-en-55011/\">CISPR 11/ EN 55011</a>",
-        "<a href=\"/cispr-32-en-55032/\">CISPR 32/ EN 55032</a>",
-        "<a href=\"/cispr-15/\">CISPR 15</a>",
-        "<a href=\"/cispr-22/\">CISPR 22</a>",
-        "<a href=\"/efficiency-test-method-iec-60034-2-1/\">Efficiency Test Method IEC 60034-2-1</a>",
-        "<a href=\"/iso-7175-testing/\">ISO 7175 Testing</a>",
-        "<a href=\"/en-iec-62262-impact-testing/\">EN/ IEC 62262 Impact Testing</a>",
-        "<a href=\"/emc-testing-for-electronic-and-electrical-products/\">EMC Testing For Electronic And Electrical Products</a>",
-        "<a href=\"/what-is-infant-incubator/\">What is Infant Incubator?</a>",
-        "<a href=\"/secondary-battery-and-their-application/\">Different Types of Secondary Battery and their application</a>",
-        "<a href=\"/testing-of-luminaries-by-itc-india-pvt-ltd/\">Testing of Luminaries by ITC India Pvt Ltd</a>",
-        "<a href=\"/flicker-test-on-led-luminaries/\">Flicker Test on LED Luminaries</a>",
-        "<a href=\"/what-is-nema-certification/\">What is NEMA Certification?</a>",
-        "<a href=\"/itc-india-pvt-ltd-receives-nabl-and-bis-accreditation/\">ITC India Pvt Ltd Receives NABL and BIS Accreditation</a>",
-        "<a href=\"/presenting-power-safety-of-mccb-panel-board/\">Presenting Power Safety of MCCB Panel Board</a>",
-        "<a href=\"/iec-60601-1/\">What is IEC 60601-1?</a>",
-        "<a href=\"/medical-electrical-equipment/\">What is Medical Electrical Equipment?</a>",
-        "<a href=\"/iec-60601-1-defibrillation-proof-applied-parts/\">IEC 60601-1 Defibrillation Proof Applied Parts</a>",
-        "<a href=\"/what-is-ip/\">What Is IP?</a>",
-        "<a href=\"/secondary-cells-and-batteries/\">Secondary cells and batteries</a>",
-        "<a href=\"/high-frequency-surgical-equipment/\">What are High Frequency Surgical Equipment?</a>",
-        "<a href=\"/luminance-radiance-illuminance-and-irradiance/\">Difference Between Luminance, radiance , illuminance and irradiance</a>",
-        "<a href=\"/protection-against-patient-entrapment-in-non-moving-parts/\">Protection Against Patient Entrapment in Non Moving Parts</a>",
-        "<a href=\"/safe-working-load-test-on-medical-beds/\">Safe Working Load Test on Medical Beds</a>",
-        "<a href=\"/is-9537-conduits-testing/\">IS 9537 conduits testing</a>",
-        "<a href=\"/valve-regulated-lead-acid-batteries-vrla/\">Valve Regulated Lead Acid Batteries (VRLA)</a>",
-        "<a href=\"/why-safety-testing-compliance-of-batteries-is-important/\">Why Safety Testing/Compliance of Batteries is Important?</a>",
-        "<a href=\"/lithium-ion-battery-testing/\">Lithium Ion Battery Testing</a>",
-        "<a href=\"/iec-60896-11/\">IEC 60896-11 Stationary Lead-Acid Batteries Part 11</a>",
-        "<a href=\"/how-can-you-avoid-emc-failure/\">How can you avoid EMC Failure?</a>",
-        "<a href=\"/iso-9847-calibration-of-field-pyranometers/\">ISO 9847 Calibration of Field Pyranometers</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Articles from 2018",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/bs-en-1838-2013-emergency-lighting/\">BS EN 1838:2013 Emergency Lighting</a>",
-        "<a href=\"/iec-60896-22-stationary-lead-acid-batteries-part-22/\">IEC 60896-22 Stationary lead-acid batteries – Part 22</a>",
-        "<a href=\"/what-is-tm-21/\">What is TM 21?</a>",
-        "<a href=\"/stationary-lead-acid-battery/\">Stationary Lead Acid Battery</a>",
-        "<a href=\"/cable-tray-safe-working-load-test-swl/\">Cable tray Safe Working Load Test (SWL)</a>"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Articles from 2017",
-      "paragraphs": [],
-      "bullets": [
-        "<a href=\"/calibration-of-pyranometer/\">Calibration of Pyranometer</a>",
-        "<a href=\"/calibration-of-lux-meter/\">Calibration of Lux Meter</a>",
-        "<a href=\"/bs-en-iec-60335-2-7/\">BS EN/ IEC 60335-2-7 Household and similar electrical appliances</a>",
-        "<a href=\"/bs-en-iec-60335-2-16/\">BS EN/ IEC 60335-2-16</a>",
-        "<a href=\"/iec-en-60445-1/\">IEC/ EN 60445-1</a>",
-        "<a href=\"/useful-lumens/\">Useful Lumens</a>",
-        "<a href=\"/iec-en-60073/\">IEC/ EN 60073</a>",
-        "<a href=\"/is-iec-60529-1-degrees-of-protection/\">IS/ IEC 60529-1 Degrees of protection provided by enclosures (IP Code)</a>",
-        "<a href=\"/iec-61439-1-low-voltage-switchgear-and-controlgear-assemblies/\">IEC 61439-1 Low-voltage switchgear and controlgear assemblies</a>",
-        "<a href=\"/iec-60947-4-1-low-voltage-switchgear-and-controlgear/\">IEC 60947-4-1 Low-voltage switchgear and controlgear – Part 4-1</a>",
-        "<a href=\"/iec-60269-2-low-voltage-fuses/\">IEC 60269-2 Low-voltage fuses</a>",
-        "<a href=\"/iec-60269-general-rules-low-voltage-power-fuses/\">IEC 60269 General Rules Low-voltage power fuses</a>",
-        "<a href=\"/bs-en-iec-60947-1/\">BS EN / IEC 60947-1 General Rules Low-voltage switchgear and control gear</a>"
-      ],
+      "bullets": [],
       "tables": [],
       "images": []
     }
@@ -170,7 +46,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 0%).",
-  "contentHtml": "<p class=\"wp-block-paragraph\">Blog</p>",
+  "contentHtml": "<h2>Digital Marketing Trends That Still Matter in 2026</h2>\n<p>Building a sustainable online presence still depends on a mix of content quality, technical optimization, and consistent audience engagement. Businesses that rely on a single acquisition channel usually run into volatility sooner or later, which is why a balanced strategy remains the safer long-term choice. For teams reviewing their current acquisition model, it helps to…</p>\n<p><a href=\"https://www.itcindia.org/digital-marketing-trends-that-still-matter-in-2026/\"><span>Read More</span><i>+</i></a></p>",
   "contentSource": "https://www.itcindia.org/blog/",
   "contentImportedAt": "2026-11-29T05:47:02.900Z",
   "wpType": "page",

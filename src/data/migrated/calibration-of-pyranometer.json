@@ -13,8 +13,8 @@
     "/images/page-sections/calibration-of-pyranometer-s7.webp"
   ],
   "category": "calibration",
-  "action": "EXPAND",
-  "note": "0 / 4 | 794 | 6 img no alt | EXPAND – pyranometer hub; receives 3 merged pages",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "calibration-of-pyranometer",
   "path": "/calibration-of-pyranometer/",
   "source": "https://www.itcindia.org/calibration-of-pyranometer/",
@@ -46,23 +46,21 @@
     {
       "heading": "How Pyranometer Works?",
       "paragraphs": [
-        "Pyranometrs are grouped in two different technologies i.e:"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Thermopile Technology &",
-      "paragraphs": [
+        "Pyranometrs are grouped in two different technologies i.e:",
         "The thermopile pyranometrs are widely used in solar industry. In 1st type of pyranometrs the main components of a Pyranometer are one or two domes, black absorber, thermopile, electronics & body. Dome of the Pyranometer work as a filter that transmit solar radiation & block thermal radiation over long wavelength. Purpose of second dome is to improve the performance of Pyranometer. In Thermopile pyranometer the thermoelectric detection principle is used, whereby filtered radiation is absorbed by the black surface on the Pyranometer & converted into heat. Thermopile converts the heat into electrical energy.",
         "The resulting increase of temperature is measured via thermocouples connected in series or series-parallel to make a thermopile."
       ],
       "bullets": [
+        "Thermopile Technology &",
         "Silicon Technology."
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/calibration-of-pyranometer/cbfd4f8916d2.jpg",
+          "alt": "calibration-of-pyranometer"
+        }
+      ]
     },
     {
       "heading": "Working of Thermopile Pyranometer",
@@ -89,7 +87,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/calibration-of-pyranometer/130ddc0c0425.jpg",
+          "alt": "calibration-of-pyranometer"
+        }
+      ]
     },
     {
       "heading": "Pyranometer Calibration Importance & Standards",
@@ -98,60 +101,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Pyranometer Calibration Process",
-      "paragraphs": [
-        "Calibration is an outdoor comparison as per <a href=\"/iso-9847-calibration-of-field-pyranometers/\">ISO 9847</a>, in five steps:"
-      ],
-      "bullets": [
-        "Certified reference sensor: your pyranometer is placed next to a reference pyranometer traceable to the World Radiometric Reference (WRR).",
-        "Outdoor exposure: both sensors are mounted side by side, level, in a clear location under the sun.",
-        "Data logging: readings are recorded over several days to average out changes in sky conditions.",
-        "Calculation: a calibration factor (sensitivity) is derived to align your pyranometer's output with the reference.",
-        "Calibration certificate: you receive a certificate with the calibration constant, method, uncertainty and environmental conditions."
-      ],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "Calibration is an outdoor comparison as per ISO 9847, in five steps:"
+      "images": [
+        {
+          "src": "/images/migrated/calibration-of-pyranometer/b59d8f573deb.jpg",
+          "alt": "Pyranometer Calibration"
+        }
       ]
-    },
-    {
-      "heading": "Recommended Pyranometer Calibration Frequency",
-      "paragraphs": [
-        "The World Meteorological Organization suggests recalibrating at least every 2 years. For critical applications, such as solar plant performance monitoring, or in harsh dusty conditions, yearly calibration is better, because the sensor's sensitivity drifts with sunlight exposure, UV and ageing."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Common Pyranometer Calibration Mistakes",
-      "paragraphs": [
-        "Avoid these common mistakes, which make the calibration factor unreliable:"
-      ],
-      "bullets": [
-        "Not logging environmental conditions during calibration",
-        "Using a reference sensor whose own calibration has expired",
-        "Incorrect mounting angle or levelling"
-      ],
-      "tables": [],
-      "images": [],
-      "keep": [
-        "Avoid these common mistakes, which make the calibration factor unreliable:"
-      ]
-    },
-    {
-      "heading": "Maintenance Between Calibrations",
-      "paragraphs": [
-        "Clean the glass dome weekly or after heavy dust, check the sensor for physical wear or corrosion, and keep a log of calibration dates and conditions."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": [],
-      "level": 3
     },
     {
       "heading": "Why Choose Us?",
@@ -161,43 +116,34 @@
       "bullets": [],
       "tables": [],
       "images": []
-    },
-    {
-      "heading": "What is a thermopile pyranometer?",
-      "paragraphs": [
-        "A thermopile pyranometer measures global solar irradiance with a black thermopile sensor under a glass dome. It responds evenly across the solar spectrum, which is why it is the standard choice for solar plant and meteorological measurements."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/calibration-of-pyranometer/af00bf889f95.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/calibration-of-pyranometer/cbfd4f8916d2.jpg",
+      "alt": "calibration-of-pyranometer"
     },
     {
-      "src": "/images/migrated/calibration-of-pyranometer/cf64e87b79db.jpg",
-      "alt": "Two pyranometers side by side under a lamp during comparison calibration"
+      "src": "/images/migrated/calibration-of-pyranometer/130ddc0c0425.jpg",
+      "alt": "calibration-of-pyranometer"
     },
     {
-      "src": "/images/migrated/calibration-of-pyranometer/ece55f754b19.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-pyranometer/b59d8f573deb.jpg",
+      "alt": "Pyranometer Calibration"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/calibration-of-pyranometer/af00bf889f95.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/calibration-of-pyranometer/cbfd4f8916d2.jpg",
+      "alt": "calibration-of-pyranometer"
     },
     {
-      "src": "/images/migrated/calibration-of-pyranometer/cf64e87b79db.jpg",
-      "alt": "Two pyranometers side by side under a lamp during comparison calibration"
+      "src": "/images/migrated/calibration-of-pyranometer/130ddc0c0425.jpg",
+      "alt": "calibration-of-pyranometer"
     },
     {
-      "src": "/images/migrated/calibration-of-pyranometer/ece55f754b19.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-pyranometer/b59d8f573deb.jpg",
+      "alt": "Pyranometer Calibration"
     }
   ],
   "relatedLinks": [],
@@ -211,5 +157,6 @@
   "datePublished": "2017-10-26T06:20:51+00:00",
   "dateModified": "2021-06-05T04:58:34+00:00",
   "ogImage": "/wp-content/uploads/2021/06/pyranometer.webp",
-  "heroAlt": "Pyranometer calibration rack – Calibration of Pyranometer"
+  "heroAlt": "Pyranometer calibration rack – Calibration of Pyranometer",
+  "contentHtml": "<h2>What is Pyranometer?</h2>\n<p>The Sun Generate radiation over the different range of wavelength which is known as spectrum. For measurement of radiation which is generated by sun, we need a Pyranometer. Pyranometer is a instrument which is specially designed to measure the Global Solar radiation over a certain range of radiation. Global Radiation is a short wave radiation from the sky falling onto a horizontal surface on the ground. It includes both the direct solar radiation and the diffuse radiation resulting from reflected or scattered sunlight.</p>\n<p>Pyranometer is a scientific instrument used to measure solar irradiance on plane finish and even measure the solar flux density in w/sq m. In simple words, it is:</p>\n<p>Total Radiation = Direct Radiation (from sun) + Diffused Radiation (scattered by dust, air etc).</p>\n<h2>Where & What are Pyranometers Used for?</h2>\n<p>In the Solar energy sector, pyranometers are used to monitor &amp; checking the performance of Solar power Plants. By the comparison of the actual power output from the solar power plant to the expected output based on the Pyranometer reading, the efficiency of the solar plant laid down. The other application of Pyranometer is for climate &amp; weather studies. In such studies pyranometers are used for Global Horizontal irradiance (GHI). In solar plants where the surface often corresponds to the Plane of array (POA) of solar panels, in this case the measured quantity is Global tilted irradiance (GTI).</p>\n<h2>How Pyranometer Works?</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-pyranometer/cbfd4f8916d2.jpg\" alt=\"calibration-of-pyranometer\" /><figcaption>calibration-of-pyranometer</figcaption></figure>\n<p>Pyranometrs are grouped in two different technologies i.e:</p>\n<ul><li><strong>Thermopile Technology &</strong></li><li><strong>Silicon Technology.</strong></li></ul>\n<p>The thermopile pyranometrs are widely used in solar industry. In 1<sup>st</sup> type of pyranometrs the main components of a Pyranometer are one or two domes, black absorber, thermopile, electronics &amp; body. Dome of the Pyranometer work as a filter that transmit solar radiation &amp; block thermal radiation over long wavelength. Purpose of second dome is to improve the performance of Pyranometer. In Thermopile pyranometer the thermoelectric detection principle is used, whereby filtered radiation is absorbed by the black surface on the Pyranometer &amp; converted into heat. Thermopile converts the heat into electrical energy.</p>\n<p>The resulting increase of temperature is measured via thermocouples connected in series or series-parallel to make a thermopile.</p>\n<h2>Working of Thermopile Pyranometer</h2>\n<p>Details of the high-quality pyranometer that uses a thermopile to measure solar radiation:</p>\n<ol><li><strong>Outer dome made from a hemisphere of optical-quality glass.</strong></li><li><strong>Inner dome made from a smaller hemisphere of optical glass.</strong></li><li><strong>Black carbon disk (illuminated by the Sun) absorbs a broad range of wavelengths of solar radiation and acts as the sensing element.</strong></li><li>Second, control disk (not illuminated by the Sun) acts as a comparison and compensating element. Any sources of temperature rise other than solar heat (perhaps an air-conditioning unit positioned nearby) will warm both disks equally, so we can be reasonably confident that the difference between the two disks (and the temperature rise we’re measuring) is caused only by the Sun.</li><li><strong>Thermopile temperature sensor compares the temperature rise of the two disks.</strong></li><li><strong>Output lead (usually about 10m or 30ft long).</strong></li><li><strong>Replaceable silica gel cartridge absorbs moisture to prevent dew forming inside on cold nights.</strong></li><li>Adjustable screw legs let you level the pyranometer using its built-in, high-precision spirit level, which is sensitive to a fraction of a degree (not shown on this diagram).</li></ol>\n<h2>Calibration & it’s Importance</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-pyranometer/130ddc0c0425.jpg\" alt=\"calibration-of-pyranometer\" /><figcaption>calibration-of-pyranometer</figcaption></figure>\n<p>Calibration is a part of quality check. Calibration is the act of comparing a device under test (DUT) of an unknown value with a reference standard of a known value.<strong> </strong>Calibration of your measuring instruments has two objectives: it checks the accuracy of the instrument and it determines the traceability of the measurement. The accuracy of all measuring devices degrade over time.</p>\n<h2>Pyranometer Calibration Importance & Standards</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-pyranometer/b59d8f573deb.jpg\" alt=\"Pyranometer Calibration\" /><figcaption>Pyranometer Calibration</figcaption></figure>\n<p>In case of pyranometers, they also need calibration on regular intervals for checking the accuracy. Interval of calibration may vary as per manufacture &amp; type of Pyranometer. Due to regular exposure of sun light Pyranometer Sensitivity is degrade over time. To find the new Sensitivity/Accuracy of Pyranometer, they need calibration as per ISO 9846 &amp; ISO 9847. These are two different standards which are used for calibration.</p>\n<h2>Why Choose Us?</h2>\n<p>We ITC India is one of the top laboratory in India, approved by NABL in testing field. We are capable of calibrating multiple brands and work as per established and traceable standards. We follow ISO 17025 Laboratory management System for calibration. Our Reference Pyranometer is directly traceable to World Radiometric reference which is maintained a Davos Switzerland. Pyranometer sensitive is measured in Microvolt, for that we have high accuracy DMM, which is directly traceable to NPL. We follow ISO 9847 Standard for calibration of CMP 10 &amp; CMP11 series of pyranometers. More calibration of pranometer added in future.</p>"
 }

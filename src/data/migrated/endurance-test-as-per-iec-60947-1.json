@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 4 | 989 | few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "endurance-test-as-per-iec-60947-1",
   "path": "/endurance-test-as-per-iec-60947-1/",
   "source": "https://www.itcindia.org/endurance-test-as-per-iec-60947-1/",
@@ -23,7 +23,7 @@
   "description": "The Endurance Test, as per IEC 60947-1, is a crucial test that ensures the durability and reliability of electrical components.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Are you familiar with the endurance test as per IEC 60947-1? It’s a crucial test that ensures the reliability and durability of electrical components used in various industries.",
         "But what exactly is this test, how does it work, and why is it important? we’ll delve into all these questions and explore the principles, procedures, and results of IEC 60947-1 endurance testing.",
@@ -36,19 +36,30 @@
     {
       "heading": "Test Principle as per Endurance Test as per IEC 60947-1",
       "paragraphs": [
-        "The Endurance Test, as per IEC 60947-1, is a crucial test that ensures the durability and reliability of electrical components. The principle behind this test is to evaluate the ability of component to withstand repeated operations over an extended period. The main objective of the endurance test is to determine whether a component can maintain its performance characteristics after being subjected to continuous operation for an extended duration. This helps in identifying potential failure points and design flaws that may result in equipment breakdown or malfunction. The testing involves applying load cycles on the component under controlled conditions until it reaches the specified number of cycles or fails due to wear and tear.",
-        "The loads are applied based on specific operating conditions such as current, voltage, temperature etc., which vary depending upon the type of equipment under consideration. This test provides valuable insights into how well a product performs when subjected to prolonged use and can help manufacturers make informed decisions about product design improvements."
+        "The Endurance Test, as per IEC 60947-1, is a crucial test that ensures the durability and reliability of electrical components. The principle behind this test is to evaluate the ability of component to withstand repeated operations over an extended period.",
+        "The main objective of the endurance test is to determine whether a component can maintain its performance characteristics after being subjected to continuous operation for an extended duration. This helps in identifying potential failure points and design flaws that may result in equipment breakdown or malfunction.",
+        "The testing involves applying load cycles on the component under controlled conditions until it reaches the specified number of cycles or fails due to wear and tear.",
+        "The loads are applied based on specific operating conditions such as current, voltage, temperature etc., which vary depending upon the type of equipment under consideration.",
+        "This test provides valuable insights into how well a product performs when subjected to prolonged use and can help manufacturers make informed decisions about product design improvements."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/endurance-test-as-per-iec-60947-1/3ab77caa0431.jpg",
+          "alt": "Application Systems Endurance Test Rig at best price in Thane | ID:  8934428597"
+        }
+      ]
     },
     {
       "heading": "Apparatus Endurance Test as per IEC 60947-1",
       "paragraphs": [
         "The apparatus used in the endurance test as per IEC 60947-1 is crucial to ensure accurate and reliable results. It consists of a test circuit, which includes a power source, switching device, and load. The power source should be able to deliver the required voltage and current for the entire duration of the test.",
-        "Switching device should be capable of carrying and breaking rated current without causing damage or excessive contact wear during operation. To achieve this, it must have appropriate mechanical strength, sufficient arc quenching capability and effective contacts protection. The load bank simulates an actual electrical load by converting electrical energy into heat or other forms of energy that are dissipated into the environment.",
-        "It provides resistance to electric flow which enables measurements on how long device can withstand overloading conditions before failure occurs. Other essential components include monitoring equipment such as ammeters, voltmeters, wattmeters, thermocouples among others that help in measuring various parameters throughout the testing period. Choosing appropriate apparatus helps guarantee repeatability and accuracy while minimizing variations from one test cycle to another."
+        "Switching device should be capable of carrying and breaking rated current without causing damage or excessive contact wear during operation. To achieve this, it must have appropriate mechanical strength, sufficient arc quenching capability and effective contacts protection.",
+        "The load bank simulates an actual electrical load by converting electrical energy into heat or other forms of energy that are dissipated into the environment.",
+        "It provides resistance to electric flow which enables measurements on how long device can withstand overloading conditions before failure occurs.",
+        "Other essential components include monitoring equipment such as ammeters, voltmeters, wattmeters, thermocouples among others that help in measuring various parameters throughout the testing period.",
+        "Choosing appropriate apparatus helps guarantee repeatability and accuracy while minimizing variations from one test cycle to another."
       ],
       "bullets": [],
       "tables": [],
@@ -57,16 +68,29 @@
     {
       "heading": "Procedure",
       "paragraphs": [
-        "The procedure for conducting an endurance test as per IEC 60947-1 involves subjecting the device under test to a predetermined number of switching operations at specified current and voltage ratings. The aim is to determine the durability and reliability of the device under harsh operating conditions. Before commencing the test, it’s essential to ensure that all connections are secure, and the apparatus is functioning correctly. Next, set up the testing machine in accordance with manufacturer specifications while adhering to safety protocols. After setting up everything, connect power supply sources and verify that they’re providing accurate voltages before applying loads. Once verified, start recording data such as voltage fluctuations during each switch operation using an oscilloscope or other measuring devices. The sample must undergo repeated cycles until it reaches its final measured cycle count or failure point. It’s crucial to continue monitoring throughout this process while maintaining a record of all results obtained during testing. Following a well-defined procedure ensures that accurate results are obtained from endurance tests as per IEC 60947-1 standards. Conducting these tests plays a significant role in verifying product quality by detecting potential weaknesses accurately early on in development stages before releasing them into production environments."
+        "The procedure for conducting an endurance test as per IEC 60947-1 involves subjecting the device under test to a predetermined number of switching operations at specified current and voltage ratings. The aim is to determine the durability and reliability of the device under harsh operating conditions.",
+        "Before commencing the test, it’s essential to ensure that all connections are secure, and the apparatus is functioning correctly. Next, set up the testing machine in accordance with manufacturer specifications while adhering to safety protocols.",
+        "After setting up everything, connect power supply sources and verify that they’re providing accurate voltages before applying loads. Once verified, start recording data such as voltage fluctuations during each switch operation using an oscilloscope or other measuring devices.",
+        "The sample must undergo repeated cycles until it reaches its final measured cycle count or failure point. It’s crucial to continue monitoring throughout this process while maintaining a record of all results obtained during testing.",
+        "Following a well-defined procedure ensures that accurate results are obtained from endurance tests as per IEC 60947-1 standards. Conducting these tests plays a significant role in verifying product quality by detecting potential weaknesses accurately early on in development stages before releasing them into production environments."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/endurance-test-as-per-iec-60947-1/ed9085649862.jpg",
+          "alt": "Endurance Testing Equipment for Electrical Switchgear | ID: 26350543530"
+        }
+      ]
     },
     {
       "heading": "Results and discussion",
       "paragraphs": [
-        "After Endurance Test as per IEC 60947-1 is conducted, results obtained can provide valuable insights into performance of electrical equipment. The test measures how well an electric switch or device remains functional under steady-state conditions for a prolonged period. The data collected during testing allows manufacturers to identify design flaws and weaknesses in their products that could potentially lead to early failure or malfunctioning. It also ensures that the product meets safety standards set by regulatory bodies. During discussions on test results, engineers analyze various parameters such as temperature rise, contact resistance, and mechanical wear. They use these parameters to assess the durability and reliability of electrical components. The discussion often involves brainstorming solutions to rectify any issues identified during testing while ensuring they comply with IEC guidelines. This collaborative approach helps improve product quality, resulting in better customer satisfaction. Analyzing endurance tests’ results provides crucial information about a device’s ability to withstand continuous operation over an extended period without failing or degrading its performance level.",
+        "After Endurance Test as per IEC 60947-1 is conducted, results obtained can provide valuable insights into performance of electrical equipment. The test measures how well an electric switch or device remains functional under steady-state conditions for a prolonged period.",
+        "The data collected during testing allows manufacturers to identify design flaws and weaknesses in their products that could potentially lead to early failure or malfunctioning. It also ensures that the product meets safety standards set by regulatory bodies.",
+        "During discussions on test results, engineers analyze various parameters such as temperature rise, contact resistance, and mechanical wear. They use these parameters to assess the durability and reliability of electrical components.",
+        "The discussion often involves brainstorming solutions to rectify any issues identified during testing while ensuring they comply with IEC guidelines. This collaborative approach helps improve product quality, resulting in better customer satisfaction.",
+        "Analyzing endurance tests’ results provides crucial information about a device’s ability to withstand continuous operation over an extended period without failing or degrading its performance level.",
         "By identifying defects through these tests and discussing them among experts leads to developing more robust devices with superior longevity and reliability."
       ],
       "bullets": [],
@@ -77,7 +101,10 @@
       "heading": "Conclusion",
       "paragraphs": [
         "To sum it up, the endurance test as per IEC 60947-1 is a crucial procedure to ensure that electrical devices such as circuit breakers and contactors can withstand the wear and tear of continuous use.",
-        "This standard has been set in place to guarantee high-quality products that are durable and reliable for consumers. The apparatus used in this test allows for accurate measurements and consistent results. While the testing procedure itself ensures that the device being tested undergoes rigorous conditions simulating long-term usage. Through analyzing the results obtained from testing, manufacturers can make improvements on their products before they reach customers. This ultimately leads to increased safety, reliability, and satisfaction of their end-users. By adhering to these strict standards set forth by IEC 60947-1 during product development phases through routine testing procedures. It is like endurance tests will undoubtedly lead to better quality products in terms of durability and reliability with reduced risk of failure."
+        "This standard has been set in place to guarantee high-quality products that are durable and reliable for consumers.",
+        "The apparatus used in this test allows for accurate measurements and consistent results. While the testing procedure itself ensures that the device being tested undergoes rigorous conditions simulating long-term usage.",
+        "Through analyzing the results obtained from testing, manufacturers can make improvements on their products before they reach customers. This ultimately leads to increased safety, reliability, and satisfaction of their end-users.",
+        "By adhering to these strict standards set forth by IEC 60947-1 during product development phases through routine testing procedures. It is like endurance tests will undoubtedly lead to better quality products in terms of durability and reliability with reduced risk of failure."
       ],
       "bullets": [],
       "tables": [],
@@ -86,14 +113,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/endurance-test-as-per-iec-60947-1/eec277b41fb8.webp",
-      "alt": "Motor and gearbox endurance test rig on a steel bench for endurance testing to IEC 60947-1"
+      "src": "/images/migrated/endurance-test-as-per-iec-60947-1/3ab77caa0431.jpg",
+      "alt": "Application Systems Endurance Test Rig at best price in Thane | ID:  8934428597"
+    },
+    {
+      "src": "/images/migrated/endurance-test-as-per-iec-60947-1/ed9085649862.jpg",
+      "alt": "Endurance Testing Equipment for Electrical Switchgear | ID: 26350543530"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/endurance-test-as-per-iec-60947-1/eec277b41fb8.webp",
-      "alt": "Motor and gearbox endurance test rig on a steel bench for endurance testing to IEC 60947-1"
+      "src": "/images/migrated/endurance-test-as-per-iec-60947-1/3ab77caa0431.jpg",
+      "alt": "Application Systems Endurance Test Rig at best price in Thane | ID:  8934428597"
+    },
+    {
+      "src": "/images/migrated/endurance-test-as-per-iec-60947-1/ed9085649862.jpg",
+      "alt": "Endurance Testing Equipment for Electrical Switchgear | ID: 26350543530"
     }
   ],
   "relatedLinks": [
@@ -203,5 +238,6 @@
   "wpType": "page",
   "datePublished": "2023-05-03T18:02:21+00:00",
   "dateModified": "2023-05-03T18:02:22+00:00",
-  "heroAlt": "Switchgear panel temperature-rise test – Endurance Test as per IEC 60947-1"
+  "heroAlt": "Switchgear panel temperature-rise test – Endurance Test as per IEC 60947-1",
+  "contentHtml": "<p>Are you familiar with the endurance test as per IEC 60947-1? It’s a crucial test that ensures the reliability and durability of electrical components used in various industries.</p>\n<p>But what exactly is this test, how does it work, and why is it important? we’ll delve into all these questions and explore the principles, procedures, and results of IEC 60947-1 endurance testing.</p>\n<p>If you’re curious to learn more about one of the most vital tests for electrical equipment quality assurance – read on!</p>\n<h2>Test Principle as per Endurance Test as per IEC 60947-1</h2>\n<p>The Endurance Test, as per IEC 60947-1, is a crucial test that ensures the durability and reliability of electrical components. The principle behind this test is to evaluate the ability of component to withstand repeated operations over an extended period.</p>\n<p>The main objective of the endurance test is to determine whether a component can maintain its performance characteristics after being subjected to continuous operation for an extended duration. This helps in identifying potential failure points and design flaws that may result in equipment breakdown or malfunction.</p>\n<p>The testing involves applying load cycles on the component under controlled conditions until it reaches the specified number of cycles or fails due to wear and tear.</p>\n<p>The loads are applied based on specific operating conditions such as current, voltage, temperature etc., which vary depending upon the type of equipment under consideration.</p>\n<p>This test provides valuable insights into how well a product performs when subjected to prolonged use and can help manufacturers make informed decisions about product design improvements.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/endurance-test-as-per-iec-60947-1/3ab77caa0431.jpg\" alt=\"Application Systems Endurance Test Rig at best price in Thane | ID:  8934428597\" /><figcaption>Endurance Test as per IEC 60947-1</figcaption></figure>\n<h2>Apparatus Endurance Test as per IEC 60947-1</h2>\n<p>The apparatus used in the endurance test as per IEC 60947-1 is crucial to ensure accurate and reliable results. It consists of a test circuit, which includes a power source, switching device, and load. The power source should be able to deliver the required voltage and current for the entire duration of the test.</p>\n<p>Switching device should be capable of carrying and breaking rated current without causing damage or excessive contact wear during operation. To achieve this, it must have appropriate mechanical strength, sufficient arc quenching capability and effective contacts protection.</p>\n<p>The load bank simulates an actual electrical load by converting electrical energy into heat or other forms of energy that are dissipated into the environment.</p>\n<p>It provides resistance to electric flow which enables measurements on how long device can withstand overloading conditions before failure occurs.</p>\n<p>Other essential components include monitoring equipment such as ammeters, voltmeters, wattmeters, thermocouples among others that help in measuring various parameters throughout the testing period.</p>\n<p>Choosing appropriate apparatus helps guarantee repeatability and accuracy while minimizing variations from one test cycle to another.</p>\n<h2>Procedure</h2>\n<p>The procedure for conducting an endurance test as per IEC 60947-1 involves subjecting the device under test to a predetermined number of switching operations at specified current and voltage ratings. The aim is to determine the durability and reliability of the device under harsh operating conditions.</p>\n<p>Before commencing the test, it’s essential to ensure that all connections are secure, and the apparatus is functioning correctly. Next, set up the testing machine in accordance with manufacturer specifications while adhering to safety protocols.</p>\n<p>After setting up everything, connect power supply sources and verify that they’re providing accurate voltages before applying loads. Once verified, start recording data such as voltage fluctuations during each switch operation using an oscilloscope or other measuring devices.</p>\n<p>The sample must undergo repeated cycles until it reaches its final measured cycle count or failure point. It’s crucial to continue monitoring throughout this process while maintaining a record of all results obtained during testing.</p>\n<p>Following a well-defined procedure ensures that accurate results are obtained from endurance tests as per IEC 60947-1 standards. Conducting these tests plays a significant role in verifying product quality by detecting potential weaknesses accurately early on in development stages before releasing them into production environments.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/endurance-test-as-per-iec-60947-1/ed9085649862.jpg\" alt=\"Endurance Testing Equipment for Electrical Switchgear | ID: 26350543530\" /><figcaption>Endurance Test</figcaption></figure>\n<h2>Results and discussion</h2>\n<p>After Endurance Test as per IEC 60947-1 is conducted, results obtained can provide valuable insights into performance of electrical equipment. The test measures how well an electric switch or device remains functional under steady-state conditions for a prolonged period.</p>\n<p>The data collected during testing allows manufacturers to identify design flaws and weaknesses in their products that could potentially lead to early failure or malfunctioning. It also ensures that the product meets safety standards set by regulatory bodies.</p>\n<p>During discussions on test results, engineers analyze various parameters such as temperature rise, contact resistance, and mechanical wear. They use these parameters to assess the durability and reliability of electrical components.</p>\n<p>The discussion often involves brainstorming solutions to rectify any issues identified during testing while ensuring they comply with IEC guidelines. This collaborative approach helps improve product quality, resulting in better customer satisfaction.</p>\n<p>Analyzing endurance tests’ results provides crucial information about a device’s ability to withstand continuous operation over an extended period without failing or degrading its performance level.</p>\n<p>By identifying defects through these tests and discussing them among experts leads to developing more robust devices with superior longevity and reliability.</p>\n<h2>Conclusion</h2>\n<p>To sum it up, the endurance test as per IEC 60947-1 is a crucial procedure to ensure that electrical devices such as circuit breakers and contactors can withstand the wear and tear of continuous use.</p>\n<p>This standard has been set in place to guarantee high-quality products that are durable and reliable for consumers.</p>\n<p>The apparatus used in this test allows for accurate measurements and consistent results. While the testing procedure itself ensures that the device being tested undergoes rigorous conditions simulating long-term usage.</p>\n<p>Through analyzing the results obtained from testing, manufacturers can make improvements on their products before they reach customers. This ultimately leads to increased safety, reliability, and satisfaction of their end-users.</p>\n<p>By adhering to these strict standards set forth by IEC 60947-1 during product development phases through routine testing procedures. It is like endurance tests will undoubtedly lead to better quality products in terms of durability and reliability with reduced risk of failure.</p>"
 }

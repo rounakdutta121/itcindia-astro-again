@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "375 | no H2 | LOW: add H2s, FAQ, links",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-60269-2-low-voltage-fuses",
   "path": "/iec-60269-2-low-voltage-fuses/",
   "source": "https://www.itcindia.org/iec-60269-2-low-voltage-fuses/",
@@ -23,7 +23,7 @@
   "description": "IEC 60269-2 Low-voltage fuses Part 2: Supplementary requirements for fuses for use by authorized persons (fuses mainly for industrial application)",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Part 2: Supplementary requirements for fuses for use by authorized persons (fuses mainly for industrial application) – Examples of standardized systems of fuses A to K",
         "This standard gives the supplementary demands for fuses for use by authorized persons ,and are used in installations where the fuse links are approachable to and may be exchanged by authorized persons only. This standard is split into fuse systems each dealing with a particular example of standardized fuses for use by authorized person.",
@@ -34,10 +34,14 @@
         "Fuse System E : Fuses with fuse links for bolted connections BS bolted fuse system",
         "Fuse System F : Fuses with fuse links having cylindrical contact caps NF cylindrical fuse system",
         "Fuse System G : Fuses with fuse links with offset blade contacts BS clip in fuse system",
-        "Fuse System H : Fuses with fuse links having gD and gN characteristic class J and class time delay and non time delay fuse types",
-        "Fuse System I : gU fuse links with wedge tightening contacts br Fuse system J Fuses with fuse links having gD class CC and gN class CC characteristics class CC time delay and non time delay fuse types",
-        "Fuse system J : Fuses with fuse links having gD class CC and gN class CC characteristics class CC time delay and non time delay fuse types",
-        "Fuse System K : K gK fuse links with blade for bolted connections High fuse link ratings from 1 250 A up to 4 800 A master fuse links",
+        "Fuse System H : Fuses with fuse links having gD and gN characteristic class J and class time delay and non time",
+        "delay fuse types",
+        "Fuse System I : gU fuse links with wedge tightening contacts br Fuse system J Fuses with fuse links having gD",
+        "class CC and gN class CC characteristics class CC time delay and non time delay fuse types",
+        "Fuse system J : Fuses with fuse links having gD class CC and gN class CC characteristics class CC time delay",
+        "and non time delay fuse types",
+        "Fuse System K : K gK fuse links with blade for bolted connections High fuse link ratings from 1 250 A up to 4",
+        "800 A master fuse links",
         "Major tests to be performed in IEC 60269-2"
       ],
       "bullets": [
@@ -90,5 +94,6 @@
   "contentTask": "KEEP staging copy (text matches live). Only add SEO title, meta, H1 and canonical.",
   "wpType": "post",
   "datePublished": "2017-08-03T08:29:14+00:00",
-  "heroAlt": "Fuse testing in high-current test bay – IEC 60269-2 Low-voltage fuses"
+  "heroAlt": "Fuse testing in high-current test bay – IEC 60269-2 Low-voltage fuses",
+  "contentHtml": "<p><strong>Part 2: Supplementary requirements for fuses for use by authorized persons (fuses mainly for industrial application) – Examples of standardized systems of fuses A to K</strong></p>\n<p>This standard gives the supplementary demands for fuses for use by authorized persons ,and are used in installations where the fuse links are approachable to and may be exchanged by authorized persons only. This standard is split into fuse systems each dealing with a particular example of standardized fuses for use by authorized person.</p>\n<p>Fuse System A : Fuses with fuse links with blade contacts NH fuse system.</p>\n<p>Fuse system B : Fuses with striker fuse links with blade contacts NH fuse system</p>\n<p>Fuse system C : Fuse rails NH fuse system</p>\n<p>Fuse System D : Fuse bases for busbar mounting NH fuse system</p>\n<p>Fuse System E : Fuses with fuse links for bolted connections BS bolted fuse system</p>\n<p>Fuse System F : Fuses with fuse links having cylindrical contact caps NF cylindrical fuse system</p>\n<p>Fuse System G : Fuses with fuse links with offset blade contacts BS clip in fuse system</p>\n<p>Fuse System H : Fuses with fuse links having gD and gN characteristic class J and class time delay and non time</p>\n<p>delay fuse types</p>\n<p>Fuse System I : gU fuse links with wedge tightening contacts br Fuse system J Fuses with fuse links having gD</p>\n<p>class CC and gN class CC characteristics class CC time delay and non time delay fuse types</p>\n<p>Fuse system J : Fuses with fuse links having gD class CC and gN class CC characteristics class CC time delay</p>\n<p>and non time delay fuse types</p>\n<p>Fuse System K : K gK fuse links with blade for bolted connections High fuse link ratings from 1 250 A up to 4</p>\n<p>800 A master fuse links</p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td colspan=\"2\"><strong>CEI 60269-2-1</strong></td>\n</tr>\n<tr>\n<td><strong>Section1</strong></td>\n<td><strong>NH System</strong></td>\n</tr>\n<tr>\n<td><strong>Section2</strong></td>\n<td><strong>BS 88</strong></td>\n</tr>\n<tr>\n<td><strong>Section 3</strong></td>\n<td><strong>10×38,14×51,22×58</strong></td>\n</tr>\n<tr>\n<td><strong>Section 4</strong></td>\n<td><strong>BS 88 Offset blade</strong></td>\n</tr>\n<tr>\n<td><strong>Section 5</strong></td>\n<td><strong>UL 248 Class J &amp; class L</strong></td>\n</tr>\n</tbody>\n</table></div>\n<p><strong>Major tests to be performed in IEC 60269-2</strong></p>\n<ol><li><strong>Temperature rise &amp; power dissipation test</strong></li><li><strong>Non-fusing &amp; Fusing test</strong></li><li><strong>Verification of rated current test</strong></li><li><strong>Overload test</strong></li><li><strong>Verification of Time Current Characteristics and Gates</strong></li></ol>"
 }

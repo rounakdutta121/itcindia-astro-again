@@ -13,7 +13,7 @@
   ],
   "category": "photometry",
   "action": "KEEP",
-  "note": "1028 | long title | KEEP – link to /lm-79-testing/",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08",
   "path": "/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/",
   "source": "https://www.itcindia.org/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/",
@@ -23,7 +23,7 @@
   "description": "Below, we present the additions made by Standard LM-79-19. Unlike the LM-79-08, it emphasizes the accuracy...",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Regarding its structure, the document has changed significantly to match the structure of the approved IES Test Procedure Committee document. Below, we present the additions made by Standard LM-79-19."
       ],
@@ -46,49 +46,57 @@
         "In Requirements reports, the concept of DUTs is incorporated and the pertinent data on the test conditions, the type of test equipment, the SSL products and the reference standards are simplified."
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "NABL Accredited Lab",
-      "paragraphs": [],
-      "bullets": [
-        "Attractive testing fees"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Expert Staff",
-      "paragraphs": [],
-      "bullets": [
-        "Timely completion of projects",
-        "Express testing facility available",
-        "Satisfied clients"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Accurate Equipments",
-      "paragraphs": [
-        "Website: <a href=\"/\">www.itcindia.org</a>",
-        "Email: info@itcindia.org, care@itcindia.org"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/22b975a5d7e7.jpg",
+          "alt": "comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08"
+        },
+        {
+          "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/fae573df1edc.jpg",
+          "alt": "comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08"
+        }
+      ]
     },
     {
       "heading": "Why ITC India Pvt. Ltd.?",
-      "paragraphs": [],
-      "bullets": [],
+      "paragraphs": [
+        "Website: www.itcindia.org",
+        "Email: info@itcindia.org, care@itcindia.org",
+        "Contact No: 9872445146"
+      ],
+      "bullets": [
+        "NABL Accredited Lab",
+        "Attractive testing fees",
+        "Expert Staff",
+        "Timely completion of projects",
+        "Express testing facility available",
+        "Satisfied clients",
+        "Accurate Equipments"
+      ],
       "tables": [],
-      "images": [],
-      "level": 2
+      "images": []
     }
   ],
-  "images": [],
-  "scrapedImages": [],
+  "images": [
+    {
+      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/22b975a5d7e7.jpg",
+      "alt": "comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08"
+    },
+    {
+      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/fae573df1edc.jpg",
+      "alt": "comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/22b975a5d7e7.jpg",
+      "alt": "comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08"
+    },
+    {
+      "src": "/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/fae573df1edc.jpg",
+      "alt": "comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08"
+    }
+  ],
   "relatedLinks": [
     {
       "href": "/control-panel-training-program/",
@@ -197,5 +205,6 @@
   "datePublished": "2021-12-18T06:25:49+00:00",
   "dateModified": "2021-12-18T06:25:50+00:00",
   "ogImage": "/wp-content/uploads/2021/12/Comparative-Evaluation-between-ANSI-IES-Standards.webp",
-  "heroAlt": "Photometric test of an LED luminaire – Comparative Evaluation between ANSI/IES Standards LM-79-19 and LM-79-08"
+  "heroAlt": "Photometric test of an LED luminaire – Comparative Evaluation between ANSI/IES Standards LM-79-19 and LM-79-08",
+  "contentHtml": "<p>Regarding its structure, the document has changed significantly to match the structure of the approved IES Test Procedure Committee document. Below, we present the additions made by Standard<strong> LM-79-19</strong>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/22b975a5d7e7.jpg\" alt=\"comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08\" /><figcaption>comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08</figcaption></figure>\n<ul><li>Unlike the <strong>LM-79-08</strong>, it emphasizes the accuracy of the measurements of all photometric parameters to be evaluated, incorporates and groups integrated LED lamps, integrated OLED lamps, non-integrated LED lamps operated with a controller designated by the Manufacturer identification number or by a defined ANSI reference circuit and LED light engines, all of which will be called SSL products or device under test (DUT).</li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08/fae573df1edc.jpg\" alt=\"comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08\" /><figcaption>comparative-evaluation-between-ansi-ies-standards-lm-79-19-and-lm-79-08</figcaption></figure>\n<ul><li>It does not cover SSL products that require external heat sinks, nor does it cover components of SSL products, such as LED packages or LED arrays.</li></ul>\n<ul><li>Add the definitions of Acceptance Interval (Interval of permissible measured quantity values), peak current crest factor (ratio of the absolute value of the maximum AC current divided by the RMS AC current) and Tolerance Interval allowed permissible values of a property.</li></ul>\n<ul><li>Increase the tolerance range of ± 1.0 °C to ± 1.2 °C of the ambient temperature at which measurements are taken at 25 °C and the distance measured at a point of 1.0 m to no more than 1.5 m of the SSL product at the same height as the SSL product.</li></ul>\n<ul><li>It adds in the goniometer air flow measurements that require movement of the device under test, a lower tolerance limit greater than 0.20 m/s in the instantaneous tangential velocity of any point in the DUT.</li></ul>\n<ul><li>In Thermal Conditions for the assembly of SSL products add in support materials that have low thermal conductivity to polytetrafluoroethylene. It also points out that, although no specific requirements are established, in good laboratory practices they suggest that SSL products should not be subjected to excessive vibrations or shocks during stabilization, transport, assembly or testing. It also notes that, for goniometer measurements, scattered light must be suppressed in the test environment, through the appropriate use of low reflectance finishes on surfaces, shields and unfavorable areas</li></ul>\n<ul><li>In addition the DC voltage regulation has been added in addition to the AC voltage regulation. Test circuit requirements are also added, to avoid the effects of voltage drops in cables or lampholders and requirements in the maximum resistance of the test circuit because a high resistance can alter the operation of SSL products. It is also noted that the capacitance of the test circuit, not including the power supply, must be less than 1.5 nanofarads (ɲF). Similarly, it is established that no reference circuit is necessary to test SSL products.</li></ul>\n<ul><li>In relation to the Calibration of the electrical measuring instrument, it is established that all electrical measuring equipment must be calibrated and traceable to the International System of Units (SI) with values for the internal impedance of the voltage circuit, for accuracy of the alternating current meter, for the frequency range of the alternating</li></ul>\n<ul><li><strong>current analyzer, for total harmonic distortion measurements, DC voltage measurement and DC current measurement.</strong></li></ul>\n<ul><li>Regarding the Electrical Configurations, it is indicated that the DUT will operate at the nominal AC RMS voltage or nominal DC current according to the SSL product specification for normal use. In addition, parameters are established for a variety of existing configurations, especially in the field of influence of American standards.</li></ul>\n<ul><li>In Preparation of Tests, it establishes guidelines for the identification and management of DUTs. It is warned that, while SSL products will be tested without adaptations, if they are intended to be a verification standard or a device for laboratory comparison, SSL products must work for at least 1,000 hours before being put into service. It is also established that measures will be taken prior to the operation and stabilization of the DUT so that it operates long enough to achieve photometric and electrical stabilization and temperature equilibrium. It also establishes guidelines for the operating position and orientation of DUTs and optical and electrical waveforms.</li></ul>\n<ul><li>In Measurements of the total luminous flux and integrated optics, the concept of DUTs is also incorporated, avoiding the use of incandescent or fluorescent lamps. The use of the integrating sphere (4π or 2π) with types of detectors is repeated to make measurements: V (λ) corrected photometer head (sphere-photometer) and spectroradiometer (sphere-spectroradiometer) and expands with the use of photometers and spectroradiometers describing their characteristics with advantages and disadvantages in each case and development of self-absorption correction concepts to minimize uncertainty. In general, unlike the LM-79-08 Standard, the technical and mathematical concepts of the concepts are not developed and the practical and applicative aspect of the instruments and devices that integrate the corresponding measurement systems is emphasized.</li></ul>\n<ul><li>In relation to Luminous Intensityor Angular Distribution Measurements, develops a simplified and practical way the procedures and characteristics of the devices and components such as photometers, spectroradiometers, test distances and alignment of the goniometer.</li></ul>\n<ul><li>In the same way, in the section on Uniformity and Chromaticity Measurements it establishes that SSL products may have a chromaticity variation with the emission angle and indicates that a measurement method was provided in Standard LM-79-08 the integrated chromaticity and the spatial non-uniformity of the chromaticity when a goniospectroradiometer or a goniocolorimeter was not available; Thus, note that this method will not be used. It also defines the measurement characteristics for the angular resolution, the angular range, the angular uniformity of the color, the limits of the signals and the verifications.</li></ul>\n<ul><li>Regarding Measurement of Uncertainty, understood as a quantitative measure of the quality of the measurement result, which allows the measurement results to be compared with other results, references, specifications or standards, it is stated that it is intended to limit the magnitude of the measurement uncertainty and that direct calculation of the measurement uncertainty is not required for an SSL product measurement given the tolerance intervals that have been provided throughout the Standard.</li></ul>\n<ul><li>In Requirements reports, the concept of DUTs is incorporated and the pertinent data on the test conditions, the type of test equipment, the SSL products and the reference standards are simplified.</li></ul>\n<h2>Why ITC India Pvt. Ltd.?</h2>\n<ul><li><strong>NABL Accredited Lab</strong></li><li><strong>Attractive testing fees</strong></li><li><strong>Expert Staff</strong></li><li><strong>Timely completion of projects</strong></li><li><strong>Express testing facility available</strong></li><li><strong>Satisfied clients</strong></li><li><strong>Accurate Equipments</strong></li></ul>\n<p><strong>Website: </strong><a href=\"https://www.itcindia.org\">www.itcindia.org</a></p>\n<p><strong>Email:</strong> <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>, <a href=\"mailto:care@itcindia.org\">care@itcindia.org</a></p>\n<p><strong>Contact No</strong>: 9872445146</p>"
 }

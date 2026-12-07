@@ -12,8 +12,8 @@
     "/images/page-sections/gowns-drapes-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "208 | thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "gowns-drapes-testing",
   "path": "/gowns-drapes-testing/",
   "source": "https://www.itcindia.org/gowns-drapes-testing/",
@@ -23,13 +23,18 @@
   "description": "gowns and drapes testing provide a safety barrier for both patients and themselves. Gowns and drapes are made of medical textiles which should comply with certain standards to ensure safety of the product that is the reason testing is very important for the safety.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "In Hospital, health staff’s gowns and drapes testing provide a safety barrier for both patients and themselves. Gowns and drapes are made of medical textiles which comply with certain standards to ensure safety of the product."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/gowns-drapes-testing/61859ac958ae.jpg",
+          "alt": "Gowns & Drapes Testing to ensure safety of the product."
+        }
+      ]
     },
     {
       "heading": "Uses of Surgical Gowns",
@@ -47,11 +52,19 @@
       "images": []
     },
     {
-      "heading": "Europe EN 13795-2",
-      "paragraphs": [],
+      "heading": "Testing of Surgical Clothing and Drapes",
+      "paragraphs": [
+        "Part 1: Surgical Drapes and Gowns",
+        "Part 2: Clean Air Suits"
+      ],
       "bullets": [
+        "Europe – EN 13795-1",
+        "US – ASTM F2407-6",
+        "ANSI/AAMI PB70",
+        "Europe EN 13795-2",
         "Medical textiles",
-        "India/IS 16289 Surgical face mask"
+        "India/IS 16289 Surgical face mask",
+        "India/IS 17423 Coveralls"
       ],
       "tables": [],
       "images": []
@@ -59,14 +72,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/gowns-drapes-testing/60bcf9630cc1.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/gowns-drapes-testing/61859ac958ae.jpg",
+      "alt": "Gowns & Drapes Testing to ensure safety of the product."
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/gowns-drapes-testing/60bcf9630cc1.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/gowns-drapes-testing/61859ac958ae.jpg",
+      "alt": "Gowns & Drapes Testing to ensure safety of the product."
     }
   ],
   "relatedLinks": [
@@ -173,7 +186,7 @@
   "robots": "index, follow",
   "sheetAction": "KEEP",
   "contentTask": "RE-IMPORT FROM WORDPRESS – staging text differs from live (match about 70%).",
-  "contentHtml": "<p class=\"wp-block-paragraph\">In Hospital, health staff’s gowns and drapes testing provide a safety barrier for both patients and themselves. Gowns&nbsp;and drapes are made of medical textiles which comply with certain standards to ensure safety of &nbsp;the product.</p>\n\n<figure class=\"wp-block-image size-large\"><a href=\"/wp-content/uploads/2022/10/Picture10.webp\"><img decoding=\"async\" width=\"225\" height=\"225\" src=\"/wp-content/uploads/2022/10/Picture10.webp\" alt=\"\" class=\"wp-image-2728\" srcset=\"/wp-content/uploads/2022/10/Picture10.webp 225w, /wp-content/uploads/2022/10/Picture10-150x150.webp 150w\" sizes=\"(max-width: 225px) 100vw, 225px\"></a><figcaption>Gowns &amp; Drapes Testing to ensure safety of &nbsp;the product.</figcaption></figure>\n\n<h2 class=\"wp-block-heading\" id=\"h-uses-of-surgical-gowns\"><strong>Uses of Surgical Gowns</strong><strong></strong></h2>\n\n<p class=\"wp-block-paragraph\">Surgical gowns and drapes are&nbsp;commonly used in&nbsp;hospital&nbsp;facilities especially during surgical procedures. It also prevent the transfer of micro-organism and germs .</p>\n\n<ul class=\"wp-block-list\"><li>Gowns and Drapes are made up of non-woven fabric and provide a protective barrier.</li><li>Both surgical gowns and drapes are classified as&nbsp;medical devices and are commonly classified into different categories based on their &nbsp;protection.</li><li>Surgical gowns are used as&nbsp;a barrier by covering important areas from the shoulders to the knees and wrists.</li><li>Surgical gowns are used in the&nbsp;operation theatre it protects the patient&nbsp;from any virus.</li></ul>\n\n<p class=\"wp-block-paragraph\">We&nbsp;support medical textile suppliers to ensure the functionality as well as compliance with relevant safety standards of these products&nbsp;by testing those products.</p>\n\n<h2 class=\"wp-block-heading\" id=\"h-testing-of-surgical-clothing-and-drapes\"><strong>Testing of </strong><strong>Surgical Clothing and Drapes</strong><strong></strong></h2>\n\n<p class=\"wp-block-paragraph\"><strong>Part 1: Surgical Drapes and Gowns</strong></p>\n\n<ol class=\"wp-block-list\" type=\"1\"><li>Europe – EN 13795-1</li><li>US – ASTM F2407-6</li><li>ANSI/AAMI PB70</li></ol>\n\n<p class=\"wp-block-paragraph\"><strong>Part 2: Clean Air Suits</strong></p>\n\n<ol class=\"wp-block-list\" type=\"1\"><li>Europe EN 13795-2</li><li>Medical textiles</li><li>India/IS 16289 Surgical face mask</li><li>India/IS 17423 Coveralls</li></ol>",
+  "contentHtml": "<p>In Hospital, health staff’s gowns and drapes testing provide a safety barrier for both patients and themselves. Gowns and drapes are made of medical textiles which comply with certain standards to ensure safety of the product.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/gowns-drapes-testing/61859ac958ae.jpg\" alt=\"Gowns & Drapes Testing to ensure safety of the product.\" /><figcaption>Gowns & Drapes Testing to ensure safety of the product.</figcaption></figure>\n<h2>Uses of Surgical Gowns</h2>\n<p>Surgical gowns and drapes are commonly used in hospital facilities especially during surgical procedures. It also prevent the transfer of micro-organism and germs .</p>\n<ul><li><strong>Gowns and Drapes are made up of non-woven fabric and provide a protective barrier.</strong></li><li>Both surgical gowns and drapes are classified as medical devices and are commonly classified into different categories based on their protection.</li><li><strong>Surgical gowns are used as a barrier by covering important areas from the shoulders to the knees and wrists.</strong></li><li><strong>Surgical gowns are used in the operation theatre it protects the patient from any virus.</strong></li></ul>\n<p>We support medical textile suppliers to ensure the functionality as well as compliance with relevant safety standards of these products by testing those products.</p>\n<h2>Testing of Surgical Clothing and Drapes</h2>\n<p><strong>Part 1: Surgical Drapes and Gowns</strong></p>\n<ol><li><strong>Europe</strong> – EN 13795-1</li><li><strong>US</strong> – ASTM F2407-6</li><li><strong>ANSI/AAMI PB70</strong></li></ol>\n<p><strong>Part 2: Clean Air Suits</strong></p>\n<ol><li><strong>Europe EN 13795-2</strong></li><li><strong>Medical textiles</strong></li><li><strong>India/IS 16289 Surgical face mask</strong></li><li><strong>India/IS 17423 Coveralls</strong></li></ol>",
   "contentSource": "https://www.itcindia.org/gowns-drapes-testing/",
   "contentImportedAt": "2026-11-29T05:47:06.466Z",
   "wpType": "page",

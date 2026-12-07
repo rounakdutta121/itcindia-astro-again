@@ -23,7 +23,7 @@
   ],
   "category": "ip",
   "action": "ADD",
-  "note": "1062 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iso-20653-ip-testing",
   "path": "/iso-20653-ip-testing/",
   "source": "https://www.itcindia.org/iso-20653-ip-testing/",
@@ -33,29 +33,27 @@
   "description": "ISO 20653:2023 IP testing in India for automotive electrical enclosures. Evaluate IP5K, IP6K, IPX9K, dust, water and access protection with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Electrical and electronic components installed in road vehicles can be exposed to dust, dirt, rain, splashing water, pressure washing and other environmental conditions throughout their service life. Enclosures must therefore provide an appropriate level of protection for sensitive electrical parts.",
         "ITC India provides ISO 20653 IP testing for automotive electrical and electronic equipment, helping manufacturers evaluate enclosure protection against foreign objects, dust, water ingress and access to hazardous parts.",
         "The current published standard is ISO 20653:2023, Edition 3, titled Road vehicles — Degrees of protection (IP code) — Protection of electrical equipment against foreign objects, water and access.",
-        "Manufacturers requiring broader ingress-protection capabilities can also review ITC India’s <a href=\"/ip-testing-laboratory-india/\">IP Testing Laboratory in India</a> services."
+        "Manufacturers requiring broader ingress-protection capabilities can also review ITC India’s IP Testing Laboratory in India services."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-20653-ip-testing/a00c6470bfa0.jpg",
+          "alt": "iso-20653-ip-testing"
+        }
+      ]
     },
     {
       "heading": "What Is ISO 20653?",
       "paragraphs": [
-        "ISO 20653 defines degrees of protection provided by enclosures of electrical equipment used in road vehicles."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "The standard addresses three principal areas",
-      "paragraphs": [
+        "ISO 20653 defines degrees of protection provided by enclosures of electrical equipment used in road vehicles.",
+        "The standard addresses three principal areas:",
         "The standard also establishes test methods used to determine whether an enclosure satisfies the claimed degree of protection.",
         "Unlike general IEC 60529 IP classifications, ISO 20653 contains K-designated protection levels developed specifically for road-vehicle applications."
       ],
@@ -106,7 +104,7 @@
         "One of the important areas associated with ISO 20653 is IPX9K testing, which evaluates resistance to high-pressure and high-temperature water exposure under conditions defined by the standard.",
         "This requirement can be particularly relevant to vehicle components that may be exposed to intensive cleaning or harsh road conditions.",
         "The 2023 edition of ISO 20653 introduced technical revisions relating to the IPX9K test procedure and test setup.",
-        "For products requiring high-pressure water ingress evaluation, manufacturers can also review ITC India’s <a href=\"/ip69k-protection-rating-testing/\">IP69K Protection Rating Testing</a> capabilities.",
+        "For products requiring high-pressure water ingress evaluation, manufacturers can also review ITC India’s IP69K Protection Rating Testing capabilities.",
         "The exact applicable code and test method should always be confirmed from the governing product or OEM specification."
       ],
       "bullets": [],
@@ -119,7 +117,7 @@
         "ISO 20653 and IEC 60529 both use IP codes to classify protection provided by enclosures, but they should not automatically be treated as interchangeable standards.",
         "IEC 60529 provides the widely used general ingress-protection classification for electrical enclosures.",
         "ISO 20653, however, is specifically intended for electrical equipment used in road vehicles and includes K-designated requirements that address automotive applications.",
-        "Manufacturers working with general electrical products can review ITC India’s detailed <a href=\"/ip-testing-procedure/\">IP Testing Procedure under IEC 60529</a> for an explanation of dust, water and enclosure test methods.",
+        "Manufacturers working with general electrical products can review ITC India’s detailed IP Testing Procedure under IEC 60529 for an explanation of dust, water and enclosure test methods.",
         "Where an automotive customer or technical specification explicitly requires ISO 20653, the product should be tested against the required ISO 20653 classification rather than assuming an IEC 60529 rating is sufficient."
       ],
       "bullets": [],
@@ -154,7 +152,7 @@
       "paragraphs": [
         "Ingress protection is often only one part of an automotive environmental validation program.",
         "Depending on product requirements, electrical and electronic components may also need evaluation for temperature, humidity, vibration, shock or other environmental stresses.",
-        "Manufacturers planning broader qualification programs can review ITC India’s <a href=\"/environmental-testing-services/\">Environmental Testing Laboratory services</a> alongside ISO 20653 ingress-protection testing."
+        "Manufacturers planning broader qualification programs can review ITC India’s Environmental Testing Laboratory services alongside ISO 20653 ingress-protection testing."
       ],
       "bullets": [],
       "tables": [],
@@ -163,7 +161,7 @@
     {
       "heading": "Preparing for ISO 20653 IP Testing",
       "paragraphs": [
-        "Before submitting a product, manufacturers should provide",
+        "Before submitting a product, manufacturers should provide:",
         "Providing these details helps establish the correct test configuration before laboratory evaluation begins."
       ],
       "bullets": [
@@ -185,8 +183,15 @@
       "paragraphs": [
         "ITC India supports manufacturers of automotive electrical and electronic equipment with ingress-protection and environmental testing.",
         "Testing can be planned according to the required ISO 20653 classification, enclosure configuration and relevant customer specification.",
-        "To discuss ISO 20653, IP5K, IP6K, IPX9K or related automotive ingress-protection requirements, submit your product details through the <a href=\"/inquiry/\">ITC India Testing &amp; Certification Inquiry</a>."
+        "To discuss ISO 20653, IP5K, IP6K, IPX9K or related automotive ingress-protection requirements, submit your product details through the ITC India Testing & Certification Inquiry."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -198,7 +203,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current version of ISO 20653?",
@@ -207,7 +213,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What does the K mean in ISO 20653 IP ratings?",
@@ -216,7 +223,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is IPX9K testing?",
@@ -225,7 +233,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is ISO 20653 the same as IEC 60529?",
@@ -234,7 +243,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What products can be tested to ISO 20653?",
@@ -243,19 +253,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iso-20653-ip-testing/005ea43ef3ae.webp",
-      "alt": "ITC India ISO 20653 IP testing banner showing a car under water spray in an automotive ingress protection test chamber"
+      "src": "/images/migrated/iso-20653-ip-testing/a00c6470bfa0.jpg",
+      "alt": "iso-20653-ip-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iso-20653-ip-testing/005ea43ef3ae.webp",
-      "alt": "ITC India ISO 20653 IP testing banner showing a car under water spray in an automotive ingress protection test chamber"
+      "src": "/images/migrated/iso-20653-ip-testing/a00c6470bfa0.jpg",
+      "alt": "iso-20653-ip-testing"
     }
   ],
   "relatedLinks": [
@@ -366,5 +377,6 @@
   "datePublished": "2026-04-30T05:30:28+00:00",
   "dateModified": "2026-10-13T11:35:54+00:00",
   "ogImage": "/wp-content/uploads/2026/10/ISO-20653-Automotive-Water-Testing-Banner-1024x576.webp",
-  "heroAlt": "IP ingress protection test chamber – ISO 20653 IP Testing for Automotive Electrical Equipment"
+  "heroAlt": "IP ingress protection test chamber – ISO 20653 IP Testing for Automotive Electrical Equipment",
+  "contentHtml": "<p>Electrical and electronic components installed in road vehicles can be exposed to dust, dirt, rain, splashing water, pressure washing and other environmental conditions throughout their service life. Enclosures must therefore provide an appropriate level of protection for sensitive electrical parts.</p>\n<p>ITC India provides <strong>ISO 20653 IP testing for automotive electrical and electronic equipment</strong>, helping manufacturers evaluate enclosure protection against foreign objects, dust, water ingress and access to hazardous parts.</p>\n<p>The current published standard is <strong>ISO 20653:2023, Edition 3</strong>, titled <em>Road vehicles — Degrees of protection (IP code) — Protection of electrical equipment against foreign objects, water and access</em>.</p>\n<p>Manufacturers requiring broader ingress-protection capabilities can also review ITC India’s <a href=\"https://www.itcindia.org/ip-testing-laboratory-india/\">IP Testing Laboratory in India</a> services.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-20653-ip-testing/a00c6470bfa0.jpg\" alt=\"iso-20653-ip-testing\" /><figcaption>iso-20653-ip-testing</figcaption></figure>\n<h2>What Is ISO 20653?</h2>\n<p>ISO 20653 defines degrees of protection provided by enclosures of electrical equipment used in road vehicles.</p>\n<p>The standard addresses three principal areas:</p>\n<ul><li><strong>Protection of equipment against foreign objects, including dust</strong></li><li><strong>Protection of persons against access to hazardous parts</strong></li><li><strong>Protection of equipment against harmful effects caused by water ingress</strong></li></ul>\n<p>The standard also establishes test methods used to determine whether an enclosure satisfies the claimed degree of protection.</p>\n<p>Unlike general IEC 60529 IP classifications, ISO 20653 contains <strong>K-designated protection levels</strong> developed specifically for road-vehicle applications.</p>\n<h2>Products That May Require ISO 20653 Testing</h2>\n<p>ISO 20653 testing may be relevant to many automotive electrical and electronic products, including:</p>\n<ul><li><strong>Electronic control units</strong></li><li><strong>Automotive sensors</strong></li><li><strong>Lighting assemblies</strong></li><li><strong>Electrical connectors</strong></li><li><strong>Battery-related electrical enclosures</strong></li><li><strong>Vehicle control modules</strong></li><li><strong>Cameras and electronic monitoring equipment</strong></li><li><strong>Switches and control panels</strong></li><li><strong>Electric vehicle electronic components</strong></li><li><strong>Exterior electrical assemblies</strong></li></ul>\n<p>The required IP rating should be determined from the product specification, installation location, vehicle manufacturer requirements and expected environmental exposure.</p>\n<h2>ISO 20653 IP Ratings</h2>\n<p>ISO 20653 uses an IP classification structure similar to IEC 60529 but introduces additional automotive-specific requirements.</p>\n<p>Common classifications manufacturers may encounter include <strong>IP5KX and IP6KX</strong> for protection against foreign objects and dust, along with water-protection categories such as <strong>IPX4K, IPX6K and IPX9K</strong>.</p>\n<p>A complete product requirement may combine solid-object and water protection classifications depending on the installation environment.</p>\n<p>For example, components installed under a vehicle, near wheel areas or in other exposed locations may require stronger protection than electronics installed inside the passenger compartment.</p>\n<h2>IPX9K High-Pressure Water Testing</h2>\n<p>One of the important areas associated with ISO 20653 is <strong>IPX9K testing</strong>, which evaluates resistance to high-pressure and high-temperature water exposure under conditions defined by the standard.</p>\n<p>This requirement can be particularly relevant to vehicle components that may be exposed to intensive cleaning or harsh road conditions.</p>\n<p>The 2023 edition of ISO 20653 introduced technical revisions relating to the IPX9K test procedure and test setup.</p>\n<p>For products requiring high-pressure water ingress evaluation, manufacturers can also review ITC India’s <a href=\"https://www.itcindia.org/ip69k-protection-rating-testing/\">IP69K Protection Rating Testing</a> capabilities.</p>\n<p>The exact applicable code and test method should always be confirmed from the governing product or OEM specification.</p>\n<h2>ISO 20653 vs IEC 60529</h2>\n<p>ISO 20653 and IEC 60529 both use IP codes to classify protection provided by enclosures, but they should not automatically be treated as interchangeable standards.</p>\n<p><strong>IEC 60529</strong> provides the widely used general ingress-protection classification for electrical enclosures.</p>\n<p><strong>ISO 20653</strong>, however, is specifically intended for electrical equipment used in road vehicles and includes K-designated requirements that address automotive applications.</p>\n<p>Manufacturers working with general electrical products can review ITC India’s detailed <a href=\"https://www.itcindia.org/ip-testing-procedure/\">IP Testing Procedure under IEC 60529</a> for an explanation of dust, water and enclosure test methods.</p>\n<p>Where an automotive customer or technical specification explicitly requires ISO 20653, the product should be tested against the required ISO 20653 classification rather than assuming an IEC 60529 rating is sufficient.</p>\n<h2>Dust and Foreign-Object Protection Testing</h2>\n<p>Automotive components installed in exposed areas may encounter dust and other foreign objects during normal vehicle operation.</p>\n<p>Depending on the specified degree of protection, testing can assess whether the enclosure prevents unacceptable ingress and whether internal electrical components remain adequately protected.</p>\n<p>Enclosure joints, seals, cable entries, connectors, ventilation points, fasteners and assembly methods can all influence test performance.</p>\n<p>Manufacturers should therefore submit samples in the representative production configuration.</p>\n<h2>Water Ingress Testing</h2>\n<p>Water exposure can occur through rain, road spray, vehicle washing and other environmental conditions.</p>\n<p>ISO 20653 includes several water-protection levels designed to evaluate enclosure performance under defined exposure conditions.</p>\n<p>Before testing, manufacturers should specify the required IP code, intended mounting position, operating condition and any accessories or connectors that form part of the complete enclosure.</p>\n<h2>Environmental Testing for Automotive Components</h2>\n<p>Ingress protection is often only one part of an automotive environmental validation program.</p>\n<p>Depending on product requirements, electrical and electronic components may also need evaluation for temperature, humidity, vibration, shock or other environmental stresses.</p>\n<p>Manufacturers planning broader qualification programs can review ITC India’s <a href=\"https://www.itcindia.org/environmental-testing-services/\">Environmental Testing Laboratory services</a> alongside ISO 20653 ingress-protection testing.</p>\n<h2>Preparing for ISO 20653 IP Testing</h2>\n<p>Before submitting a product, manufacturers should provide:</p>\n<ul><li><strong>Required ISO 20653 IP classification</strong></li><li><strong>Product dimensions and enclosure details</strong></li><li><strong>Intended vehicle installation location</strong></li><li><strong>Mounting orientation</strong></li><li><strong>Electrical operating condition</strong></li><li><strong>Connector and cable configuration</strong></li><li><strong>Drawings or technical specifications</strong></li><li><strong>Customer or OEM test requirements</strong></li><li><strong>Applicable acceptance criteria</strong></li></ul>\n<p>Providing these details helps establish the correct test configuration before laboratory evaluation begins.</p>\n<h2>ISO 20653 Testing Support from ITC India</h2>\n<p>ITC India supports manufacturers of automotive electrical and electronic equipment with ingress-protection and environmental testing.</p>\n<p>Testing can be planned according to the required ISO 20653 classification, enclosure configuration and relevant customer specification.</p>\n<p>To discuss ISO 20653, IP5K, IP6K, IPX9K or related automotive ingress-protection requirements, submit your product details through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India Testing &amp; Certification Inquiry</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is ISO 20653?</h3>\n<p>ISO 20653 specifies ingress-protection classifications and test requirements for enclosures of electrical equipment used in road vehicles.</p>\n<h3>What is the current version of ISO 20653?</h3>\n<p>The current published edition is <strong>ISO 20653:2023, Edition 3</strong>. ISO 20653:2013 has been withdrawn.</p>\n<h3>What does the K mean in ISO 20653 IP ratings?</h3>\n<p>The K identifies special protection requirements used for road-vehicle applications. These K-designated requirements distinguish ISO 20653 from the general IEC 60529 IP system.</p>\n<h3>What is IPX9K testing?</h3>\n<p>IPX9K evaluates enclosure resistance to high-pressure, high-temperature water exposure under conditions specified by ISO 20653.</p>\n<h3>Is ISO 20653 the same as IEC 60529?</h3>\n<p>No. The standards are related, but ISO 20653 is specifically intended for road vehicles and includes automotive-specific K classifications.</p>\n<h3>What products can be tested to ISO 20653?</h3>\n<p>Typical products include automotive sensors, ECUs, connectors, lighting equipment, cameras, control modules, EV components and other vehicle-mounted electrical or electronic enclosures.</p>"
 }

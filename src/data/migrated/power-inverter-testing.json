@@ -12,8 +12,8 @@
     "/images/page-sections/power-inverter-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "219 | thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "power-inverter-testing",
   "path": "/power-inverter-testing/",
   "source": "https://www.itcindia.org/power-inverter-testing/",
@@ -30,33 +30,27 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/power-inverter-testing/f2f2c1bc889d.jpg",
+          "alt": "power-inverter-testing"
+        },
+        {
+          "src": "/images/migrated/power-inverter-testing/9508878d91a0.jpg",
+          "alt": "power-inverter-testing"
+        }
+      ]
     },
     {
       "heading": "Main Tests",
-      "paragraphs": [
-        "Power Interface,"
-      ],
-      "bullets": [
-        "Protection from electric shock and energy Hazards,"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Provision for Earthing and Bonding,",
       "paragraphs": [],
       "bullets": [
+        "Power Interface,",
+        "Protection from electric shock and energy Hazards,",
+        "Provision for Earthing and Bonding,",
         "Over Current and earth fault Protection in the primary circuit,",
-        "Stability"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Mechanical Strength",
-      "paragraphs": [],
-      "bullets": [
+        "Stability",
+        "Mechanical Strength",
         "Protection against hazardous moving parts."
       ],
       "tables": [],
@@ -65,22 +59,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/power-inverter-testing/fd15b7bab3f2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/power-inverter-testing/f2f2c1bc889d.jpg",
+      "alt": "power-inverter-testing"
     },
     {
-      "src": "/images/migrated/power-inverter-testing/99d1ac36a689.jpg",
-      "alt": ""
+      "src": "/images/migrated/power-inverter-testing/9508878d91a0.jpg",
+      "alt": "power-inverter-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/power-inverter-testing/fd15b7bab3f2.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/power-inverter-testing/f2f2c1bc889d.jpg",
+      "alt": "power-inverter-testing"
     },
     {
-      "src": "/images/migrated/power-inverter-testing/99d1ac36a689.jpg",
-      "alt": ""
+      "src": "/images/migrated/power-inverter-testing/9508878d91a0.jpg",
+      "alt": "power-inverter-testing"
     }
   ],
   "relatedLinks": [
@@ -193,5 +187,6 @@
   "ogImage": "/og/power-inverter-testing.jpg",
   "heroAlt": "Power inverter with DC and AC leads on a test bench",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h2>Inverter Testing</h2>\n<p>A power inverter, or inverter, is a power electronic device or circuitry that changes direct current (DC) to alternating current (AC). The resulting AC frequency obtained depends on the particular device employed. Inverters do the opposite of “converters” which were originally large electromechanical devices converting AC to DC. The input voltage, output voltage and frequency, and overall power handling depend on the design of the specific device or circuitry. The inverter does not produce any power; the power is provided by the DC source. A power inverter can be entirely electronic or may be a combination of mechanical effects (such as a rotary apparatus) and electronic circuitry. Static inverters do not use moving parts in the conversion process. Power inverters are primarily used in electrical power applications where high currents and voltages are present; circuits that perform the same function for electronic signals, which usually have very low currents and voltages, are called oscillators. Circuits that perform the opposite function, converting AC to DC, are called rectifiers.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/power-inverter-testing/f2f2c1bc889d.jpg\" alt=\"power-inverter-testing\" /><figcaption>power-inverter-testing</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/power-inverter-testing/9508878d91a0.jpg\" alt=\"power-inverter-testing\" /><figcaption>power-inverter-testing</figcaption></figure>\n<p><strong><u>Safety Standards for Laptops and Monitors (IEC 62040-1 and IS 16242 part 1)</u></strong></p>\n<h2>Main Tests</h2>\n<ul><li><strong>Power Interface,</strong></li><li><strong>Protection from electric shock and energy Hazards,</strong></li><li><strong>Provision for Earthing and Bonding,</strong></li><li><strong>Over Current and earth fault Protection in the primary circuit,</strong></li><li><strong>Stability</strong></li><li><strong>Mechanical Strength</strong></li><li><strong>Protection against hazardous moving parts.</strong></li></ul>"
 }

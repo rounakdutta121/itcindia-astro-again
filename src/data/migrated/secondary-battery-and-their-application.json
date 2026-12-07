@@ -13,7 +13,7 @@
   ],
   "category": "battery",
   "action": "KEEP",
-  "note": "0 / 6 | 321 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "secondary-battery-and-their-application",
   "path": "/secondary-battery-and-their-application/",
   "source": "https://www.itcindia.org/secondary-battery-and-their-application/",
@@ -25,7 +25,7 @@
     {
       "heading": "Different Types of Secondary Battery and their application",
       "paragraphs": [
-        "What is a Secondary Battery? In Common words, Secondary Battery is known as Rechargeable Battery. Secondary batteries are batteries with electrochemical cells whose chemical reactions can be reversed by applying a voltage to the battery in the reversed direction. any query related battery testing as per IS/IEC standards visit our website <a href=\"/\">www.itcindia.org</a> or email us on info@itcindia.org"
+        "What is a Secondary Battery? In Common words, Secondary Battery is known as Rechargeable Battery. Secondary batteries are batteries with electrochemical cells whose chemical reactions can be reversed by applying a voltage to the battery in the reversed direction. any query related battery testing as per IS/IEC standards visit our website www.itcindia.org or email us on info@itcindia.org"
       ],
       "bullets": [],
       "tables": [
@@ -53,7 +53,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Pictures of Nickel Cadmium Nickel-Metal Hydride (Ni-MH) battery",
@@ -63,54 +64,24 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Pictures of Lead-Acid Battery",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Pictures of Lead-Acid Battery",
       "paragraphs": [
+        "Pictures of Lead-Acid Battery",
         "Application: Lead acid batteries are a low-cost reliable power workhorse used in heavy duty applications. They are usually very large and because of their weight, they’re always used in non-portable applications.",
-        "ITC India Pvt. Ltd. Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) &amp; We provide EMC, EMI, Lighting &amp; Entertainment Equipment, LED, Photometric (LM 79), IP( dust and water ingress protection testing) , Household Equipment( IEC 60335) , Electro Medical Equipment( IEC 60601) , Laboratory Equipment, IT Equipment, Machinery Equipment, , PV Modules, Cable Glands, Secondary Cells &amp; Batteries testing services, etc. For more details please visit our website <a href=\"/\">www.itcindia.org</a> or email us on info@itcindia.org"
+        "ITC India Pvt. Ltd. Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) & We provide EMC, EMI, Lighting & Entertainment Equipment, LED, Photometric (LM 79), IP( dust and water ingress protection testing) , Household Equipment( IEC 60335) , Electro Medical Equipment( IEC 60601) , Laboratory Equipment, IT Equipment, Machinery Equipment, , PV Modules, Cable Glands, Secondary Cells & Batteries testing services, etc. For more details please visit our website www.itcindia.org or email us on info@itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/secondary-battery-and-their-application/5114402e4279.webp",
-      "alt": "Nickel cadmium (Ni-Cd) secondary battery: yellow AA cell and multi-cell pack with wire leads"
-    },
-    {
-      "src": "/images/migrated/secondary-battery-and-their-application/81b922874ba0.webp",
-      "alt": "Nickel-metal hydride (Ni-MH) rechargeable batteries: green 9V battery and AA cell"
-    },
-    {
-      "src": "/images/migrated/secondary-battery-and-their-application/a0d31c1de557.webp",
-      "alt": "Pictures of Lead-Acid Battery"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/secondary-battery-and-their-application/5114402e4279.webp",
-      "alt": "Nickel cadmium (Ni-Cd) secondary battery: yellow AA cell and multi-cell pack with wire leads"
-    },
-    {
-      "src": "/images/migrated/secondary-battery-and-their-application/81b922874ba0.webp",
-      "alt": "Nickel-metal hydride (Ni-MH) rechargeable batteries: green 9V battery and AA cell"
-    },
-    {
-      "src": "/images/migrated/secondary-battery-and-their-application/a0d31c1de557.webp",
-      "alt": "Pictures of Lead-Acid Battery"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "Types of Secondary Batteries & Their Uses | ITC India",
   "metaDescription": "A secondary battery is a rechargeable battery. Compare the main types (lead-acid, Ni-Cd, NiMH, Li-ion) and where each one is used. Testing since 2009.",
@@ -122,5 +93,6 @@
   "datePublished": "2019-04-29T06:52:04+00:00",
   "dateModified": "2019-05-24T08:45:55+00:00",
   "ogImage": "/wp-content/uploads/2019/04/Pictures-of-Nickel-Cadmium-Ni-Cd-battery.webp",
-  "heroAlt": "Lead-acid battery capacity test setup – Different Types of Secondary Battery and their application"
+  "heroAlt": "Lead-acid battery capacity test setup – Different Types of Secondary Battery and their application",
+  "contentHtml": "<h2>Different Types of Secondary Battery and their application</h2>\n<p>What is a Secondary Battery?<em><i> In Common words, Secondary Battery is known as </i></em><strong><em><b><i>Rechargeable Battery. </i></b></em></strong><em><i>Secondary batteries are batteries with electrochemical cells whose chemical reactions can be reversed by applying a voltage to the battery in the reversed direction.</i></em><em><i> any query related battery testing as per IS/IEC standards visit our website </i></em><a href=\"https://www.itcindia.org\"><em><u><i>www.itcindia.org</i></u></em></a><em><i> or email us on </i></em><a href=\"mailto:info@itcindia.org\"><em><u><i>info@itcindia.org</i></u></em></a><em><i> </i></em></p>\n<div class=\"table-wrap\"><table>\n<tbody>\n<tr>\n<td>Types of Secondary Battery: <em><i>There are basically</i></em><strong><em><b><i>&nbsp;four </i></b></em></strong><em><i>Types of Secondary Battery. </i></em><em><i>W</i></em><em><i>hich are the following:</i></em></td>\n</tr>\n<tr>\n<td>\n<ul>\n<li><b><i>l&nbsp;</i></b><strong><em><b><i>Nickel Cadmium (Ni-Cd)</i></b></em></strong><em><i>&nbsp;</i></em><em><i>(Testing as per IEC 61951-1)</i></em></li>\n<li><b><i>l&nbsp;</i></b><strong><em><b><i>Nickel-Metal Hydride(Ni-MH) </i></b></em></strong><em><i>(Testing as per IEC 61951-2)</i></em></li>\n<li><b><i>l&nbsp;</i></b><strong><em><b><i>Lead-Acid</i></b></em></strong><em><i>&nbsp;</i></em><i><a href=\"https://electricalsafetytestinglab.wordpress.com/our-testing-services/battery-testing-as-per-1651-iec-60896-11/\">( Testing as per </a><a href=\"https://electricalsafetytestinglab.wordpress.com/our-testing-services/battery-testing-as-per-1651-iec-60896-11/\">IS 1651</a></i>, IEC<i><a href=\"https://electricalsafetytestinglab.wordpress.com/our-testing-services/battery-testing-as-per-1651-iec-60896-11/\">60896-11</a></i>)</li>\n<li><b><i>l&nbsp;</i></b><strong><em><b><i>Lithium-ion(Li-ion)</i></b></em></strong><em><i>&nbsp;</i></em><em><i>(Testing as per IS 16046, IEC 62133)</i></em></li>\n</ul>\n</td>\n</tr>\n<tr>\n<td><em><i>For any query visit our Website </i></em><i><a href=\"https://www.itcindia.org\">www.itcindia.org</a></i>&nbsp;<em><i>or Email us on</i></em><em><i>&nbsp;</i></em><i><a href=\"mailto:info@itcindia.org\">info@itcindia.org</a></i></td>\n</tr>\n</tbody>\n</table></div>\n<h3>Pictures of Nickel Cadmium (Ni-Cd) battery</h3>\n<p>Pictures of Nickel Cadmium (Ni-Cd) battery</p>\n<p><em><i><strong>Application:</strong> The small packs are used in portable devices, electronics and toys while the bigger used in aircraft, Electric vehicles.</i></em></p>\n<h3>Pictures of Nickel Cadmium Nickel-Metal Hydride (Ni-MH) battery</h3>\n<p>Pictures of Nickel Cadmium Nickel-Metal Hydride (Ni-MH) battery</p>\n<p><strong>Application:</strong> Ni-MH cells are often used in digital cameras and other high-drain devices.</p>\n<h3>Pictures of Lead-Acid Battery</h3>\n<p>Pictures of Lead-Acid Battery</p>\n<p><em><i><strong> Application:</strong> Lead acid batteries are a low-cost reliable power workhorse used in heavy duty applications. They are usually very large and because of their weight, they’re always used in non-portable applications.</i></em></p>\n<p><strong><em><b><i>ITC India Pvt. Ltd.</i></b></em></strong><em><i> Electrical Safety Testing Laboratory Accreditated by NABL (ISO/IEC 17025) &amp; We provide EMC, EMI, Lighting &amp; Entertainment Equipment, LED, Photometric (LM 79), IP( dust and water ingress protection testing) , Household Equipment( IEC 60335) , Electro Medical Equipment( IEC 60601) , Laboratory Equipment, IT Equipment, Machinery Equipment, , PV Modules, Cable Glands, Secondary Cells &amp; Batteries testing services, etc. </i></em><em><i>For more details please visit our website</i></em><em><i> </i></em><a href=\"https://www.itcindia.org\"><em><u><i>www.itcindia.org</i></u></em></a><em><i> </i></em><em><i>or email us on</i></em><em><i> </i></em><a href=\"mailto:info@itcindia.org\"><em><u><i>info@itcindia.org</i></u></em></a><em><i> </i></em></p>"
 }

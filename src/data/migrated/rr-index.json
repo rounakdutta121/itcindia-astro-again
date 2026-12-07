@@ -12,8 +12,8 @@
     "/images/page-sections/rr-index-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "240 | thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "rr-index",
   "path": "/rr-index/",
   "source": "https://www.itcindia.org/rr-index/",
@@ -40,7 +40,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/rr-index/8e7181d8764f.jpg",
+          "alt": "rr-index"
+        }
+      ]
     },
     {
       "heading": "The Benefits of a High RR",
@@ -57,14 +62,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/rr-index/35ea4bdf8883.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/rr-index/8e7181d8764f.jpg",
+      "alt": "rr-index"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/rr-index/35ea4bdf8883.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/rr-index/8e7181d8764f.jpg",
+      "alt": "rr-index"
     }
   ],
   "relatedLinks": [
@@ -175,5 +180,6 @@
   "datePublished": "2022-10-13T08:07:23+00:00",
   "dateModified": "2022-11-05T07:42:55+00:00",
   "ogImage": "/wp-content/uploads/2022/10/p12.webp",
-  "heroAlt": "Testing laboratory documentation desk – RRI (Recycle Reuse Index)"
+  "heroAlt": "Testing laboratory documentation desk – RRI (Recycle Reuse Index)",
+  "contentHtml": "<h2>What is the Recycle Reuse Index?</h2>\n<p>The Recycle Reuse Index (RR) is a metric to calculate companies’ sustainability agendas. The barometer is set against three bi-axial social responsibility topics: recycling, reusing and carbon emissions.</p>\n<p>The RRI is a way to compare how well different countries are doing in terms of environmental performance. The Index ranks countries on a scale of 0 to 100, with 100 being the best possible score.</p>\n<p>The RRI is based on various indicators that fall into three broad categories which is: environment, society, and economy. Each indicator is given a weight based on its importance.</p>\n<h2>What are the benefits of using the RRI?</h2>\n<p>There are many benefits to using the recycle reuse index. Perhaps most importantly, it provides a way to compare apples to apples when it comes to sustainability and social responsibility.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/rr-index/8e7181d8764f.jpg\" alt=\"rr-index\" /><figcaption>rr-index</figcaption></figure>\n<h2>The Benefits of a High RR</h2>\n<p>A high recycle reuse index (RRI) is a valuable tool for any business or organization looking to track and measure their social responsibility. Here are just a few of the benefits of having a high RR:</p>\n<p>-A high RR indicates that a business or organization is committed to recycling and reusing materials, which is good for the environment.</p>\n<p>-Business or organization save money on waste disposal costs with the help of high RR</p>\n<p>-A high RR can help a business or organization improve their public image and reputation.</p>"
 }

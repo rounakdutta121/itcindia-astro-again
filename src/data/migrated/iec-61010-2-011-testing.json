@@ -21,7 +21,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "942 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-61010-2-011-testing",
   "path": "/iec-61010-2-011-testing/",
   "source": "https://www.itcindia.org/iec-61010-2-011-testing/",
@@ -31,22 +31,27 @@
   "description": "IEC 61010-2-011 testing in India for laboratory refrigerating equipment, refrigerators and freezers. Evaluate electrical, thermal and refrigeration safety.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Laboratory refrigerating equipment combines electrical systems, temperature controls, compressors and refrigerating circuits. Failure of these systems can create risks involving electric shock, excessive temperatures, mechanical hazards, refrigerant leakage, fire or unsafe operation.",
         "ITC India provides IEC 61010-2-011 testing in India for manufacturers and developers of electrical measurement, control and laboratory equipment incorporating refrigerating systems. Testing helps determine whether the equipment satisfies applicable safety requirements before certification, export, product launch or regulatory submission.",
-        "IEC 61010-2-011 is a particular standard and is applied together with the general requirements of IEC 61010-1. Manufacturers should therefore also review ITC India’s <a href=\"/iec-61010-1-testing/\">IEC 61010-1 safety testing services</a> when planning the complete compliance program."
+        "IEC 61010-2-011 is a particular standard and is applied together with the general requirements of IEC 61010-1. Manufacturers should therefore also review ITC India’s IEC 61010-1 safety testing services when planning the complete compliance program."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-61010-2-011-testing/68f804ea1801.jpg",
+          "alt": "iec-61010-2-011-testing"
+        }
+      ]
     },
     {
       "heading": "What Does IEC 61010-2-011 Cover?",
       "paragraphs": [
         "IEC 61010-2-011 specifies particular safety requirements for relevant electrical equipment and accessories when a refrigerating system forms an integral or separate part of the equipment and the equipment directly controls that refrigerating system.",
         "Depending on construction and intended use, the standard can be relevant to laboratory refrigerators, laboratory freezers, refrigerated analytical equipment, refrigerated test equipment, temperature-controlled laboratory systems and other measurement or laboratory equipment incorporating refrigeration.",
-        "This standard should not automatically be applied to every refrigerator or freezer. Household refrigerating appliances may instead fall under <a href=\"/iec-60335-2-24-safety-testing-india/\">IEC 60335-2-24 refrigerator safety testing</a>, while commercial refrigerating appliances may require <a href=\"/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing/\">IEC 60335-2-89 testing</a>. Correct classification should therefore be established from the product’s intended use and construction before testing begins."
+        "This standard should not automatically be applied to every refrigerator or freezer. Household refrigerating appliances may instead fall under IEC 60335-2-24 refrigerator safety testing, while commercial refrigerating appliances may require IEC 60335-2-89 testing. Correct classification should therefore be established from the product’s intended use and construction before testing begins."
       ],
       "bullets": [],
       "tables": [],
@@ -56,7 +61,7 @@
       "heading": "Major IEC 61010-2-011 Safety Evaluations",
       "paragraphs": [
         "The exact test program depends on equipment design, refrigerant type and charge, operating temperature, electrical rating, insulation system and control architecture. Typical safety evaluation can include:",
-        "These evaluations help determine whether risks remain adequately controlled during normal operation and relevant fault conditions. Broader electrical product-safety support is also available through ITC India’s <a href=\"/electrical-testing/\">Electrical Equipment Testing Services</a>."
+        "These evaluations help determine whether risks remain adequately controlled during normal operation and relevant fault conditions. Broader electrical product-safety support is also available through ITC India’s Electrical Equipment Testing Services."
       ],
       "bullets": [
         "Marking and safety documentation",
@@ -96,9 +101,9 @@
       "heading": "Equipment with Heating and Refrigerating Functions",
       "paragraphs": [
         "Some laboratory systems can both cool and heat materials. In these cases, IEC 61010-2-011 may not be the only applicable particular standard.",
-        "Equipment in which heating materials is also a function may require evaluation against <a href=\"/iec-61010-2-010-testing/\">IEC 61010-2-010 laboratory heating equipment testing</a> in addition to IEC 61010-2-011.",
-        "Similarly, laboratory equipment incorporating mixing or stirring functions may need the requirements covered by <a href=\"/iec-61010-2-051-testing/\">IEC 61010-2-051 testing</a>.",
-        "ITC India’s broader <a href=\"/iec-61010-testing-lab/\">IEC 61010 Testing Laboratory</a> page provides information for manufacturers working with multiple laboratory and measuring-equipment standards."
+        "Equipment in which heating materials is also a function may require evaluation against IEC 61010-2-010 laboratory heating equipment testing in addition to IEC 61010-2-011.",
+        "Similarly, laboratory equipment incorporating mixing or stirring functions may need the requirements covered by IEC 61010-2-051 testing.",
+        "ITC India’s broader IEC 61010 Testing Laboratory page provides information for manufacturers working with multiple laboratory and measuring-equipment standards."
       ],
       "bullets": [],
       "tables": [],
@@ -109,7 +114,7 @@
       "paragraphs": [
         "IEC 61010-2-011 primarily addresses product safety. Electrical measurement, control and laboratory equipment may separately require electromagnetic compatibility testing under the IEC 61326 series.",
         "Refrigerating laboratory equipment can contain electronic temperature controllers, sensors, switching circuits, displays and communication interfaces that may generate or be affected by electromagnetic disturbances.",
-        "Manufacturers can therefore combine safety evaluation with ITC India’s <a href=\"/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/\">IEC 61326 EMC testing services</a> when EMC requirements also apply."
+        "Manufacturers can therefore combine safety evaluation with ITC India’s IEC 61326 EMC testing services when EMC requirements also apply."
       ],
       "bullets": [],
       "tables": [],
@@ -129,9 +134,16 @@
       "heading": "IEC 61010-2-011 Testing with ITC India",
       "paragraphs": [
         "ITC India supports manufacturers with safety evaluation of laboratory, measurement and control equipment against applicable IEC 61010 requirements. Early testing can identify potential problems involving electrical insulation, refrigeration components, temperature control, protective earthing, fire protection and abnormal-operation safeguards.",
-        "Manufacturers evaluating laboratory capabilities can also review ITC India’s <a href=\"/nabl-scope-certificate-india/\">NABL accreditation and scope information</a>.",
-        "For IEC 61010-2-011 laboratory refrigerating equipment testing in India, submit product specifications and technical documents through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>."
+        "Manufacturers evaluating laboratory capabilities can also review ITC India’s NABL accreditation and scope information.",
+        "For IEC 61010-2-011 laboratory refrigerating equipment testing in India, submit product specifications and technical documents through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -143,7 +155,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is IEC 61010-1 also required?",
@@ -152,7 +165,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What equipment can require IEC 61010-2-011 testing?",
@@ -161,7 +175,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does IEC 61010-2-011 cover household refrigerators?",
@@ -170,7 +185,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can heating and refrigeration standards apply to the same equipment?",
@@ -179,7 +195,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can ITC India test laboratory refrigerating equipment?",
@@ -188,19 +205,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-61010-2-011-testing/6291bba07957.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61010-2-011-testing/68f804ea1801.jpg",
+      "alt": "iec-61010-2-011-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-61010-2-011-testing/6291bba07957.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61010-2-011-testing/68f804ea1801.jpg",
+      "alt": "iec-61010-2-011-testing"
     }
   ],
   "relatedLinks": [
@@ -311,5 +329,6 @@
   "datePublished": "2026-07-06T06:47:12+00:00",
   "dateModified": "2026-10-14T08:22:52+00:00",
   "ogImage": "/wp-content/uploads/2026/10/Laboratory-Refrigeration-Equipment-Testing-Banner-1024x578.webp",
-  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-011 Testing for Laboratory Refrigerating Equipment"
+  "heroAlt": "Laboratory equipment safety test (IEC 61010) – IEC 61010-2-011 Testing for Laboratory Refrigerating Equipment",
+  "contentHtml": "<p>Laboratory refrigerating equipment combines electrical systems, temperature controls, compressors and refrigerating circuits. Failure of these systems can create risks involving electric shock, excessive temperatures, mechanical hazards, refrigerant leakage, fire or unsafe operation.</p>\n<p>ITC India provides <strong>IEC 61010-2-011 testing in India</strong> for manufacturers and developers of electrical measurement, control and laboratory equipment incorporating refrigerating systems. Testing helps determine whether the equipment satisfies applicable safety requirements before certification, export, product launch or regulatory submission.</p>\n<p>IEC 61010-2-011 is a particular standard and is applied together with the general requirements of IEC 61010-1. Manufacturers should therefore also review ITC India’s <a href=\"https://www.itcindia.org/iec-61010-1-testing/\">IEC 61010-1 safety testing services</a> when planning the complete compliance program.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-61010-2-011-testing/68f804ea1801.jpg\" alt=\"iec-61010-2-011-testing\" /><figcaption>iec-61010-2-011-testing</figcaption></figure>\n<h2>What Does IEC 61010-2-011 Cover?</h2>\n<p>IEC 61010-2-011 specifies particular safety requirements for relevant electrical equipment and accessories when a refrigerating system forms an integral or separate part of the equipment and the equipment directly controls that refrigerating system.</p>\n<p>Depending on construction and intended use, the standard can be relevant to laboratory refrigerators, laboratory freezers, refrigerated analytical equipment, refrigerated test equipment, temperature-controlled laboratory systems and other measurement or laboratory equipment incorporating refrigeration.</p>\n<p>This standard should not automatically be applied to every refrigerator or freezer. Household refrigerating appliances may instead fall under <a href=\"https://www.itcindia.org/iec-60335-2-24-safety-testing-india/\">IEC 60335-2-24 refrigerator safety testing</a>, while commercial refrigerating appliances may require <a href=\"https://www.itcindia.org/iec-60335-2-89-commercial-refrigerating-appliances-and-ice-makers-testing/\">IEC 60335-2-89 testing</a>. Correct classification should therefore be established from the product’s intended use and construction before testing begins.</p>\n<h2>Major IEC 61010-2-011 Safety Evaluations</h2>\n<p>The exact test program depends on equipment design, refrigerant type and charge, operating temperature, electrical rating, insulation system and control architecture. Typical safety evaluation can include:</p>\n<ul><li><strong>Marking and safety documentation</strong></li><li><strong>Protection against electric shock</strong></li><li><strong>Accessibility of hazardous live parts</strong></li><li><strong>Protective bonding and earthing</strong></li><li><strong>Dielectric strength</strong></li><li><strong>Creepage and clearance distances</strong></li><li><strong>Temperature and thermal safety</strong></li><li><strong>Mechanical strength and stability</strong></li><li><strong>Protection against spread of fire</strong></li><li><strong>Abnormal and single-fault operation</strong></li><li><strong>Refrigerating-system construction</strong></li><li><strong>Pressure-related hazards</strong></li><li><strong>Refrigerant leakage considerations</strong></li><li><strong>Components and protective devices</strong></li><li><strong>Safety interlocks and controls</strong></li><li><strong>Protection against fluids</strong></li><li><strong>Evaluation of flammable refrigerants where applicable</strong></li><li><strong>Risk assessment for foreseeable hazards</strong></li></ul>\n<p>These evaluations help determine whether risks remain adequately controlled during normal operation and relevant fault conditions. Broader electrical product-safety support is also available through ITC India’s <a href=\"https://www.itcindia.org/electrical-testing/\">Electrical Equipment Testing Services</a>.</p>\n<h2>Refrigerant and Refrigeration-System Safety</h2>\n<p>Refrigerating equipment introduces hazards that are not normally present in general laboratory instruments. Compressors, tubing, pressure-containing components and refrigerants therefore require careful evaluation in addition to normal electrical-safety testing.</p>\n<p>IEC 61010-2-011 includes particular requirements relating to refrigeration systems and addresses equipment using flammable refrigerants within the limits specified by the standard. Equipment containing larger refrigerant charges or presenting additional hazards may require further requirements beyond the basic scope.</p>\n<p>Manufacturers should provide complete information about the refrigerant type, refrigerant charge, compressor, pressure-control components and refrigeration circuit before formal testing.</p>\n<h2>Equipment with Heating and Refrigerating Functions</h2>\n<p>Some laboratory systems can both cool and heat materials. In these cases, IEC 61010-2-011 may not be the only applicable particular standard.</p>\n<p>Equipment in which heating materials is also a function may require evaluation against <a href=\"https://www.itcindia.org/iec-61010-2-010-testing/\">IEC 61010-2-010 laboratory heating equipment testing</a> in addition to IEC 61010-2-011.</p>\n<p>Similarly, laboratory equipment incorporating mixing or stirring functions may need the requirements covered by <a href=\"https://www.itcindia.org/iec-61010-2-051-testing/\">IEC 61010-2-051 testing</a>.</p>\n<p>ITC India’s broader <a href=\"https://www.itcindia.org/iec-61010-testing-lab/\">IEC 61010 Testing Laboratory</a> page provides information for manufacturers working with multiple laboratory and measuring-equipment standards.</p>\n<h2>IEC 61010-2-011 and EMC Testing</h2>\n<p>IEC 61010-2-011 primarily addresses product safety. Electrical measurement, control and laboratory equipment may separately require electromagnetic compatibility testing under the IEC 61326 series.</p>\n<p>Refrigerating laboratory equipment can contain electronic temperature controllers, sensors, switching circuits, displays and communication interfaces that may generate or be affected by electromagnetic disturbances.</p>\n<p>Manufacturers can therefore combine safety evaluation with ITC India’s <a href=\"https://www.itcindia.org/iec-61326-electromagnetic-compatibility-emc-for-electrical-equipment-testing/\">IEC 61326 EMC testing services</a> when EMC requirements also apply.</p>\n<h2>Documents Required for IEC 61010-2-011 Testing</h2>\n<p>Manufacturers should provide sufficient technical documentation to establish the correct test program. Useful information includes product specifications, rated voltage and frequency, circuit diagrams, critical component lists, insulation details, refrigeration-system drawings, compressor information, refrigerant type and charge, pressure-control information, temperature-control details, safety devices, product labels and user instructions.</p>\n<p>Providing this information before testing can help identify applicable IEC 61010 Part 2 requirements and reduce unnecessary delays.</p>\n<h2>IEC 61010-2-011 Testing with ITC India</h2>\n<p>ITC India supports manufacturers with safety evaluation of laboratory, measurement and control equipment against applicable IEC 61010 requirements. Early testing can identify potential problems involving electrical insulation, refrigeration components, temperature control, protective earthing, fire protection and abnormal-operation safeguards.</p>\n<p>Manufacturers evaluating laboratory capabilities can also review ITC India’s <a href=\"https://www.itcindia.org/nabl-scope-certificate-india/\">NABL accreditation and scope information</a>.</p>\n<p>For <strong>IEC 61010-2-011 laboratory refrigerating equipment testing in India</strong>, submit product specifications and technical documents through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is IEC 61010-2-011?</h3>\n<p>IEC 61010-2-011 specifies particular safety requirements for relevant electrical measurement, control and laboratory equipment incorporating refrigerating systems.</p>\n<h3>Is IEC 61010-1 also required?</h3>\n<p>Yes. IEC 61010-2-011 is used together with IEC 61010-1, which contains the general safety requirements for electrical measurement, control and laboratory equipment.</p>\n<h3>What equipment can require IEC 61010-2-011 testing?</h3>\n<p>The standard can apply to laboratory refrigerators, laboratory freezers, refrigerated analytical systems and other relevant laboratory or measurement equipment incorporating and controlling a refrigerating system.</p>\n<h3>Does IEC 61010-2-011 cover household refrigerators?</h3>\n<p>Normally, household refrigerating appliances are addressed through the IEC 60335 series. The correct standard depends on the product’s construction, intended use and market.</p>\n<h3>Can heating and refrigeration standards apply to the same equipment?</h3>\n<p>Yes. Equipment combining refrigeration with material-heating functions may require both IEC 61010-2-011 and IEC 61010-2-010 requirements.</p>\n<h3>Can ITC India test laboratory refrigerating equipment?</h3>\n<p>ITC India supports safety testing of laboratory refrigerating equipment against applicable IEC 61010 requirements. The test scope is determined from product design, refrigeration system, intended use and applicable standards.</p>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 1 | 445 | 2 img no alt, few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "infrared-heater-testing",
   "path": "/infrared-heater-testing/",
   "source": "https://www.itcindia.org/infrared-heater-testing/",
@@ -23,23 +23,37 @@
   "description": "Infrared heaters are increasingly becoming popular in both residential and commercial settings. An infrared heater has several advantages over traditional heating methods.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Infrared heaters are increasingly becoming popular in both residential and commercial settings. An infrared heater has several advantages over traditional heating methods, including energy efficiency, cost-effectiveness, and ease of installation. But how do these infrared heaters hold up over time? In this blog post, we will explore the long-term testing of infrared heaters.",
         "We will look at the different types of Infrared Heater testing conducted for various infrared heaters and see what the results demonstrate about their dependability. We will also discuss the things you should consider when purchasing an infrared heater for your home or business."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/infrared-heater-testing/c62b50cb9c59.jpg",
+          "alt": "Infrared Heater testing"
+        }
+      ]
     },
     {
       "heading": "What is an infrared heater?",
       "paragraphs": [
-        "An infrared heater is a type of electrical heater that uses infrared radiation to heat up an object or area. Infrared radiation is a type of electromagnetic radiation with a wavelength that is longer than visible light but shorter than microwaves. This means that it can penetrate deep into objects and heat them up from the inside out. Infrared heaters are becoming increasingly popular as they are more efficient and cheaper to operate than traditional heating methods due to which Infrared Heater testing is must for this products. They are often used in industrial and commercial settings, but are also finding their way into homes as well. Infrared heaters work by emitting infrared radiation which is absorbed by objects in its path. The object then becomes heated and emits its own infrared radiation, creating a self-sustaining cycle. The amount of heat produced depends on the wavelength of the infrared radiation, with shorter wavelengths producing more heat. One advantage of infrared heaters is that they can be targeted at specific objects or areas, so there is no wasted energy heating up empty space. They are also very quick to heat up, as the infrared radiation penetrates deeply into the object being heated. If you are considering an infrared heater for your home or business, it is important to do your research to find one that best suits your needs and has gone through the Infrared Heater testing. Make sure to read reviews and compare features before making your purchase."
+        "An infrared heater is a type of electrical heater that uses infrared radiation to heat up an object or area. Infrared radiation is a type of electromagnetic radiation with a wavelength that is longer than visible light but shorter than microwaves. This means that it can penetrate deep into objects and heat them up from the inside out.",
+        "Infrared heaters are becoming increasingly popular as they are more efficient and cheaper to operate than traditional heating methods due to which Infrared Heater testing is must for this products. They are often used in industrial and commercial settings, but are also finding their way into homes as well.",
+        "Infrared heaters work by emitting infrared radiation which is absorbed by objects in its path. The object then becomes heated and emits its own infrared radiation, creating a self-sustaining cycle. The amount of heat produced depends on the wavelength of the infrared radiation, with shorter wavelengths producing more heat.",
+        "One advantage of infrared heaters is that they can be targeted at specific objects or areas, so there is no wasted energy heating up empty space. They are also very quick to heat up, as the infrared radiation penetrates deeply into the object being heated.",
+        "If you are considering an infrared heater for your home or business, it is important to do your research to find one that best suits your needs and has gone through the Infrared Heater testing. Make sure to read reviews and compare features before making your purchase."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/infrared-heater-testing/7ddc4af17bb3.jpg",
+          "alt": "JR Infrared Heater, 220 V at Rs 250/piece in Chennai | ID: 7085353012"
+        }
+      ]
     },
     {
       "heading": "Conclusion",
@@ -49,19 +63,40 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/infrared-heater-testing/b9ddad3de130.jpg",
+          "alt": "Infrared Heater, 220 - 240 V at Rs 650/piece in Chhiri | ID: 13351381330"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/infrared-heater-testing/30e100f182dd.webp",
-      "alt": "Infrared heater with glowing heating elements and chrome reflector for infrared heater testing"
+      "src": "/images/migrated/infrared-heater-testing/c62b50cb9c59.jpg",
+      "alt": "Infrared Heater testing"
+    },
+    {
+      "src": "/images/migrated/infrared-heater-testing/7ddc4af17bb3.jpg",
+      "alt": "JR Infrared Heater, 220 V at Rs 250/piece in Chennai | ID: 7085353012"
+    },
+    {
+      "src": "/images/migrated/infrared-heater-testing/b9ddad3de130.jpg",
+      "alt": "Infrared Heater, 220 - 240 V at Rs 650/piece in Chhiri | ID: 13351381330"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/infrared-heater-testing/30e100f182dd.webp",
-      "alt": "Infrared heater with glowing heating elements and chrome reflector for infrared heater testing"
+      "src": "/images/migrated/infrared-heater-testing/c62b50cb9c59.jpg",
+      "alt": "Infrared Heater testing"
+    },
+    {
+      "src": "/images/migrated/infrared-heater-testing/7ddc4af17bb3.jpg",
+      "alt": "JR Infrared Heater, 220 V at Rs 250/piece in Chennai | ID: 7085353012"
+    },
+    {
+      "src": "/images/migrated/infrared-heater-testing/b9ddad3de130.jpg",
+      "alt": "Infrared Heater, 220 - 240 V at Rs 650/piece in Chhiri | ID: 13351381330"
     }
   ],
   "relatedLinks": [
@@ -174,5 +209,6 @@
   "heroAlt": "Infrared panel heater with thermocouples during a temperature-rise test",
   "ogImage": "/og/infrared-heater-testing.jpg",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Infrared heaters are increasingly becoming popular in both residential and commercial settings. An infrared heater has several advantages over traditional heating methods, including energy efficiency, cost-effectiveness, and ease of installation. But how do these infrared heaters hold up over time? In this blog post, we will explore the long-term testing of infrared heaters.</p>\n<p>We will look at the different types of Infrared Heater testing conducted for various infrared heaters and see what the results demonstrate about their dependability. We will also discuss the things you should consider when purchasing an infrared heater for your home or business.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/infrared-heater-testing/c62b50cb9c59.jpg\" alt=\"Infrared Heater testing\" /><figcaption>Infrared Heater testing</figcaption></figure>\n<h2>What is an infrared heater?</h2>\n<p>An infrared heater is a type of electrical heater that uses infrared radiation to heat up an object or area. Infrared radiation is a type of electromagnetic radiation with a wavelength that is longer than visible light but shorter than microwaves. This means that it can penetrate deep into objects and heat them up from the inside out.</p>\n<p>Infrared heaters are becoming increasingly popular as they are more efficient and cheaper to operate than traditional heating methods due to which Infrared Heater testing is must for this products. They are often used in industrial and commercial settings, but are also finding their way into homes as well.</p>\n<p>Infrared heaters work by emitting infrared radiation which is absorbed by objects in its path. The object then becomes heated and emits its own infrared radiation, creating a self-sustaining cycle. The amount of heat produced depends on the wavelength of the infrared radiation, with shorter wavelengths producing more heat.</p>\n<p>One advantage of infrared heaters is that they can be targeted at specific objects or areas, so there is no wasted energy heating up empty space. They are also very quick to heat up, as the infrared radiation penetrates deeply into the object being heated.</p>\n<p>If you are considering an infrared heater for your home or business, it is important to do your research to find one that best suits your needs and has gone through the Infrared Heater testing. Make sure to read reviews and compare features before making your purchase.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/infrared-heater-testing/7ddc4af17bb3.jpg\" alt=\"JR Infrared Heater, 220 V at Rs 250/piece in Chennai | ID: 7085353012\" /><figcaption>Infrared Heater</figcaption></figure>\n<h2>Conclusion</h2>\n<p>Infrared heater testing is the key to ensuring a safe and reliable heating system for your home or workplace. By following these tips, you can prevent potential problems from arising before they become an issue.</p>\n<p>Furthermore, using an infrared heater can bring great cost savings as well as improved comfort levels in any indoor environment. We hope this article has been helpful in providing information about long term infrared heater testing and how it can benefit you and your family.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/infrared-heater-testing/b9ddad3de130.jpg\" alt=\"Infrared Heater, 220 - 240 V at Rs 650/piece in Chhiri | ID: 13351381330\" /><figcaption>Infrared Heater testing</figcaption></figure>"
 }

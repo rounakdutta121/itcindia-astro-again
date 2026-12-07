@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 2 | 507 | 8 img no alt, few links | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "power-supply-equipment-testing",
   "path": "/power-supply-equipment-testing/",
   "source": "https://www.itcindia.org/power-supply-equipment-testing/",
@@ -22,13 +22,6 @@
   "h1": "Power Supply Equipment Testing",
   "description": "Power supply equipment testing like charger testing, adaptor testing etc. are done under IEC 60950 standard. Major tests conducted under this.",
   "sections": [
-    {
-      "heading": "Power Supply Equipment Testing as Per IEC 60950-1:2013",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
     {
       "heading": "Scope of Standard:",
       "paragraphs": [
@@ -40,67 +33,34 @@
     },
     {
       "heading": "Exclusions of this standard:",
-      "paragraphs": [],
+      "paragraphs": [
+        "Equipment under Test (EUT):"
+      ],
       "bullets": [
         "Power supply systems which are not integral parts such as motor-generator sets, battery backup systems and distribution transform.",
         "Building installation wiring.",
         "Devices requiring no electric power."
       ],
       "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Equipment under Test (EUT)",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [
+      "images": [
         {
-          "headers": [
-            "Sr. No.",
-            "Power Supply",
-            "Images"
-          ],
-          "rows": [
-            [
-              "1",
-              "Charger",
-              ""
-            ],
-            [
-              "2",
-              "SMPS",
-              ""
-            ],
-            [
-              "3",
-              "Adapter",
-              ""
-            ]
-          ]
+          "src": "/images/migrated/power-supply-equipment-testing/0135cb43f977.jpg",
+          "alt": "power-supply-equipment-testing"
         }
-      ],
-      "images": []
+      ]
     },
     {
       "heading": "Major Tests as per Standard IEC 60950-1:2013",
       "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Earth Provision",
-      "paragraphs": [],
       "bullets": [
-        "Stability."
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Protection Against Hazards",
-      "paragraphs": [],
-      "bullets": [
+        "Power Interface,",
+        "Marking Test",
+        "Protection From Electric",
+        "Shock And Energy Hazards,",
+        "Earth Provision",
+        "Stability.",
+        "Mechanical Strength",
+        "Protection Against Hazards",
         "Resistance to Fire.",
         "Touch Current and Protective Conductor Current.",
         "Electric Strength.",
@@ -124,55 +84,39 @@
         "> Touch Current and Protective Conductor Current:- Measurements of current through networks simulating the impedance of the human body are referred to as measurements of touch current. Equipment shall be so designed and constructed that neither touch current nor protective conductor current is likely to create an electric shock hazard.",
         "> Electric Strength:- Electric strength is a measure of the electrical strength . Dielectric strength is defined as the maximum voltage required to produce a dielectric breakdown/flashover through the material.",
         "> Protection of Overheating:- This test performs on following:",
-        "All above under Normal Load, temperatures do not exceed safe values.",
-        "Sample Marking"
+        "All above under Normal Load, temperatures do not exceed safe values."
       ],
       "bullets": [
         "components, parts, insulation and plastic materials from exceeding temperatures that may degrade electrical, mechanical, or other properties during normal use over the expected life of the equipment.",
-        "touchable parts from exceeding certain temperatures.",
-        "Marking Test"
+        "touchable parts from exceeding certain temperatures."
       ],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Sample Marking"
+      "images": [
+        {
+          "src": "/images/migrated/power-supply-equipment-testing/7aabbce1fb9a.jpg",
+          "alt": "power-supply-equipment-testing"
+        }
       ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/power-supply-equipment-testing/0177a8524969.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/power-supply-equipment-testing/0135cb43f977.jpg",
+      "alt": "power-supply-equipment-testing"
     },
     {
-      "src": "/images/migrated/power-supply-equipment-testing/f128267145b0.webp",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/power-supply-equipment-testing/ed16587e484d.jpg",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/power-supply-equipment-testing/34801ac14134.jpg",
-      "alt": ""
+      "src": "/images/migrated/power-supply-equipment-testing/7aabbce1fb9a.jpg",
+      "alt": "power-supply-equipment-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/power-supply-equipment-testing/0177a8524969.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/power-supply-equipment-testing/0135cb43f977.jpg",
+      "alt": "power-supply-equipment-testing"
     },
     {
-      "src": "/images/migrated/power-supply-equipment-testing/f128267145b0.webp",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/power-supply-equipment-testing/ed16587e484d.jpg",
-      "alt": ""
-    },
-    {
-      "src": "/images/migrated/power-supply-equipment-testing/34801ac14134.jpg",
-      "alt": ""
+      "src": "/images/migrated/power-supply-equipment-testing/7aabbce1fb9a.jpg",
+      "alt": "power-supply-equipment-testing"
     }
   ],
   "relatedLinks": [
@@ -283,5 +227,6 @@
   "datePublished": "2021-12-06T06:08:10+00:00",
   "dateModified": "2021-12-06T08:02:43+00:00",
   "ogImage": "/wp-content/uploads/2021/12/charger.jpg",
-  "heroAlt": "Power supply safety test – Power Supply Equipment Testing"
+  "heroAlt": "Power supply safety test – Power Supply Equipment Testing",
+  "contentHtml": "<h2>Scope of Standard:</h2>\n<p>This standard is applicable to mains-powered or battery-powered information technology Equipment, including electrical business equipment and associated equipment, with a rated Voltage not exceeding 600 V.</p>\n<h2>Exclusions of this standard:</h2>\n<ol><li><strong>Power supply systems which are not integral parts such as motor-generator sets, battery backup systems and distribution transform.</strong></li><li><strong>Building installation wiring.</strong></li><li><strong>Devices requiring no electric power.</strong></li></ol>\n<p><strong>Equipment under Test (EUT):</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/power-supply-equipment-testing/0135cb43f977.jpg\" alt=\"power-supply-equipment-testing\" /><figcaption>power-supply-equipment-testing</figcaption></figure>\n<h2>Major Tests as per Standard IEC 60950-1:2013</h2>\n<ol><li><strong>Power Interface,</strong></li><li><strong>Marking Test</strong></li><li><strong>Protection From Electric</strong></li><li><strong>Shock And Energy Hazards,</strong></li><li><strong>Earth Provision</strong></li><li><strong>Stability.</strong></li><li><strong>Mechanical Strength</strong></li><li><strong>Protection Against Hazards</strong></li><li><strong>Resistance to Fire.</strong></li><li><strong>Touch Current and Protective Conductor Current.</strong></li><li><strong>Electric Strength.</strong></li><li><strong>Protection of Overheating.</strong></li></ol>\n<h2>Test Requirement</h2>\n<p><strong>&gt;</strong> <strong>Power Interface:- </strong>AC power distribution systems are classified as TN-C, TN-C-S, TN-S, TT or lT and in Input Current test the input current of the equipment shall not exceed the RATED CURRENT by more than 10% under normal load.</p>\n<p><strong>&gt;</strong> <strong>Durability Test:-</strong> The marking shall be legible it shall not be possible marking plates easily and they shall show no curling.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/power-supply-equipment-testing/7aabbce1fb9a.jpg\" alt=\"power-supply-equipment-testing\" /><figcaption>power-supply-equipment-testing</figcaption></figure>\n<p><strong>&gt;</strong> <strong>Protection From Electric:-</strong> This test is used to reduce Electric hazards to operator (User) and Service Person (Technical Person).</p>\n<p><strong>&gt;</strong> <strong>Shock And Energy Hazards:-</strong> This test is used to reduce Electric Shock and Energy hazards to operator (User) and Service Person (Technical Person).</p>\n<p><strong>&gt;</strong> <strong>Earth Provision:-</strong> Accessible conductive parts that might assume a hazardous voltage in the event of a single fault this test performed to check proper Earthing of the equipment.</p>\n<p><strong>&gt;</strong> <strong>Stability:-</strong> A unit having a mass of 7 kg or more shall not fall over when tilted to an angle of 10″ from its normal upright position. Doors, drawers, etc., are closed during this test.</p>\n<p><strong>&gt;</strong> <strong>Mechanical Strength:-</strong> Mechanical Strength test performed to find out the Mechanical Strength of EUT Some Tests are performed for Mechanical Strength of The EUT Like <strong>drop test, steady state force test</strong> etc.</p>\n<p><strong>&gt;</strong> <strong>Protection Against Hazards:-</strong> This test performs for reduce hazards for OPERATOR, OPERATOR ACCESS AREAS, SERVICE PERSON.</p>\n<p><strong>&gt; Resistance to Fire:-</strong> Some tests are performed in order of Resistance to Fire i.e. Glow wire, Needle flame test, CTIT (Comparative tracking index).</p>\n<p><strong>&gt; Touch Current and Protective Conductor Current:-</strong> Measurements of current through networks simulating the impedance of the human body are referred to as measurements of touch current. Equipment shall be so designed and constructed that neither touch current nor protective conductor current is likely to create an electric shock hazard.</p>\n<p><strong>&gt; Electric Strength:- </strong>Electric strength is a measure of the electrical strength . Dielectric strength is defined as the maximum voltage required to produce a dielectric breakdown/flashover through the material.</p>\n<p><strong>&gt; Protection of Overheating:-</strong> This test performs on following:</p>\n<ul><li>components, parts, insulation and plastic materials from exceeding temperatures that may degrade electrical, mechanical, or other properties during normal use over the expected life of the equipment.</li><li><strong>touchable parts from exceeding certain temperatures.</strong></li></ul>\n<p>All above under Normal Load, temperatures do not exceed safe values.</p>"
 }

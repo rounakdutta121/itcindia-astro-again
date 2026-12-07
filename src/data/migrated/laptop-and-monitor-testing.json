@@ -12,8 +12,8 @@
     "/images/page-sections/laptop-and-monitor-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "299 | thin | LOW: expand; link to IS 13252 page",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "laptop-and-monitor-testing",
   "path": "/laptop-and-monitor-testing/",
   "source": "https://www.itcindia.org/laptop-and-monitor-testing/",
@@ -30,7 +30,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/laptop-and-monitor-testing/a7599e4b0f20.jpg",
+          "alt": "laptop-and-monitor-testing"
+        }
+      ]
     },
     {
       "heading": "Scope of standards:",
@@ -52,16 +57,11 @@
         "Note Book Monitor Testing"
       ],
       "bullets": [
-        "Protection From Electric Shock And Energy Hazards"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Earth Provision",
-      "paragraphs": [],
-      "bullets": [
+        "Power Interface,",
+        "Protection From Electric Shock And Energy Hazards",
+        "Earth Provision",
         "Stability",
+        "Mechanical Strength",
         "Protection Against Hazards",
         "Resistance To Fire",
         "Touch Current And Protective Conductor Current",
@@ -74,22 +74,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/laptop-and-monitor-testing/af751bd9ef6b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/laptop-and-monitor-testing/f25746f26f19.jpg",
-      "alt": ""
+      "src": "/images/migrated/laptop-and-monitor-testing/a7599e4b0f20.jpg",
+      "alt": "laptop-and-monitor-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/laptop-and-monitor-testing/af751bd9ef6b.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/laptop-and-monitor-testing/f25746f26f19.jpg",
-      "alt": ""
+      "src": "/images/migrated/laptop-and-monitor-testing/a7599e4b0f20.jpg",
+      "alt": "laptop-and-monitor-testing"
     }
   ],
   "relatedLinks": [
@@ -200,5 +192,6 @@
   "datePublished": "2021-12-04T08:35:39+00:00",
   "dateModified": "2021-12-04T08:35:41+00:00",
   "ogImage": "/wp-content/uploads/2021/12/laptop-testing-1024x576.jpg",
-  "heroAlt": "IT equipment safety test – Laptop and Monitor Testing"
+  "heroAlt": "IT equipment safety test – Laptop and Monitor Testing",
+  "contentHtml": "<h2>Laptop, Notebook and Monitors</h2>\n<p>Computer monitor is an output device that displays information in pictorial or text form. A monitor usually comprises a visual display, some circuitry, a casing, and a power supply. The display device in modern monitors is typically a thin film transistor liquid crystal display (TFT-LCD) with LED backlighting having replaced cold-cathode fluorescent lamp (CCFL) backlighting. Previous monitors used a cathode ray tube (CRT) and some Plasma (also called Gas-Plasma) displays. Monitors are connected to the computer via VGA, Digital Visual Interface (DVI), HDMI, DisplayPort, USB-C, low-voltage differential signaling (LVDS) or other proprietary connectors and signals.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/laptop-and-monitor-testing/a7599e4b0f20.jpg\" alt=\"laptop-and-monitor-testing\" /><figcaption>laptop-and-monitor-testing</figcaption></figure>\n<p><strong><u>Safety Standards for Laptops and Monitors (IEC 60950-1 and IS 13252 part 1)</u></strong></p>\n<h2>Scope of standards:</h2>\n<p>Equipment, including electrical business equipment and associated equipment, with a RATED VOLTAGE not exceeding 600 V.</p>\n<p>This standard is also applicable to such information technology equipment:</p>\n<p>− designed for use as telecommunication terminal equipment and TELECOMMUNICATION NETWORK infrastructure equipment, regardless of the source of power;</p>\n<p>− designed and intended to be connected directly to, or used as infrastructure equipment in, a CABLE DISTRIBUTION SYSTEM, regardless of the source of power;</p>\n<p>− designed to use the AC MAINS SUPPLY as a communication transmission medium (see Clause 6, Note 4 and 7.1, Note 4).</p>\n<p>This standard is also applicable to components and subassemblies intended for incorporation in information technology equipment. It is not expected that such components and subassemblies comply with every aspect of the standard, provided that the complete information technology equipment, incorporating such components and subassemblies, does comply.</p>\n<h2>Critical Tests as per IEC 60950-1 and IS 13252 part 1:</h2>\n<p><strong>Note Book Monitor Testing</strong></p>\n<ul><li><strong>Power Interface,</strong></li><li><strong>Protection From Electric Shock And Energy Hazards</strong></li><li><strong>Earth Provision</strong></li><li><strong>Stability</strong></li><li><strong>Mechanical Strength</strong></li><li><strong>Protection Against Hazards</strong></li><li><strong>Resistance To Fire</strong></li><li><strong>Touch Current And Protective Conductor Current</strong></li><li><strong>Electric Strength</strong></li><li>Protection Of Overheating<strong></strong></li></ul>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "photometry",
   "action": "LOW",
-  "note": "488 | – | LOW: link to /luminaries-led-product-testing/",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "testing-of-luminaries-by-itc-india-pvt-ltd",
   "path": "/testing-of-luminaries-by-itc-india-pvt-ltd/",
   "source": "https://www.itcindia.org/testing-of-luminaries-by-itc-india-pvt-ltd/",
@@ -23,15 +23,9 @@
   "description": "Testing of Luminaries by ITC India Pvt Ltd is accredited Lab by NABL and Approved by BIS to test all types of Luminaries.",
   "sections": [
     {
-      "heading": "Overview",
-      "paragraphs": [],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Testing of Luminaries by ITC India Pvt Ltd",
+      "heading": "",
       "paragraphs": [
+        "Testing of Luminaries by ITC India Pvt Ltd",
         "ITC India Pvt Ltd is accredited Lab by NABL and Approved by BIS to test all types of Luminaries. We have installed the latest, reliable and calibrated Goniophotometer, Spectroradiometer, Integrating sphere and other equipment that meet the international standard in our Laboratory. All the calibration is done from NPL ( National Physical Laboratory) India.",
         "Luminaries comes under Compulsion Registration Schemes launched by Bureau of Indian Standards (BIS). Any SSL product before launching has to go through safety and performance testing , so that only the reliable and safe products reaches our valuable consumers."
       ],
@@ -96,7 +90,8 @@
           ]
         }
       ],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Why Luminaries testing is important?",
@@ -104,25 +99,16 @@
         "SSL solid state lightning has penetrate into our daily life. Currently, its demand is increasing day by day and seems to have a shining future. Now , a consumer will choose its best product based on efficiency reliability, cost effective, safe and more energy efficient . Let us take an example , a Consumer will definitely purchase the product which has more lm/w and cost . This Lm/ w is the parameter which is tested by the testing Laboratory to ensure that the claimed efficiency by manufacturer is valid or not.",
         "To keep pace with the advanced lighting, testing helps manufacturers of luminaries and lighting fixtures to modify existing products to accommodate with new technologies.",
         "Photobiological safety and Flicker test on SSL is considered to be mandatory testing as the LED can cause eye damage ( specially blue light)",
-        "For any information , visit <a href=\"/\">www.itcindia.org</a> or write b.vig@itcindia.org"
+        "For any information , visit www.itcindia.org or write b.vig@itcindia.org"
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
-  "images": [
-    {
-      "src": "/images/migrated/testing-of-luminaries-by-itc-india-pvt-ltd/19b2569f76c3.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
-  "scrapedImages": [
-    {
-      "src": "/images/migrated/testing-of-luminaries-by-itc-india-pvt-ltd/19b2569f76c3.webp",
-      "alt": "Electrical Safety Testing Laboratory"
-    }
-  ],
+  "images": [],
+  "scrapedImages": [],
   "relatedLinks": [],
   "seoTitle": "Luminaire Testing Lab | NABL & BIS | ITC India",
   "metaDescription": "NABL-accredited, BIS-recognised luminaire testing: safety, photometry and EMC tests for all types of LED luminaires at ITC India's NABL lab.",
@@ -134,5 +120,6 @@
   "datePublished": "2019-04-27T06:13:40+00:00",
   "dateModified": "2019-05-24T08:44:57+00:00",
   "ogImage": "/wp-content/uploads/2019/04/Testing-of-Luminaries-by-ITC-India-Pvt-Ltd.webp",
-  "heroAlt": "Photometric test of an LED luminaire – Testing of Luminaries by ITC India Pvt Ltd"
+  "heroAlt": "Photometric test of an LED luminaire – Testing of Luminaries by ITC India Pvt Ltd",
+  "contentHtml": "<p>Testing of Luminaries by ITC India Pvt Ltd</p>\n<p><b><span style=\"font-family: Calibri; font-size: 14pt;\">ITC India Pvt Ltd</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> is accredited Lab by </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">NABL</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> and Approved by </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">BIS </span></b><span style=\"font-family: Calibri; font-size: 14pt;\">to test all types of Luminaries. We have installed the latest, reliable and calibrated Goniophotometer, Spectroradiometer, Integrating sphere and other equipment that meet the international standard in our Laboratory. All the calibration is done from NPL ( National Physical Laboratory) India. </span></p>\n<p><span style=\"font-family: Calibri; font-size: 14pt;\">Luminaries comes under </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">Compulsion Registration Schemes</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> launched by Bureau of Indian Standards </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">(BIS). </span></b><span style=\"font-family: Calibri; font-size: 14pt;\">Any SSL product before launching has to go through </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">safety</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> and </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">performance testing</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> , so that only the reliable and safe products reaches our valuable consumers. </span></p>\n<h2>What is Luminaries Testing?</h2>\n<p><span style=\"font-family: Calibri; font-size: 14pt;\">Luminaries are tested as per safety, performance , EMC, experimental and photmetric testing . </span></p>\n<p><span style=\"font-family: Calibri; font-size: 14pt;\">As it comes under Complete registration scheme lanced by BIS manufacturer has to get its products tested .</span><b><span style=\"font-family: Calibri; font-size: 14pt;\"> </span></b><span style=\"font-family: Calibri; font-size: 14pt;\">Either it is tender or manufacturer requirement the report issued by NABL or BIS approved lab is valid.</span></p>\n<p><b><span style=\"font-family: Calibri; font-size: 14pt;\">ITC india Pvt ltd </span></b><span style=\"font-family: Calibri; font-size: 14pt;\">is NABL and BIS approved lab and its reports are valid all over the </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">world</span></b><span style=\"font-family: Calibri; font-size: 14pt;\">. </span></p>\n<p><span style=\"font-family: Calibri; font-size: 14pt;\">The below is the List of Major standards for Luminaries testing whose Testing facility is developed by our lab so that one can get all testing under one roof. </span></p>\n<h3>Our services at glance</h3>\n<div class=\"table-wrap\"><table border=\"1\" cellspacing=\"0\">\n<tbody>\n<tr>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><b><span>S</span></b><b></b></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><b><span>Testing type</span></b><b></b></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><b><span>Major Standards </span></b><b></b></p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>1</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>Safety</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>&nbsp;IEC 60598/ IS&nbsp;10322, IEC 62031/ IS 16103 ; IEC 60968/ IS 15687, IEC 62560/ IS 16102, IEC 61347-1/ IS 15885</span><span>, IEC 62471 </span></p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>2</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>Performance </span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>&nbsp;IEC 62384/IS 16104&nbsp;</span><span>, IEC 62384</span></p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>3</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>EMC </span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>IEC 61547, CISPER-15</span></p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>4</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>Environmental</span></p>\n<p class=\"MsoNormal\" align=\"justify\"><span>&nbsp;</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>IEC 60529, IEC 62262, IEC 60068-2-75</span></p>\n<p class=\"MsoNormal\" align=\"justify\"><span>Salt Spray Testing</span></p>\n<p class=\"MsoNormal\" align=\"justify\"><span>Ingress Protection For Water and Dust</span></p>\n<p class=\"MsoNormal\" align=\"justify\"><span>Impact testing, Vibration testing </span></p>\n<p class=\"MsoNormal\" align=\"justify\"><span>&nbsp;IP 54, IP55, IP56, IP 65, IP 66, IP 67, IP 68 </span></p>\n<p class=\"MsoNormal\" align=\"justify\"><span>IK01,&nbsp;IK&nbsp;02,&nbsp;IK&nbsp;03,&nbsp;IK&nbsp;04,&nbsp;IK&nbsp;05,&nbsp;IK&nbsp;06,&nbsp;IK&nbsp;07,&nbsp;IK&nbsp;08,&nbsp;IK09,&nbsp;IK10</span></p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>5</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>Photometery</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>LM 79, IS 16106, IS 16107-2-1, IS 16103-2, IS 15111, IEC 60969</span></p>\n</td>\n</tr>\n<tr>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>6</span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>Certifications </span></p>\n</td>\n<td valign=\"top\">\n<p class=\"MsoNormal\" align=\"justify\"><span>CE Cerification</span></p>\n</td>\n</tr>\n</tbody>\n</table></div>\n<h3>Why Luminaries testing is important?</h3>\n<p><span style=\"font-family: Calibri; font-size: 14pt;\">SSL solid state lightning has penetrate into our daily life. Currently, its demand is increasing day by day and seems to have a shining future. Now , a consumer will choose its best product based on efficiency reliability, cost effective, safe and more energy efficient . Let us take an example , a Consumer will definitely purchase the product which has </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">more lm/w and cost </span></b><span style=\"font-family: Calibri; font-size: 14pt;\">. This Lm/ w is the parameter which is tested by the </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">testing Laboratory</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> to ensure that the claimed efficiency by manufacturer is valid or not.</span></p>\n<p><span style=\"font-family: Calibri; font-size: 14pt;\">To keep pace with the advanced lighting, testing helps manufacturers of luminaries and lighting fixtures to modify existing products to accommodate with new technologies.</span></p>\n<p><b><span style=\"font-family: Calibri; font-size: 14pt;\">Photobiological safety</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> and </span><b><span style=\"font-family: Calibri; font-size: 14pt;\">Flicker test</span></b><span style=\"font-family: Calibri; font-size: 14pt;\"> on SSL is considered to be mandatory testing as the LED can cause eye damage ( specially blue light) </span></p>\n<p><span style=\"font-family: Calibri; font-size: 14pt;\"> For any information , visit </span><a href=\"https://www.itcindia.org\"><u><span class=\"15\" style=\"font-family: 'Times New Roman'; color: #0000ff; font-size: 14pt;\">www.itcindia.org</span></u></a><span style=\"font-family: Calibri; font-size: 14pt;\"> or write </span><a href=\"mailto:b.vig@itcindia.org\"><u><span class=\"15\" style=\"font-family: 'Times New Roman'; color: #0000ff; font-size: 14pt;\">b.vig@itcindia.org</span></u></a><span style=\"font-family: Calibri; font-size: 14pt;\"> </span></p>"
 }

@@ -13,7 +13,7 @@
   ],
   "category": "calibration",
   "action": "KEEP",
-  "note": "505 | – | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "infrared-optometer-calibration-testing",
   "path": "/infrared-optometer-calibration-testing/",
   "source": "https://www.itcindia.org/infrared-optometer-calibration-testing/",
@@ -23,14 +23,19 @@
   "description": "Infrared Optometer Calibration Testing (IOC) is a crucial step in the manufacturing process of any device that uses optical sensors.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Infrared Optometer Calibration Testing (IOC) is a crucial step in the manufacturing process of any device that uses optical sensors. Without proper calibration, even the best-designed devices will fall short of their intended accuracy and reliability goals.",
         "The purpose of Infrared Optometer Calibration testing is to ensure that any optical device meets its specified performance standards before using it in the field. It helps manufacturers maintain high quality control standards and ensures that the end product is as accurate and reliable as possible. This article will look into what IOC testing is, how it’s conducted, and its importance in manufacturing today."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/infrared-optometer-calibration-testing/b9f58a3b6e84.jpg",
+          "alt": "Infrared Optometer Calibration TESTING"
+        }
+      ]
     },
     {
       "heading": "What is an INFRARED Optometer?",
@@ -50,12 +55,18 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/infrared-optometer-calibration-testing/41d187aef02d.jpg",
+          "alt": "Infrared Optometer Calibration TESTING"
+        }
+      ]
     },
     {
       "heading": "INFRARED Optometer Calibration TESTING",
       "paragraphs": [
-        "When calibrating an infrared (IR) optometer, it is important to use a high-quality IR source that emits a uniform beam of radiation. Position the source at the center of the detector aperture and perpendicular to the optical axis of the optometer. Set the power output of the IR source to the highest level that does not cause saturation of the detector. After turning on the IR source, the temperature of the optometer’s detector will slowly begin to increase. You should monitor and record the temperature increase until it reaches a steady state.",
+        "When calibrating an infrared (IR) optometer, it is important to use a high-quality IR source that emits a uniform beam of radiation. Position the source at the center of the detector aperture and perpendicular to the optical axis of the optometer. Set the power output of the IR source to the highest level that does not cause saturation of the detector.",
+        "After turning on the IR source, the temperature of the optometer’s detector will slowly begin to increase. You should monitor and record the temperature increase until it reaches a steady state.",
         "At this point, the optometer’s reading should be recorded. Then, repeat the entire process for different positions of the IR source within the detector aperture. By doing this, you can account for and correct any variations in the optometer’s readings."
       ],
       "bullets": [],
@@ -75,22 +86,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/infrared-optometer-calibration-testing/d1e89d700535.webp",
-      "alt": "Infrared optometer with illuminated eyepiece, the instrument checked in infrared optometer calibration"
+      "src": "/images/migrated/infrared-optometer-calibration-testing/b9f58a3b6e84.jpg",
+      "alt": "Infrared Optometer Calibration TESTING"
     },
     {
-      "src": "/images/migrated/infrared-optometer-calibration-testing/f26f23c0de90.webp",
-      "alt": "Optometer display showing eye alignment markers during calibration"
+      "src": "/images/migrated/infrared-optometer-calibration-testing/41d187aef02d.jpg",
+      "alt": "Infrared Optometer Calibration TESTING"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/infrared-optometer-calibration-testing/d1e89d700535.webp",
-      "alt": "Infrared optometer with illuminated eyepiece, the instrument checked in infrared optometer calibration"
+      "src": "/images/migrated/infrared-optometer-calibration-testing/b9f58a3b6e84.jpg",
+      "alt": "Infrared Optometer Calibration TESTING"
     },
     {
-      "src": "/images/migrated/infrared-optometer-calibration-testing/f26f23c0de90.webp",
-      "alt": "Optometer display showing eye alignment markers during calibration"
+      "src": "/images/migrated/infrared-optometer-calibration-testing/41d187aef02d.jpg",
+      "alt": "Infrared Optometer Calibration TESTING"
     }
   ],
   "relatedLinks": [
@@ -200,5 +211,6 @@
   "wpType": "page",
   "datePublished": "2023-02-15T10:14:02+00:00",
   "dateModified": "2023-02-15T10:14:03+00:00",
-  "heroAlt": "Infrared optometer calibration"
+  "heroAlt": "Infrared optometer calibration",
+  "contentHtml": "<p>Infrared Optometer Calibration Testing (IOC) is a crucial step in the manufacturing process of any device that uses optical sensors. Without proper calibration, even the best-designed devices will fall short of their intended accuracy and reliability goals.</p>\n<p>The purpose of Infrared Optometer Calibration testing is to ensure that any optical device meets its specified performance standards before using it in the field. It helps manufacturers maintain high quality control standards and ensures that the end product is as accurate and reliable as possible. This article will look into what IOC testing is, how it’s conducted, and its importance in manufacturing today.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/infrared-optometer-calibration-testing/b9f58a3b6e84.jpg\" alt=\"Infrared Optometer Calibration TESTING\" /><figcaption>Infrared Optometer Calibration TESTING</figcaption></figure>\n<h2>What is an INFRARED Optometer?</h2>\n<p>An INFRARED optometer is a device that measures the intensity of infrared radiation. Devices that measure infrared radiation, such as thermometers and heaters, use it for calibration.</p>\n<p>The optometer consists of a detector, which converts the infrared radiation into an electrical signal, and a readout device, which displays the intensity of the radiation. You can calibrate the optometer using standard sources of infrared radiation, such as blackbody radiators or lamps.</p>\n<h2>How to Calibrate an INFRARED Optometer during Infrared Optometer Calibration TESTING</h2>\n<p>To calibrate an INFRARED Optometer, first make sure that the device is turned off. Next, remove the cover from the sensor area of the optometer. Once you remove the cover, locate the calibration screw on the back of the device.</p>\n<p>Once you have found the screw, turn it clockwise until it is snug against the housing. Now, turn on the power switch and aim the optometer at a white surface. Adjust the calibration screw until the reading on the display matches that of the white surface. Finally, turn off the power switch and replace the cover over the sensor area.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/infrared-optometer-calibration-testing/41d187aef02d.jpg\" alt=\"Infrared Optometer Calibration TESTING\" /><figcaption>Infrared Optometer Calibration TESTING</figcaption></figure>\n<h2>INFRARED Optometer Calibration TESTING</h2>\n<p>When calibrating an infrared (IR) optometer, it is important to use a high-quality IR source that emits a uniform beam of radiation. Position the source at the center of the detector aperture and perpendicular to the optical axis of the optometer. Set the power output of the IR source to the highest level that does not cause saturation of the detector.</p>\n<p>After turning on the IR source, the temperature of the optometer’s detector will slowly begin to increase. You should monitor and record the temperature increase until it reaches a steady state.</p>\n<p>At this point, the optometer’s reading should be recorded. Then, repeat the entire process for different positions of the IR source within the detector aperture. By doing this, you can account for and correct any variations in the optometer’s readings.</p>\n<h2>Conclusion</h2>\n<p>In conclusion, infrared optometer calibration testing is an essential tool for any organization that relies on accurate readings from optometers. It can be used to check and verify the accuracy of a variety of instruments, ensuring that all measurements taken are correct and reliable.</p>\n<p>With proper use and maintenance, this type of testing can help reduce errors and improve overall productivity in the workplace.</p>"
 }

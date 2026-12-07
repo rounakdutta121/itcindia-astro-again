@@ -21,7 +21,7 @@
   ],
   "category": "emc",
   "action": "ADD",
-  "note": "1 / 3 | 830 | 2 img no alt | ADD – IEC 61000 series table",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-61000-6-3-emc-testing",
   "path": "/iec-61000-6-3-emc-testing/",
   "source": "https://www.itcindia.org/iec-61000-6-3-emc-testing/",
@@ -31,15 +31,20 @@
   "description": "IEC 61000-6-3 EMC testing in India for residential electrical and electronic equipment. Test conducted and radiated emissions with ITC India testing support.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Electrical and electronic equipment can generate electromagnetic disturbances that interfere with radio reception, communication systems and nearby products. IEC 61000-6-3 is a generic electromagnetic compatibility emission standard used for equipment intended for residential locations when no more specific product or product-family EMC emission standard applies.",
         "ITC India provides IEC 61000-6-3 EMC testing in India for manufacturers and product developers who need to evaluate conducted and radiated emissions before certification, export or market launch. The current IEC 61000-6-3:2026 edition covers equipment for residential locations and can also apply in other locations when the equipment does not fall within IEC 61000-6-8 or IEC 61000-6-4.",
-        "Manufacturers requiring broader electromagnetic compatibility support can also review ITC India’s <a href=\"/emc-emi-testing/\">EMC Testing services</a>."
+        "Manufacturers requiring broader electromagnetic compatibility support can also review ITC India’s EMC Testing services."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-61000-6-3-emc-testing/57d2f7f5a3c1.jpg",
+          "alt": "iec-61000-6-3-emc-testing"
+        }
+      ]
     },
     {
       "heading": "What Does IEC 61000-6-3 Cover?",
@@ -57,7 +62,7 @@
       "paragraphs": [
         "IEC 61000-6-3 establishes limits and measurement requirements intended to control electromagnetic disturbances produced by equipment. Depending on construction and available ports, testing can include:",
         "The final programme depends on the equipment configuration, supply method, cable connections, operating modes and edition required by the target market.",
-        "ITC India’s <a href=\"/emc-emi-testing/\">EMC/EMI Testing Laboratory</a> services can support manufacturers requiring a wider combination of emission and immunity assessments."
+        "ITC India’s EMC/EMI Testing Laboratory services can support manufacturers requiring a wider combination of emission and immunity assessments."
       ],
       "bullets": [
         "Conducted emissions at power and applicable wired ports",
@@ -84,7 +89,7 @@
       "heading": "IEC 61000-6-3 vs IEC 61000-6-1",
       "paragraphs": [
         "IEC 61000-6-3 covers emissions: electromagnetic disturbances produced by the equipment. IEC 61000-6-1 covers immunity: the equipment’s ability to continue operating when exposed to disturbances such as electrostatic discharge, RF fields, electrical fast transients and surges.",
-        "Products for residential, commercial or light-industrial use may therefore need both emission and immunity evaluation. Manufacturers can review ITC India’s <a href=\"/iec-61000-6-1-emc-testing/\">IEC 61000-6-1 EMC Immunity Testing</a> service when a complete generic EMC programme is required."
+        "Products for residential, commercial or light-industrial use may therefore need both emission and immunity evaluation. Manufacturers can review ITC India’s IEC 61000-6-1 EMC Immunity Testing service when a complete generic EMC programme is required."
       ],
       "bullets": [],
       "tables": [],
@@ -114,9 +119,16 @@
       "heading": "IEC 61000-6-3 Testing with ITC India",
       "paragraphs": [
         "ITC India supports manufacturers with EMC emission testing for electrical and electronic products against applicable IEC, EN and CISPR requirements.",
-        "Manufacturers can also review ITC India’s <a href=\"/electronic-testing/\">Electrical Equipment Testing Services</a> where EMC forms part of a wider product-compliance programme.",
-        "For IEC 61000-6-3 EMC emissions testing in India, submit your product details, required standard edition and technical information through the <a href=\"/inquiry/\">ITC India testing inquiry form</a>."
+        "Manufacturers can also review ITC India’s Electrical Equipment Testing Services where EMC forms part of a wider product-compliance programme.",
+        "For IEC 61000-6-3 EMC emissions testing in India, submit your product details, required standard edition and technical information through the ITC India testing inquiry form."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -128,7 +140,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current edition of IEC 61000-6-3?",
@@ -137,7 +150,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does IEC 61000-6-3 include immunity testing?",
@@ -146,7 +160,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the difference between IEC 61000-6-3 and IEC 61000-6-4?",
@@ -155,7 +170,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does IEC 61000-6-3 cover commercial and light-industrial equipment?",
@@ -164,7 +180,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Can ITC India perform IEC 61000-6-3 EMC testing?",
@@ -173,19 +190,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-61000-6-3-emc-testing/7ac7ae33723d.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61000-6-3-emc-testing/57d2f7f5a3c1.jpg",
+      "alt": "iec-61000-6-3-emc-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-61000-6-3-emc-testing/7ac7ae33723d.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-61000-6-3-emc-testing/57d2f7f5a3c1.jpg",
+      "alt": "iec-61000-6-3-emc-testing"
     }
   ],
   "relatedLinks": [
@@ -296,5 +314,6 @@
   "datePublished": "2026-02-19T05:48:02+00:00",
   "dateModified": "2026-10-14T04:20:45+00:00",
   "ogImage": "/wp-content/uploads/2026/10/IEC-61000-6-3-EMC-Testing-Laboratory-1024x578.webp",
-  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – IEC 61000-6-3 EMC Emissions Testing for Residential Equipment"
+  "heroAlt": "Radiated emission test in a semi-anechoic EMC chamber – IEC 61000-6-3 EMC Emissions Testing for Residential Equipment",
+  "contentHtml": "<p>Electrical and electronic equipment can generate electromagnetic disturbances that interfere with radio reception, communication systems and nearby products. IEC 61000-6-3 is a generic electromagnetic compatibility emission standard used for equipment intended for residential locations when no more specific product or product-family EMC emission standard applies.</p>\n<p>ITC India provides <strong>IEC 61000-6-3 EMC testing in India</strong> for manufacturers and product developers who need to evaluate conducted and radiated emissions before certification, export or market launch. The current IEC 61000-6-3:2026 edition covers equipment for residential locations and can also apply in other locations when the equipment does not fall within IEC 61000-6-8 or IEC 61000-6-4.</p>\n<p>Manufacturers requiring broader electromagnetic compatibility support can also review ITC India’s <a href=\"https://www.itcindia.org/emc-testing/\">EMC Testing services</a>.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-61000-6-3-emc-testing/57d2f7f5a3c1.jpg\" alt=\"iec-61000-6-3-emc-testing\" /><figcaption>iec-61000-6-3-emc-testing</figcaption></figure>\n<h2>What Does IEC 61000-6-3 Cover?</h2>\n<p>IEC 61000-6-3 is used when a dedicated product or product-family emission standard has not been published for the equipment.</p>\n<p>It is primarily intended for electrical and electronic equipment used in residential locations. It can also cover equipment used in commercial and light-industrial locations that does not meet the professional-equipment conditions addressed by IEC 61000-6-8. Equipment intended for industrial environments may instead fall under IEC 61000-6-4.</p>\n<p>Because EMC requirements depend on intended use, installation environment, ports and product category, the correct emission standard should be confirmed before testing.</p>\n<h2>Main IEC 61000-6-3 Emission Evaluations</h2>\n<p>IEC 61000-6-3 establishes limits and measurement requirements intended to control electromagnetic disturbances produced by equipment. Depending on construction and available ports, testing can include:</p>\n<ul><li><strong>Conducted emissions at power and applicable wired ports</strong></li><li><strong>Radiated emissions from the enclosure</strong></li><li><strong>Assessment of relevant AC, DC and communication ports</strong></li><li><strong>Required detector, bandwidth and measurement arrangements</strong></li><li><strong>Worst-case operating-mode and configuration selection</strong></li><li><strong>Verification against applicable emission limits</strong></li></ul>\n<p>The final programme depends on the equipment configuration, supply method, cable connections, operating modes and edition required by the target market.</p>\n<p>ITC India’s <a href=\"https://www.itcindia.org/emc-emi-testing/\">EMC/EMI Testing Laboratory</a> services can support manufacturers requiring a wider combination of emission and immunity assessments.</p>\n<h2>Conducted and Radiated Emissions</h2>\n<p>Conducted emissions are electromagnetic disturbances transferred from equipment onto connected cables, particularly power and other applicable wired interfaces. Excessive disturbances can propagate through connected networks and interfere with nearby equipment.</p>\n<p>Radiated emissions are disturbances emitted through space from the enclosure, cables and internal circuitry. Testing evaluates whether these emissions remain below the applicable limits.</p>\n<h2>IEC 61000-6-3 vs IEC 61000-6-1</h2>\n<p>IEC 61000-6-3 covers <strong>emissions</strong>: electromagnetic disturbances produced by the equipment. IEC 61000-6-1 covers <strong>immunity</strong>: the equipment’s ability to continue operating when exposed to disturbances such as electrostatic discharge, RF fields, electrical fast transients and surges.</p>\n<p>Products for residential, commercial or light-industrial use may therefore need both emission and immunity evaluation. Manufacturers can review ITC India’s <a href=\"https://www.itcindia.org/iec-61000-6-1-emc-testing/\">IEC 61000-6-1 EMC Immunity Testing</a> service when a complete generic EMC programme is required.</p>\n<h2>IEC 61000-6-3, IEC 61000-6-8 and IEC 61000-6-4</h2>\n<p>Correct environment classification is important. IEC 61000-6-3 is the generic emission standard for residential locations and can also apply where IEC 61000-6-8 or IEC 61000-6-4 does not apply.</p>\n<p>IEC 61000-6-8 addresses certain professional equipment for commercial and light-industrial locations that is professionally installed and maintained and is not intended for residential use. IEC 61000-6-4 addresses industrial environments.</p>\n<h2>Documents Required for Testing</h2>\n<p>Manufacturers should provide product specifications, rated voltage and frequency, power-supply details, interface and cable information, intended operating modes, product configuration and destination market.</p>\n<p>Samples should be supplied with the accessories, cables and external power supplies needed to reproduce normal and worst-case operating conditions during EMC testing.</p>\n<h2>IEC 61000-6-3 Testing with ITC India</h2>\n<p>ITC India supports manufacturers with EMC emission testing for electrical and electronic products against applicable IEC, EN and CISPR requirements.</p>\n<p>Manufacturers can also review ITC India’s <a href=\"https://www.itcindia.org/electronic-testing/\">Electrical Equipment Testing Services</a> where EMC forms part of a wider product-compliance programme.</p>\n<p>For <strong>IEC 61000-6-3 EMC emissions testing in India</strong>, submit your product details, required standard edition and technical information through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing inquiry form</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is IEC 61000-6-3?</h3>\n<p>IEC 61000-6-3 is a generic EMC emission standard for electrical and electronic equipment intended primarily for residential locations where no applicable dedicated product or product-family emission standard exists.</p>\n<h3>What is the current edition of IEC 61000-6-3?</h3>\n<p>IEC currently lists IEC 61000-6-3:2026 as the latest edition. Manufacturers should still confirm the edition required by the destination market or certification scheme.</p>\n<h3>Does IEC 61000-6-3 include immunity testing?</h3>\n<p>No. IEC 61000-6-3 covers emissions. Generic immunity requirements for residential, commercial and light-industrial environments are addressed by IEC 61000-6-1.</p>\n<h3>What is the difference between IEC 61000-6-3 and IEC 61000-6-4?</h3>\n<p>IEC 61000-6-3 is intended primarily for residential locations, while IEC 61000-6-4 applies to industrial environments when no more specific product or product-family standard applies.</p>\n<h3>Does IEC 61000-6-3 cover commercial and light-industrial equipment?</h3>\n<p>It can. The 2026 scope works alongside IEC 61000-6-8 so that residential, commercial and light-industrial equipment is covered by the appropriate generic standard.</p>\n<h3>Can ITC India perform IEC 61000-6-3 EMC testing?</h3>\n<p>ITC India provides EMC testing support for applicable electrical and electronic equipment. The final scope depends on product type, ports, intended environment, operating modes and required standard edition.</p>"
 }

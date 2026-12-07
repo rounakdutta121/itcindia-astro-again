@@ -13,7 +13,7 @@
   ],
   "category": "calibration",
   "action": "ADD",
-  "note": "0 / 1 | 322 | no meta, long title, 16 img no alt | KEEP – add meta",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "calibration-of-voltage-dips-and-short-interruption",
   "path": "/calibration-of-voltage-dips-and-short-interruption/",
   "source": "https://www.itcindia.org/calibration-of-voltage-dips-and-short-interruption/",
@@ -29,20 +29,7 @@
         "Voltage dips and short interruptions occur due to faults in a (public or non-public) network or in installations by sudden changes of large loads. In certain cases, two or more consecutive dips or interruptions can occur. Voltage variations are caused by continuously varying loads connected to the network."
       ],
       "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Reference Standard",
-            "Calibration Parameter"
-          ],
-          "rows": [
-            [
-              "IEC 61000-4-11:2020",
-              "Voltage output % and Time"
-            ]
-          ]
-        }
-      ],
+      "tables": [],
       "images": []
     },
     {
@@ -62,17 +49,36 @@
       "paragraphs": [
         "The change between UT and the changed voltage is abrupt. The step can start and stop at any phase angle on the mains voltage. The following test voltage levels (in % UT) are used: 0%, 40%, 70% and 80%, corresponding to dips with residual voltages of 0%, 40%, 70% and 80%.",
         "For voltage dips, the preferred test levels and duration are given in Table 1, and an example is shown in Figure 1a) and Figure 1b).",
-        "Figure 1(a)",
-        "Figure 1(b)",
         "For short interruptions, the preferred test levels and duration are given in Table 2, and an example is shown in Figure 2.",
         "The rise and fall time are detailed in Figure 3."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Figure 1(a)",
-        "Figure 1(b)"
+      "images": [
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/9b2875d21533.jpg",
+          "alt": "Table 1"
+        },
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/0999dfa8ddcc.jpg",
+          "alt": "Figure 1(a)"
+        },
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/c9a3ba81be77.jpg",
+          "alt": "Figure 1(b)"
+        },
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/23f8f53ea424.jpg",
+          "alt": "Table 2"
+        },
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/caa0e393babf.jpg",
+          "alt": "Figure 2"
+        },
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/cbd74efc346d.jpg",
+          "alt": "Figure 3"
+        }
       ]
     },
     {
@@ -81,66 +87,7 @@
         "According to standard Parameter and specification."
       ],
       "bullets": [],
-      "tables": [
-        {
-          "headers": [
-            "Parameter",
-            "Nominal Voltage",
-            "Tolerance"
-          ],
-          "rows": [
-            [
-              "Voltage",
-              "230 V ± 5%"
-            ],
-            [
-              "Output voltage %",
-              ""
-            ],
-            [
-              "80",
-              "184",
-              "± 5%"
-            ],
-            [
-              "70",
-              "161"
-            ],
-            [
-              "40",
-              "92"
-            ]
-          ]
-        },
-        {
-          "headers": [
-            "Output voltage %",
-            "Voltage Dips"
-          ],
-          "rows": [
-            [
-              "80",
-              "5000ms"
-            ],
-            [
-              "70",
-              "500ms"
-            ],
-            [
-              "40",
-              "200ms"
-            ],
-            [
-              "0",
-              "20ms"
-            ],
-            [
-              "0",
-              "10ms"
-            ]
-          ]
-        }
-      ],
+      "tables": [],
       "images": []
     },
     {
@@ -148,82 +95,92 @@
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/864dba9080bd.jpg",
+          "alt": "calibration-of-voltage-dips-and-short-interruption"
+        }
+      ]
     },
     {
       "heading": "Waveform",
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/3e98b8e31f37.jpg",
+          "alt": "calibration-of-voltage-dips-and-short-interruption"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/8259c0835e15.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/9b2875d21533.jpg",
+      "alt": "Table 1"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/3323e67ea943.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/0999dfa8ddcc.jpg",
+      "alt": "Figure 1(a)"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/ab8522373197.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/c9a3ba81be77.jpg",
+      "alt": "Figure 1(b)"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/3ed202b5c1ea.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/23f8f53ea424.jpg",
+      "alt": "Table 2"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/32f0be1c2279.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/caa0e393babf.jpg",
+      "alt": "Figure 2"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/e88f2e5c054f.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/cbd74efc346d.jpg",
+      "alt": "Figure 3"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/09f569b61c7b.jpg",
-      "alt": "Voltage dip generator and oscilloscope setup for calibration of voltage dips and short interruption"
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/864dba9080bd.jpg",
+      "alt": "calibration-of-voltage-dips-and-short-interruption"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/b4c2ab4dc7e1.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/3e98b8e31f37.jpg",
+      "alt": "calibration-of-voltage-dips-and-short-interruption"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/8259c0835e15.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/9b2875d21533.jpg",
+      "alt": "Table 1"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/3323e67ea943.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/0999dfa8ddcc.jpg",
+      "alt": "Figure 1(a)"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/ab8522373197.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/c9a3ba81be77.jpg",
+      "alt": "Figure 1(b)"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/3ed202b5c1ea.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/23f8f53ea424.jpg",
+      "alt": "Table 2"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/32f0be1c2279.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/caa0e393babf.jpg",
+      "alt": "Figure 2"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/e88f2e5c054f.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/cbd74efc346d.jpg",
+      "alt": "Figure 3"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/09f569b61c7b.jpg",
-      "alt": "Voltage dip generator and oscilloscope setup for calibration of voltage dips and short interruption"
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/864dba9080bd.jpg",
+      "alt": "calibration-of-voltage-dips-and-short-interruption"
     },
     {
-      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/b4c2ab4dc7e1.webp",
-      "alt": ""
+      "src": "/images/migrated/calibration-of-voltage-dips-and-short-interruption/3e98b8e31f37.jpg",
+      "alt": "calibration-of-voltage-dips-and-short-interruption"
     }
   ],
   "relatedLinks": [
@@ -334,5 +291,6 @@
   "datePublished": "2021-06-23T10:52:29+00:00",
   "dateModified": "2021-06-23T10:52:30+00:00",
   "ogImage": "/wp-content/uploads/2021/06/Table-1.webp",
-  "heroAlt": "Calibration of an EMC test generator – Calibration of Voltage Dips and Short Interruption"
+  "heroAlt": "Calibration of an EMC test generator – Calibration of Voltage Dips and Short Interruption",
+  "contentHtml": "<h2>Introduction</h2>\n<p>Electrical and electronic equipment can be affected by voltage dips, short interruptions or voltage variations of the power supply.</p>\n<p>Voltage dips and short interruptions occur due to faults in a (public or non-public) network or in installations by sudden changes of large loads. In certain cases, two or more consecutive dips or interruptions can occur. Voltage variations are caused by continuously varying loads connected to the network.</p>\n<h2>Calibration of the characteristics of Voltage Dips and Short Interruption</h2>\n<p>In order to compare the results obtained from different test generators, the generator characteristics shall be verified according to the following:</p>\n<ul><li>The 100%, 80%, 70%, and 40% RMS output voltage of the Generator shall conform to the percentages of the selected operating voltage: 230 V, 120 V, etc.</li><li>The 100%, 80%, 70% and 40% RMS output voltage of the generator shall be measured at no load, and shall be maintained within a specified percentage of the U<sub>T</sub>.</li></ul>\n<h2>Voltage Dips and Short Interruptions</h2>\n<p>The change between U<sub>T</sub> and the changed voltage is abrupt. The step can start and stop at any phase angle on the mains voltage. The following test voltage levels (in % U<sub>T</sub>) are used: 0%, 40%, 70% and 80%, corresponding to dips with residual voltages of 0%, 40%, 70% and 80%.</p>\n<p>For <strong>voltage dips,</strong> the preferred test levels and duration are given in <strong>Table 1,</strong> and an example is shown in <strong>Figure 1a) and Figure 1b</strong>).</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/9b2875d21533.jpg\" alt=\"Table 1\" /><figcaption>Table 1</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/0999dfa8ddcc.jpg\" alt=\"Figure 1(a)\" /><figcaption>Figure 1(a)</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/c9a3ba81be77.jpg\" alt=\"Figure 1(b)\" /><figcaption>Figure 1(b)</figcaption></figure>\n<p>For <strong>short interruptions,</strong> the preferred test levels and duration are given in <strong>Table 2</strong>, and an example is shown in <strong>Figure 2</strong>.</p>\n<p>The rise and fall time are detailed in <strong>Figure 3.</strong></p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/23f8f53ea424.jpg\" alt=\"Table 2\" /><figcaption>Table 2</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/caa0e393babf.jpg\" alt=\"Figure 2\" /><figcaption>Figure 2</figcaption></figure>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/cbd74efc346d.jpg\" alt=\"Figure 3\" /><figcaption>Figure 3</figcaption></figure>\n<h2>Specification of Calibration</h2>\n<p>According to standard Parameter and specification.</p>\n<h2>Calibration Setup</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/864dba9080bd.jpg\" alt=\"calibration-of-voltage-dips-and-short-interruption\" /><figcaption>calibration-of-voltage-dips-and-short-interruption</figcaption></figure>\n<h2>Waveform</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/calibration-of-voltage-dips-and-short-interruption/3e98b8e31f37.jpg\" alt=\"calibration-of-voltage-dips-and-short-interruption\" /><figcaption>calibration-of-voltage-dips-and-short-interruption</figcaption></figure>"
 }

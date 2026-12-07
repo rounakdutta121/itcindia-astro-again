@@ -12,8 +12,8 @@
     "/images/page-sections/why-safety-testing-compliance-of-batteries-is-important-s6.webp"
   ],
   "category": "battery",
-  "action": "EXPAND",
-  "note": "262 | no meta, thin | LOW: expand or merge into /battery-testing/",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "why-safety-testing-compliance-of-batteries-is-important",
   "path": "/why-safety-testing-compliance-of-batteries-is-important/",
   "source": "https://www.itcindia.org/why-safety-testing-compliance-of-batteries-is-important/",
@@ -23,7 +23,7 @@
   "description": "Many explosions in mobile batteries, laptops, notebooks car batteries etc. are seen in past few years. There are many reported incidents due to battery explosion in mobile phone, laptops, cars, vape, Hover board and many more … What were the reasons of the explosion….Thank you for reading this post, don't forget to subscribe! Either Battery…Read More+",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Many explosions in mobile batteries, laptops, notebooks car batteries etc. are seen in past few years. There are many reported incidents due to battery explosion in mobile phone, laptops, cars, vape, Hover board and many more … What were the reasons of the explosion…."
       ],
@@ -33,67 +33,57 @@
         "Exposed to high temperature or humidity"
       ],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/why-safety-testing-compliance-of-batteries-is-important/be656777ca84.jpg",
+          "alt": "battery testing"
+        }
+      ]
     },
     {
       "heading": "How do Non compliance batteries effect User, supplier, manufacturer, importer?",
       "paragraphs": [
-        "Effect on User"
+        "Effect on User",
+        "Effect on Manufacturer"
       ],
       "bullets": [
         "Risk to users safety",
         "resulted in injury",
-        "less reliable"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Effect on Manufacturer",
-      "paragraphs": [],
-      "bullets": [
+        "less reliable",
         "degrade the cost",
         "Degrade in market with no reputation",
         "Less sale /No sale"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     },
     {
       "heading": "Hazards associated with Secondary batteries",
-      "paragraphs": [],
-      "bullets": [
-        "The Electrical & Chemical hazards Spillage: hazard linked to the corrosive and flammable properties of the electrolyte.",
-        "Toxic or harmful Gas Emission like CO.",
-        "Fire"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Ejection of Parts",
       "paragraphs": [
         "To avoid above said incidents on Battery explosion, Compliance testing is necessary for all manufacturer, Importer and supplier. Secondary batteries or portable batteries or rechargeable batteries are to be tested as per IEC 62133 / IS 16046.",
         "ITC India Pvt Ltd is leading service provider for all kinds of battery testing including IEC 62133 / IS 16046. All types of cells, protection circuit, battery management systems, battery packs ITC India is in the good list of clients. For any query please write to us at info@itcindia.org."
       ],
       "bullets": [
+        "The Electrical & Chemical hazards Spillage: hazard linked to the corrosive and flammable properties of the electrolyte. Toxic or harmful Gas Emission like CO. Fire Ejection of Parts",
         "High Voltage: a direct danger to humans due to exposure to high voltage or high current",
         "Loss of one (or more) of the battery service functions"
       ],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 4
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/why-safety-testing-compliance-of-batteries-is-important/e6c83aa033e1.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/why-safety-testing-compliance-of-batteries-is-important/be656777ca84.jpg",
+      "alt": "battery testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/why-safety-testing-compliance-of-batteries-is-important/e6c83aa033e1.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/why-safety-testing-compliance-of-batteries-is-important/be656777ca84.jpg",
+      "alt": "battery testing"
     }
   ],
   "relatedLinks": [],
@@ -107,5 +97,6 @@
   "datePublished": "2019-01-18T09:51:32+00:00",
   "dateModified": "2019-05-24T08:47:04+00:00",
   "ogImage": "/wp-content/uploads/2019/01/battery-testing.webp",
-  "heroAlt": "Lithium-ion battery pack under charge-discharge test"
+  "heroAlt": "Lithium-ion battery pack under charge-discharge test",
+  "contentHtml": "<p>Many explosions in mobile batteries, laptops, notebooks car batteries etc. are seen in past few years. There are many reported incidents due to battery explosion in mobile phone, laptops, cars, vape, Hover board and many more … What were the reasons of the explosion….</p>\n<ul><li><strong>Either Battery were made of cheaper material or recycled batteries were used</strong></li><li><strong>Overcharging</strong></li><li><strong>Exposed to high temperature or humidity</strong></li></ul>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/why-safety-testing-compliance-of-batteries-is-important/be656777ca84.jpg\" alt=\"battery testing\" /><figcaption>battery testing</figcaption></figure>\n<h4>How do Non compliance batteries effect User, supplier, manufacturer, importer?</h4>\n<p><strong>Effect on User</strong></p>\n<ul><li><strong>Risk to users safety</strong></li><li><strong>resulted in injury</strong></li><li><strong>less reliable</strong></li></ul>\n<p><strong>Effect on Manufacturer</strong></p>\n<ul><li><strong>degrade the cost</strong></li><li><strong>Degrade in market with no reputation</strong></li><li><strong>Less sale /No sale</strong></li></ul>\n<h4>Hazards associated with Secondary batteries</h4>\n<ul><li><strong>The Electrical &amp; Chemical hazards</strong>\n<ol>\n<li>Spillage: hazard linked to the corrosive and flammable properties of the electrolyte.</li>\n<li>Toxic or harmful Gas Emission like CO.</li>\n<li>Fire</li>\n<li>Ejection of Parts</li>\n</ol></li></ul>\n<ul><li><strong>High Voltage</strong>: a direct danger to humans due to exposure to high voltage or high current</li><li><strong>Loss of one (or more) of the battery service functions</strong></li></ul>\n<p>To avoid above said incidents on Battery explosion, <strong>Compliance testing</strong> is necessary for all manufacturer, Importer and supplier. Secondary batteries or portable batteries or rechargeable batteries are to be tested as per IEC 62133 / IS 16046.</p>\n<p><strong>ITC India Pvt Ltd</strong> is leading service provider for all kinds of battery testing including IEC 62133 / IS 16046. All types of cells, protection circuit, battery management systems, battery packs ITC India is in the good list of clients. For any query please write to us at <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a>.</p>"
 }

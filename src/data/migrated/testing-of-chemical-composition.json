@@ -14,7 +14,7 @@
   ],
   "category": "emc",
   "action": "ADD",
-  "note": "1 / 16 | 627 | – | ADD – materials tested, samples, report",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "testing-of-chemical-composition",
   "path": "/testing-of-chemical-composition/",
   "source": "https://www.itcindia.org/testing-of-chemical-composition/",
@@ -24,18 +24,19 @@
   "description": "The purpose of testing of chemical composition is to determine what substances are present in a given sample.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Chemical composition is a critical component of almost every manufactured product. Whether it’s the raw materials used to make a product or the finished product itself, testing the chemical composition is essential in ensuring that products meet industry standards and regulations.",
         "In this blog post, we’ll explore some of the most commonly used methods for testing chemical composition and there important. We’ll also look at why it’s important to be aware of your company’s chemical composition policies when manufacturing products.",
-        "By understanding these methods and policies, you can ensure that you’re producing quality products while staying within necessary safety guidelines.",
-        "Chemical testing"
+        "By understanding these methods and policies, you can ensure that you’re producing quality products while staying within necessary safety guidelines."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Chemical testing"
+      "images": [
+        {
+          "src": "/images/migrated/testing-of-chemical-composition/047966cfc46b.jpg",
+          "alt": "Testing of Chemical composition"
+        }
       ]
     },
     {
@@ -52,14 +53,15 @@
       "paragraphs": [
         "There are many elements that can be included in the composition of a chemical substance. However, not all of these elements are required for every substance.",
         "Chemical analysts commonly test for hydrogen, oxygen, nitrogen, carbon, and sulfur, among other elements.",
-        "These five elements make up the majority of the mass of most organic compounds. In addition to these five elements, other common elements that may be tested for include chlorine, bromine, iodine, phosphorus, silicon, and aluminum.",
-        "Chemical testing analysis"
+        "These five elements make up the majority of the mass of most organic compounds. In addition to these five elements, other common elements that may be tested for include chlorine, bromine, iodine, phosphorus, silicon, and aluminum."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Chemical testing analysis"
+      "images": [
+        {
+          "src": "/images/migrated/testing-of-chemical-composition/def0fd20687b.jpg",
+          "alt": "Testing of Chemical composition"
+        }
       ]
     },
     {
@@ -86,7 +88,8 @@
     {
       "heading": "How is the composition tested?",
       "paragraphs": [
-        "The composition of a chemical substance is the arrangement, ratio, and number of atoms in its molecules. Various methods, including mass spectrometry, nuclear magnetic resonance spectroscopy, and X-ray crystallography, can determine the chemical composition of a molecule. The most common method for Testing of Chemical composition of a substance is through chromatography. This process separates different molecules in a sample based on their size, polarity, and charge. By measuring the amount of each type of molecule present in a sample, the composition of that substance can be determined."
+        "The composition of a chemical substance is the arrangement, ratio, and number of atoms in its molecules. Various methods, including mass spectrometry, nuclear magnetic resonance spectroscopy, and X-ray crystallography, can determine the chemical composition of a molecule.",
+        "The most common method for Testing of Chemical composition of a substance is through chromatography. This process separates different molecules in a sample based on their size, polarity, and charge. By measuring the amount of each type of molecule present in a sample, the composition of that substance can be determined."
       ],
       "bullets": [],
       "tables": [],
@@ -95,14 +98,15 @@
     {
       "heading": "What are the results of the tests?",
       "paragraphs": [
-        "The tests showed that the chemical composition of the sample was in line with the expected composition. There were no unexpected results.",
-        "Chemical testing process"
+        "The tests showed that the chemical composition of the sample was in line with the expected composition. There were no unexpected results."
       ],
       "bullets": [],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Chemical testing process"
+      "images": [
+        {
+          "src": "/images/migrated/testing-of-chemical-composition/7b77cd5754ed.jpg",
+          "alt": "Testing of Chemical composition"
+        }
       ]
     },
     {
@@ -118,30 +122,30 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/testing-of-chemical-composition/f510b1e654aa.jpg",
-      "alt": "Scientist loading a sample into an analytical instrument to identify elements in a material"
+      "src": "/images/migrated/testing-of-chemical-composition/047966cfc46b.jpg",
+      "alt": "Testing of Chemical composition"
     },
     {
-      "src": "/images/migrated/testing-of-chemical-composition/f380e57b3584.webp",
-      "alt": "Test tubes with yellow and orange chemical samples held by a gloved lab analyst"
+      "src": "/images/migrated/testing-of-chemical-composition/def0fd20687b.jpg",
+      "alt": "Testing of Chemical composition"
     },
     {
-      "src": "/images/migrated/testing-of-chemical-composition/2dff01bb37d9.webp",
-      "alt": "Gloved hands pipetting a yellow sample into a flask during testing of chemical composition"
+      "src": "/images/migrated/testing-of-chemical-composition/7b77cd5754ed.jpg",
+      "alt": "Testing of Chemical composition"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/testing-of-chemical-composition/f510b1e654aa.jpg",
-      "alt": "Scientist loading a sample into an analytical instrument to identify elements in a material"
+      "src": "/images/migrated/testing-of-chemical-composition/047966cfc46b.jpg",
+      "alt": "Testing of Chemical composition"
     },
     {
-      "src": "/images/migrated/testing-of-chemical-composition/f380e57b3584.webp",
-      "alt": "Test tubes with yellow and orange chemical samples held by a gloved lab analyst"
+      "src": "/images/migrated/testing-of-chemical-composition/def0fd20687b.jpg",
+      "alt": "Testing of Chemical composition"
     },
     {
-      "src": "/images/migrated/testing-of-chemical-composition/2dff01bb37d9.webp",
-      "alt": "Gloved hands pipetting a yellow sample into a flask during testing of chemical composition"
+      "src": "/images/migrated/testing-of-chemical-composition/7b77cd5754ed.jpg",
+      "alt": "Testing of Chemical composition"
     }
   ],
   "relatedLinks": [
@@ -254,5 +258,6 @@
   "ogImage": "/og/testing-of-chemical-composition.jpg",
   "heroAlt": "Spectrometer with plastic, metal and powder samples for chemical composition testing",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Chemical composition is a critical component of almost every manufactured product. Whether it’s the raw materials used to make a product or the finished product itself, testing the chemical composition is essential in ensuring that products meet industry standards and regulations.</p>\n<p>In this blog post, we’ll explore some of the most commonly used methods for testing chemical composition and there important. We’ll also look at why it’s important to be aware of your company’s chemical composition policies when manufacturing products.</p>\n<p>By understanding these methods and policies, you can ensure that you’re producing quality products while staying within necessary safety guidelines.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/testing-of-chemical-composition/047966cfc46b.jpg\" alt=\"Testing of Chemical composition\" /><figcaption>Chemical testing</figcaption></figure>\n<h2>What is the purpose of Testing of Chemical composition?</h2>\n<p>The purpose of testing the <a href=\"https://chem.libretexts.org/Courses/College_of_Marin/CHEM_114%3A_Introductory_Chemistry/06%3A_Chemical_Composition\">chemical composition</a> is to determine what substances are present in a given sample. Using this information, we can identify the sample, assess its purity, and determine its properties.</p>\n<h2>The elements that are included in the Testing of Chemical composition</h2>\n<p>There are many elements that can be included in the composition of a chemical substance. However, not all of these elements are required for every substance.</p>\n<p>Chemical analysts commonly test for hydrogen, oxygen, nitrogen, carbon, and sulfur, among other elements.</p>\n<p>These five elements make up the majority of the mass of most organic compounds. In addition to these five elements, other common elements that may be tested for include chlorine, bromine, iodine, phosphorus, silicon, and aluminum.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/testing-of-chemical-composition/def0fd20687b.jpg\" alt=\"Testing of Chemical composition\" /><figcaption>Chemical testing analysis</figcaption></figure>\n<h2>Why is it necessary to know the composition?</h2>\n<p>As we know, the chemical composition of a substance determines its properties. For example, the types and arrangements of atoms in a substance’s molecules determine its melting point.</p>\n<p>The <strong><mark>Testing</mark> of <mark>Chemical</mark></strong> <strong><mark>composition</mark></strong> also determines how a substance will react with other substances. For example, water (H2O) will always put out a fire because it reacts with oxygen (O2) to form carbon dioxide (CO2) and steam (H2O).</p>\n<h2>What are the benefits of knowing the composition?</h2>\n<p>There are many benefits to knowing the composition of a substance through <strong><mark>Testing</mark> of <mark>Chemical</mark></strong> <strong><mark>composition</mark></strong>. For example, if you are testing the composition of a new product, you can determine whether it is safe to use and how it will react with other substances.</p>\n<p>Additionally, knowledge of composition can help you optimize the performance of a product or process. For example, if you know the precise composition of a catalyst, you can adjust the conditions under which it operates to maximize its efficiency.</p>\n<p>Finally, understanding the composition of a material can help you troubleshoot problems that may arise during its production or use.</p>\n<h2>How is the composition tested?</h2>\n<p>The composition of a chemical substance is the arrangement, ratio, and number of atoms in its molecules. Various methods, including mass spectrometry, nuclear magnetic resonance spectroscopy, and X-ray crystallography, can determine the chemical composition of a molecule.</p>\n<p>The most common method for <strong><mark>Testing</mark> of <mark>Chemical</mark></strong> <strong><mark>composition</mark></strong> of a substance is through chromatography. This process separates different molecules in a sample based on their size, polarity, and charge. By measuring the amount of each type of molecule present in a sample, the composition of that substance can be determined.</p>\n<h2>What are the results of the tests?</h2>\n<p>The tests showed that the chemical composition of the sample was in line with the expected composition. There were no unexpected results.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/testing-of-chemical-composition/7b77cd5754ed.jpg\" alt=\"Testing of Chemical composition\" /><figcaption>Chemical testing process</figcaption></figure>\n<h2>Conclusion</h2>\n<p>In conclusion, testing of chemical composition is an important aspect of any industry. Testing also helps manufacturers ensure that their products meet regulatory requirements as well as customer expectations.</p>\n<p>In addition, this process can detect contaminants or unwanted components in a sample that could affect its quality or performance. With proper use and analysis, testing of chemical composition can help companies save time and money while producing safe and reliable products.</p>"
 }

@@ -12,8 +12,8 @@
     "/images/page-sections/corrosion-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "152 | no meta, thin | LOW: expand; link to salt spray pages",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "corrosion-testing",
   "path": "/corrosion-testing/",
   "source": "https://www.itcindia.org/corrosion-testing/",
@@ -27,7 +27,8 @@
       "paragraphs": [
         "Salt Spray Test Method is widely used method to determine and evaluate the strength of corrosion resistance of metals and coated surface. This test has gained worldwide popularity due to low cost and quick results. The Test is conducted as its name indicate with salt. A Standardize Test Chamber is used to produce the corrosion environment with the help of temperature and humidity. 5% of Nacl is Used to Produce this corrosive environment as per standard.",
         "Typical coatings that can be evaluated with this method are:",
-        "Standard for salt spray Test:"
+        "Standard for salt spray Test:",
+        "The ITC India Pvt. Ltd. has been assessed by NABL and meets the requirement of ISO 17025:2017."
       ],
       "bullets": [
         "Phosphated (pre-treated) surfaces (with subsequent paint/primer/lacquer/rust preventive)",
@@ -39,41 +40,27 @@
         "IEC 60068-2-10",
         "IEC 60068-2-11",
         "IEC 60068-2-52",
-        "IEC 60512-11-6"
+        "IEC 60512-11-6",
+        "ASTM G85"
       ],
       "tables": [],
-      "images": [],
-      "keep": [
-        "Standard for salt spray Test:"
+      "images": [
+        {
+          "src": "/images/migrated/corrosion-testing/23f6a29f229e.jpg",
+          "alt": "Corrosion testing"
+        }
       ]
-    },
-    {
-      "heading": "ASTM G85",
-      "paragraphs": [
-        "The ITC India Pvt. Ltd. has been assessed by NABL and meets the requirement of ISO 17025:2017."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/corrosion-testing/2ac86bc9e420.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/corrosion-testing/9dae6fb1c253.webp",
+      "src": "/images/migrated/corrosion-testing/23f6a29f229e.jpg",
       "alt": "Corrosion testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/corrosion-testing/2ac86bc9e420.jpg",
-      "alt": "Electrical Safety Testing Laboratory"
-    },
-    {
-      "src": "/images/migrated/corrosion-testing/9dae6fb1c253.webp",
+      "src": "/images/migrated/corrosion-testing/23f6a29f229e.jpg",
       "alt": "Corrosion testing"
     }
   ],
@@ -185,5 +172,6 @@
   "datePublished": "2020-11-18T07:42:52+00:00",
   "dateModified": "2024-03-05T07:06:21+00:00",
   "ogImage": "/wp-content/uploads/2020/04/Test-Equipment-for-Salt-Spray-Test.jpg",
-  "heroAlt": "Salt spray corrosion test chamber – Corrosion Testing"
+  "heroAlt": "Salt spray corrosion test chamber – Corrosion Testing",
+  "contentHtml": "<ul></ul>\n<h2>Salt Spray Testing</h2>\n<p>Salt Spray Test Method is widely used method to determine and evaluate the strength of corrosion resistance of metals and coated surface. This test has gained worldwide popularity due to low cost and quick results. The Test is conducted as its name indicate with salt. A Standardize Test Chamber is used to produce the corrosion environment with the help of temperature and humidity. 5% of Nacl is Used to Produce this corrosive environment as per standard.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/corrosion-testing/23f6a29f229e.jpg\" alt=\"Corrosion testing\" /><figcaption>Corrosion testing</figcaption></figure>\n<p><strong>Typical coatings that can be evaluated with this method are</strong>:</p>\n<ul><li><strong>Phosphated (pre-treated) surfaces (with subsequent paint/primer/lacquer/rust preventive)</strong></li><li><strong>Zinc and zinc-alloy plating Electroplated chromium, nickel, copper, tin</strong></li><li><strong>Organic coatings, such as rust preventives</strong></li><li><strong>Paint Coating</strong></li></ul>\n<p><strong>Standard for salt spray Test:</strong></p>\n<ul><li><strong>ASTM B117</strong></li><li><strong>ISO 9227</strong></li><li><strong>IEC 60068-2-10</strong></li><li><strong>IEC 60068-2-11</strong></li><li><strong>IEC 60068-2-52</strong></li><li><strong>IEC 60512-11-6</strong></li><li><strong>ASTM G85</strong></li></ul>\n<p><em>The<strong> ITC India Pvt. Ltd. </strong>has been assessed by NABL and meets the requirement of <strong>ISO 17025:2017</strong>.</em></p>"
 }

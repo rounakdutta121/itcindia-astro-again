@@ -13,7 +13,7 @@
   ],
   "category": "chemical",
   "action": "KEEP",
-  "note": "0 / 1 | 526 | – | KEEP – link to /biodegradability/",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iso-17088-testing-plastics-organic-recycling-compostable-plastics",
   "path": "/iso-17088-testing-plastics-organic-recycling-compostable-plastics/",
   "source": "https://www.itcindia.org/iso-17088-testing-plastics-organic-recycling-compostable-plastics/",
@@ -45,7 +45,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/b2ff33fdd0d5.jpg",
+          "alt": "ISO 17088 Testing Plastics compostable plastics"
+        }
+      ]
     },
     {
       "heading": "ISO 17088 – Organic Recycling- Compostable plastics",
@@ -70,7 +75,12 @@
       "paragraphs": [],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/fed4fec59f69.jpg",
+          "alt": "ISO 17088 Testing Plastics compostable plastics"
+        }
+      ]
     },
     {
       "heading": "ISO 17088- Organic Recycling- Compostable plastics",
@@ -85,56 +95,55 @@
     {
       "heading": "What is ISO 17088 Plastics?",
       "paragraphs": [
-        "The ISO 17088 standard defines plastics as materials consisting of organic polymers derived from natural or synthetic sources, which can be processed into finished products using various methods."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "ISO17088 Classification",
-      "paragraphs": [
+        "The ISO 17088 standard defines plastics as materials consisting of organic polymers derived from natural or synthetic sources, which can be processed into finished products using various methods.",
+        "ISO17088 Classification:",
         "The standard classifies plastics according to their chemical structure, physical properties, and intended use. It also provides guidance on the appropriate recycling methods for each type of plastic.",
         "Benefits of having organic recycled product",
         "Organic recycling is a process where organic waste is converted into useful products, such as compost, biogas, and other renewable energy sources.",
         "There is many benefits of organic recycling, including:-",
         ">>Reducing greenhouse gas emissions.",
         ">>Reducing the amount of waste sent to landfills, and improving soil health.",
-        "ISO 17088–Organic recycling is a great way to reduce your environmental impact and help divert waste from landfills."
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Key Pointers:-",
-      "paragraphs": [
+        "ISO 17088–Organic recycling is a great way to reduce your environmental impact and help divert waste from landfills.",
+        "Key Pointers:-",
         "The new ISO 17088 Testing Plastics — Organic recycling — compostable plastics standard of organic recycling provides guidance on the recycling of plastics that contain organic materials.",
         "This standard testing will help reduce environmental pollution and also increase the efficiency of plastic recycling operations. It is important to note that this standard ISO 17088 does not cover the recycling of all plastics, but only those that contain organic materials."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/3ac9f623b298.jpg",
+          "alt": "ISO 17088 Testing Plastics compostable plastics"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/6fdd12eec896.webp",
-      "alt": "Pile of discarded plastic drink bottles, showing why compostable plastics testing matters"
+      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/b2ff33fdd0d5.jpg",
+      "alt": "ISO 17088 Testing Plastics compostable plastics"
     },
     {
-      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/0fc19bc4f431.webp",
-      "alt": "Heap of colourful shredded plastic waste and bottle caps, the problem ISO 17088 compostable plastics address"
+      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/fed4fec59f69.jpg",
+      "alt": "ISO 17088 Testing Plastics compostable plastics"
+    },
+    {
+      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/3ac9f623b298.jpg",
+      "alt": "ISO 17088 Testing Plastics compostable plastics"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/6fdd12eec896.webp",
-      "alt": "Pile of discarded plastic drink bottles, showing why compostable plastics testing matters"
+      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/b2ff33fdd0d5.jpg",
+      "alt": "ISO 17088 Testing Plastics compostable plastics"
     },
     {
-      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/0fc19bc4f431.webp",
-      "alt": "Heap of colourful shredded plastic waste and bottle caps, the problem ISO 17088 compostable plastics address"
+      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/fed4fec59f69.jpg",
+      "alt": "ISO 17088 Testing Plastics compostable plastics"
+    },
+    {
+      "src": "/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/3ac9f623b298.jpg",
+      "alt": "ISO 17088 Testing Plastics compostable plastics"
     }
   ],
   "relatedLinks": [
@@ -245,5 +254,6 @@
   "datePublished": "2022-11-03T06:17:22+00:00",
   "dateModified": "2022-12-03T05:00:20+00:00",
   "ogImage": "/wp-content/uploads/2022/11/Picture11-1005x1024.webp",
-  "heroAlt": "Biodegradability test reactors – ISO 17088 Compostable Plastics Testing"
+  "heroAlt": "Biodegradability test reactors – ISO 17088 Compostable Plastics Testing",
+  "contentHtml": "<h2>Testing specifications of ISO 17088 compostable plastics Testing</h2>\n<p>The ISO 17088 standard testing specifies procedures and requirements for the labeling and identification of Environment friendly plastic and products that are made from plastics, also which are suitable for recovery through aerobic composting. The four following aspects while testing ISO 17088 standard:</p>\n<ul><li><strong>biodegradation;</strong></li><li><strong>decomposition during composting;</strong></li><li><strong>negative effects on the composting process and it’s facility;</strong></li><li><strong>negative effects on the quality of the resulting compost</strong></li></ul>\n<p>This testing specification is intended to establish the requirements for the labeling and identification of plastic products and materials, including packaging made from plastics, as “compostable” or “organically recycled” and “biodegradable”.</p>\n<p>With the ever-growing problem of plastic pollution, it’s important to be aware of the different ways we can <strong>reduce </strong>our reliance on <strong>single-use plastics.</strong></p>\n<h2>The solution is organic recycling</h2>\n<p>Organic recycling process of <a href=\"https://www.iso.org/obp/ui/#iso:std:iso:17088:ed-2:v1:en\">breaking down biodegradable plastic </a>into its component parts so that it can be used as a raw material for new products.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/b2ff33fdd0d5.jpg\" alt=\"ISO 17088 Testing Plastics compostable plastics\" /><figcaption>organic recycling</figcaption></figure>\n<h2>ISO 17088 – Organic Recycling- Compostable plastics</h2>\n<p>ISO 17088 is an international standard that covers plastics made from organic materials that can be recycled and composted.</p>\n<h2>Requirements for ISO 17088:</h2>\n<p>The standard specifies requirements for the design, manufacture, and characterization of plastics made from organic materials that can be recycled and composted. It also provides guidance on how to recycle and compost these plastics.</p>\n<h2>Why ISO 17088?</h2>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/fed4fec59f69.jpg\" alt=\"ISO 17088 Testing Plastics compostable plastics\" /><figcaption>Compostable plastics</figcaption></figure>\n<h2>ISO 17088- Organic Recycling- Compostable plastics</h2>\n<p>ISO 17088 Testing Plastics — Organic recycling — compostable plastics is intended to help reduce the environmental impact of plastic waste by providing a framework for the development of products that are more easily recycled and composted. This will help to reduce the amount of plastic waste that ends up in landfills or the environment.</p>\n<p>The certification of <strong>ISO 17088</strong> will give consumers confidence that these products can be recycled or composted, and will help to increase recycling and composting rates.</p>\n<h2>What is ISO 17088 Plastics?</h2>\n<p>The <strong>ISO 17088</strong> standard defines plastics as materials consisting of organic polymers derived from natural or synthetic sources, which can be processed into finished products using various methods.</p>\n<p><strong>ISO17088 Classification:</strong></p>\n<p>The standard classifies plastics according to their chemical structure, physical properties, and intended use. It also provides guidance on the appropriate recycling methods for each type of plastic.</p>\n<p><strong>B</strong><strong>enefits of </strong><strong> having </strong><strong>organic recycl</strong><strong>ed product</strong><strong></strong></p>\n<p>Organic recycling is a process where organic waste is converted into useful products, such as compost, biogas, and other renewable energy sources.</p>\n<p><strong>There is many benefits of organic recycling, including:- </strong></p>\n<p><strong>&gt;&gt;</strong>Reducing greenhouse gas emissions.</p>\n<p><strong>&gt;&gt;</strong>Reducing the amount of waste sent to landfills, and improving soil health.</p>\n<p><strong>ISO 17088</strong>–<strong>Organic recycling</strong> is a great way to reduce your environmental impact and help divert waste from landfills.</p>\n<p><strong>Key Pointers:-</strong><strong></strong></p>\n<p>The new <strong>ISO 17088 Testing Plastics — Organic recycling — compostable plastics</strong> standard of organic recycling provides guidance on the recycling of plastics that contain organic materials.</p>\n<p>This standard testing will help reduce environmental pollution and also increase the efficiency of plastic recycling operations. It is important to note that this standard <strong>ISO 17088</strong> does not cover the recycling of all plastics, but only those that contain organic materials.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iso-17088-testing-plastics-organic-recycling-compostable-plastics/3ac9f623b298.jpg\" alt=\"ISO 17088 Testing Plastics compostable plastics\" /><figcaption>ISO 17088 Testing Plastics compostable plastics</figcaption></figure>"
 }

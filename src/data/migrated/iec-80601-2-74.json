@@ -23,7 +23,7 @@
   ],
   "category": "electrical",
   "action": "ADD",
-  "note": "1015 | 2 img no alt | KEEP – add FAQ schema",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-80601-2-74",
   "path": "/iec-80601-2-74/",
   "source": "https://www.itcindia.org/iec-80601-2-74/",
@@ -33,15 +33,20 @@
   "description": "ISO 80601-2-74 testing for respiratory humidifying equipment in India. Test safety, essential performance, EMC, alarms and accessories with ITC India.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "Respiratory humidifying equipment is used to add heat and moisture to gases delivered to patients during respiratory care. Because inappropriate temperature, humidity, electrical faults or equipment malfunction can create risks for patients, manufacturers need to evaluate both basic safety and essential performance before placing these products on the market.",
-        "ITC India provides ISO 80601-2-74 testing support for respiratory humidifying equipment and relevant accessories. The standard forms part of the wider medical electrical equipment safety framework and should be considered together with applicable <a href=\"/iec-60601-testing/\">IEC 60601 testing requirements</a>.",
+        "ITC India provides ISO 80601-2-74 testing support for respiratory humidifying equipment and relevant accessories. The standard forms part of the wider medical electrical equipment safety framework and should be considered together with applicable IEC 60601 testing requirements.",
         "The current edition is ISO 80601-2-74:2026, which specifies particular requirements for the basic safety and essential performance of respiratory humidifying equipment."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-80601-2-74/41a824522f38.jpg",
+          "alt": "iec-80601-2-74"
+        }
+      ]
     },
     {
       "heading": "What Is ISO 80601-2-74?",
@@ -49,7 +54,7 @@
         "ISO 80601-2-74 is a particular standard covering humidifiers used as medical electrical equipment in combination with their applicable accessories and systems.",
         "The standard may also apply to accessories whose characteristics can influence the safety or essential performance of the humidifier. Examples can include heated breathing tubes and equipment used to control heated breathing tubes.",
         "It also includes active heat and moisture exchanger equipment that actively adds heat and moisture to gas delivered to the patient. Passive heat and moisture exchangers are addressed separately under other standards.",
-        "Manufacturers should evaluate ISO 80601-2-74 together with the applicable general requirements of <a href=\"/iec-60601-1-testing/\">IEC 60601-1 for medical electrical equipment</a>."
+        "Manufacturers should evaluate ISO 80601-2-74 together with the applicable general requirements of IEC 60601-1 for medical electrical equipment."
       ],
       "bullets": [],
       "tables": [],
@@ -96,7 +101,7 @@
       "paragraphs": [
         "Respiratory humidifiers that are medical electrical equipment must also satisfy applicable IEC 60601-1 requirements.",
         "Electrical safety evaluation can include leakage current, dielectric strength, insulation, accessible parts, protective earthing where applicable, creepage and clearance considerations, component suitability and behaviour during relevant fault conditions.",
-        "Manufacturers requiring broader evaluation can review ITC India’s <a href=\"/electrical-safety-testing-for-medical-device/\">electrical safety testing for medical devices</a>."
+        "Manufacturers requiring broader evaluation can review ITC India’s electrical safety testing for medical devices."
       ],
       "bullets": [],
       "tables": [],
@@ -117,7 +122,7 @@
       "heading": "EMC Testing for Respiratory Humidifiers",
       "paragraphs": [
         "Electronic humidifiers can operate near ventilators, patient monitors and other medical electrical equipment. Electromagnetic disturbances should not cause unacceptable degradation of safety or essential performance.",
-        "Applicable EMC requirements can be addressed through <a href=\"/iec-60601-1-2-emc-testing/\">IEC 60601-1-2 EMC testing</a>.",
+        "Applicable EMC requirements can be addressed through IEC 60601-1-2 EMC testing.",
         "Integrating EMC assessment with electrical safety and ISO 80601-2-74 testing can help manufacturers identify compliance problems earlier in product development."
       ],
       "bullets": [],
@@ -128,7 +133,7 @@
       "heading": "Humidifiers Used With Ventilators",
       "paragraphs": [
         "Respiratory humidifiers are frequently used as part of respiratory-support systems. However, humidifier requirements and ventilator requirements are addressed by different particular standards.",
-        "Manufacturers developing equipment intended for use with intensive-care ventilation systems can also review ITC India’s <a href=\"/iec-80601-2-12-certification-for-critical-care-ventilators/\">ISO 80601-2-12 testing for critical care ventilators</a>.",
+        "Manufacturers developing equipment intended for use with intensive-care ventilation systems can also review ITC India’s ISO 80601-2-12 testing for critical care ventilators.",
         "Where an accessory can influence the performance of both devices, the complete intended configuration should be considered when planning testing."
       ],
       "bullets": [],
@@ -138,8 +143,8 @@
     {
       "heading": "Software and Usability Considerations",
       "paragraphs": [
-        "Modern humidifiers may use programmable electronics to control temperature, alarms, sensors and operating modes. Where software contributes to safety-related functions, manufacturers should also consider <a href=\"/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software requirements</a>.",
-        "User interaction is also important when healthcare professionals or home users fill water containers, connect breathing systems, set operating modes or respond to alarms. Relevant usability activities can therefore be supported through <a href=\"/usability-testing-of-medical-devices-iec-62366/\">IEC 62366 usability testing</a>."
+        "Modern humidifiers may use programmable electronics to control temperature, alarms, sensors and operating modes. Where software contributes to safety-related functions, manufacturers should also consider IEC 62304 medical device software requirements.",
+        "User interaction is also important when healthcare professionals or home users fill water containers, connect breathing systems, set operating modes or respond to alarms. Relevant usability activities can therefore be supported through IEC 62366 usability testing."
       ],
       "bullets": [],
       "tables": [],
@@ -159,8 +164,15 @@
       "heading": "ISO 80601-2-74 Testing Support from ITC India",
       "paragraphs": [
         "ITC India supports manufacturers of medical electrical and respiratory equipment with safety, performance and EMC testing against applicable standards.",
-        "To discuss your respiratory humidifier, heated breathing system or related accessory, submit the product details through the <a href=\"/inquiry/\">ITC India testing and certification inquiry</a>."
+        "To discuss your respiratory humidifier, heated breathing system or related accessory, submit the product details through the ITC India testing and certification inquiry."
       ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Frequently Asked Questions",
+      "paragraphs": [],
       "bullets": [],
       "tables": [],
       "images": []
@@ -172,7 +184,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "What is the current version of ISO 80601-2-74?",
@@ -181,7 +194,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Is it IEC 80601-2-74 or ISO 80601-2-74?",
@@ -190,7 +204,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does ISO 80601-2-74 cover heated breathing tubes?",
@@ -199,7 +214,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does ISO 80601-2-74 cover passive heat and moisture exchangers?",
@@ -208,7 +224,8 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     },
     {
       "heading": "Does respiratory humidifying equipment also require EMC testing?",
@@ -217,19 +234,20 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [],
+      "level": 3
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-80601-2-74/d801384cd21b.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-80601-2-74/41a824522f38.jpg",
+      "alt": "iec-80601-2-74"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-80601-2-74/d801384cd21b.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-80601-2-74/41a824522f38.jpg",
+      "alt": "iec-80601-2-74"
     }
   ],
   "relatedLinks": [
@@ -342,5 +360,6 @@
   "ogImage": "/og/iec-80601-2-74.jpg",
   "heroAlt": "Respiratory humidifier connected to a test lung",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>Respiratory humidifying equipment is used to add heat and moisture to gases delivered to patients during respiratory care. Because inappropriate temperature, humidity, electrical faults or equipment malfunction can create risks for patients, manufacturers need to evaluate both basic safety and essential performance before placing these products on the market.</p>\n<p>ITC India provides <strong>ISO 80601-2-74 testing support for respiratory humidifying equipment and relevant accessories</strong>. The standard forms part of the wider medical electrical equipment safety framework and should be considered together with applicable <a href=\"https://www.itcindia.org/iec-60601-testing/\">IEC 60601 testing requirements</a>.</p>\n<p>The current edition is <strong>ISO 80601-2-74:2026</strong>, which specifies particular requirements for the basic safety and essential performance of respiratory humidifying equipment.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-80601-2-74/41a824522f38.jpg\" alt=\"iec-80601-2-74\" /><figcaption>iec-80601-2-74</figcaption></figure>\n<h2>What Is ISO 80601-2-74?</h2>\n<p>ISO 80601-2-74 is a particular standard covering humidifiers used as medical electrical equipment in combination with their applicable accessories and systems.</p>\n<p>The standard may also apply to accessories whose characteristics can influence the safety or essential performance of the humidifier. Examples can include heated breathing tubes and equipment used to control heated breathing tubes.</p>\n<p>It also includes active heat and moisture exchanger equipment that actively adds heat and moisture to gas delivered to the patient. Passive heat and moisture exchangers are addressed separately under other standards.</p>\n<p>Manufacturers should evaluate ISO 80601-2-74 together with the applicable general requirements of <a href=\"https://www.itcindia.org/iec-60601-1-testing/\">IEC 60601-1 for medical electrical equipment</a>.</p>\n<h2>Equipment Covered by ISO 80601-2-74</h2>\n<p>Depending on product design and intended use, the standard can be relevant to respiratory humidifiers, heated humidification systems, humidifier accessories, heated breathing tubes and their controllers, active heat and moisture exchanger equipment, and other components that can affect the safety or essential performance of the humidification system.</p>\n<p>Correct product classification is important before laboratory testing begins. Manufacturers should define the intended use, patient population, use environment, breathing-system configuration and accessories supplied with the product.</p>\n<h2>Key ISO 80601-2-74 Testing Requirements</h2>\n<p>The exact test program depends on equipment design and configuration. Assessment can include requirements relating to:</p>\n<ul><li><strong>Electrical safety and protection against electrical hazards</strong></li><li><strong>Excessive temperatures and thermal hazards</strong></li><li><strong>Accuracy of controls and protection against hazardous outputs</strong></li><li><strong>Humidification-related essential performance</strong></li><li><strong>Breathing-system connectors and ports</strong></li><li><strong>Breathing systems and associated accessories</strong></li><li><strong>Liquid containers and water-related safety</strong></li><li><strong>Functional connections</strong></li><li><strong>Mechanical hazards and construction</strong></li><li><strong>Abnormal and fault conditions</strong></li><li><strong>Alarm functions where applicable</strong></li><li><strong>Markings and accompanying documents</strong></li><li><strong>Electromagnetic compatibility</strong></li><li><strong>Usability requirements</strong></li><li><strong>Home healthcare use where applicable</strong></li></ul>\n<p>The complete intended system configuration should be evaluated because accessories such as breathing tubes, temperature sensors and controllers can affect overall performance.</p>\n<h2>Electrical Safety Requirements</h2>\n<p>Respiratory humidifiers that are medical electrical equipment must also satisfy applicable IEC 60601-1 requirements.</p>\n<p>Electrical safety evaluation can include leakage current, dielectric strength, insulation, accessible parts, protective earthing where applicable, creepage and clearance considerations, component suitability and behaviour during relevant fault conditions.</p>\n<p>Manufacturers requiring broader evaluation can review ITC India’s <a href=\"https://www.itcindia.org/electrical-safety-testing-for-medical-device/\">electrical safety testing for medical devices</a>.</p>\n<h2>Temperature and Humidification Performance</h2>\n<p>Control of temperature and humidity is fundamental to the intended function of a respiratory humidifier. Excessive temperatures may create a risk of thermal injury, while inadequate humidification can affect intended respiratory therapy.</p>\n<p>Testing therefore needs to consider the humidifier, sensors, water chamber, breathing circuit, controllers and applicable accessories as a system.</p>\n<p>The manufacturer should define essential-performance limits and foreseeable hazardous situations through its product risk-management process before final compliance testing.</p>\n<h2>EMC Testing for Respiratory Humidifiers</h2>\n<p>Electronic humidifiers can operate near ventilators, patient monitors and other medical electrical equipment. Electromagnetic disturbances should not cause unacceptable degradation of safety or essential performance.</p>\n<p>Applicable EMC requirements can be addressed through <a href=\"https://www.itcindia.org/iec-60601-1-2-emc-testing/\">IEC 60601-1-2 EMC testing</a>.</p>\n<p>Integrating EMC assessment with electrical safety and ISO 80601-2-74 testing can help manufacturers identify compliance problems earlier in product development.</p>\n<h2>Humidifiers Used With Ventilators</h2>\n<p>Respiratory humidifiers are frequently used as part of respiratory-support systems. However, humidifier requirements and ventilator requirements are addressed by different particular standards.</p>\n<p>Manufacturers developing equipment intended for use with intensive-care ventilation systems can also review ITC India’s <a href=\"https://www.itcindia.org/iec-80601-2-12-certification-for-critical-care-ventilators/\">ISO 80601-2-12 testing for critical care ventilators</a>.</p>\n<p>Where an accessory can influence the performance of both devices, the complete intended configuration should be considered when planning testing.</p>\n<h2>Software and Usability Considerations</h2>\n<p>Modern humidifiers may use programmable electronics to control temperature, alarms, sensors and operating modes. Where software contributes to safety-related functions, manufacturers should also consider <a href=\"https://www.itcindia.org/iec-62304-medical-device-software-system-testing/\">IEC 62304 medical device software requirements</a>.</p>\n<p>User interaction is also important when healthcare professionals or home users fill water containers, connect breathing systems, set operating modes or respond to alarms. Relevant usability activities can therefore be supported through <a href=\"https://www.itcindia.org/usability-testing-of-medical-devices-iec-62366/\">IEC 62366 usability testing</a>.</p>\n<h2>Preparing Respiratory Humidifying Equipment for Testing</h2>\n<p>Before testing, manufacturers should prepare product specifications, intended-use information, circuit diagrams, critical component details, humidification and temperature-control specifications, software information, alarm descriptions, risk-management documentation, accessories, user instructions and details of the intended breathing-system configuration.</p>\n<p>Providing complete technical information helps establish the correct test scope and reduces delays caused by incomplete configurations.</p>\n<h2>ISO 80601-2-74 Testing Support from ITC India</h2>\n<p>ITC India supports manufacturers of medical electrical and respiratory equipment with safety, performance and EMC testing against applicable standards.</p>\n<p>To discuss your respiratory humidifier, heated breathing system or related accessory, submit the product details through the <a href=\"https://www.itcindia.org/inquiry/\">ITC India testing and certification inquiry</a>.</p>\n<h2>Frequently Asked Questions</h2>\n<h3>What is ISO 80601-2-74?</h3>\n<p>ISO 80601-2-74 specifies particular basic safety and essential-performance requirements for respiratory humidifying equipment and applicable accessories.</p>\n<h3>What is the current version of ISO 80601-2-74?</h3>\n<p>The current published standard is <strong>ISO 80601-2-74:2026, Edition 3</strong>. The previous 2021 edition has been withdrawn.</p>\n<h3>Is it IEC 80601-2-74 or ISO 80601-2-74?</h3>\n<p>The official current designation is <strong>ISO 80601-2-74</strong>. “IEC 80601-2-74” may still be used as a search phrase because the standard relates closely to the IEC 60601 medical electrical equipment framework.</p>\n<h3>Does ISO 80601-2-74 cover heated breathing tubes?</h3>\n<p>It can apply to heated breathing tubes and their controllers when those accessories affect the basic safety or essential performance of the humidifier system.</p>\n<h3>Does ISO 80601-2-74 cover passive heat and moisture exchangers?</h3>\n<p>No. The standard includes active HME equipment that actively adds heat and moisture, while passive HMEs are covered by separate standards.</p>\n<h3>Does respiratory humidifying equipment also require EMC testing?</h3>\n<p>Applicable medical electrical equipment may also require electromagnetic compatibility evaluation, commonly under IEC 60601-1-2.</p>"
 }

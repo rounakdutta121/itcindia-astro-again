@@ -12,8 +12,8 @@
     "/images/page-sections/ups-testing-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "222 | thin | LOW: expand to 600+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "ups-testing",
   "path": "/ups-testing/",
   "source": "https://www.itcindia.org/ups-testing/",
@@ -29,43 +29,27 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/ups-testing/6556bf214e40.jpg",
+          "alt": "ups-testing"
+        }
+      ]
     },
     {
       "heading": "Testing Standards of UPS and Inverters are IS 16242 and IEC 62040 as follows:",
       "paragraphs": [
-        "Main Tests as per IS 16242 and IEC 62040"
-      ],
-      "bullets": [],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Power Interface",
-      "paragraphs": [],
-      "bullets": [
-        "Protection from electric shock and energy Hazards"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Provision for Earthing and Bonding",
-      "paragraphs": [],
-      "bullets": [
-        "Over Current and earth fault Protection in the primary circuit",
-        "Stability"
-      ],
-      "tables": [],
-      "images": []
-    },
-    {
-      "heading": "Mechanical Strength",
-      "paragraphs": [
+        "Main Tests as per IS 16242 and IEC 62040",
         "ITC India Electrical Safety Testing Lab Accredited by NABL (ISO/IEC 17025).",
         "We provide EMC, EMI, Lighting and Entertainment Equipment, LED, Photometric (LM 79), IP (dust and water ingress protection testing), Household Equipment (IEC 60335), Electro Medical Equipment (IEC 60601), Laboratory Equipment, UPS and Inverters, IT Equipment, Machinery Equipment, PV Modules, Cable Glands, Secondary Cells & Batteries Testing services, etc."
       ],
       "bullets": [
+        "Power Interface",
+        "Protection from electric shock and energy Hazards",
+        "Provision for Earthing and Bonding",
+        "Over Current and earth fault Protection in the primary circuit",
+        "Stability",
+        "Mechanical Strength",
         "Protection against hazardous moving parts"
       ],
       "tables": [],
@@ -74,22 +58,14 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/ups-testing/426896f69618.webp",
-      "alt": "Range of black tower and rack-mount UPS units in different sizes for UPS testing"
-    },
-    {
-      "src": "/images/migrated/ups-testing/f5aa403144a8.jpg",
-      "alt": ""
+      "src": "/images/migrated/ups-testing/6556bf214e40.jpg",
+      "alt": "ups-testing"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/ups-testing/426896f69618.webp",
-      "alt": "Range of black tower and rack-mount UPS units in different sizes for UPS testing"
-    },
-    {
-      "src": "/images/migrated/ups-testing/f5aa403144a8.jpg",
-      "alt": ""
+      "src": "/images/migrated/ups-testing/6556bf214e40.jpg",
+      "alt": "ups-testing"
     }
   ],
   "relatedLinks": [
@@ -202,5 +178,6 @@
   "ogImage": "/og/ups-testing.jpg",
   "heroAlt": "Floor-standing UPS cabinet with output cables during a performance test",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<h2>UPS (Uninterruptible Power Supply)</h2>\n<p>An uninterruptible power supply or uninterruptible power source (UPS) is an electrical apparatus that provides emergency power to a load when the input power source or mains power fails. A UPS differs from an auxiliary or emergency power system or standby generator in that it will provide near-instantaneous protection from input power interruptions, by supplying energy stored in batteries, super capacitors, or flywheels. The on-battery run-time of most uninterruptible power sources is relatively short (only a few minutes) but sufficient to start a standby power source or properly shut down the protected equipment. It is a type of continual power system.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/ups-testing/6556bf214e40.jpg\" alt=\"ups-testing\" /><figcaption>ups-testing</figcaption></figure>\n<h2>Testing Standards of UPS and Inverters are IS 16242 and IEC 62040 as follows:</h2>\n<p><strong> Main Tests as per IS 16242 and IEC 62040</strong></p>\n<ul><li><strong>Power Interface</strong></li><li><strong>Protection from electric shock and energy Hazards</strong></li><li><strong>Provision for Earthing and Bonding</strong></li><li><strong>Over Current and earth fault Protection in the primary circuit</strong></li><li><strong>Stability</strong></li><li><strong>Mechanical Strength</strong></li><li><strong>Protection against hazardous moving parts</strong></li></ul>\n<p>ITC India Electrical Safety Testing Lab Accredited by NABL (ISO/IEC 17025).</p>\n<p>We provide EMC, EMI, Lighting and Entertainment Equipment, LED, Photometric (LM 79), IP (dust and water ingress protection testing), Household Equipment (IEC 60335), Electro Medical Equipment (IEC 60601), Laboratory Equipment, UPS and Inverters, IT Equipment, Machinery Equipment, PV Modules, Cable Glands, Secondary Cells &amp; Batteries Testing services, etc.</p>"
 }

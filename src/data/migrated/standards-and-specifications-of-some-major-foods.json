@@ -13,7 +13,7 @@
   ],
   "category": "electrical",
   "action": "KEEP",
-  "note": "0 / 5 | 578 | 2 img no alt | KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "standards-and-specifications-of-some-major-foods",
   "path": "/standards-and-specifications-of-some-major-foods/",
   "source": "https://www.itcindia.org/standards-and-specifications-of-some-major-foods/",
@@ -23,13 +23,18 @@
   "description": "Standards and Specifications of major foods are important because they ensure that food products are safe, of good quality, and consistent.",
   "sections": [
     {
-      "heading": "Overview",
+      "heading": "",
       "paragraphs": [
         "The food we consume every day has certain standards and specifications that it must meet in order to be safe for human consumption. The government set the Standards and Specifications of major foods and it is mandatory for all food manufacturers to follow. In this article, we will take a look at some of the major food items and their corresponding standards."
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/standards-and-specifications-of-some-major-foods/fb24fe703f50.jpg",
+          "alt": "Standards and Specifications of major foods"
+        }
+      ]
     },
     {
       "heading": "Types of standards",
@@ -54,7 +59,12 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/standards-and-specifications-of-some-major-foods/3cbf0656a22c.jpg",
+          "alt": "standards-and-specifications-of-some-major-foods"
+        }
+      ]
     },
     {
       "heading": "How are standards developed?",
@@ -88,14 +98,22 @@
   ],
   "images": [
     {
-      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/36d515bb81c8.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/fb24fe703f50.jpg",
+      "alt": "Standards and Specifications of major foods"
+    },
+    {
+      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/3cbf0656a22c.jpg",
+      "alt": "standards-and-specifications-of-some-major-foods"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/36d515bb81c8.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/fb24fe703f50.jpg",
+      "alt": "Standards and Specifications of major foods"
+    },
+    {
+      "src": "/images/migrated/standards-and-specifications-of-some-major-foods/3cbf0656a22c.jpg",
+      "alt": "standards-and-specifications-of-some-major-foods"
     }
   ],
   "relatedLinks": [
@@ -208,5 +226,6 @@
   "ogImage": "/og/standards-and-specifications-of-some-major-foods.jpg",
   "heroAlt": "Oil, grain and powder samples beside an analytical balance",
   "ogImageWidth": 1200,
-  "ogImageHeight": 630
+  "ogImageHeight": 630,
+  "contentHtml": "<p>The food we consume every day has certain standards and specifications that it must meet in order to be safe for human consumption. The government set the Standards and Specifications of major foods and it is mandatory for all food manufacturers to follow. In this article, we will take a look at some of the major food items and their corresponding standards.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/standards-and-specifications-of-some-major-foods/fb24fe703f50.jpg\" alt=\"Standards and Specifications of major foods\" /><figcaption>major food items</figcaption></figure>\n<h2>Types of standards</h2>\n<p>There are generally three types of Standards and Specifications of major foods:</p>\n<p>1. <strong>Composition standards</strong>: These dictate the minimum or maximum amount of certain ingredients that a food must or must not contain.</p>\n<p>2. <strong>Physical standards</strong>: These dictate the physical characteristics of a food, such as size, shape, texture, and color.</p>\n<p>3. <strong>Quality standards</strong>: These dictate the sensory properties of a food, such as taste, smell, and appearance.</p>\n<p>Composition standards are the most common type of food standard, and are typically set by government agencies or industry associations. Physical and quality standards are less common, but may be set by individual companies or retailers.</p>\n<h2>Why are standards important?</h2>\n<p>Standards are important because they ensure that food products are safe, of good quality, and consistent. They help to protect consumers and businesses, and to promote fair trade.</p>\n<p>There are Standards and Specifications of major foods for all sorts of food products, from milk and eggs to coffee and chocolate. Some standards are set by governments, while others are voluntary standards set by trade associations or companies.</p>\n<p>Government standards are usually mandatory, meaning that businesses have to comply with them. In some cases, government standards are based on international standards. For example, the European Union has its own food standards, which member states must comply with.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/standards-and-specifications-of-some-major-foods/3cbf0656a22c.jpg\" alt=\"standards-and-specifications-of-some-major-foods\" /><figcaption>standards-and-specifications-of-some-major-foods</figcaption></figure>\n<p>Companies may also set their own internal standards. These can be higher than the minimum requirements set by law or other standards bodies. Having high standards can help businesses to differentiate their products from those of</p>\n<h2>How are standards developed?</h2>\n<p>Standards and Specifications of major foods are developed through a consensus-based process, which means that all interested parties – including manufacturers, consumers, and regulators – have a chance to have their say. The process starts with the development of a draft standard, which is then circulated for comment. Once the comments have been taken into account, the standard is finalized and published.</p>\n<p>There are many different organizations that develop food standards, but some of the most important include the Codex Alimentarius Commission, the World Health Organization, and the European Union. These organizations develop standards for everything from food labeling to food safety.</p>\n<h2>Why are standards important?</h2>\n<p>Standards are important because they help to ensure that food products are safe, wholesome, and correctly labeled. They also help to promote international trade in food products by providing a common language that all countries can understand.</p>\n<p>There are many standards and specifications that foods must meet in order to be considered safe and of high quality. Some of these standards are set by governments, while others are set by private organizations.</p>\n<h2>Conclusion</h2>\n<p>There are many standards and specifications that foods must meet in order to be considered safe for human consumption. These standards ensure that food is of a certain quality and is free from harmful contaminants. Some of the most important food standards include those set by the FDA, USDA, and EU. meeting these standards helps to ensure that the food we consume is safe and of high quality.</p>"
 }

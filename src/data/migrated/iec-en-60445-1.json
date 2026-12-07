@@ -12,8 +12,8 @@
     "/images/page-sections/iec-en-60445-1-s6.webp"
   ],
   "category": "electrical",
-  "action": "EXPAND",
-  "note": "1 / 1 | 89 | thin, 4 img no alt | EXPAND – keep text, add 400+ words",
+  "action": "KEEP",
+  "note": "– | KEEP – headings + image positions matched to live itcindia.org",
   "slug": "iec-en-60445-1",
   "path": "/iec-en-60445-1/",
   "source": "https://www.itcindia.org/iec-en-60445-1/",
@@ -30,27 +30,36 @@
       ],
       "bullets": [],
       "tables": [],
-      "images": []
+      "images": [
+        {
+          "src": "/images/migrated/iec-en-60445-1/0076fc744ada.jpg",
+          "alt": "iec-en-60445-1"
+        },
+        {
+          "src": "/images/migrated/iec-en-60445-1/5beb8facb691.jpg",
+          "alt": "iec-en-60445-1"
+        }
+      ]
     }
   ],
   "images": [
     {
-      "src": "/images/migrated/iec-en-60445-1/ca38368eaf1a.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-en-60445-1/0076fc744ada.jpg",
+      "alt": "iec-en-60445-1"
     },
     {
-      "src": "/images/migrated/iec-en-60445-1/7d61dc0e43f5.webp",
-      "alt": ""
+      "src": "/images/migrated/iec-en-60445-1/5beb8facb691.jpg",
+      "alt": "iec-en-60445-1"
     }
   ],
   "scrapedImages": [
     {
-      "src": "/images/migrated/iec-en-60445-1/ca38368eaf1a.webp",
-      "alt": "Electrical Safety Testing Laboratory"
+      "src": "/images/migrated/iec-en-60445-1/0076fc744ada.jpg",
+      "alt": "iec-en-60445-1"
     },
     {
-      "src": "/images/migrated/iec-en-60445-1/7d61dc0e43f5.webp",
-      "alt": ""
+      "src": "/images/migrated/iec-en-60445-1/5beb8facb691.jpg",
+      "alt": "iec-en-60445-1"
     }
   ],
   "relatedLinks": [],
@@ -63,5 +72,6 @@
   "wpType": "post",
   "datePublished": "2017-08-16T08:57:10+00:00",
   "ogImage": "/wp-content/uploads/2017/08/IEC-EN-60445-1.webp",
-  "heroAlt": "Switchgear panel temperature-rise test – IEC/ EN 60445-1"
+  "heroAlt": "Switchgear panel temperature-rise test – IEC/ EN 60445-1",
+  "contentHtml": "<h2>IEC/ EN 60445-1</h2>\n<p>Basic and safety principals for man-machine interface, marking and identification- Identification of equipment terminals, conductor terminations and conductors</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-en-60445-1/0076fc744ada.jpg\" alt=\"iec-en-60445-1\" /><figcaption>iec-en-60445-1</figcaption></figure>\n<p><strong></p>\n<p>Scope:</strong> This standard narrates the identification and marking of terminals of electrical equipment such as resistors, fuses, relays, contractors, transformers, rotating machine and assemblies. It provides the color alphanumeric notation to conductors for safe operation. These colors are applicable for cables and cores, busbars, electrical equipment and installation.</p>\n<figure class=\"wp-block-image aligncenter\"><img src=\"/images/migrated/iec-en-60445-1/5beb8facb691.jpg\" alt=\"iec-en-60445-1\" /><figcaption>iec-en-60445-1</figcaption></figure>"
 }
