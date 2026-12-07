@@ -39,8 +39,18 @@
       "images": []
     }
   ],
-  "images": [],
-  "scrapedImages": [],
+  "images": [
+    {
+      "src": "/images/mechanical-testing/mechanical-structural-testing-gasket-rod-entry.webp",
+      "alt": "Gasket compression set test and rod entry test rigs used for mechanical and structural testing"
+    }
+  ],
+  "scrapedImages": [
+    {
+      "src": "/images/mechanical-testing/mechanical-structural-testing-gasket-rod-entry.webp",
+      "alt": "Gasket compression set test and rod entry test rigs used for mechanical and structural testing"
+    }
+  ],
   "relatedLinks": [
     {
       "href": "/face-mask-testing-lab/",
@@ -86,5 +96,5 @@
   "dateModified": "2020-11-23T08:17:04+00:00",
   "heroAlt": "Mechanical and NDT testing – Mechanical Testing Lab",
   "contentNote": "New researched hub content added 4 Dec 2026 (SE Ranking keyword research); all live text and the H1 kept.",
-  "contentHtml": "<ul><li><strong>All about masks</strong></li><li><strong>Understanding Quality Of Masks</strong></li><li><strong>Safety Testing Of Masks</strong></li><li><strong>CE marking Of Masks</strong></li><li><strong>Cable Gland Testing</strong></li><li><strong>Vibration Testing</strong></li><li><strong>Cable Tray Testing</strong></li><li><strong>Corrosion Testing</strong></li></ul>"
+  "contentHtml": "<figure class=\"mig-fig mig-fig--block\" style=\"--w:1536px\"><img src=\"/images/mechanical-testing/mechanical-structural-testing-gasket-rod-entry.webp\" alt=\"Gasket compression set test and rod entry test rigs used for mechanical and structural testing\" width=\"1536\" height=\"1024\" loading=\"lazy\" decoding=\"async\" /></figure>\n<ul><li><strong>All about masks</strong></li><li><strong>Understanding Quality Of Masks</strong></li><li><strong>Safety Testing Of Masks</strong></li><li><strong>CE marking Of Masks</strong></li><li><strong>Cable Gland Testing</strong></li><li><strong>Vibration Testing</strong></li><li><strong>Cable Tray Testing</strong></li><li><strong>Corrosion Testing</strong></li></ul>"
 }
