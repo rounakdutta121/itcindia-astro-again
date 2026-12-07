@@ -728,6 +728,10 @@ export const siteNav: NavItem[] = [
             "href": "/drone-information-security-testing/"
           },
           {
+            "label": "Incident Reporting",
+            "href": "/incident-reporting/"
+          },
+          {
             "label": "Information Security Division",
             "href": "https://cybersec.itcindia.org/"
           },

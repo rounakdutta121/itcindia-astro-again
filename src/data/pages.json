@@ -856,6 +856,11 @@
   "kind": "article"
  },
  {
+  "path": "/incident-reporting/",
+  "h1": "Information Security Incident Reporting",
+  "kind": "article"
+ },
+ {
   "path": "/industrial-scientific-medical-equipment-emc-emi-testing-as-per-cispr-112019/",
   "h1": "EMC/EMI Testing as per CISPR 11:2019",
   "kind": "article"

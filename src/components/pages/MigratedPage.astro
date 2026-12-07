@@ -32,6 +32,10 @@ const heroPortrait = pack.heroPortrait || pack.hero || '/images/hero-cinematic-p
 const heroAlt = (pack.heroAlt || '').trim()
 // The contact page ends with the quote form (same as the deployed site) instead of the "Book a test" buttons
 const isContact = pack.path === '/contact-us/'
+// Incident reporting portal: CTA opens the Google Form from the incident-reporting package
+const isIncidentReporting = pack.path === '/incident-reporting/'
+const incidentFormUrl =
+  'https://docs.google.com/forms/d/e/1FAIpQLSdCGcFhmFh1mDhn8Tif-Tgw8kwIw8WK0-Vm9D7geZnjdeyXgg/viewform'
 
 // "On this page" jump list (UI/UX big works, Dec 2026): ids on the existing H2s only, text unchanged.
 // /services/ has its own search and filter instead.
@@ -77,6 +81,8 @@ const showToc = toc.length >= 5 && pack.path !== '/services/'
         {
           isContact ? (
             <a class="btn btn-solid" href="#contact-form">Send inquiry</a>
+          ) : isIncidentReporting ? (
+            <a class="btn btn-solid" href="#report-incident">Report an incident</a>
           ) : (
             <a class="btn btn-solid" href="#page-content">Read the guide</a>
           )
@@ -166,6 +172,18 @@ const showToc = toc.length >= 5 && pack.path !== '/services/'
               </header>
               <p>Share your specimen details, target standard and timeline — we will confirm scope and turnaround.</p>
               <ContactForm client:idle />
+            </section>
+          ) : isIncidentReporting ? (
+            <section class="migrated-article__cta" id="report-incident">
+              <header class="migrated-article__block-head">
+                <span class="migrated-article__index" aria-hidden="true">Report</span>
+                <h2 class="migrated-article__heading">Report a security incident</h2>
+              </header>
+              <p>See a phishing email, data breach risk, lost device or other security concern? Submit a report so the Information Security Team can respond quickly.</p>
+              <div class="migrated-article__cta-actions">
+                <a class="btn btn-solid" href={incidentFormUrl} target="_blank" rel="noopener noreferrer">Report a Security Incident</a>
+                <a class="btn btn-line" href={`mailto:${company.email}`}>{company.email}</a>
+              </div>
             </section>
           ) : (
             <section class="migrated-article__cta">

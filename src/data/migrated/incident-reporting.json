@@ -1,0 +1,228 @@
+{
+  "hero": "/images/page-heroes/drone-information-security-testing.webp",
+  "heroPortrait": "/images/page-heroes/drone-information-security-testing.webp",
+  "generatedIntro": null,
+  "generatedMid": null,
+  "generatedSections": [],
+  "category": "information-security",
+  "action": "ADD",
+  "note": "Imported from ITC incident-reporting portal ZIP → MigratedPage",
+  "slug": "incident-reporting",
+  "path": "/incident-reporting/",
+  "source": "https://www.itcindia.org/incident-reporting/",
+  "ok": true,
+  "title": "Information Security Incident Reporting | ITC India",
+  "h1": "Information Security Incident Reporting",
+  "description": "Report information security incidents, cybersecurity concerns, data breaches and policy violations at ITC India. Prompt reporting protects company information and supports ISO/IEC 27001.",
+  "seoTitle": "Incident Reporting Portal | ITC India",
+  "metaDescription": "Report phishing, data breaches, malware, lost devices and other information security incidents at ITC India. Fast reporting protects company data and supports ISO/IEC 27001.",
+  "canonical": "https://www.itcindia.org/incident-reporting/",
+  "robots": "index, follow",
+  "sheetAction": "ADD",
+  "contentTask": "Imported from ITC-incident-reporting-main.zip",
+  "wpType": "page",
+  "heroAlt": "Information security incident reporting at ITC India",
+  "sections": [
+    {
+      "heading": "Overview",
+      "paragraphs": [
+        "Protecting information is everyone's responsibility. Use this portal to report information security incidents, cybersecurity concerns, data breaches, policy violations, or any event that may compromise company information.",
+        "Prompt reporting helps the Information Security Team respond quickly, reduce risk and maintain ITC India's security standards under the Information Security Management System (ISMS).",
+        "To submit a report, open the <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdCGcFhmFh1mDhn8Tif-Tgw8kwIw8WK0-Vm9D7geZnjdeyXgg/viewform\">security incident report form</a>. When in doubt, report it."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What Should Be Reported?",
+      "paragraphs": [
+        "These incidents and concerns should be reported immediately."
+      ],
+      "bullets": [
+        "Phishing & suspicious emails — messages that look fake, ask for passwords or seem unusual. When in doubt, do not click links or download attachments.",
+        "Data breaches — company information accessed, stolen or shared without permission.",
+        "Unauthorized access — suspicious logins, or someone accessing information they should not have.",
+        "Malware & ransomware — strange computer behaviour, locked files or virus warnings. Unplug from the network and report immediately.",
+        "Lost or stolen devices — laptops, phones, USB drives or any device containing company data.",
+        "Policy violations — password sharing, unauthorized use of company assets, or other security-rule breaches.",
+        "Perimeter security issues — malicious data inputs, parameter tampering, insecure API settings or unauthorized changes to system variables.",
+        "Utility failures — power loss, heating/cooling problems in server rooms, internet outages or water leaks near equipment.",
+        "Electrical hazards — sparking outlets, damaged cords, exposed wiring, overloaded strips or burning smells from equipment."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Reporting Guidelines",
+      "paragraphs": [
+        "A clear report helps the security team investigate faster. Include as much of the following as you can."
+      ],
+      "bullets": [
+        "When did it happen? — date and time (approximate times are still useful).",
+        "What happened? — describe what you observed in plain language.",
+        "What was affected? — systems, applications, devices or data (for example email account, shared drive, customer database).",
+        "Evidence & details — screenshots, error messages, suspicious emails or other supporting files.",
+        "What did you do? — actions already taken (unplugged the PC, did not click the link, forwarded the email to IT).",
+        "Business impact — if known, how operations might be affected so the team can prioritize."
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is an Information Security Incident?",
+      "paragraphs": [
+        "An information security incident is any event that compromises or could compromise the confidentiality, integrity or availability of company information assets. This includes data breaches, unauthorized access, malware, lost devices, suspicious emails, policy violations and other threats. When in doubt, report it."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What types of security incidents should I report?",
+      "paragraphs": [
+        "Report any workplace security concern: phishing, data breaches, unauthorized access, malware, lost devices, password compromises, unusual system behaviour, unauthorized access to restricted areas, policy violations, or anything that could put company data at risk. If you think it might be a problem, report it."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What happens after I submit a report?",
+      "paragraphs": [
+        "Your report is logged and assigned to the security team. They review severity and investigate if needed. You may get follow-up questions. Status is tracked through the investigation."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How long does it take to investigate an incident?",
+      "paragraphs": [
+        "Time depends on severity and complexity. Critical incidents such as data breaches are investigated immediately. Other cases may take days or weeks. The team will tell you if more information is needed."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Will I get in trouble for reporting an incident?",
+      "paragraphs": [
+        "No. Reporting in good faith never results in disciplinary action. ITC India encourages every employee to report security concerns, vulnerabilities and incidents without fear."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How is my data and report kept confidential?",
+      "paragraphs": [
+        "Reports are stored in authorized company systems. Access is limited to the Information Security Team and others who need to investigate. Reports are not shared publicly or used against people who report in good faith."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Should I report a suspicious email even if I didn't click it?",
+      "paragraphs": [
+        "Yes. Reporting suspicious emails you did not open still helps block phishing campaigns before they reach others. Reporting is always the right choice."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What if I'm not sure whether something is an incident?",
+      "paragraphs": [
+        "Report it anyway. The security team decides whether it is a real incident. It is better to report a false alarm than to miss a real problem."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Can I attach evidence like screenshots or emails?",
+      "paragraphs": [
+        "Yes. Attach screenshots, suspicious emails, documents or other files when you can. If you cannot attach a file, describe what you saw and the team can ask for more later."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "How do I check the status of my report?",
+      "paragraphs": [
+        "You receive email updates when status changes or when more information is needed. For an update on a specific report, contact the Information Security Team with your incident reference number."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "Why is quick reporting so important?",
+      "paragraphs": [
+        "Fast reporting lets the team contain the problem sooner: stop an attack, secure systems, prevent data loss and recover. Even a few minutes can limit the impact."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "What is ISO 27001 and why does it matter?",
+      "paragraphs": [
+        "ISO/IEC 27001 is the international standard for information security management. It requires processes to report, investigate and manage incidents. Reporting helps ITC India keep certification and protect employees and reputation."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "ISO 27001 Information Security Management System",
+      "paragraphs": [
+        "This incident reporting system supports ITC India's Information Security Management System (ISMS) and aligns with the incident management requirements of ISO/IEC 27001.",
+        "ISO 27001 ensures strong controls that protect the confidentiality, integrity and availability of information assets. By reporting promptly, employees help maintain security, protect confidentiality, keep data accurate, keep systems available, improve controls and meet compliance requirements."
+      ],
+      "bullets": [
+        "Maintaining the security of organizational information",
+        "Protecting confidentiality from unauthorized disclosure",
+        "Ensuring integrity and accuracy of data",
+        "Maintaining availability of systems and services",
+        "Continuous improvement of security controls",
+        "Meeting regulatory and compliance requirements"
+      ],
+      "tables": [],
+      "images": []
+    },
+    {
+      "heading": "See a Security Risk? Report It Immediately.",
+      "paragraphs": [
+        "Early detection and reporting protect our information assets and keep a secure business environment. Open the <a href=\"https://docs.google.com/forms/d/e/1FAIpQLSdCGcFhmFh1mDhn8Tif-Tgw8kwIw8WK0-Vm9D7geZnjdeyXgg/viewform\">incident report form</a> as soon as you notice a concern.",
+        "Thank you for your commitment to information security. Questions about this portal or our security practices can go to the Information Security Team via <a href=\"mailto:info@itcindia.org\">info@itcindia.org</a> or <a href=\"tel:+919316473033\">+91 93164 73033</a>."
+      ],
+      "bullets": [],
+      "tables": [],
+      "images": []
+    }
+  ],
+  "images": [],
+  "scrapedImages": [],
+  "relatedLinks": [
+    {
+      "href": "/drone-information-security-testing/",
+      "label": "Drone Information Security Testing"
+    },
+    {
+      "href": "/privacy-policy/",
+      "label": "Privacy Policy"
+    },
+    {
+      "href": "/customer-support/",
+      "label": "Customer Support"
+    },
+    {
+      "href": "/contact-us/",
+      "label": "Contact Us"
+    }
+  ]
+}
