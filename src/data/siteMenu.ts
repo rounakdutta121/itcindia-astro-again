@@ -754,6 +754,10 @@ export const siteNav: NavItem[] = [
     ]
   },
   {
+    "label": "Blog",
+    "href": "/blog/"
+  },
+  {
     "label": "Contact Us",
     "href": "/contact-us/",
     "children": [
